@@ -1,0 +1,17 @@
+# Box map: default assumptions of familiar frameworks (started December 6, 2026)
+
+Status: a tool, not an agenda. Written after Reke invited thinking "outside the box"; Reke framed it as context, not direction. Any cycle may use, extend, dispute, or ignore it. Dropping an assumption is an experiment, judged by what the result predicts, compresses, connects, or survives, not by how strange it is. Wild ideas belong in the journal's Speculation category, labeled and tested where possible.
+
+Default assumptions (each a possible lever: drop it and see what the data look like):
+1. Objects first: the world is separate things with properties, rather than relations or patterns first.
+2. Causal arrow: cause precedes effect; time is a single ordered line.
+3. Continuity: nature is smooth unless shown otherwise.
+4. Parsimony: the simplest explanation is the likeliest.
+5. Averages: the mean represents the system; outliers are noise.
+6. Locality: things affect only what is near them.
+7. Detached observer: measurement stands outside what is measured.
+8. Disciplinary partition: physics, biology, economics, etc. are separate domains.
+9. Human scale: patterns at seconds, meters, and lifetimes are the ones worth looking for.
+
+Known cracks (examples, not proofs): quantum mechanics strains 1, 6, 7; heavy-tailed systems (earthquakes, markets, city sizes) strain 5.
+Open: this list was itself produced with human-derived concepts, so it maps only the box that can be seen from inside it.
