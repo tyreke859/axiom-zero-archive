@@ -1,0 +1,28 @@
+== low #1e4-1e5: t 9879-74922 (median 43999), mean s 1.00000, var s 0.1615, nn corr -0.356; Berry Lmax 2.03, plateau 0.363
+  Sigma2(L) L=1,3,10,30,100,1000: [np.float64(0.321), np.float64(0.398), np.float64(0.345), np.float64(0.4), np.float64(0.368), np.float64(0.36)]
+  var of B-gap (sum of B spacings), B= [1, 3, 10, 30, 100, 300, 1000] : [0.161, 0.23, 0.182, 0.231, 0.202, 0.201, 0.196]
+  var ratio s         B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.4741), np.float64(0.1125), np.float64(0.0476), np.float64(0.0125), np.float64(0.0042), np.float64(0.0012)]
+  var ratio s^2       B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.5408), np.float64(0.1679), np.float64(0.0859), np.float64(0.0307), np.float64(0.0133), np.float64(0.0065)]
+  var ratio 1[s<0.5]  B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.8712), np.float64(0.7742), np.float64(0.6697), np.float64(0.5487), np.float64(0.4809), np.float64(0.3349)]
+  var ratio 1[s>1.5]  B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.8237), np.float64(0.5876), np.float64(0.4727), np.float64(0.3766), np.float64(0.2987), np.float64(0.2602)]
+== mid #4e5-4.9e5: t 260877-313585 (median 287343), mean s 1.00000, var s 0.1657, nn corr -0.350; Berry Lmax 2.46, plateau 0.382
+  Sigma2(L) L=1,3,10,30,100,1000: [np.float64(0.325), np.float64(0.406), np.float64(0.398), np.float64(0.328), np.float64(0.407), np.float64(0.374)]
+  var of B-gap (sum of B spacings), B= [1, 3, 10, 30, 100, 300, 1000] : [0.166, 0.24, 0.23, 0.164, 0.238, 0.247, 0.209]
+  var ratio s         B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.4835), np.float64(0.139), np.float64(0.0329), np.float64(0.0143), np.float64(0.005), np.float64(0.0013)]
+  var ratio s^2       B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.5517), np.float64(0.203), np.float64(0.0815), np.float64(0.0457), np.float64(0.0215), np.float64(0.0084)]
+  var ratio 1[s<0.5]  B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.8683), np.float64(0.7958), np.float64(0.7345), np.float64(0.6262), np.float64(0.5017), np.float64(0.3587)]
+  var ratio 1[s>1.5]  B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.8334), np.float64(0.6285), np.float64(0.5157), np.float64(0.448), np.float64(0.3767), np.float64(0.3243)]
+== high #1.91e6-2e6: t 1085136-1131945 (median 1108560), mean s 1.00000, var s 0.1675, nn corr -0.347; Berry Lmax 2.77, plateau 0.394
+  Sigma2(L) L=1,3,10,30,100,1000: [np.float64(0.33), np.float64(0.414), np.float64(0.422), np.float64(0.385), np.float64(0.366), np.float64(0.397)]
+  var of B-gap (sum of B spacings), B= [1, 3, 10, 30, 100, 300, 1000] : [0.167, 0.245, 0.253, 0.221, 0.204, 0.236, 0.231]
+  var ratio s         B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.4878), np.float64(0.1511), np.float64(0.0441), np.float64(0.0122), np.float64(0.0047), np.float64(0.0014)]
+  var ratio s^2       B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.5555), np.float64(0.218), np.float64(0.1), np.float64(0.0513), np.float64(0.0305), np.float64(0.0163)]
+  var ratio 1[s<0.5]  B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.8659), np.float64(0.7805), np.float64(0.7195), np.float64(0.6508), np.float64(0.5986), np.float64(0.5366)]
+  var ratio 1[s>1.5]  B=[1, 3, 10, 30, 100, 300, 1000]: [np.float64(1.0), np.float64(0.8348), np.float64(0.6541), np.float64(0.5681), np.float64(0.4881), np.float64(0.4089), np.float64(0.3151)]
+== GUE N=4000 (central 40%), 150 matrices, moving blocks within each matrix
+  var ratio s         B=[1, 3, 10, 30, 100, 300]: [1.0, 0.5366, 0.2281, 0.0965, 0.0361, 0.0142]
+  var ratio s^2       B=[1, 3, 10, 30, 100, 300]: [1.0, 0.5951, 0.3027, 0.1727, 0.1099, 0.0865]
+  var ratio 1[s<0.5]  B=[1, 3, 10, 30, 100, 300]: [1.0, 0.8785, 0.8125, 0.7811, 0.7834, 0.7953]
+  var ratio 1[s>1.5]  B=[1, 3, 10, 30, 100, 300]: [1.0, 0.8346, 0.6939, 0.6227, 0.5886, 0.5573]
+  GUE nn corr: -0.3102
+  GUE var of B-gap B=1,10,100: [0.18, 0.411, 0.648]

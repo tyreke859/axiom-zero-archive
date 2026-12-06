@@ -1,0 +1,10 @@
+A d=0 n=8 mean=5.62500 var=15.9844 meanDev=-5.49998 varDev=9.2583
+A d=1 n=90 mean=23.04444 var=468.9314 meanDev=-3.70827 varDev=431.5231
+A d=2 n=900 mean=41.88667 var=613.5960 meanDev=-0.95450 varDev=599.9952
+A d=3 n=9000 mean=58.64489 var=809.9190 meanDev=-0.21213 varDev=791.6486
+A d=4 n=90000 mean=73.56936 var=990.7993 meanDev=-1.29631 varDev=974.4071
+A d=5 n=900000 mean=89.59724 var=1207.8026 meanDev=-1.27636 varDev=1190.8644
+A d=6 n=9000000 mean=105.49467 var=1435.6811 meanDev=-1.38678 varDev=1418.8326
+A d=7 n=90000000 mean=121.48073 var=1668.5524 meanDev=-1.40857 varDev=1651.6549
+A d=8 n=1 mean=76.00000 var=0.0000 meanDev=-52.06276 varDev=0.0000
+A check sigT(27)=70 cache=70 sigT(97)=75

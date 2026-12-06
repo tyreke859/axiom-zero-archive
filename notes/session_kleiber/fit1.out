@@ -1,0 +1,37 @@
+units by class:
+cls            unit
+Asteroidea     mW       26
+Aves           W        83
+Cephalopoda    mW      219
+Crinoidea      mW       13
+Echinoidea     mW       36
+Holothuroidea  mW       26
+Hydrozoa       mW       23
+Mammalia       W       639
+Ophiuroidea    mW       19
+Osteichthyes   mW      138
+Reptilia       mW      155
+Scyphozoa      mW       12
+Name: count, dtype: int64
+mammal rows 639 use==1 638 unique species 637 unique species use==1 636
+n 638 mass range g 2.4 407000.0 decades 5.229383167513614
+OLS slope 0.7087 SE 0.0067 95%CI [0.6954,0.7219] r=0.9724 intercept(log10 W at 1 g) -1.6809
+RMA slope 0.7288 (=OLS/r 0.7288)
+bootstrap OLS 2.5/97.5 [0.6921 0.7237] RMA [0.7135 0.7427]
+z vs 0.6667: 6.23
+z vs 0.7500: -6.12
+quadratic: coef [-1.47355  0.5235   0.03407] SE [0.03555 0.02893 0.00518] t(quad) 6.57 AIC lin -383.58 quad -423.56
+  local slope at M=10^0.96 g: 0.589
+  local slope at M=10^1.48 g: 0.624
+  local slope at M=10^2.03 g: 0.662
+  local slope at M=10^2.93 g: 0.723
+  local slope at M=10^4.42 g: 0.825
+split 100 g: below n=313 slope 0.679±0.028; above n=325 slope 0.763±0.011
+split 1000 g: below n=490 slope 0.651±0.013; above n=148 slope 0.826±0.023
+split 10000 g: below n=590 slope 0.675±0.008; above n=48 slope 0.841±0.068
+rows with Tb 507 Tb range 30.5 40.7 corr(logM,Tb) 0.139
+ OLS same subset uncorrected 0.6960
+ Arrhenius E=0.65: slope 0.6875±0.0067
+ Arrhenius E=0.4: slope 0.6908±0.0069
+ Arrhenius E=0.8: slope 0.6855±0.0066
+ joint fit ln MR ~ lnM*... : slope(log10M->lnMR scaled) 0.6837 SE 0.0066  fitted E (eV) 0.94 ± 0.07

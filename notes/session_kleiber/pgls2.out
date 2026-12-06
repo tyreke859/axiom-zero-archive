@@ -1,0 +1,9 @@
+species 636, exact name match in PHYLACINE 552
+n with Tb 436
+quadratic, lambda fixed 1.0: b1 0.5031±0.0435 b2 0.0343±0.0081
+linear+1/kT: lambda 0.753; b1 0.7042±0.0104; b2 -0.1991±0.0395
+   same, OLS: b1 0.6790±0.0069; b2 -0.4117±0.0329
+quadratic+1/kT: lambda 0.737; b1 0.5880±0.0351; b2 0.0224±0.0065; b3 -0.2113±0.0389
+   same, OLS: b1 0.5156±0.0298; b2 0.0316±0.0056; b3 -0.4135±0.0318
+OLS linear on matched subset: 0.7046±0.0071
+unmatched: n 84  median log10 M unmatched 2.05  matched 2.02

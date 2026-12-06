@@ -1,0 +1,3 @@
+tau=2.0: piecewise OT bound tau*Sigma >= 0.533 (stage1) + 0.338 (stages2-4) = 0.871; FP actual 2.012; FP stage1 0.720
+tau=4.0: piecewise OT bound tau*Sigma >= 0.533 (stage1) + 0.338 (stages2-4) = 0.871; FP actual 2.066; FP stage1 0.737
+tau=16.0: piecewise OT bound tau*Sigma >= 0.533 (stage1) + 0.337 (stages2-4) = 0.871; FP actual 2.152; FP stage1 0.766

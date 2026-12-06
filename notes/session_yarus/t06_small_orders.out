@@ -1,0 +1,33 @@
+rows 638 unmapped order 0
+{'Rodentia': 286, 'Chiroptera': 82, 'Carnivora': 53, 'Soricomorpha': 31, 'Primates': 28, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Artiodactyla': 20, 'Afrosoricida': 13, 'Didelphimorphia': 11, 'Lagomorpha': 11, 'Cingulata': 9, 'Peramelemorphia': 8, 'Macroscelidea': 8, 'Erinaceomorpha': 8, 'Pilosa': 6, 'Pholidota': 5, 'Monotremata': 3, 'Hyracoidea': 3, 'Scandentia': 3, 'Notoryctemorphia': 1, 'Tubulidentata': 1, 'Sirenia': 1, 'Perissodactyla': 1}
+           order   n  log10M_range  slope    se  ci95_half
+        Rodentia 286         3.567  0.667 0.014      0.027
+      Chiroptera  82         2.442  0.739 0.036      0.071
+       Carnivora  53         3.301  0.768 0.033      0.066
+    Soricomorpha  31         1.734  0.452 0.070      0.144
+        Primates  28         2.423  0.772 0.039      0.079
+   Diprotodontia  24         3.512  0.708 0.018      0.038
+  Dasyuromorphia  22         2.910  0.736 0.024      0.051
+    Artiodactyla  20         2.401  0.754 0.034      0.071
+    Afrosoricida  13         1.974  0.555 0.101      0.221
+ Didelphimorphia  11         2.282  0.762 0.029      0.066
+      Lagomorpha  11         1.443  0.652 0.062      0.141
+       Cingulata   9         1.610  0.671 0.068      0.160
+ Peramelemorphia   8         0.559  0.968 0.171      0.419
+   Macroscelidea   8         0.723  0.829 0.065      0.158
+  Erinaceomorpha   8         1.153  0.689 0.203      0.496
+          Pilosa   6         2.106  0.651 0.063      0.176
+       Pholidota   5         1.067  0.699 0.199      0.632
+     Monotremata   3         1.172  0.679 0.057      0.721
+      Hyracoidea   3         0.138  1.516 0.352      4.474
+      Scandentia   3         0.656  1.092 0.041      0.518
+Notoryctemorphia   1         0.000    NaN   NaN        NaN
+   Tubulidentata   1         0.000    NaN   NaN        NaN
+         Sirenia   1         0.000    NaN   NaN        NaN
+  Perissodactyla   1         0.000    NaN   NaN        NaN
+
+small orders (3<=n<15): 12 ; with n<3: 4
+small orders pooled, own intercepts: n=88, common slope 0.674 ± 0.030 (95% CI 0.615–0.732)
+slope heterogeneity among small orders (OLS F): F=0.91, df=(11,64), p=0.532
+
+OLS own intercepts, big orders common slope 0.701 ± 0.010; small-order slope difference -0.027 ± 0.035 (t=-0.77, p=0.439)

@@ -1,0 +1,11 @@
+A) B*ratio for s^2 after local marginal matching (chunks C)
+  low #1e4 C=400000: [  3.96   5.56  10.03  33.82 251.57]
+  low #1e4 C= 20000: [ 3.92  5.33  7.4  10.5  16.24]
+  low #1e4 C=  5000: [ 3.93  5.36  7.47 10.02 13.32]
+  high #1.6e6 C=400000: [ 5.17  8.8  13.14 19.25 32.77]
+  high #1.6e6 C= 20000: [ 5.17  8.83 13.14 18.75 24.52]
+  high #1.6e6 C=  5000: [ 5.18  8.84 13.1  18.39 21.86]
+B) 22 x 90k windows, s^2 ratio at B=1000 with local matching C
+  C= 90000 first 0.0070 hi-mean 0.0123±0.0017 rho +0.88 (p 0.0000) trimmed +0.79 (p 0.000)
+  C= 10000 first 0.0050 hi-mean 0.0124±0.0016 rho +0.87 (p 0.0000) trimmed +0.77 (p 0.000)
+  C=  3000 first 0.0051 hi-mean 0.0123±0.0013 rho +0.84 (p 0.0000) trimmed +0.71 (p 0.001)

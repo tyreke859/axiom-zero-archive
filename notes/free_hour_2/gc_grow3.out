@@ -1,0 +1,21 @@
+SGC null p (500k): {('PR', 'u'): 0.000124, ('PR', 'w'): 2e-06, ('KD', 'u'): 0.007714, ('KD', 'w'): 8.8e-05}
+founders=random sim=PR   T=0.3: PRu: medpct=9.4e-02 >=SGC=0.017 | PRw: medpct=4.5e-02 >=SGC=0.007 | KDu: medpct=1.3e-01 >=SGC=0.100 | KDw: medpct=7.7e-02 >=SGC=0.009
+founders=random sim=PR   T=0.0: PRu: medpct=7.7e-02 >=SGC=0.034 | PRw: medpct=3.2e-02 >=SGC=0.019 | KDu: medpct=9.8e-02 >=SGC=0.120 | KDw: medpct=4.9e-02 >=SGC=0.014
+founders=random sim=KD   T=0.3: PRu: medpct=1.7e-01 >=SGC=0.009 | PRw: medpct=8.1e-02 >=SGC=0.002 | KDu: medpct=3.9e-02 >=SGC=0.265 | KDw: medpct=1.5e-02 >=SGC=0.096
+founders=random sim=KD   T=0.0: PRu: medpct=1.5e-01 >=SGC=0.017 | PRw: medpct=5.4e-02 >=SGC=0.006 | KDu: medpct=2.3e-02 >=SGC=0.359 | KDw: medpct=7.5e-03 >=SGC=0.141
+founders=random sim=HW   T=0.3: PRu: medpct=1.5e-01 >=SGC=0.006 | PRw: medpct=7.7e-02 >=SGC=0.002 | KDu: medpct=1.9e-01 >=SGC=0.057 | KDw: medpct=1.3e-01 >=SGC=0.004
+founders=random sim=HW   T=0.0: PRu: medpct=1.4e-01 >=SGC=0.009 | PRw: medpct=5.9e-02 >=SGC=0.000 | KDu: medpct=1.3e-01 >=SGC=0.106 | KDw: medpct=6.5e-02 >=SGC=0.007
+founders=random sim=MW   T=0.3: PRu: medpct=5.1e-01 >=SGC=0.000 | PRw: medpct=4.9e-01 >=SGC=0.000 | KDu: medpct=5.1e-01 >=SGC=0.009 | KDw: medpct=4.8e-01 >=SGC=0.000
+founders=random sim=MW   T=0.0: PRu: medpct=4.7e-01 >=SGC=0.000 | PRw: medpct=4.4e-01 >=SGC=0.000 | KDu: medpct=4.6e-01 >=SGC=0.012 | KDw: medpct=4.3e-01 >=SGC=0.000
+founders=random sim=aaRS T=0.3: PRu: medpct=3.5e-01 >=SGC=0.002 | PRw: medpct=2.8e-01 >=SGC=0.000 | KDu: medpct=2.6e-01 >=SGC=0.059 | KDw: medpct=2.0e-01 >=SGC=0.005
+founders=random sim=aaRS T=0.0: PRu: medpct=3.2e-01 >=SGC=0.001 | PRw: medpct=2.5e-01 >=SGC=0.000 | KDu: medpct=2.5e-01 >=SGC=0.056 | KDw: medpct=1.9e-01 >=SGC=0.006
+founders=SGC    sim=PR   T=0.3: PRu: medpct=4.6e-03 >=SGC=0.104 | PRw: medpct=3.0e-03 >=SGC=0.033 | KDu: medpct=5.3e-02 >=SGC=0.200 | KDw: medpct=1.8e-02 >=SGC=0.076
+founders=SGC    sim=PR   T=0.0: PRu: medpct=2.0e-03 >=SGC=0.156 | PRw: medpct=1.4e-03 >=SGC=0.062 | KDu: medpct=4.8e-02 >=SGC=0.189 | KDw: medpct=3.3e-02 >=SGC=0.043
+founders=SGC    sim=KD   T=0.3: PRu: medpct=7.1e-04 >=SGC=0.281 | PRw: medpct=2.1e-04 >=SGC=0.126 | KDu: medpct=1.9e-03 >=SGC=0.680 | KDw: medpct=5.2e-05 >=SGC=0.552
+founders=SGC    sim=KD   T=0.0: PRu: medpct=9.0e-05 >=SGC=0.569 | PRw: medpct=8.0e-06 >=SGC=0.293 | KDu: medpct=3.7e-04 >=SGC=0.932 | KDw: medpct=6.0e-06 >=SGC=0.782
+founders=SGC    sim=HW   T=0.3: PRu: medpct=2.0e-02 >=SGC=0.016 | PRw: medpct=1.5e-02 >=SGC=0.004 | KDu: medpct=7.4e-02 >=SGC=0.130 | KDw: medpct=2.8e-02 >=SGC=0.033
+founders=SGC    sim=HW   T=0.0: PRu: medpct=1.5e-02 >=SGC=0.019 | PRw: medpct=1.2e-02 >=SGC=0.003 | KDu: medpct=2.7e-02 >=SGC=0.271 | KDw: medpct=5.5e-03 >=SGC=0.049
+founders=SGC    sim=MW   T=0.3: PRu: medpct=2.8e-01 >=SGC=0.001 | PRw: medpct=3.6e-01 >=SGC=0.000 | KDu: medpct=4.0e-01 >=SGC=0.010 | KDw: medpct=3.7e-01 >=SGC=0.002
+founders=SGC    sim=MW   T=0.0: PRu: medpct=2.4e-01 >=SGC=0.001 | PRw: medpct=3.0e-01 >=SGC=0.000 | KDu: medpct=3.8e-01 >=SGC=0.008 | KDw: medpct=3.3e-01 >=SGC=0.001
+founders=SGC    sim=aaRS T=0.3: PRu: medpct=5.8e-02 >=SGC=0.017 | PRw: medpct=4.8e-02 >=SGC=0.004 | KDu: medpct=5.2e-02 >=SGC=0.240 | KDw: medpct=9.6e-03 >=SGC=0.146
+founders=SGC    sim=aaRS T=0.0: PRu: medpct=3.6e-02 >=SGC=0.020 | PRw: medpct=2.6e-02 >=SGC=0.003 | KDu: medpct=2.4e-02 >=SGC=0.339 | KDw: medpct=1.7e-03 >=SGC=0.218

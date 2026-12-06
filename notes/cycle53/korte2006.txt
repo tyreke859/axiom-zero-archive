@@ -1,0 +1,591 @@
+Geophys. J. Int. (2006) 167, 43–52                                                                                doi: 10.1111/j.1365-246X.2006.03088.x
+
+
+
+
+                                                                                                                                                               GJI Geomagnetism, rock magnetism and palaeomagnetism
+Centennial to millennial geomagnetic secular variation
+
+M. Korte1 and C. G. Constable2
+1 GeoForschungsZentrum Potsdam, Telegrafenberg, 14473 Potsdam, Germany. E-mail: [email redacted]
+2 Institute of Geophysics and Planetary Physics, Scripps Institution of Oceanography, University of California, San Diego, La Jolla, CA 92093-0225, USA
+
+
+
+
+Accepted 2006 June 7. Received 2006 April 17; in original form 2005 August 12
+
+
+
+                                        SUMMARY
+                                        A time-varying spherical harmonic model of the palaeomagnetic field for 0–7 ka is used to
+                                        investigate large-scale global geomagnetic secular variation on centennial to millennial scales.
+                                        We study dipole moment evolution over the past 7 kyr, and estimate its rate of change using
+                                        the Gauss coefficients of degree 1 (dipole coefficients) from the CALS7K.2 field model and by
+                                        two alternative methods that confirm the robustness of the predicted variations. All methods
+                                        show substantial dipole moment variation on timescales ranging from centennial to millennial.
+                                        The dipole moment from CALS7K.2 has the best resolution and is able to resolve the general
+                                        decrease in dipole moment seen in historical observations since about 1830. The currently
+                                        observed rate of dipole decay is underestimated by CALS7K.2, but is still not extraordinarily
+                                        strong in comparison to the rates of change shown by the model over the whole 7 kyr interval.
+                                        Truly continuous phases of dipole decrease or increase are decadal to centennial in length
+                                        rather than longer-term features. The general large-scale secular variation shows substantial
+                                        changes in power in higher spherical harmonic degrees on similar timescales to the dipole.
+                                        Comparisons are made between statistical variations calculated directly from CALS7K.2 and
+                                        longer-term palaeosecular variation models: CALS7K.2 has lower overall variance in the dipole
+                                        and quadrupole terms, but exhibits an imbalance between dispersion in g 12 and h 12 , suggestive
+                                        of long-term non-zonal structure in the secular variations.
+                                        Key words: archaeomagnetism, geomagnetic dipole moment, geomagnetic field models,
+                                        palaeointensity, palaeosecular variation.
+
+
+
+                                                                                of the geomagnetic field (Cox & Doell 1964; Bloxham & Gubbins
+1 I N T RO D U C T I O N
+                                                                                1987; Laj et al. 1991; Gubbins 1998; Johnson & Constable 1998;
+Global time-varying field models based on current and historical                Costin & Buffett 2004; Gubbins & Gibbons 2004). The detection
+geomagnetic observations have been widely used to study the ge-                 of anomalous time-averaged fields and secular variation from the
+omagnetic secular variation on decadal to centennial timescales                 palaeomagnetic record during the period 0–5 Ma remains a topic
+(e.g. Bloxham et al. 1989; Bloxham & Jackson 1992; Jackson et al.               for current debate (e.g. McElhinny 2004).
+2000; Hulot et al. 2002; Finlay & Jackson 2003). Such secular vari-                Since systematic global measurements were begun about 175 yr
+ation studies have naturally focused on the physical processes that             ago, there has also been a steady decrease in the dipole strength at
+are considered dominant on these relatively short timescales, lead-             a rate of about 5 per cent per century. The decrease may be linked
+ing to an emphasis on linking secular variation to decadal changes              mechanistically to geomagnetic reversals (Gubbins 1987), and has
+in length of day, geomagnetic jerks, torsional oscillations, searches           led to some concerns that we might be observing at the early stages
+for evidence for Ohmic diffusion, and the nature of fluid flow at the           of a reversal (Hulot et al. 2002; Olson 2002). Although the rate is
+core–mantle boundary. The picture that emerges for the past 400 yr              rapid (about 5 times as fast) compared with that expected for free
+is of stable large-scale spatial structure in the geomagnetic field,            decay of the field if the geodynamo ceased operation, the historical
+and of secular variation that appears more intense and smaller in               record is too short to allow inferences about continued decay of
+both spatial and temporal scales in longitudes extending from about             the field or the likelihood of geomagnetic reversal based on these
+100◦ W to 120◦ E than that in the Pacific region. The anomalous be-             data alone. Two other sources of information that can be exploited
+haviour in the Pacific has been correlated with seismic evidence                for this purpose are the output from numerical dynamo simulations
+for thermal anomalies in the lowermost mantle (e.g. Masters et al.              and palaeomagnetic observations. Both these are, in principle, also
+1996), and has been interpreted as a sign that geographically hetero-           useful for studies of longer-term geomagnetic secular variation on
+geneous thermal and possibly chemical boundary conditions may                   a broad range of spatial and temporal scales.
+have a detectable influence on the long-term (millennial to mil-                   The current dipole decay rate and accompanying increase in com-
+lion year) spatial structure and/or secular variation and reversals             plexity of the geomagnetic field do agree with features shown by
+
+
+C 2006 The Authors                                                                                                                                        43
+Journal compilation 
+                    C 2006 RAS
+44     M. Korte and C. G. Constable
+
+some numerical dynamo models in the early stages of reversal. How-         lava flows (Korte et al. 2005). Spatial and temporal regularization
+ever, even though some of these numerical dynamos show Earth-              is necessary to avoid overfitting of data with high uncertainties and
+like field behaviour, their parameter ranges remain far from those         spurious structure in areas sparsely covered by data, particularly the
+considered appropriate for the Earth (Dormy et al. 2000) and the           Southern Hemisphere. As a consequence, the temporal and spatial
+agreement may be coincidental. The physical origins of geody-              resolutions of CALS7K.2 are no better than 100 yr and degree and
+namo variations on many timescales are still not well understood           order 5, respectively, with short-term and small-scale field features
+(Hollerbach 2003), and it remains a significant challenge to relate        being smoothed significantly by the regularization. The notation
+the output of numerical simulation to palaeomagnetic observations          used here is such that at any time t, CALS7K.2 is described by a
+(see Kono & Roberts 2002, for a review). Any comparisons must              suite of time-varying Gauss coefficients glm (t) and h ml (t) with degree
+rely on the evaluation of statistical properties of the palaeofield and    l, 1 ≤ l ≤ 10, and order m, 0 ≤ m ≤ l.
+the simulations. The most fruitful of those currently being explored          At present, a centred dipole with a moment of 7.78 ×
+consider the symmetry properties of the geodynamo [originating             1022 Am2 and tilted by about 11◦ relative to the Earth’s axis ac-
+from work by Young (1974) and Gubbins (1975) and reviewed in               counts for 93.7 per cent of the power observed at the Earth’s surface.
+the palaeomagnetic context by Gubbins (1998)], including symme-            In the geomagnetic context, we take power to mean the average of
+try or antisymmetry of the palaeofield about the equator (McFadden         the squared magnetic field strength, B2 , over the Earth’s surface.
+et al. 1988; Tauxe & Kent 2004), axial symmetry (Constable &               This can be specified as a function of spherical harmonic degree
+Johnson 1999), and the more general symmetry properties consid-            and is then commonly referred to as the spatial geomagnetic power
+ered in some detail by Hulot & Bouligand (2005) (see also Bouligand        spectrum (Lowes 1974). CALS7K.2 allows us to make direct com-
+et al. 2005). In these comparisons, the global palaeofield variations      parisons with the results obtained by current models, and we find
+are generally described in terms of the statistical distributions of the   that averaged over the past 7 kyr the dipole remains dominant con-
+spherical harmonic coefficients that represent the spatial structure       tributing almost 98 per cent of average power. In the past, ancient
+of the field, the distributional variability arising from the temporal     dipole strength has commonly been studied using VADMs, obtained
+variations of the palaeomagnetic field (Constable & Parker 1988b).         from palaeomagnetic intensity results (Valet 2003). VADMs do not
+   In this work, we use a recently developed time-varying palaeo-          take account of non-dipole field contributions and to minimize that
+magnetic field model, CALS7K.2 (Korte & Constable 2005b), to               influence they are usually averaged over at least a few centuries.
+study both dipole moment variability and long-wavelength secu-             The temporal resolution of VADM studies of this kind for the past
+lar variation on centennial to millennial timescales, with a view to       12 millennia (McElhinny & Senanayake 1982; Yang et al. 2000)
+bridging the gap between the historical record and statistical studies     is therefore limited, and as we recently showed (Korte & Constable
+on million year timescales.                                                2005a), the resulting VADM estimates are also systematically higher
+   In Section 2, we discuss the results of a high-resolution study of      than the dipole moment from CALS7K.2. In that work, we were able
+the past variability of the geomagnetic dipole moment. The tempo-          to show that there is no inconsistency between the two sets of results:
+ral development in terms of splines allows a direct estimate of the        the differences are attributable to data quality and to non-dipole
+rate of change of dipole moment, with higher resolution than ear-          field contributions that are aggravated by the available geographi-
+lier palaeomagnetic results derived solely from virtual axial dipole       cal sampling and persist in the averaged VADMs. In this section,
+moments (VADMs) (McElhinny & Senanayake 1982; Yang et al.                  we investigate rates of change of the dipole moment using both the
+2000). Detailed studies of the dipole moment allow the evaluation          dipole moment from CALS7K.2 and the VADMs that have tradi-
+of the current dipole moment decrease in a longer-term context, and        tionally been used in such analyses. Note that, strictly speaking, we
+are also essential for studies of solar variability and palaeoclimate      should compare VADMs to the purely axial dipole moment or use
+based on past cosmogenic nuclide production (e.g. Elsasser et al.          virtual dipole moments (VDMs), taking into account the dipole tilt,
+1956; Stuiver et al. 1991; Solanki et al. 2004).                           for comparison to the full dipole moment. However, the differences
+   Section 3 is concerned with analysis of the large-scale secular         both between dipole moment and axial dipole moment and between
+variation manifested by CALS7K.2, including terms up to degree             VDMs and VADMs are small in general and insignificantly small
+5. We consider the distribution of power in the secular variation          with respect to the resolution of the CALS7K.2 model.
+in both time and space and the evidence for non-zonal structure in
+the geomagnetic field and its secular variation. The statistical and
+symmetry properties of the Gauss coefficients from CALS7K.2 are            2.1 Virtual axial dipole moments
+compared with those from two recent palaeosecular variation (PSV)          We begin by seeking a high-resolution estimate of temporal changes
+models.                                                                    in the VADM, because the commonly used averaging of individual
+                                                                           VADMs over several centuries significantly limits the temporal res-
+                                                                           olution of the result. First, we fit a smoothing spline (Constable &
+2 D I P O L E M O M E N T VA R I A B I L I T Y                             Parker 1988a) to the VADMs determined from the subset of 3092
+                                                                           data points from the archeointensity compilation used in CALS7K.2,
+Details of the CALS7K.2 model have been presented elsewhere                according to the following transformation:
+(Korte & Constable 2005b), so here we simply note that the mod-
+                                                                                       4πa 3
+elling techniques are similar to those commonly used for the modern        VADM =            B(1 + 3 cos2 θ)−1/2                                (1)
+field (Bloxham & Jackson 1992; Jackson et al. 2000). CALS7K.2                           μ0
+is a spatially and temporally regularized spherical harmonic model         with a = 6371.2 km the average radius of the Earth, μ 0 = 4π ×
+extending to degree and order 10, and its temporal development is          10−7 Vs/(A m) the permeability of free space, and θ the colatitude
+parametrized by B-splines with a knot spacing of 55 yr. The model          of the location for which the field strength B was obtained. The max-
+covers the time interval 5000 BC to 1950 AD, and is based on direc-        imum temporal variability that the smoothing spline can represent
+tional data derived from lake sediments and both directional and ab-       is governed by the number of knot points and the quality of the fit
+solute palaeointensity data from archaeological artefacts and young        to the data. The spline should represent all variations required by
+
+                                                                                                              
+                                                                                                              C 2006 The Authors, GJI, 167, 43–52
+
+                                                                                                                   Journal compilation 
+                                                                                                                                       C 2006 RAS
+                                                                                                            Geomagnetic secular variation             45
+
+the data, and the variability should not be limited by the knot point           the influence of non-dipole contributions and uncertainties in the
+interval. The chosen interval of ∼23 yr ensures this. The averaging             data) agrees reasonably well with the dipole moment M predicted
+of the non-dipole field in this case comes from the quasi-global cov-           from CALS7K.2, namely
+erage, and the temporal resolution achieved by the regularization of                                                         
+the spline.                                                                                4πa 3  0 2  1 2  1 2
+                                                                                M(t) =             g1 (t) + g1 (t) + h 1 (t) .                 (2)
+    Two spline fits to the VADM data are presented here. A weighted                         μ0
+spline was obtained with the data weighted by their uncertainty
+                                                                                Both splines and the dipole moment are displayed in Fig. 1(b) to-
+estimates, which were determined from the total uncertainty esti-
+                                                                                gether with VADM results predicted from the CALS7K.2 model at
+mates (data and dating) of the intensity data used in producing the
+                                                                                times and locations of the data points. VADM estimates (black dots,
+CALS7K.2 model. The spline was fitted with a normalized rms mis-
+                                                                                red and blue line) are almost all significantly higher than the dipole
+fit of 1.0, that is, the data were fitted to the expected value of χ 2
+                                                                                moment prediction from the spherical harmonic model CALS7K.2
+based on their uncertainties. In order to evaluate the influence of our
+                                                                                (black line), although the VADM results (grey) predicted from the
+uncertainty estimates, we also fitted an unweighted spline for which
+                                                                                model at times and locations of data points mainly agree with
+the rms misfit was chosen to roughly reflect the standard deviation
+                                                                                VADM spline estimates. The main differences occur when the dipole
+of the 1000-yr averages and is 1.66 × 1022 A m2 . Both these splines
+                                                                                moment is low, but non-dipole contributions are high (Korte &
+are shown together with the individual VADMs and their 1000- and
+                                                                                Constable 2005b).
+500-yr averages for the intervals 5000 BC–2000 BC and 1000 BC–
+1950 AD, respectively, in Fig. 1(a). Weighting the VADMs by their
+                                                                                2.2 Spherical harmonic descriptions
+uncertainty estimates decreases the magnitude of the resulting curve
+in the time-span of highest dipole moment, where the scatter and                One of the significant improvements in the CALS-family models
+error estimates are highest. The main temporal structure, however,              compared to previous modelling efforts for these time-spans is the
+is robust and (apart from the expected bias in magnitude caused by              use of a physical regularization instead of a simple truncation of the
+
+
+
+
+Figure 1. Virtual axial dipole moments (VADMs). (a) Individual VADM results (grey) used in CALS7K.2 and various dipole moment estimates based on
+them: 1000- and 500-yr averages (black, 5000 BC–2000 BC and 1000 BC–1950 AD, respectively) with one standard error uncertainties in the mean, spline fit
+(red) to the VADMs, spline fit to the VADMs (blue) weighted by the uncertainty estimates described in Korte et al. (2005). (b) VADM estimates (black dots,
+red and blue line) are almost all significantly higher than the dipole moment prediction from the spherical harmonic model CALS7K.2 (black line), although
+the VADM results (grey) predicted from the model at times and locations of data points mainly agree with VADM spline estimates. The main differences occur
+when the dipole moment is low, but non-dipole contributions are high (Korte & Constable 2005b).
+
+
+C 2006 The Authors, GJI, 167, 43–52
+
+Journal compilation 
+                    C 2006 RAS
+46     M. Korte and C. G. Constable
+
+spherical harmonic series at low degrees and orders. However, it is               strap resampling method to the modelling. Based on the original
+possible to model the data allowing only a dipole in the spatial rep-             depleted data set underlying CALS7K.2, 3000, data sets with an
+resentation, that is, a truncation of the spherical harmonic expansion            identical number of data randomly drawn from the original set were
+right after degree and order 1. Although this violates the philosophy             created. The bootstrap considers each datum separately in the re-
+of finding out how much spatial field structure is required by the                sampling approach (so that it is likely that for lake sediments at
+data, a dipole-only inversion can be a useful exercise in studying                most a handful of data might be omitted from each location, but
+dipole variability and the influence of the non-dipole contributions.             not a whole time-series), and this allows the ratio of directional
+It avoids the use of spatial regularization and prevents this from in-            and intensity data to vary slightly among the bootstrap sample data
+fluencing the allowed temporal variability in the dipole. We therefore            sets.
+decided to try this exercise. We use the depleted data set underlying                All data sets were modelled with the same parameters and num-
+CALS7K.2 (after the iterative data rejection, see Korte & Constable               bers of iterations as for the original CALS7K.2 and dipole-only
+2005b) for a dipole-only inversion. The modelling method is the                   models, respectively. The standard deviations obtained this way for
+same as used for CALS7K.2, except that the spatial expansion is                   the dipole moment are quite small, as shown in Fig. 2(a). They
+truncated at degree and order 1 and consequently no spatial damp-                 represent uncertainty estimates based on the information content
+ing is necessary. The knot-point spacing of the temporal splines and              contained in the currently available data and probably are somewhat
+the weighting of the intensity data are the same as for CALS7K.2.                 optimistic.
+An rms misfit of 1.0 could not be achieved with such a simple model                  There is good agreement among the commonly used average
+(indicating the need for non-dipole terms in the field description)               VADMs, our spline fit and the dipole moment obtained from this
+and the normalized rms misfit of the estimate shown in Fig. 2(a) is               intensity and directional data fit to a time-varying, tilted dipole. The
+1.3, resulting from four iterations with a temporal damping factor                truncation of this spherical harmonic expansion at degree and order 1
+of 0.1 nT−2 yr4 .                                                                 biases the result by spatial aliasing, which is a comparable ef-
+   To determine the reliability of each of the spherical harmonic                 fect to the influence of the non-dipole contributions in VADMs.
+dipole moment estimates and temporal variation, we applied a boot-                The centennial-scale variability of our various dipole moment
+
+
+
+
+Figure 2. Dipole moment variability. (a) Dipole moment estimates (M) and (b) their rates of change for the past 7000 yr obtained from the same data by
+different methods: average VADMs (black dots) and weighted spline fit (blue line) from Fig. 1, spherical harmonic inversion of intensity and directional data
+for a dipole-only (grey line), dipole moment estimate from CALS7K.2 (black line) and in the expanded right-hand part also from the historical model GUFM
+(red, Jackson et al. 2000). Uncertainty estimates for the spherical harmonic models were determined by a bootstrap method, with the dashed lines giving one
+standard error. The agreement in most of the temporal structure is confirmed by the general accordance between rates of change per century for VADM spline
+and spherical harmonic dipole moments in (b).
+
+                                                                                                                      
+                                                                                                                      C 2006 The Authors, GJI, 167, 43–52
+
+                                                                                                                           Journal compilation 
+                                                                                                                                               C 2006 RAS
+                                                                                                              Geomagnetic secular variation                        47
+
+predictions is quite robust, although the temporal resolution is not
+                                                                                  3 L A R G E - S C A L E S E C U L A R VA R I AT I O N
+as good as in modern geomagnetic field models.
+                                                                                  FOR 0–7 KA
+   The use of cubic splines for the temporal parametrization allows
+a direct calculation of the rates of change in the various dipole es-
+                                                                                  3.1 Spatial power variability
+timates, and these are plotted together in Fig. 2(b). We expect that
+among these estimates CALS7K.2 gives the most-reliable estimate                   We turn now to an investigation of the large-scale secular variation
+for dM/dt: nevertheless, there is a surprising level of agreement                 of the field, including the non-dipole contributions to CALS7K.2.
+among all the estimates. The lower resolution achievable in palaeo-               We noted earlier that secular variation causes temporal changes in
+magnetic versus historical models is clearly seen from the rates of               the spatial power distribution (Korte & Constable 2005b), so we
+change in Fig. 2(b) in comparison to those from the 1590–1990 AD                  begin by looking at how R l , the spatial power at each spherical
+GUFM model (Jackson et al. 2000) in the overlapping time interval.                harmonic degree, varies with time t. R l is the average squared field
+Among the continuous palaeomagnetic estimates, only CALS7K.2                      B at spherical harmonic degree l at the Earth’s surface (Lowes 1974),
+is able to resolve at all the current decrease of the dipole seen since           that is,
+1840 in the historical model GUFM (Jackson et al. 2000) as well                                                              l 
+                                                                                                                                          2
+as in other models from current data. The disagreement between                    Rl (t) = Bl (t) · Bl (t)r =a = (l + 1)           glm (t)     + [h lm (t)]2 .
+the CALS7K.2 and GUFM dipole moments around 1850 is almost                                                                   m=0
+certainly due to this limited resolution and the fact that CALS7K.2                                                                                                (3)
+simply does not fully resolve a temporary dipole maximum. The                     We limit this analysis to no more than degree 5, beyond which the
+CALS7K.2 dipole prediction in Fig. 2(a) shows that between about                  model clearly lacks resolution and the regularization dominates.
+1650 and 1800 there is an interruption in the steady decrease of                     Fig. 3(a) shows the temporal development of power in each spher-
+dipole moment, with the rate of change still being close to 0 around              ical harmonic degree at the Earth’s surface, together with the mean
+1840. This result has been confirmed in a recent study by Gubbins                 spectrum and the dispersion about the mean. The dispersion which
+et al. (2006), who estimated a constant rate of change in the axial               reflects the amplitude of the variations is just the standard deviation
+dipole coefficient that is indistinguishable from zero for the time-              of each R l about its mean, but should not be confused with an un-
+span 1590–1990. This result is derived directly from palaeointensity              certainty estimate. It is more or less proportional to l, but relative to
+data and differs considerably from the extrapolation used in GUFM                 the mean value is smallest in the dipole and strongest in the octupole
+for that time interval. Although the estimation techniques differ sig-            (Table 1). The increasing similarity in temporal evolution of R l at
+nificantly, the palaeointensity data and associated error estimates               higher degrees (a feature which continues in degrees 6 to 10 which
+used in that study are exactly the same as in the equivalent time                 are not shown here) must be attributed to the regularization in the
+interval of CALS7K.2.                                                             model. The variability in degree 4 and 5 may already be damped to a
+
+
+
+
+Figure 3. (a) Temporal development of degree l power in CALS7K.2 together with the power spectrum at the Earth’s surface including the dispersion (triangles)
+about the mean (dots). (b) The same for secular variation power.
+
+
+
+
+C 2006 The Authors, GJI, 167, 43–52
+
+Journal compilation 
+                    C 2006 RAS
+48     M. Korte and C. G. Constable
+
+Table 1. Mean spectral powers R l and S l with dispersions as a measure for                      Various simplifying assumptions can be made in constructing GGPs
+variability of the field and secular variation, respectively.                                    involving the symmetry of the geomagnetic field, and then tested for
+Degree l           Rl               Dispersion R l             Sl         Dispersion S l         compatibility with the observations. Spherical symmetry is easily
+                 (nT2 )                 (per cent)       [(nT yr−1 )2 ]       (per cent)         rejected in both the average and PSV because of the dominance of
+                                                                                                 the axial dipole. Two other symmetries that have received considera-
+1          1.708 28 × 109                        38               410                   95
+2             2.105 × 107                        58               263                   90
+                                                                                                 tion are equatorial and axisymmetry. See Hulot & Bouligand (2005)
+3             1.254 × 107                        84               123                   73       for an up-to-date discussion.
+4              2.65 × 106                        68                29                   53          Equatorially symmetric (ES) contributions to the field potential
+5                4.9 × 105                       53                 5                   63       are described by spherical harmonics with l − m even, and equatori-
+                                                                                                 ally antisymmetric (EA) by l − m odd. One recent PSV model, TK03
+                                                                                                 (Tauxe & Kent 2004), supposes that the ES and EA terms have dif-
+certain degree by the spatial regularization, which means that while                             ferent amounts of variability, but each follows a specific functional
+the relative dispersion in the quadrupole clearly is lower than that                             form corresponding to a spatial power spectrum that is white over
+in the octupole we cannot say this with certainty about the higher                               all degrees at the core–mantle boundary. The dispersions for TK03
+degrees. Keep in mind also that we are looking only at the past 7 kyr                            up to degree and order 3 are shown in Fig. 4, where it is seen that
+here. Over (much) longer periods the dispersion in the dipole must                               the antisymmetric terms (l − m odd) have a dispersion 3.8 times as
+be higher to allow for field reversals.                                                          large as the symmetric ones for the same degree l. In axisymmetric
+   In Fig. 3(b), the secular variation power in each degree with                                 models (like TK03), all pairs of non-zonal Gauss coefficients with
+time is displayed and the temporal variability is characterized by                               the same degree l and order m have the same dispersion. The CJ98
+the secular variation spectrum, again including the variance about                               model (Constable & Johnson 1999) also shown in Fig. 4 is axisym-
+the mean power in each degree. Note that while Figs 2(b) and 3(b)                                metric too, but in common with earlier models (e.g. Kono & Tanaka
+both contain information about the amount of change in the field                                 1995; Hulot & Gallet 1996; Quidelleur & Courtillot 1996) follows
+per time interval, they were obtained in different ways. The rate of                             a different approach from TK03. Deviations from a white spectrum
+change of the dipole moment M shown in the previous section is                                   are introduced for specific Gauss coefficients in order to fit the ob-
+given by                                                                                         servations: In CJ98, this results in high dispersion in g 01 , g 12 and h 12 ,
+                                                                                                and relatively low values in g 11 and h 11 . Although the dispersions for
+dM   d 4πa 3                    2           2            2                                       these two models appear quite different, they fit the palaeomagnetic
+   =                      g10       + g11       + h 11       ,                      (4)
+dt   dt μ0                                                                                       directional data from lavas about equally well in part because the
+                                                                                                 magnitude of the standard deviation or dispersions is effectively
+while the secular variation power S l in each degree l is
+                                       ⎧                                                ⎫        scaled by the average size of g 01 (see Table 2).
+                                 l ⎨
+                                                   2                                2
+                                                                                        ⎬           With CALS7K.2, we can estimate the statistics for the Gauss co-
+       Bl (t) Bl (t)                       d glm          d h lm
+Sl =         ·           = (l + 1)                   +                                       .   efficients directly, so in Fig. 4 we compare the dispersion of the in-
+        dt     dt r =a                 ⎩     dt             dt                          ⎭
+                                   m=0                                                           dividual dipole, quadrupole and octupole coefficients of CALS7K.2
+                                                                                    (5)          with those for the two statistical palaeomagnetic models TK03 and
+                                                                                                 CJ98. The dispersion, in fact again the standard deviation of the
+The secular variation power thus includes no information about the                               coefficients’ time-series, is a measure of the amplitude of variations
+sign of the field change. It is obvious that the dipole secular variation
+S 1 (t) is at least as dynamic as that of the higher degrees on all
+timescales of variation, and Table 1 shows that relative to the mean
+it is highest.
+
+
+3.2 Statistical models
+Looking at the power and variability per spherical harmonic de-
+gree as we have done so far seems reasonable because the degree
+determines the spatial wavelength. Partitioning the power as a func-
+tion of l according to what is seen in the modern field is also a
+strategy that has been widely used in modelling the PSV on very
+long timescales. PSV studies are usually based on global collec-
+tions of palaeomagnetic directions derived from lava flows whose
+precise temporal ordering is often unknown. It is not possible to
+derive a time-dependent spherical harmonic model like CALS7K.2
+from these data. Instead the model is described by a collection of
+Gaussian distributions, one for each individual spherical harmonic
+coefficient: the mean of each distribution gives the long-term aver-
+age for the spherical harmonic coefficient, and the variance about
+the mean represents the overall magnitude of the time variations
+without regards for any specific ordering. Such models, termed                                   Figure 4. Dispersion in spherical harmonic coefficients of CALS7K.2
+Giant Gaussian Processes (GGPs) (Constable & Parker 1988b), have                                 (Korte & Constable 2005b) and the statistical models CJ98 (Constable &
+generally disregarded any temporal correlations and frequency con-                               Johnson 1999) and TK03 (Tauxe & Kent 2004) for dipole, quadrupole and
+tent in the signal, although, in principle, it is possible to include                            octupole. The annotations ‘a’ and ‘s’ denote equatorially antisymmetric and
+temporal correlations in such a process (Hulot & LeMouël 1994).                                 symmetric coefficients.
+
+                                                                                                                                      
+                                                                                                                                      C 2006 The Authors, GJI, 167, 43–52
+
+                                                                                                                                            Journal compilation 
+                                                                                                                                                                C 2006 RAS
+                                                                                                           Geomagnetic secular variation             49
+
+                     Table 2. Average coefficients and their dispersion in μT for CALS7K.2 and two statistical models.
+                     Coefficient              CALS7K.1                               CJ98                          TK03
+
+                          l   m         Average        Dispersion          Average      Dispersion       Average          Dispersion
+                     g    1    0          −28.6              5.76            −30             11.72           −18               6.37
+                     g    1    1          −0.33              1.11               0             1.68             0               1.68
+                     h    1    1           0.51              1.19               0             1.68             0               1.68
+                     g    2    0          −1.66              0.79            −1.5             1.16             0               0.58
+                     g    2    1          −0.24              1.34               0             4.06             0               2.20
+                     h    2    1          −0.01              0.82               0             4.06             0               2.20
+                     g    2    2           0.42              0.70               0             1.16             0               0.58
+                     h    2    2           0.23              0.73               0             1.16             0               0.58
+                     g    3    0          −0.14              0.51               0             0.46             0               0.88
+                     g    3    1          −0.24              0.55               0             0.46             0               0.23
+                     h    3    1          −0.50              0.61               0             0.46             0               0.23
+                     g    3    2           0.33              0.54               0             0.46             0               0.88
+                     h    3    2          −0.19              0.45               0             0.46             0               0.88
+                     g    3    3          −0.39              0.67               0             0.46             0               0.23
+                     h    3    3          −0.55              0.57               0             0.46             0               0.23
+
+
+in each coefficient. The dispersion in dipole and quadrupole terms               power at periods between 1000 and 2000 yr. As we saw earlier, the
+is generally lower in CALS7K.2 than in the palaeomagnetic mod-                   temporal power is roughly proportional to the spatial power, except
+els, which might reflect the shorter time interval of only 7 kyr in              for quadrupole and octupole. In the quadrupole, there is less power
+CALS7K.2 versus millions of years in the statistical models. The                 in the periods of a few millennia and significantly more power at
+dispersion in CALS7K.2 might also be damped by the regulariza-                   about 500 yr. Looking at the temporal spectra of individual Gauss
+tion due to the lower temporal resolution, poor data distribution and            coefficients (Fig. 5b), however, reveals a more complicated field
+lower data quality, but we would expect this to have a stronger influ-           behaviour: the axial dipole (g 01 ) also has most power at periods of
+ence on the higher degrees and consider it to be of only minor influ-            1000–2000 yr, which is not seen in the complete, tilted dipole be-
+ence in dipole and quadrupole. CALS7K.2 in dipole and quadrupole                 cause the equatorial dipole contributions have most power at long
+clearly shows similar dispersions to the statistical models with                 periods with a continuous fall-off towards higher frequencies. The
+the highest dispersion in the axial dipole and high dispersion in                zonal contributions and h 12 are responsible for the high power around
+the m = 1 coefficients for both degrees. It is not clear, however,               a period of 1000 yr in quadrupole and octupole.
+whether the behaviour of CALS7K.2 is closer to CJ98 or TK03.                        An approach which could lead to a better understanding of secular
+In the octupole, the dispersion in the CALS7K.2 coefficients is not              variation mechanisms is to look for frequency-dependent correla-
+higher in the EA than that in the ES parts, but neither is it uniform            tions among the coefficients used to describe the field. This could
+across all values of m. A striking difference is seen between the dis-           help to identify axial or zonal symmetries or systematic changes
+persions of the quadrupole order 1 coefficients, which are equal for             like westward drift which might allow inferences about the under-
+g 12 and h 12 in the statistical models but not in CALS7K.2, which might         lying physical processes. For this purpose, we used the variation of
+reflect axial asymmetry in the field evolution. Such axial asymme-               the minimum bias multitaper spectral methods described by Riedel
+try was included in CJ98.nz, a non-zonal version of CJ98, but was                & Siderenko (1995) and used in the palaeomagnetic context (see
+not required to fit the palaeomagnetic data used in those models.                Constable et al. 1998; Constable & Johnson 2005) to study power
+The average values of the coefficients themselves, listed in Table 2,            spectra and coherence among various rock and palaeomagnetic
+are a measure for the deviation of the time-averaged field from an               properties of marine sediment cores. The results we obtain from
+axial dipole. Most of the average coefficients except for the axial              the analysis of CALS7K.2 are as follows. First, we checked for
+dipole are small in CALS7K.2: we note that the largest value occurs              large-scale symmetries, using spatial power time-series for EA and
+for g 02 , which implies a zonal structure and (as noted by Hulot &              ES, zonal and non-zonal, and dipole and non-dipole contributions.
+Bouligand 2005) equatorial symmetry breaking when combined                       No significant coherence exists between zonal and non-zonal field
+with the average axial dipole field. The observed value for g 02 is              contributions but we noted a weak coherence above the significance
+close to that used in the CJ98 model.                                            level between ES and EA parts of R l at periods of about 80 and
+                                                                                 130 yr. Both the zonal and EA field contributions are strongly dom-
+3.3 Spectral content of CALS7K.2                                                 inated by the axial dipole and it turns out that the observed coherence
+                                                                                 is purely between axial dipole and ES field contributions; there is
+To gain better insight into the timescales of large-scale secular vari-          no coherence between non-axial dipole EA and the ES contribu-
+ation, we calculated power spectral densities as a function of fre-              tions. Coming back to the zonal field contributions, the correlation
+quency for each R l (t) time-series and for the individual Gauss co-             analysis shows coherence well above the significance level between
+efficients up to the axial octupole g 03 . We cannot make any physical           the axial dipole power and the non-dipole zonal power, but only for
+interpretations at periods less than 55 yr (0.018 yr−1 ), the knot-point         most of the period range between 400 and 100 yr and not the longer
+spacing of the temporal spline basis functions, so the spectra dis-              periods. Looking once more at individual coefficients instead of de-
+played in Fig. 5 are cut off at 0.018 yr−1 . The frequency spectra for           gree power, it turns out this is a correlation only between dipole and
+R l (Fig. 5a) show generally similar, quite rapid fall-off for each de-          quadrupole zonal contributions, which are in phase over the period
+gree. The flattening of the higher-degree spectra at high frequency              range from 400 down to the resolution limit of 55 yr. Coherences
+is due to the beginning influence of the knot spacing. No special pe-            in the same period range are also found between axial dipole (g 01 )
+riodicities are detected but octupole and higher degrees have most               and g 12 , g 13 , respectively. Coherences above the significance level
+
+C 2006 The Authors, GJI, 167, 43–52
+
+Journal compilation 
+                    C 2006 RAS
+50      M. Korte and C. G. Constable
+
+
+
+
+                (a)                                                                     (b)
+
+Figure 5. Power spectral densities of spherical harmonic degree l power (a) and individual coefficients (b) of CALS7K.2. The spectra are cut off at the period
+of 55 yr, the knot-point spacing of the temporal spline basis functions.
+
+
+on the century timescale also exist between g 11 and g 12 , h 11 and h 12 ,               350 AD is about 1.5 per cent per century, significantly lower than the
+g 12 and g 13 , h 12 and h 13 , g 12 and g 23 , and h 12 and h 23 . Such correlations     current 5 per cent per century and only slightly higher than the free
+among variations in the Gauss coefficients have been contemplated                         decay rate of about 1 per cent per century. The rate for the current
+in discussions of PSV models (Hulot & Gallet 1996).                                       decrease is strong, but easily within the range observed during the
+                                                                                          past seven millennia. A continuing nearly linear decay over more
+                                                                                          than a few centuries seems unlikely, as there is only one interval in
+                                                                                          which the average field increases over more than 1000 yr. Future
+4 C O N C LU S I O N S                                                                    improvements in resolution may lead to revisions of the longevity
+                                                                                          of this feature.
+4.1 Dipole secular variation
+Our comparison between dipole and higher-degree variation has
+shown that significant short-period variations exist in the geomag-                       4.2 Secular variation features of quadrupole and octupole
+netic dipole moment and even in the axial dipole, which had not                           field contributions
+been resolved by the previously used VADMs averaged over 500–                             The lower dispersion in dipole and quadrupole coefficients in
+1000 yr (McElhinny & Senanayake 1982; Yang et al. 2000). An                               CALS7K.2 than in statistical palaeomagnetic models might reflect
+implicit assumption in using VADMs averaged over a few hundred                            the shorter time interval of CALS7K.2. This implies that lower-
+years to represent actual dipole behaviour is that the variability of                     frequency variations exist and contradicts a conclusion by Hongre
+the non-dipole contributions is greater on short timescales than that                     et al. (1998) that the typical timescales involved in spherical har-
+of the dipole itself, and that temporal averaging will efficiently re-                    monic degree 2 (and 3) are of the order of a few centuries only
+move the non-dipole contributions. Our analysis has shown that this                       and there is no correlation over more than about 450 yr. Our in-
+is not the case. This shorter-term variability of the dipole moment is                    ference is supported by the result that axial quadrupole, octupole
+important, and should, for example, be taken into account in study-                       and h 12 show significant power at periods of about 1000 yr. The
+ing solar irradiation and climate changes from cosmogenic nuclide                         time interval of 2000 yr studied by Hongre et al. (1998) might just
+production rates.                                                                         have been too short to reveal periodicities longer than half a millen-
+   The dipole moment during the past 7000 yr shows a distinctive                          nium. However, our analysis does confirm that g 02 does not average
+long-term behaviour, with low values in the earlier half and high                         to zero over several millennia as had been found by Hongre et al.
+values in the recent half of that period, giving an average close to                      (1998) and is compatible with what is seen in time-averaged palaeo-
+the current value. The values in the earlier half, however, are close to                  magnetic models. This means that the averaged field is not simply
+the long-term palaeomagnetic average VADMs of 5.9 × 1022 A m2                             equatorially antisymmetric but zonal structure and equatorial sym-
+for the past 800 kyr (Valet 2003) and 4.5 × 1022 A m2 for the past                        metry breaking have to be expected in long-time averages.
+160 Myr (Tauxe 2006). One cannot discount the possibility that
+the long-term average VADMs also suffer from unknown bias. The
+                                                                                          4.3 Symmetries on millennial and palaeomagnetic
+current dipole moment decrease is far from monotonic, but appears
+                                                                                          timescales
+to be part of a general process lasting for about 2650 or 1650 yr now,
+depending on how we judge the period around 0 AD between the                              A clear difference between the 7000 yr model CALS7K.2 and
+two maxima. The rates of change (Fig. 2b) vary significantly and                          the longer-term PSV models is seen in the dispersions of the or-
+truly continuous decreases or increases are decadal to centennial,                        der 1 quadrupole coefficients, which are unequal for g 12 and h 12 in
+rather than millennial features. The average rate of decrease since                       CALS7K.2. While the PSV data have been explained by a zonal
+
+                                                                                                                            
+                                                                                                                            C 2006 The Authors, GJI, 167, 43–52
+
+                                                                                                                                Journal compilation 
+                                                                                                                                                    C 2006 RAS
+                                                                                                              Geomagnetic secular variation               51
+
+average model, the millennial scale model requires some axial asym-              Gubbins, D., 1998. Interpreting the paleomagnetic field, in The Core-Mantle
+metry, which might reflect the low secular variation observed in the               Boundary Region, Vol. 28, pp. 167–182, Geodynamics Series, American
+Pacific region and imply a timescale of at least a few millennia for               Geophysical Union.
+this feature. The correlation seen between g 01 and g 12 , g 13 respectively     Gubbins, D. & Gibbons, S., 2004. Low Pacific secular variation, in Time-
+also could be an indication for this persistent asymmetry, of which                scales of the Paleomagnetic Field, Vol. 145, pp. 279–286, Geophysical
+                                                                                   Monograph, American Geophysical Union.
+we cannot tell the timescale. Further coherences between individual
+                                                                                 Gubbins, D., Jones, A. & Finlay, C., 2006. Fall in Earth’s magnetic field is
+coefficients of CALS7K.2 are rather inconclusive and hard to inter-                erratic, Science, 312, 900–902.
+pret in terms of symmetry. As they are rather weak, they may not                 Hollerbach, R., 2003. The range of timescales on which the geodynamo
+prove robust over longer timescales.                                               operates, in Earth’s Core: Dynamics, Structure, Rotation, Vol. 31, pp.
+                                                                                   181–192, Geodynamics Series, American Geophysical Union.
+                                                                                 Hongre, L., Hulot, G. & Khokhlov, A., 1998. An analysis of the geomag-
+AC K N OW L E D G M E N T S                                                        netic field over the past 2000 years, Phys. Earth planet. Inter., 106, 311–
+                                                                                   335.
+We wish to thank Agnès Genevey for compiling and carefully check-               Hulot, G. & Bouligand, C., 2005. Statistical palaeomagnetic field modelling
+ing the global intensity data set used to determine the VADMs and                  and symmetry considerations, Geophys. J. Int., 161, 591–602.
+the spherical harmonic models. Discussions with her contributed                  Hulot, G. & Gallet, Y., 1996. On the interpretation of virtual geomagnetic
+significantly to our efforts of assigning consistent uncertainties to              pol (VGP) scatter curves, Phys. Earth planet. Inter., 95, 37–53.
+all the data from different sources. The power spectral densities were           Hulot, G. & LeMouël, 1994. A statistical approach to Earth’s main magnetic
+conveniently determined by the programs PSD and CROSS, for which                   field, Phys. Earth planet. Inter., 82, 167–183.
+we thank Bob Parker. Constructive comments from two anony-                       Hulot, G., Eymin, C., Langlais, B., Mandea, M. & Olsen, N., 2002. Small-
+mous reviewers and Richard Holme are gratefully acknowledged.                      scale structure of the geodynamo inferred from Oersted and Magsat satel-
+                                                                                   lite data, Nature, 416, 620–623.
+This work was partly funded by US National Science Foundation
+                                                                                 Jackson, A., Jonkers, A.R.T. & Walker, M.R., 2000. Four centuries of ge-
+(EAR0337712 and EAR0537986) and facilitated by support from                        omagnetic secular variation from historical records, Phil. Trans. R. Soc.
+Alexander von Humboldt Foundation under the follow-up sponsor-                     Lond., A, 358, 957–990.
+ship programme.                                                                  Johnson, C. & Constable, C., 1998. Persistently anomalous pacific geomag-
+                                                                                   netic fields, J. geophys. Res., 25, 1011–1014.
+                                                                                 Kono, M. & Roberts, P., 2002. Recent geodynamo simulations and
+                                                                                   observations of the geomagnetic field, Rev. Geophys., 40, 1013,
+REFERENCES
+                                                                                   doi:10.1029/2000RG000102.
+Bloxham, J. & Gubbins, D., 1987. Thermal core-mantle interactions, Nature,       Kono, M. & Tanaka, H., 1995. Mapping the Gauss coefficients to the pole
+  325, 511–513.                                                                    and the models of paleosecular variation, J. Geomag. Geoelectr., 47, 115–
+Bloxham, J. & Jackson, A., 1992. Time-dependent mapping of the magnetic            130.
+  field at the core-mantle boundary, J. geophys. Res., 97, 19 537–19 563.        Korte, M. & Constable, C., 2005a. The geomagnetic dipole moment over
+Bloxham, J., Gubbins, D. & Jackson, A., 1989. Geomagnetic secular varia-           the last 7000 years - new results from a global model, Earth planet. Sci.
+  tion, Phil. Trans. R. Soc. Lond. Ser. A, 92, 415–502.                            Lett., 236, 348–358.
+Bouligand, C., Hulot, G., Khokhlov, A. & Glatzmaier, G., 2005. Statisti-         Korte, M. & Constable, C.G., 2005b. Continuous geomagnetic field models
+  cal palaeomagnetic field modelling and dynamo numerical simulation,              for the past 7 millennia: 2. CALS7K, Geochem., Geophys., Geosys., 6,
+  Geophys. J. Int., 161, 603–626.                                                  Q02H16, doi:10.1029/2004GC000801.
+Constable, C. & Johnson, C., 1999. Anisotropic paleosecular variation mod-       Korte, M., Genevey, A., Constable, C.G., Frank, U. & Schnepp, E., 2005.
+  els: Implications for geomagnetic observables, Phys. Earth planet. Inter.,       Continuous geomagnetic field models for the past 7 millennia: 1. a
+  115, 35–51.                                                                      new global data compilation., Geochem., Geophys., Geosys., 6, Q02H15,
+Constable, C. & Johnson, C., 2005. A paleomagnetic power spectrum, Phys.           doi:10.1029/2004GC000800.
+  Earth planet. Inter., 153, 61–73, doi:10.1016/j.pepi.2005.03.015.              Laj, C., Mazaud, A., Weeks, M., Fuller, M. & Herrero-Bervera, E., 1991.
+Constable, C.G. & Parker, R.L., 1988a. Smoothing, splines and smoothing            Geomagnetic reversal paths, Nature, 351, 447.
+  splines: Their application in geomagnetism, J. Comput. Phys., 78, 493–         Lowes, F., 1974. Spatial power spectrum of the main geomagnetic field, and
+  508.                                                                             extrapolation to the core, Geophys. J. R. astr. Soc., 36, 717–730.
+Constable, C.G. & Parker, R.L., 1988b. Statistics of the geomagnetic secular     Masters, G., Johnson, S., Laske, G. & Bolton, H., 1996. A shear-wave ve-
+  variation for the past 5 Ma, J. geophys. Res., 93, 11 569–11 582.                locity model of the mantle, Phys. Trans. Roy. Soc. Lond., 354, 1385–
+Constable, C., Tauxe, L. & Parker, R., 1998. Analysis of 11 Myr of geomag-         1411.
+  netic intensity variation, J. geophys. Res., 103, 17 735–17 748.               McElhinny, M., 2004. Geocentric axial dipole hypothesis: a least squares
+Costin, S. & Buffett, B., 2004. Preferred reversal paths caused by a heteroge-     perspective, in Time-scales of the Paleomagnetic Field, Vol. 145, pp. 1–
+  neous conducting layer at the base of the mantle, J. geophys. Res., 109(6),      12, Geophysical Monograph, American Geophysical Union.
+  B06101, doi:10.1029/2003JB002853.                                              McElhinny, M.W. & Senanayake, W.E., 1982. Variations in the geomagnetic
+Cox, A. & Doell, R., 1964. Long period variations of the geomagnetic field,        dipole: I. The past 50 000 years, J. Geomag. Geoelectr., 34, 39–51.
+  Bul. seism. Soc. Am., 54, 2243–2270.                                           McFadden, P., Merrill, R. & McElhinny, M., 1988. Dipole/quadrupole fam-
+Dormy, E., Valet, J.-P. & Courtillot, V., 2000. Numerical models of the            ily modeling of paleosecular variation, J. geophys. Res., 93, 11 583–
+  geodynamo and observational constraints, Geochem., Geophys., Geosys.,            11 588.
+  1, doi:10.1029/2000GC000062.                                                   Olson, P., 2002. The disappearing dipole, Nature, 416, 591–594.
+Elsasser, W., Ney, E. & Winckler, J., 1956. Cosmic-ray intensity and geo-        Quidelleur, X. & Courtillot, V., 1996. On low degree spherical harmonic
+  magnetism, Nature, 178, 1226–1227.                                               models of paleosecular variation, Phys. Earth planet. Inter., 95, 55–
+Finlay, C. & Jackson, A., 2003. Equatorially dominated magnetic field              77.
+  change at the surface of Earth’s core, Science, 300, 2084–2086.                Riedel, K. & Siderenko, A., 1995. Minimum bias multiple taper spectral
+Gubbins, D., 1975. Numerical solutions of the hydromagnetic dynamo prob-           estimation, IEEE Trans. Signal Process., 43, 188–195.
+  lem, Geophys. J. R. astr. Soc., 42, 295–305.                                   Solanki, S., Usoskin, I., Kromer, B., Schüssler, M. & Beer, J., 2004. Un-
+Gubbins, D., 1987. Mechanism for geomagnetic polarity reversals, Nature,           usual activity of the sun during recent decades compared to the previous
+  326, 167–169.                                                                    11 000 years, Nature, 431, 1084–1087.
+
+
+C 2006 The Authors, GJI, 167, 43–52
+
+Journal compilation 
+                    C 2006 RAS
+52     M. Korte and C. G. Constable
+
+Stuiver, M., Braziunas, T., Becker, B. & Kromer, B., 1991. Climatic, so-       the Paleomagnetic Field, Vol. 145, pp. 101–115, Geophysical Monograph,
+  lar, oceanic, and geomagnetic influence on Late-Glacial and Holocene         American Geophysical Union.
+  atmospheric14 C/12 C change, Quatern. Res., 35, 1–24.                      Valet, J.-P., 2003. Time variations in geomagnetic intensity, Rev. Geophys.,
+Tauxe, L., 2006. Long-term trends in paleointensity: the contribution of       41, doi:10.1029/2001/RG000104.
+  DSDP/ODP submarine basaltic glass collections. Phys. Earth Planet.         Yang, S., Odah, H. & Shaw, J., 2000. Variations in the geomagnetic
+  Inter., Vol. 156, Issues 3–4, pp. 223–241.                                   dipole moment over the last 12000 years, Geophys. J. Int., 140, 158–
+Tauxe, L. & Kent, D., 2004. A simplified statistical model for the ge-         162.
+  omagnetic field and the detection of shallow bias in paleomagnetic         Young, R., 1974. Finite amplitude thermal convection in a spherical shell, J.
+  inclinations: was the ancient magnetic field dipolar?, in Time-scales of     Fluid Mec., 63, 695–721.
+
+
+
+
+                                                                                                                  
+                                                                                                                  C 2006 The Authors, GJI, 167, 43–52
+
+                                                                                                                       Journal compilation 
+                                                                                                                                           C 2006 RAS
+

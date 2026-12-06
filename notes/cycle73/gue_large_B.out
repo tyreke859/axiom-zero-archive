@@ -1,0 +1,2 @@
+mean spacing 1.0 n per matrix 15999
+GUE s^2 B*ratio: {10: np.float64(3.04), 30: np.float64(5.14), 100: np.float64(11.09), 300: np.float64(26.47), 1000: np.float64(71.84), 3000: np.float64(169.25)}

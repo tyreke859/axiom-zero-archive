@@ -1,0 +1,6 @@
+BAS values for the 73 shared species: slope 0.646 ± 0.020
+order composition shared: {'Rodentia': 42, 'Macroscelidea': 6, 'Carnivora': 6, 'Pilosa': 4, 'Chiroptera': 4, 'Soricomorpha': 3, 'Monotremata': 2, 'Notoryctemorphia': 1, 'Dasyuromorphia': 1, 'Tubulidentata': 1, 'Lagomorpha': 1, 'Erinaceomorpha': 1, 'Pholidota': 1}
+order composition BAS all (top): {'Rodentia': 286, 'Chiroptera': 82, 'Carnivora': 53, 'Soricomorpha': 31, 'Primates': 28, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Artiodactyla': 20}
+ shared species with order intercepts: slope 0.660 ± 0.028
+ slope of BAS-model predictions (order intercepts + quadratic) on shared set: 0.659
+ random 73-species subsets of BAS: slope 2.5/50/97.5 pct [0.66  0.708 0.75 ]

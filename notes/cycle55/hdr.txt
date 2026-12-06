@@ -1,0 +1,17 @@
+HTTP/1.1 302 Found
+Content-Type: text/html; charset=utf-8
+Location: /Kalmag/Archeo/Archeo14k/Model/2/
+X-Frame-Options: DENY
+Content-Length: 0
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+HTTP/1.1 403 Forbidden
+Content-Type: text/html; charset=utf-8
+X-Frame-Options: DENY
+Content-Length: 1004
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+

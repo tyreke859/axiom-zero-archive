@@ -1,0 +1,15 @@
+== ../cycle27/pg2701.txt real P(hapax|birth quartile): [0.248 0.472 0.651 0.831]
+   S2b P(hapax|birth quartile): [0.137 0.398 0.649 0.862]
+   S2b content seed 1                    N= 110948 V= 16810 hapax=0.371 s10-1000=-0.494 s100-V/10=-0.615 top=0.0060 f1000/1e4=2.07
+   S2b content seed 2                    N= 110948 V= 16810 hapax=0.370 s10-1000=-0.506 s100-V/10=-0.613 top=0.0035 f1000/1e4=2.07
+   S2b content seed 3                    N= 110948 V= 16810 hapax=0.374 s10-1000=-0.507 s100-V/10=-0.600 top=0.0045 f1000/1e4=2.16
+== ../cycle27/pg1342.txt real P(hapax|birth quartile): [0.241 0.409 0.638 0.868]
+   S2b P(hapax|birth quartile): [0.133 0.366 0.625 0.878]
+   S2b content seed 1                    N=  58083 V=  6595 hapax=0.324 s10-1000=-0.599 s100-V/10=-0.657 top=0.0054 f1000/1e4=2.58
+   S2b content seed 2                    N=  58083 V=  6595 hapax=0.319 s10-1000=-0.575 s100-V/10=-0.576 top=0.0049 f1000/1e4=2.58
+   S2b content seed 3                    N=  58083 V=  6595 hapax=0.316 s10-1000=-0.587 s100-V/10=-0.622 top=0.0050 f1000/1e4=2.58
+== ../cycle27/pg84.txt real P(hapax|birth quartile): [0.27  0.449 0.659 0.832]
+   S2b P(hapax|birth quartile): [0.159 0.407 0.677 0.881]
+   S2b content seed 1                    N=  34684 V=  6845 hapax=0.378 s10-1000=-0.514 s100-V/10=-0.571 top=0.0041 f1000/1e4=2.59
+   S2b content seed 2                    N=  34684 V=  6845 hapax=0.377 s10-1000=-0.497 s100-V/10=-0.523 top=0.0064 f1000/1e4=2.59
+   S2b content seed 3                    N=  34684 V=  6845 hapax=0.376 s10-1000=-0.521 s100-V/10=-0.574 top=0.0052 f1000/1e4=2.59

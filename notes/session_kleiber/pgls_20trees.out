@@ -1,0 +1,47 @@
+species 636, exact name match in PHYLACINE 552
+{'tree': 0, 'model': 'linear', 'lam': np.float64(0.848), 'b1': np.float64(0.7138591144111819), 'se1': np.float64(0.01029135947001598), 'b2': nan, 'se2': nan}
+{'tree': 0, 'model': 'quadratic', 'lam': np.float64(0.844), 'b1': np.float64(0.6258279513773575), 'se1': np.float64(0.032531558859903206), 'b2': np.float64(0.016487360469211246), 'se2': np.float64(0.005788529490783009)}
+{'tree': 1, 'model': 'linear', 'lam': np.float64(0.846), 'b1': np.float64(0.712575835884855), 'se1': np.float64(0.010319813988006752), 'b2': nan, 'se2': nan}
+{'tree': 1, 'model': 'quadratic', 'lam': np.float64(0.842), 'b1': np.float64(0.6204917412837597), 'se1': np.float64(0.032484030073250306), 'b2': np.float64(0.017247920562758482), 'se2': np.float64(0.0057800415298233055)}
+{'tree': 2, 'model': 'linear', 'lam': np.float64(0.858), 'b1': np.float64(0.7122460106624109), 'se1': np.float64(0.01037182753025315), 'b2': nan, 'se2': nan}
+{'tree': 2, 'model': 'quadratic', 'lam': np.float64(0.854), 'b1': np.float64(0.6214438927066289), 'se1': np.float64(0.032546797699876936), 'b2': np.float64(0.017052225776996954), 'se2': np.float64(0.005802598404091237)}
+{'tree': 3, 'model': 'linear', 'lam': np.float64(0.843), 'b1': np.float64(0.7130072383979211), 'se1': np.float64(0.010308270440153214), 'b2': nan, 'se2': nan}
+{'tree': 3, 'model': 'quadratic', 'lam': np.float64(0.839), 'b1': np.float64(0.6195736132889289), 'se1': np.float64(0.03250364624047201), 'b2': np.float64(0.017469048642621884), 'se2': np.float64(0.0057735488700628185)}
+{'tree': 4, 'model': 'linear', 'lam': np.float64(0.844), 'b1': np.float64(0.7128104861378389), 'se1': np.float64(0.010296052917953524), 'b2': nan, 'se2': nan}
+{'tree': 4, 'model': 'quadratic', 'lam': np.float64(0.841), 'b1': np.float64(0.620678384758854), 'se1': np.float64(0.032728199255246775), 'b2': np.float64(0.017189881264158772), 'se2': np.float64(0.005804023466197572)}
+{'tree': 5, 'model': 'linear', 'lam': np.float64(0.853), 'b1': np.float64(0.712226273806053), 'se1': np.float64(0.010346076938061966), 'b2': nan, 'se2': nan}
+{'tree': 5, 'model': 'quadratic', 'lam': np.float64(0.849), 'b1': np.float64(0.6226573343817623), 'se1': np.float64(0.03263869584469162), 'b2': np.float64(0.01675872214746264), 'se2': np.float64(0.005800982221146776)}
+{'tree': 6, 'model': 'linear', 'lam': np.float64(0.855), 'b1': np.float64(0.7132051952226524), 'se1': np.float64(0.01038384448093118), 'b2': nan, 'se2': nan}
+{'tree': 6, 'model': 'quadratic', 'lam': np.float64(0.852), 'b1': np.float64(0.6184729027855922), 'se1': np.float64(0.032805323363487064), 'b2': np.float64(0.017725457937286398), 'se2': np.float64(0.005833436704641153)}
+{'tree': 7, 'model': 'linear', 'lam': np.float64(0.849), 'b1': np.float64(0.7127455326711826), 'se1': np.float64(0.010301583811805385), 'b2': nan, 'se2': nan}
+{'tree': 7, 'model': 'quadratic', 'lam': np.float64(0.844), 'b1': np.float64(0.6210986429682567), 'se1': np.float64(0.0326225008074727), 'b2': np.float64(0.01717468716173138), 'se2': np.float64(0.005812688662861351)}
+{'tree': 8, 'model': 'linear', 'lam': np.float64(0.849), 'b1': np.float64(0.7136259277004261), 'se1': np.float64(0.010389738609528716), 'b2': nan, 'se2': nan}
+{'tree': 8, 'model': 'quadratic', 'lam': np.float64(0.845), 'b1': np.float64(0.6216968864901398), 'se1': np.float64(0.032803758975599895), 'b2': np.float64(0.017152242742184323), 'se2': np.float64(0.005816763007184311)}
+{'tree': 9, 'model': 'linear', 'lam': np.float64(0.844), 'b1': np.float64(0.7115040816267296), 'se1': np.float64(0.010303507763814909), 'b2': nan, 'se2': nan}
+{'tree': 9, 'model': 'quadratic', 'lam': np.float64(0.84), 'b1': np.float64(0.6160990118622971), 'se1': np.float64(0.032502713208563204), 'b2': np.float64(0.017861606620157493), 'se2': np.float64(0.005781161793413035)}
+{'tree': 10, 'model': 'linear', 'lam': np.float64(0.85), 'b1': np.float64(0.7114663926024865), 'se1': np.float64(0.010369751620316121), 'b2': nan, 'se2': nan}
+{'tree': 10, 'model': 'quadratic', 'lam': np.float64(0.845), 'b1': np.float64(0.6170976256106876), 'se1': np.float64(0.0327319226357786), 'b2': np.float64(0.017660417167559627), 'se2': np.float64(0.005822313289926981)}
+{'tree': 11, 'model': 'linear', 'lam': np.float64(0.851), 'b1': np.float64(0.7144212619571186), 'se1': np.float64(0.010273506845846497), 'b2': nan, 'se2': nan}
+{'tree': 11, 'model': 'quadratic', 'lam': np.float64(0.846), 'b1': np.float64(0.6297550334301486), 'se1': np.float64(0.03239151369429812), 'b2': np.float64(0.015843793735899708), 'se2': np.float64(0.005761448542518022)}
+{'tree': 12, 'model': 'linear', 'lam': np.float64(0.833), 'b1': np.float64(0.7148401362359192), 'se1': np.float64(0.01022123088282562), 'b2': nan, 'se2': nan}
+{'tree': 12, 'model': 'quadratic', 'lam': np.float64(0.828), 'b1': np.float64(0.6289938549973454), 'se1': np.float64(0.03252148092305436), 'b2': np.float64(0.016020851029130236), 'se2': np.float64(0.0057759984294207)}
+{'tree': 13, 'model': 'linear', 'lam': np.float64(0.849), 'b1': np.float64(0.714262358309516), 'se1': np.float64(0.0103218925008233), 'b2': nan, 'se2': nan}
+{'tree': 13, 'model': 'quadratic', 'lam': np.float64(0.847), 'b1': np.float64(0.6224502868339294), 'se1': np.float64(0.03248940761175899), 'b2': np.float64(0.017225889824739125), 'se2': np.float64(0.0057877813483286486)}
+{'tree': 14, 'model': 'linear', 'lam': np.float64(0.842), 'b1': np.float64(0.7137279913218462), 'se1': np.float64(0.01021679366946684), 'b2': nan, 'se2': nan}
+{'tree': 14, 'model': 'quadratic', 'lam': np.float64(0.839), 'b1': np.float64(0.6239191772984115), 'se1': np.float64(0.03237209114575939), 'b2': np.float64(0.016846800093409393), 'se2': np.float64(0.005772436991044855)}
+{'tree': 15, 'model': 'linear', 'lam': np.float64(0.853), 'b1': np.float64(0.7122451987174951), 'se1': np.float64(0.010292527664172898), 'b2': nan, 'se2': nan}
+{'tree': 15, 'model': 'quadratic', 'lam': np.float64(0.849), 'b1': np.float64(0.624269168825577), 'se1': np.float64(0.03265477189569042), 'b2': np.float64(0.016446513576345127), 'se2': np.float64(0.005802757562065742)}
+{'tree': 16, 'model': 'linear', 'lam': np.float64(0.845), 'b1': np.float64(0.7127426842329584), 'se1': np.float64(0.010330523529069217), 'b2': nan, 'se2': nan}
+{'tree': 16, 'model': 'quadratic', 'lam': np.float64(0.839), 'b1': np.float64(0.6231369851754394), 'se1': np.float64(0.032731352595919416), 'b2': np.float64(0.016739649814542863), 'se2': np.float64(0.005816301953862294)}
+{'tree': 17, 'model': 'linear', 'lam': np.float64(0.847), 'b1': np.float64(0.7131302755358938), 'se1': np.float64(0.01027298367474147), 'b2': nan, 'se2': nan}
+{'tree': 17, 'model': 'quadratic', 'lam': np.float64(0.843), 'b1': np.float64(0.627317112146404), 'se1': np.float64(0.03256872156966212), 'b2': np.float64(0.01606278785064064), 'se2': np.float64(0.005793598210768368)}
+{'tree': 18, 'model': 'linear', 'lam': np.float64(0.854), 'b1': np.float64(0.7142635036298433), 'se1': np.float64(0.01033678657838474), 'b2': nan, 'se2': nan}
+{'tree': 18, 'model': 'quadratic', 'lam': np.float64(0.851), 'b1': np.float64(0.6226273808095055), 'se1': np.float64(0.03278110393809877), 'b2': np.float64(0.017116519860499786), 'se2': np.float64(0.005823095876917647)}
+{'tree': 19, 'model': 'linear', 'lam': np.float64(0.857), 'b1': np.float64(0.7128278845024839), 'se1': np.float64(0.010400864900926716), 'b2': nan, 'se2': nan}
+{'tree': 19, 'model': 'quadratic', 'lam': np.float64(0.853), 'b1': np.float64(0.6191381519347671), 'se1': np.float64(0.032850698181359515), 'b2': np.float64(0.017512217021894077), 'se2': np.float64(0.005836121586295434)}
+              lam                    b1                     se1                     b2                     se2                
+             mean    min    max    mean     min     max    mean     min     max   mean     min     max    mean     min     max
+model                                                                                                                         
+linear     0.8485  0.833  0.858  0.7131  0.7115  0.7148  0.0103  0.0102  0.0104    NaN     NaN     NaN     NaN     NaN     NaN
+quadratic  0.8445  0.828  0.854  0.6223  0.6161  0.6298  0.0326  0.0324  0.0329  0.017  0.0158  0.0179  0.0058  0.0058  0.0058
+OLS check (lambda=0) quadratic b: [-1.4764  0.5328  0.0321]

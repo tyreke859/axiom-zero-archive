@@ -1,0 +1,6 @@
+unweighted PR: random mean=9.4050 natural=5.1936 best found=3.4886 (distinct local optima among 60 starts: 38); natural-start local opt=4.0080; fraction of way random->best = 0.712
+  best code block->aa: {'A': 'V', 'C': 'K', 'D': 'L', 'E': 'C', 'F': 'N', 'G': 'A', 'H': 'F', 'I': 'R', 'K': 'M', 'L': 'Q', 'M': 'E', 'N': 'W', 'P': 'P', 'Q': 'I', 'R': 'G', 'S': 'S', 'T': 'T', 'V': 'H', 'W': 'D', 'Y': 'Y'}
+  swaps from natural to natural-start local optimum: {'A': 'H', 'C': 'I', 'D': 'E', 'E': 'D', 'F': 'L', 'H': 'R', 'I': 'W', 'K': 'N', 'L': 'Y', 'M': 'F', 'N': 'Q', 'P': 'A', 'Q': 'K', 'R': 'T', 'S': 'V', 'T': 'P', 'V': 'S', 'W': 'C', 'Y': 'M'}
+unweighted KD: random mean=13.2953 natural=9.3940 best found=5.3176 (distinct local optima among 60 starts: 32); natural-start local opt=6.2224; fraction of way random->best = 0.489
+FH98-weighted PR: random mean=7.6294 natural=2.6283 best found=1.4874 (distinct local optima among 60 starts: 20); natural-start local opt=1.6584; fraction of way random->best = 0.814
+FH98-weighted KD: random mean=10.7821 natural=4.6006 best found=1.9005 (distinct local optima among 60 starts: 20); natural-start local opt=1.9029; fraction of way random->best = 0.696

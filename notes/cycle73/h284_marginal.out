@@ -1,0 +1,21 @@
+pooled P(s<0.5) 0.1021 P(s>1.5) 0.1169
+marginal drift: var s low->high 0.1615 0.1676 spearman 0.99 | P(s<0.5) 0.0967 0.1036
+B=  100 s^2 raw            first 0.0307 last 0.0505 hi-mean 0.0491±0.0031 rho +0.82 (p 0.000) trimmed +0.76 (p 0.000)
+B=  100 s^2 matched        first 0.0314 last 0.0504 hi-mean 0.0490±0.0031 rho +0.83 (p 0.000) trimmed +0.77 (p 0.000)
+B=  100 1[s<0.5] raw       first 0.5487 last 0.6461 hi-mean 0.6776±0.0306 rho +0.48 (p 0.022) trimmed +0.17 (p 0.489)
+B=  100 1[q<p0] matched    first 0.5373 last 0.6508 hi-mean 0.6784±0.0312 rho +0.53 (p 0.011) trimmed +0.24 (p 0.336)
+B=  100 1[s>1.5] raw       first 0.3766 last 0.4844 hi-mean 0.4688±0.0154 rho +0.86 (p 0.000) trimmed +0.75 (p 0.000)
+B=  100 1[q>p1] matched    first 0.5094 last 0.6167 hi-mean 0.6450±0.0219 rho +0.52 (p 0.014) trimmed +0.12 (p 0.627)
+B=  100 s raw              first 0.0125 last 0.0122 hi-mean 0.0124±0.0016 rho +0.12 (p 0.587) trimmed +0.06 (p 0.804)
+B=  100 s matched          first 0.0125 last 0.0122 hi-mean 0.0124±0.0016 rho +0.12 (p 0.587) trimmed +0.06 (p 0.804)
+B=  100 q (rank)           first 0.0295 last 0.0406 hi-mean 0.0398±0.0016 rho +0.79 (p 0.000) trimmed +0.68 (p 0.002)
+B= 1000 s^2 raw            first 0.0065 last 0.0159 hi-mean 0.0122±0.0017 rho +0.89 (p 0.000) trimmed +0.80 (p 0.000)
+B= 1000 s^2 matched        first 0.0068 last 0.0157 hi-mean 0.0122±0.0016 rho +0.88 (p 0.000) trimmed +0.78 (p 0.000)
+B= 1000 1[s<0.5] raw       first 0.3349 last 0.5412 hi-mean 0.5133±0.0472 rho +0.71 (p 0.000) trimmed +0.55 (p 0.019)
+B= 1000 1[q<p0] matched    first 0.3279 last 0.5459 hi-mean 0.5125±0.0538 rho +0.69 (p 0.000) trimmed +0.48 (p 0.046)
+B= 1000 1[s>1.5] raw       first 0.2602 last 0.3278 hi-mean 0.3084±0.0347 rho +0.45 (p 0.034) trimmed +0.22 (p 0.376)
+B= 1000 1[q>p1] matched    first 0.3358 last 0.5313 hi-mean 0.4774±0.0396 rho +0.73 (p 0.000) trimmed +0.53 (p 0.025)
+B= 1000 s raw              first 0.0012 last 0.0014 hi-mean 0.0014±0.0002 rho +0.37 (p 0.093) trimmed +0.28 (p 0.265)
+B= 1000 s matched          first 0.0012 last 0.0014 hi-mean 0.0014±0.0002 rho +0.38 (p 0.079) trimmed +0.30 (p 0.226)
+B= 1000 q (rank)           first 0.0062 last 0.0165 hi-mean 0.0123±0.0016 rho +0.86 (p 0.000) trimmed +0.76 (p 0.000)
+control full shuffle matched s^2 B=1000: 0.942

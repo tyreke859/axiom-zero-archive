@@ -1,0 +1,17 @@
+exact 552  resolved incl. synonyms 590  of 636
+tips hit by >1 BAS species (averaged): 4
+with sequence data (Bases>0): 557
+{'Rodentia': 250, 'Chiroptera': 77, 'Carnivora': 53, 'Eulipotyphla': 38, 'Primates': 26, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Cetartiodactyla': 20, 'Lagomorpha': 11, 'Didelphimorphia': 11, 'Afrosoricida': 10, 'Peramelemorphia': 8}
+          order   n   ols  ols_se   lam  pgls  pgls_se
+   Eulipotyphla  38 0.472   0.038 0.986 0.670    0.059
+       Rodentia 250 0.652   0.014 0.908 0.700    0.018
+  Diprotodontia  24 0.708   0.018 1.000 0.710    0.023
+ Dasyuromorphia  22 0.736   0.024 0.911 0.743    0.033
+     Chiroptera  77 0.741   0.036 0.526 0.745    0.042
+       Primates  26 0.784   0.041 0.682 0.748    0.044
+Cetartiodactyla  20 0.754   0.034 0.836 0.759    0.032
+      Carnivora  53 0.768   0.033 0.919 0.789    0.035
+ols: weighted mean 0.691; Q=61.4 df=7 p=8e-11; unweighted mean 0.702; SD 0.101
+pgls: weighted mean 0.725; Q=8.4 df=7 p=0.3; unweighted mean 0.733; SD 0.037
+0.7254282148887906 0.010506753765853057 5.592740586830823 2.3386657438444662
+0.6909318869079124 0.008522790470738537

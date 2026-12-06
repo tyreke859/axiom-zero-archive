@@ -1,0 +1,4 @@
+REAL {2: {'cen': 0.0527, 'p': 0.0418, 'Q': 35.5954, 'pQ': 0.0747, 'zbar': 0.346}, 3: {'cen': 0.1247, 'p': 0.0041, 'Q': 25.4125, 'pQ': 0.3804, 'zbar': 0.52}, 4: {'cen': 0.1034, 'p': 0.0767, 'Q': 33.86, 'pQ': 0.0512, 'zbar': 0.2904}}
+common10: mean corrected k2 +0.050 k3 +0.069 k4 +0.079 | power(p<.05) k2 0.42 k3 0.39 k4 0.23 | P(k3 p<.01) 0.19 | P(p3<p2) 0.39 | hetero k3: mean Q 24.9, P(pQ3<.05) 0.07, P(Q3<=real 25.4) 0.55 | P(c3 within ±0.03 of 0.125) 0.25
+mix5_30: mean corrected k2 +0.079 k3 +0.092 k4 +0.115 | power(p<.05) k2 0.79 k3 0.68 k4 0.38 | P(k3 p<.01) 0.31 | P(p3<p2) 0.16 | hetero k3: mean Q 42.0, P(pQ3<.05) 0.74, P(Q3<=real 25.4) 0.01 | P(c3 within ±0.03 of 0.125) 0.49
+mix5_25: mean corrected k2 +0.067 k3 +0.077 k4 +0.087 | power(p<.05) k2 0.72 k3 0.51 k4 0.29 | P(k3 p<.01) 0.17 | P(p3<p2) 0.26 | hetero k3: mean Q 33.4, P(pQ3<.05) 0.34, P(Q3<=real 25.4) 0.16 | P(c3 within ±0.03 of 0.125) 0.30

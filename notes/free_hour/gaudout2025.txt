@@ -1,0 +1,442 @@
+                                                     Probing the spatial distribution of k-vectors in situ with Bose-Einstein condensates
+
+                                                                               Samuel Gaudout,1 Rayan Si-Ahmed,1 Clément Debavelaere,1
+                                                                               Menno Door,1 Pierre Cladé,1 and Saı̈da Guellati-Khelifa1, 2, ∗
+                                                                                   1
+                                                                                     Laboratoire Kastler Brossel, Sorbonne Université, CNRS,
+                                                                                  ENS-Université PSL, Collège de France, 75005 Paris, France
+                                                                               2
+                                                                                 Conservatoire National des Arts et Métiers, 75003 Paris, France
+                                                                                                   (Dated: November 17, 2025)
+                                                                   We present a novel method for mapping in situ the spatial distribution of photon momentum
+                                                                across a laser beam using a Bose-Einstein condensate (BEC) as a moving probe. By displacing the
+                                                                BEC, we measure the photon recoil by atom interferometry at different positions in the laser beam
+arXiv:2507.19157v4 [physics.atom-ph] 14 Nov 2025
+
+
+
+
+                                                                and thus reconstruct a two-dimensional map of the local intensity and effective dispersion of the ⃗k
+                                                                wave vector. Applied to a beam diffracted by a diaphragm, this method reveals a local extra recoil
+                                                                effect, which exceeds the magnitude hν/c of the individual plane waves over which the beam can be
+                                                                decomposed. This method offers a new way to precisely characterize wavefront distortions and to
+                                                                evaluate one of the major systematic bias sources in quantum sensors based on atom interferometry.
+
+
+                                                      When an atom absorbs or emits a photon, it experi-            structing, in situ, a 2D map of the spatial distribution
+                                                   ences a recoil due to the momentum carried by the pho-           of wave vectors. The method relies on measuring photon
+                                                   ton, given by p⃗ = ℏ⃗k, where ⃗k is the photon wave vector.      recoil at selected points across the transverse profile of a
+                                                   This exchange of photon momentum with atoms is a key             laser beam using an atom interferometer. To probe this
+                                                   aspect of atom-light interactions, playing a crucial role        recoil locally, we use a Bose-Einstein condensate (BEC),
+                                                   in a wide range of applications. For a plane wave, the           whose size remains, after propagation, much smaller than
+                                                   direction of ⃗k is well defined, as is its magnitude, given      that of an optical molasses. To perform the mapping, we
+                                                   by k0 = 2πν0 /c, where ν0 denotes the optical frequency.         developed a technique to move and precisely control the
+                                                   Deviations from this ideal case lead to spatial variations       position of the BEC, providing access to the distribution
+                                                   in both the direction and magnitude of ⃗k. An interest-          of wavevectors as experienced by the atoms inside the
+                                                   ing effect is that the local magnitude of ⃗k may exceed          vacuum chamber. This approach also enables an in situ
+                                                   the nominal value of each plane-wave component form-             measurement of the beam intensity, a crucial parameter
+                                                   ing the optical beam [1–3]. This phenomenon, hereafter           for modeling ⃗k. Furthermore, the use of a BEC offers
+                                                   referred to as extra recoil, was experimentally observed         direct access to the extra recoil effect. This effect was
+                                                   by exploiting the correlation between photon recoil and          amplified by deliberately shaping the beam profile with
+                                                   intensity in a distorted beam [4].                               an iris.
+                                                                                                                       In order to understand how and why the wave vec-
+                                                      In light-pulse atom interferometry, accurate knowledge
+                                                                                                                    tor may vary depending on the light field properties, we
+                                                   and precise control of the photon momenta transferred to
+                                                                                                                    consider a laser beam with frequency ν0 and phase ϕ(⃗r)
+                                                   the atoms are crucial. Such interferometers operate by
+                                                                                                                    propagating primarily along an axis ⃗uz . The momen-
+                                                   coherently splitting and recombining atomic wave pack-
+                                                                                                                    tum of a photon is given by the canonical momentum
+                                                   ets using sequences of laser pulses [5, 6]. Each inter-
+                                                                                                                    p⃗ = ℏ⃗k = ℏ∇ϕ⃗ [27, 28]. We define ⃗κ = ⃗k/k0 − ⃗uz the
+                                                   action imparts a momentum kick of ℏ⃗k, creating distinct         relative variations of the wave vector defined such that
+                                                   momentum states that follow separate trajectories within         the z component pz of the momentum at position z0 is
+                                                   the interferometer. The magnitude of the resulting phase         pz = ℏk0 (1 + κz ). In a previous work [4] we evaluated
+                                                   shift between the interfering paths depends directly on          the correction κz under the paraxial approximation and
+                                                   the value of ⃗k. Even small distortions in the optical wave-     obtained :
+                                                   front have a significant impact on the performance of
+                                                                                                                                       1                 2        1 ∆⊥ I(⃗r)
+                                                   atom interferometers, notably for advanced applications                   κz = −          ⃗ ⊥ ϕ(⃗r)
+                                                                                                                                             ∇               +               ,   (1)
+                                                   in quantum metrology, gravitational wave detection, and                            2k02                       4k02 I(⃗r)
+                                                   measurement of fundamental constants [7–15]. In recent                                           ⃗ ⊥ and the Laplacian oper-
+                                                                                                                    where the gradient operator ∇
+                                                   years, efforts have focused on two main directions. One
+                                                                                                                    ator ∆⊥ are evaluated in the plane z = z0 . As discussed
+                                                   focuses on designing high-quality optical beams using
+                                                                                                                    in [4], the first term, associated with the phase gradient,
+                                                   advanced techniques such as beam shaping with high-
+                                                                                                                    corresponds to a tilt with respect to the propagation di-
+                                                   quality optics or adaptive optics, which all aim to mini-
+                                                                                                                    rection, resulting from a local distortion of the wavefront.
+                                                   mize distortions and ensure uniform wavefronts [16–18].
+                                                                                                                    The second term represents a correction for the momen-
+                                                   The other aims at investigating methods to measure the
+                                                                                                                    tum induced by spatial variations in intensity. The rel-
+                                                   beam profile as seen by the atoms [19–26].
+                                                                                                                    ative fluctuations of intensity and the phase fluctuations
+                                                     In this Letter, we present a novel method for recon-           have the same standard deviation σ, because wavefront
+                                                                                                                                                        2
+
+                        Raman 1
+     (a)                Raman 2                  (b)                                       (c)
+                        Bloch 1                                      Camera
+                                                                                                                         Bloch oscillations pulse
+
+
+
+
+                    {
+                        Bloch 2                                                                                          Raman        pulse
+                        Raman 2
+
+
+
+
+                                                                        le
+                                                                     mp
+   Interferometry
+
+
+
+
+                                                                     Di
+                                                                           Cold atoms        z
+        area
+                                                                            chamber
+
+
+
+
+                                                                     Re
+                                                                      se
+                                                                       rv
+                                                                         oir
+                         Detection zone
+                                                                               12 W
+                                                 y
+                                                                3W
+                            Cold atoms
+                             chamber             z     x
+                           Polarizing                                        25 W
+         2
+   Bloch                  beam-splitter
+                                                           AOM                                         TR                            TR             t
+       c h 1             Retro-reﬂexion mirror                               AOM
+    Blo n 1                                                Dimple                                             TD
+    Rama                Iris                                                 Reservoir
+
+
+FIG. 1. (a) Schematic of the experimental setup showing the cold atoms chamber, the detection and the atom interferometry
+areas, as well as the propagation of the RamanJ and Bloch beams along the vertical axis (z-axis). Raman beams J         are in a
+orthogonal linear polarizations arrangement (    and ↔) while both Bloch beams have the same linear polarization ( ). (b)
+Experimental setup used to generate the laser beams forming the dipole trap for the BEC production. We employ two acousto-
+optic modulators (AOMs) to control the position of the center of the dipole trap and to impart a transverse velocity to the
+Bose-Einstein condensate before being released. The inset illustrates how a change of the trap position is used to impart a
+velocity to the BEC (c) Atom trajectories (for simplicity in the free falling reference frame) and temporal sequence used to
+measure recoil velocity using a Ramsey-Bordé interferometer. It consists of two pairs of π/2 pulses with TR = 20 ms, separated
+by a duration TD = 35 ms. These pulses induce stimulated Raman transitions between the two hyperfine states |F = 1⟩ and
+|F = 2⟩ of 87 rubidium atom. They separate and recombine the atomic wave packets that interfere at the end of the time
+sequence. Between the two pairs of pulses, an accelerated optical lattice is switched on for 6 ms. Atoms perform NB = 500
+Bloch oscillations and acquire a momentum of 2NB ℏ⃗kB .
+
+
+distortions induced by imperfections in the optical sys-                            (AOMs) controlling the trapping beams (Fig. 1-b). This
+tem are converted into intensity fluctuations during laser                          shifts the center of the trap, accelerating the BEC. The
+beam propagation. Consequently, the contribution of the                             AOMs are turned off after a quarter oscillation of the
+phase gradient becomes negligible compared to that of                               cloud within the dipole trap when the atoms reach their
+the Laplacian intensity, since it scales as σ 2 . When the                          maximum transverse velocity. This velocity is propor-
+atomic cloud that probes the recoil is too large - as is typ-                       tional to the trap displacement — and thus to the AOM
+ically the case with optical molasses - the Laplacian of                            frequency shift — and can be precisely controlled. For
+the field is averaged over the spatial extent of the cloud,                         calibration, the BEC trajectory is tracked via absorption
+which reduces the amplitude of the effect observed due to                           imaging using two cameras: one horizontal and another
+local variations in the optical field. In Ref. [4], the con-                        (not shown) tilted 30◦ relative to the vertical axis. The
+tribution of the Laplacian term was observed using an                               maximum transverse velocity we impart to the BEC is
+optical molasses, by exploiting correlations between pho-                           10 mm s−1 along the x and y axes, with an RMS fluctua-
+ton recoil and the efficiency of Bloch oscillations, which                          tion of ±0.075 mm s−1 , negligible compared to the cloud’s
+in turn depend on the laser intensity.                                              velocity spread of ∼ 1.8 mm s−1 . The maximum displace-
+                                                                                    ment of the cloud when the measurement is performed is
+  The experimental setup is shown in Fig. 1. The                                    nearly 2 mm and its size is 350 µm.
+BEC is produced by evaporative cooling in an optical
+dipole trap. After preparation, it is released and then                                For the direct measurement of local photon recoil, we
+launched vertically using an accelerated optical lattice.                           employ a Ramsey-Bordé atom interferometer combined
+Atom-interferometric measurements are performed after                               with Bloch oscillations [30]. As illustrated in Fig. 1-c),
+a 190 ms time of flight, approximately one meter above                              the sequence comprises two pairs of Raman π/2 pulses.
+the trap. To probe the intensity profile of the laser beam,                         Each Raman pulse consists of two counter-propagating
+the BEC is displaced transversely by imparting an initial                           laser beams with wave vectors ⃗kR1 and ⃗kR2 , driving a co-
+horizontal velocity at the end of the evaporation process,                          herent two-photon transition between the 87 Rb hyperfine
+this velocity being chosen so that the condensate reaches                           states |F = 1⟩ and |F = 2⟩. The Raman transition acts
+the desired position at the time of measurement. The                                as an atomic beamsplitter by creating a superposition
+dipole trap (see Fig. 1-b) consists of the intersection of                          of two separate atomic wavepackets. Between the pulse
+three laser beams [29]. To impart transverse velocity, we                           pairs, an accelerated optical lattice—formed by another
+apply a frequency shift to the acousto-optic modulators                             counter-propagating beam pair with wave vectors ⃗kB1
+                                                                                                                                                                    3
+
+                                                                          Transverse position = 0 mm    Transverse position ≃ 2 mm         Optical molasses
+                                                                          fD =-14207792.65±0.08 Hz      fD =-14207792.29±0.08 Hz       fD =-14207792.20±0.08 Hz
+              5.0                                                       0.7                            0.7                           0.7
+
+              2.5                           (α)                         0.6                            0.6                           0.6
+κrel (ppb)
+
+
+
+
+                                                         (γ)
+
+
+
+
+                                                               N1 +N2
+              0.0
+
+
+
+
+                                                                 N2
+                                                                        0.5                            0.5                           0.5
+
+             −2.5                                        (β)            0.4                            0.4                           0.4
+                         Optical molasses
+             −5.0        BEC                                                         (α)                           (β)                            (γ)
+                                                                        0.3                            0.3                           0.3
+
+                    −2       −1              0       1     2                        -800        -750              -800        -750               -800        -750
+                              Transverse position (mm)                         f + 14207000 (Hz)             f + 14207000 (Hz)              f + 14207000 (Hz)
+
+
+
+
+FIG. 2. Typical interference fringes shown for different configurations : (α) BEC positioned at the beam center, (β) BEC with
+transverse velocity displaced by ∼ 2 mm from the beam center and (γ) measurements performed with optical molasses. Right)
+                                                                                                                           ref
+Values of κrel extracted from Eq. 3 using measurements of the Doppler shifted frequency fD and as reference frequency fD
+obtained with optical molasses. The data were acquired over 117 hours, using BEC and optical molasses alternately.
+
+
+and ⃗kB2 , where |⃗kB1 | ≃ |⃗kB2 | = kB —induces Bloch oscil-                          this time the cloud moves by a maximum of 60 µm. We
+lations, transferring momentum NB ℏ(⃗kB1 − ⃗kB2 ) to the                               predefine nine discrete positions along this line, each cor-
+atoms. Atomic interference fringes are obtained by mea-                                responding to specific driving frequencies of the AOMs
+suring the populations in |F = 1⟩ and |F = 2⟩ while scan-                              controlling the dipole trap. Values of κz are extracted
+ning the Raman frequency of the second pulse pair. The                                 from Doppler shift measurements fD using Eq. 3. One
+central fringe position indicates the Raman frequency                                  value of fD is extracted from four spectra recorded in
+shift that compensates for the Doppler effect associated                               15 minutes, corresponding to the four configurations de-
+with the 2NB photon momentum transfer. To cancel the                                   scribed previously. Figure 2 shows typical spectra for the
+effect of constant gravity and other level shifts, measure-                            same configuration, obtained with the BEC at the center
+ments are repeated using four configurations: alternating                              (α), shifted by approximately 2 mm (β), and with optical
+the directions of both the Bloch acceleration and the Ra-                              molasses (γ). At around 2 mm, we lose about 10% of the
+man wave vectors, as described in Refs. [7, 31]. This                                  contrast, but the uncertainty on fD remains unchanged
+procedure yields a precise determination of the Doppler                                at approximately 80 mHz, which corresponds to a rela-
+frequency given by:                                                                    tive uncertainty of 2.8 × 10−9 . Each data point in Fig. 2-
+                                                                                   left represents an average over roughly 18 such measure-
+                 NB ℏ ⃗kB2 − ⃗kB1 · ⃗kR2 − ⃗kR1                                        ments, yielding a statistical uncertainty of 6 × 10−10 on
+        2πfD =                                      .    (2)                           κ. The effects of local intensity fluctuations are averaged
+                                    m                                                  when using optical molasses. In order to extract a lo-
+   This measurement procedure is usually used to deter-                                cal variation in κ using only Doppler frequency measure-
+mine the h/m ratio of the atom. Here, we reverse the                                   ments with a BEC, we use a measurement with molasses,
+                                                                                         ref                                ref
+approach and use it to extract ⃗κ, the relative variations                             fD    , as a reference. To obtain fD     , we average 53 val-
+of the four wave vectors (from both Raman and Bloch                                    ues, their relative standard deviation is 3.8 × 10−10 with
+beams), due to their deviations from the main propaga-                                 χ2 = 1.2. Data are acquired alternating BECs and op-
+tion axis :                                                                            tical molasses. The quantity κrel shown in the figure is
+                                                                                                              ref
+                                                                                     obtained from fD /fD       − 1.
+                   4NB ℏ kB kR        1
+            2πfD ≃               1 + ⃗κ · ⃗uz          (3)                                The data show spatial variations of κ (or equivalently
+                       m              2
+                                                                                       fD ) as the BEC is displaced. In the ideal case of a perfect
+where
+          ⃗κ = (⃗κB2 − ⃗κB1 + ⃗κR2 − ⃗κR1 ) and kR                          =        Gaussian beam, κ can be computed as a function of the
+  |⃗kR1 | + |⃗kR2 | /2                                                                 radial coordinate r. At the beam waist, where the wave-
+                                                                                       fronts are almost planar, the expected value of κz , which
+   Fig. 2 shows measurements performed by displacing
+                                                                                       can be derived from the analytical   phase  profile, follows
+the BEC along a horizontal line in the transverse plane                                                                    2
+                                                                                                                              
+of the Raman and Bloch laser beams. This line spans                                    the expression κz = − k22w2 1 − wr 2 . This result cor-
+positions ranging from −2 mm to +2 mm relative to the                                  responds to the Gouy phase correction [32–34]. For dis-
+center of the beam, with a beam waist of 5 mm. It should                               placements in the range r = 0 to 2 mm, the corresponding
+be noted that the position we are referring to is the po-                              variation in κ is of the order of 2 × 10−10 , which is neg-
+sition of the atomic cloud at the moment when we turn                                  ligible compared to the much larger deviations observed
+on the optical lattice to transfer 2NB photon momenta.                                 experimentally. This suggests the presence of significant
+Since the optical lattice is turned on for 6 ms, during                                wavefront distortions beyond those expected from a sim-
+                                                                                                                                           4
+
+                                                                              2                    2.0                     2.5
+                                                                                  a)                     b)
+                                                Experimental data
+                10                                                            1                                            2.0
+                                                ∆I/(4k 2 I)
+
+
+
+
+                                                                                                                                 phase shift (rad)
+                                                                                                   1.5
+                                                MC simulation
+                                                                                                                           1.5
+
+
+
+
+                                                                    y (mm)
+                 5                                                            0
+  κrel (ppb)
+
+
+
+                                                                                                   1.0
+                 0                                                           −1                                            1.0
+                                                                                                   0.5
+               −5                                                                                                          0.5
+                                                                             −2
+               −10                                                                                 0.0                     0.0
+                                                                                   −1      0   1          −1      0   1
+                     −1.0    −0.5      0.0      0.5        1.0                          x (mm)                 x (mm)
+                            Transverse position (mm)
+                                                                    FIG. 4.     Reconstruction of beam intensity profile within
+                                                                    the vacuum chamber using the light shift method with the
+FIG. 3.     One-dimensional profile of κrel measured with a         BEC. Each data point corresponds to the phase shift value
+BEC along the y-axis are depicted by blue dots, using a beam        in radian for a position in the transverse plan, which is di-
+clipped by a diaphragm. The κrel correction calculated from         rectly proportional to the intensity. (a) Spatial profile of
+the beam intensity measurement is illustrated with red dots.        the upward-propagating Bloch beam (b) spatial profile of the
+These measurements are compared to Monte-Carlo simula-              upward-propagating Bloch beam diffracted by an iris with an
+tions of the experiment, represented by an orange dashed line.      aperture of 4 mm diameter.
+
+
+
+ple Gaussian model. We also took a measurement using a              to compute the phase of the lasers at the position where
+2D map on 121 positions centered around our beam. The               the photons are absorbed along the trajectory, as well
+average value of these measurements is in good agree-               as the associated recoil [35]. To do this, we numerically
+ment with the values obtained using an optical molasses             propagate a gaussian beam truncated by diaphragm to
+instead of a condensate.                                            the position of the atoms using a Fourier transform. More
+   To further test our measurement technique, we delib-             details are given in the Methods section of [7]. The results
+erately introduced strong spatial aberrations in the bot-           of this simulation are represented by the dashed line in
+tom Bloch beam by inserting a 4 mm-diameter iris at the             Fig. 3. This simulation shows very good agreement with
+collimator output, as presented in Fig. 1. After a prop-            the experimental data.
+agation distance of 2.7 m, this hard aperture generates                The second approach does not require the beam’s an-
+an intensity and phase pattern at the atoms’ location.              alytical shape but only a measurement of the intensity
+The iris size and position were carefully chosen so that            profile as perceived by the atoms.
+the center of the beam, where the atoms are initially                  Indeed, in this situation, the contribution to the recoil
+located, corresponds to an intensity minimum. We then               correction due to the phase gradient is negligible and the
+performed a position-resolved measurement of the atomic             main effect comes from the Laplacian of the intensity
+recoil velocity. The resulting values of κrel are shown in          term (see Equation 1) which can be evaluated from a
+Fig. 3. We see that the recoil correction reverses sign             map of the intensity.
+as the condensate is moved from the dark central region                To map the local intensity profile in 2D we use a modi-
+to the first bright ring. This inversion of κz is a direct          fied measurement sequence that consists of Ramsey inter-
+manifestation of the Laplacian term in Eq. 1 and high-              ferometry sequences of two co-propagating Raman π/2
+lights the local behavior of the effective wave vector in           pulses separated by 100 ms where an additional laser
+distorted fields. Such features — including the so-called           pulse - derived from the lower Bloch beam - is inserted in
+“extra recoil” effect [4], where the momentum transfer              between. This pulse, whose power is stabilized by an ac-
+exceeds the nominal value hν/c — have remained in-                  tive feedback system, induces a differential energy shift
+accessible in atom interferometry experiments based on              between the hyperfine states proportional to the laser
+thermal clouds, due to spatial averaging over inhomoge-             intensity, allowing us to reconstruct the transverse inten-
+neous fields.                                                       sity profile. Measurements are repeated while displacing
+   To model our observations, we have developed two ap-             the BEC across a fixed grid that covers a 2 mm × 2 mm
+proaches. The first one is based on Monte-Carlo simu-               area in the transverse plane. Fig. 4 shows the inten-
+lations: we consider a set of classical trajectories repre-         sity profiles extracted from these measurements of phase
+senting the initial dispersion of position and velocity of          shifts induced by the upward propagating Bloch beam,
+the atoms.                                                          both without and with iris diffraction. Due to the non-
+   For each trajectory, we calculate the probability ampli-         perpendicular orientation of the trapping beams, this
+tude and the phase shift of the interferometer and then             grid is not orthogonal. In Fig. 4(b), the resulting pro-
+average over the cloud. To calculate the phase, we need             file exhibits a doughnut-shaped structure, in agreement
+                                                                                                                              5
+
+with the propagation of a Gaussian beam truncated by               This work was supported by the Agence Nationale
+a circular aperture. Estimation of the recoil correction         pour la Recherche, TONICS Project No. ANR-21-
+from the intensity is represented as red dots in Fig. 3. For     CE47-0017, the DIM-Quantip, PEPR Quantique Project
+each point, we recorded the intensity on a 3x3 matrix of         QAFCA (ANR- 22-PETQ-0005) and doctoral program of
+adjacent points and calculated the Laplacian of the inten-       QuantEdu-France (ANR-22-CMAS-0001) in the frame-
+sity to get the recoil correction. This theoretical model        work of France 2030.
+quantitatively reproduces the observed sign reversal, am-
+plitude modulation, and spatial features in the measured
+κz . This agreement supports the validity of the theoreti-
+cal description and underscores the precision of our recoil         ∗
+mapping technique in resolving local optical distortions.             [email redacted]
+                                                                  [1] M. V. Berry, Journal of Physics A: Mathematical and
+The use of the Laplacian term is only an approximation                General 27, L391 (1994).
+and valid in the case of the small fluctuation or in this sit-    [2] S. M. Barnett and M. V. Berry, Journal of Optics 15,
+uation where we have mainly intensity fluctuations. Note              125701 (2013).
+that the doughnut intensity shape that we have here is            [3] T. Matsudo, Y. Takahara, H. Hori, and T. Sakurai, Op-
+similar to the intensity shape of a first order Laguerre-             tics Communications 145, 64 (1998).
+Gauss mode - however in that case the transverse phase            [4] S. Bade, L. Djadaojee, M. Andia, P. Cladé, and
+gradient is not negligible [2, 36] and in fact compensates            S. Guellati-Khélifa, Physical Review Letters 121, 073603
+                                                                      (2018).
+the Laplacian term so that the longitudinal recoil does           [5] M. Kasevich and S. Chu, Physical Review Letters 67,
+not exhibit extra recoil. It could be interesting to use our          181 (1991).
+method to study effects related to wavefront topologies.          [6] H. Müller, S.-w. Chiow, Q. Long, S. Herrmann, and
+                                                                      S. Chu, Phys. Rev. Lett. 100, 180405 (2008).
+   In this Letter, we present a robust method for directly
+                                                                  [7] L. Morel, Z. Yao, P. Cladé, and S. Guellati-Khélifa, Na-
+measuring the spatial distribution of wave vectors and                ture 588, 61 (2020).
+the intensity profile of laser beams, as experienced by           [8] R. H. Parker, C. Yu, W. Zhong, B. Estey, and H. Müller,
+atoms inside the vacuum chamber. Using atom interfer-                 Science 360, 191 (2018).
+ometry techniques with a BEC, we locally measured both            [9] C. Schubert, D. Schlippert, M. Gersemann, S. Abend,
+the photon recoil and the light shift induced by a probe              E. Giese, A. Roura, W. P. Schleich, W. Ertmer, and
+laser.                                                                E. M. Rasel, AVS Quantum Science 6, 044404 (2024).
+                                                                 [10] C. Overstreet, P. Asenbaum, J. Curti, M. Kim, and
+   We have developed two theoretical approaches to es-                M. A. Kasevich, Science 375, 226 (2022).
+timate the local distribution of k-vectors, which show           [11] C. Overstreet, P. Asenbaum, T. Kovachy, R. Notermans,
+excellent agreement with the experimental data. This                  J. M. Hogan, and M. A. Kasevich, Phys. Rev. Lett. 120,
+method provides a reliable tool for precisely character-              183604 (2018).
+                                                                 [12] P. Asenbaum, C. Overstreet, M. Kim, J. Curti, and
+izing systematic effects arising from imperfect wavefront
+                                                                      M. A. Kasevich, Phys. Rev. Lett. 125, 191101 (2020).
+profiles in atomic interferometers — effects that currently      [13] R. Gautier, M. Guessoum, L. A. Sidorenkov, Q. Bou-
+limit the ultimate sensitivity and accuracy of these de-              ton, A. Landragin, and R. Geiger, Science Advances 8,
+vices. Our measurements also reveal a direct observa-                 eabn8009 (2022).
+tion of an extra recoil exceeding the nominal value hν/c,        [14] D. Savoie, M. Altorio, B. Fang, L. A. Sidorenkov,
+which we deliberately enhanced by shaping the laser in-               R. Geiger, and A. Landragin, Science Advances 4,
+tensity profile.                                                      eaau7948 (2018).
+                                                                 [15] M. Gebbe, J.-N. Siemß, M. Gersemann, H. Müntinga,
+   At present, the statistical uncertainty of our measure-            S. Herrmann, C. Lämmerzahl, H. Ahlers, N. Gaaloul,
+ments is mainly limited by the time required to scan the              C. Schubert, K. Hammerer, S. Abend, and E. M. Rasel,
+full beam profile. A promising solution to this limita-               Nature Communications 12, 2544 (2021).
+tion is to use 2D matter-wave arrays [37] combined with          [16] P. Hamilton, M. Jaffe, J. M. Brown, L. Maisenbacher,
+                                                                      B. Estey, and H. Müller, Physical Review Letters 114,
+advanced imaging techniques. A 2D matter-wave array
+                                                                      100405 (2015).
+would enable us to probe a larger portion of the beam’s          [17] A. Trimeche, M. Langlois, S. Merlet, and F. Pereira
+cross-section and to perform measurements at several                  Dos Santos, Physical Review Applied 7, 034016 (2017).
+transverse positions simultaneously, thereby significantly       [18] H. Müntinga, H. Ahlers, M. Krutzik, A. Wenzlawski,
+reducing the impact of temporal intensity fluctuations                S. Arnold, D. Becker, K. Bongs, H. Dittus, H. Duncker,
+and long-term experimental drift. A recent work demon-                N. Gaaloul, C. Gherasim, E. Giese, C. Grzeschik, T. W.
+strates in situ wavefront curvature characterization in a             Hänsch, O. Hellmig, W. Herr, S. Herrmann, E. Kajari,
+                                                                      S. Kleinert, C. Lämmerzahl, W. Lewoczko-Adamczyk,
+Mach-Zehnder (π/2 − π −π/2) atom interferometer using
+                                                                      J. Malcolm, N. Meyer, R. Nolte, A. Peters, M. Popp,
+an optical molasses [38]. It would be interesting to com-             J. Reichel, A. Roura, J. Rudolph, M. Schiemangk,
+pare this approach with the one presented in this paper,              M. Schneider, S. T. Seidel, K. Sengstock, V. Tamma,
+in particular for evaluating the systematic effect caused             T. Valenzuela, A. Vogel, R. Walser, T. Wendrich,
+by wavefront distortions.                                             P. Windpassinger, W. Zeller, T. van Zoest, W. Ertmer,
+                                                                                                                              6
+
+     W. P. Schleich, and E. M. Rasel, Phys. Rev. Lett. 110,           Nature Physics 12, 731 (2016).
+     093602 (2013).                                              [29] Z. Yao, C. Solaro, C. Carrez, P. Cladé, and S. Guellati-
+[19] J. Fils, F. Leduc, P. Bouyer, D. Holleville, N. Dimarcq,         Khelifa, Phys. Rev. A 106, 043312 (2022).
+     A. Clairon, and A. Landragin, The European Physical         [30] M. Cadoret, E. de Mirandes, P. Cladé, S. Guellati-
+     Journal D 36, 257–260 (2005).                                    Khélifa, C. Schwob, F. Nez, L. Julien, and F. Biraben,
+[20] A. Gauguet, B. Canuel, T. Lévèque, W. Chaibi, and              Physical Review Letters 101, 230801 (2008).
+     A. Landragin, Physical Review A 80, 063604 (2009).          [31] R. Bouchendira, P. Cladé, S. Guellati-Khélifa, F. Nez,
+[21] V. Schkolnik, B. Leykauf, M. Hauth, C. Freier, and               and F. Biraben, Physical Review Letters 106, 080801
+     A. Peters, Applied Physics B 120, 311 (2015).                    (2011).
+[22] M.-k. Zhou, Q. Luo, L.-l. Chen, X.-c. Duan, and Z.-k.       [32] A. Wicht, J. M. Hensley, E. Sarajlic, and S. Chu, Physica
+     Hu, Physical Review A 93, 043610 (2016).                         Scripta 2002, 82 (2002).
+[23] R. Karcher, A. Imanaliev, S. Merlet, and F. P. D. Santos,   [33] A. Wicht, E. Sarajlic, J. M. Hensley, and S. Chu, Phys.
+     New Journal of Physics 20, 113041 (2018).                        Rev. A 72, 023602 (2005).
+[24] W.-J. Xu, J. Liu, Q. Luo, Z.-K. Hu, and M.-K. Zhou,         [34] P. Cladé, E. de Mirandes, M. Cadoret, S. Guellati-
+     Physical Review Applied 22, 054014 (2024).                       Khélifa, C. Schwob, F. m. c. Nez, L. Julien, and F. m. c.
+[25] S. Seckmeyer, H. Ahlers, J.-N. Kirsten-Siemß, M. Gerse-          Biraben, Phys. Rev. Lett. 96, 033001 (2006).
+     mann, E. M. Rasel, S. Abend,           and N. Gaaloul,      [35] Pippa Storey and Claude Cohen-Tannoudji, J. Phys. II
+     EPJ Quantum Technology 12, 1 (2025), publisher:                  France 4, 1999 (1994).
+     SpringerOpen.                                               [36] A. Afanasev, C. E. Carlson, and A. Mukherjee, Physical
+[26] L. Pagot, S. Merlet, and F. P. D. Santos, Opt. Express           Review A 105 (2022), 10.1103/physreva.105.l061503.
+     33, 18843 (2025).                                           [37] K. Stolzenberg, C. Struckmann, S. Bode, R. Li,
+[27] M. V. Berry, European Journal of Physics 34, 1337                A. Herbst, V. Vollenkemper, D. Thomas, A. Ra-
+     (2013).                                                          jagopalan, E. M. Rasel, N. Gaaloul, and D. Schlippert,
+[28] M. Antognozzi, C. R. Bermingham, R. L. Harniman,                 Phys. Rev. Lett. 134, 143601 (2025).
+     S. Simpson, J. Senior, R. Hayward, H. Hoerber, M. R.        [38] J. Junca, J. Kitching, and W. McGehee, “Wavefront
+     Dennis, A. Y. Bekshaev, K. Y. Bliokh, and F. Nori,               mapping for absolute atom interferometry,” (2025),
+                                                                      arXiv:2507.23052 [physics.atom-ph].
+

@@ -1,0 +1,48 @@
+N=10000000
+HEUR_T=6.9521189936  HEUR_C=10.4281784903  drift=-0.1438410362
+OEIS head match=True; b-file checked=10000 mismatches=0
+T↔C spot-check 2000/2000; all reach 1: True
+frac first-drop=1: 0.500000 (heuristic 0.5)
+
+=== sigma_T (Lagarias σ∞) ===
+  mean σ=103.7279  mean heur=105.1028
+  mean(σ/ln n)=6.860821  (heur 6.952119)
+  median ratio=6.555847
+  OLS: σ ≈ -1.075 + 6.932376 ln n  (heur slope 6.952119)
+  max σ=429 at n=8400511
+  [10,100): mean_ratio=5.83821 med=3.84142 std=5.23675 p10=1.99964 p90=16.39630 mean_σ=23.04 vs heur 26.75
+  [100,1000): mean_ratio=6.80237 med=5.22223 std=4.00919 p10=2.61114 p90=12.92344 mean_σ=41.89 vs heur 42.84
+  [1000,10000): mean_ratio=6.92532 med=6.14061 std=3.33594 p10=3.09248 p90=11.63871 mean_σ=58.64 vs heur 58.86
+  [10000,100000): mean_ratio=6.83159 med=6.34547 std=2.90320 p10=3.39872 p90=10.79899 mean_σ=73.57 vs heur 74.87
+  [100000,1000000): mean_ratio=6.85417 med=6.48646 std=2.64262 p10=3.66502 p90=10.37755 mean_σ=89.60 vs heur 90.87
+  [1000000,10000000): mean_ratio=6.86173 med=6.55801 std=2.45170 p10=3.91087 p90=10.12138 mean_σ=105.49 vs heur 106.88
+
+=== sigma_C (OEIS A006577) ===
+  mean σ=155.2725  mean heur=157.6542
+  mean(σ/ln n)=10.270018  (heur 10.428178)
+  median ratio=9.770248
+  OLS: σ ≈ -1.892 + 10.395947 ln n  (heur slope 10.428178)
+  max σ=685 at n=8400511
+  [10,100): mean_ratio=8.57824 med=5.31889 std=8.53717 p10=2.33291 p90=25.79717 mean_σ=33.96 vs heur 40.13
+  [100,1000): mean_ratio=10.16201 med=7.58066 std=6.53693 p10=3.33645 p90=20.14043 mean_σ=62.57 vs heur 64.26
+  [1000,10000): mean_ratio=10.36799 med=9.09100 std=5.43933 p10=4.12330 p90=18.05632 mean_σ=87.80 vs heur 88.29
+  [10000,100000): mean_ratio=10.21865 med=9.42554 std=4.73391 p10=4.61977 p90=16.68935 mean_σ=110.05 vs heur 112.30
+  [100000,1000000): mean_ratio=10.25775 med=9.65491 std=4.30918 p10=5.05773 p90=16.00329 mean_σ=134.09 vs heur 136.31
+  [1000000,10000000): mean_ratio=10.27169 med=9.77291 std=3.99797 p10=5.46218 p90=15.58767 mean_σ=157.92 vs heur 160.32
+
+=== mod 8 mean(σ_T / ln n) ===
+  n≡0 (mod 8): ratio_T=6.10539 ratio_C=9.03797 n=1250000
+  n≡1 (mod 8): ratio_T=7.11361 ratio_C=10.68231 n=1249999
+  n≡2 (mod 8): ratio_T=6.60955 ratio_C=9.86021 n=1250000
+  n≡3 (mod 8): ratio_T=7.11308 ratio_C=10.68143 n=1250000
+  n≡4 (mod 8): ratio_T=6.60842 ratio_C=9.85837 n=1250000
+  n≡5 (mod 8): ratio_T=6.60842 ratio_C=9.85837 n=1250000
+  n≡6 (mod 8): ratio_T=7.11139 ratio_C=10.67867 n=1250000
+  n≡7 (mod 8): ratio_T=7.61671 ratio_C=11.50281 n=1250000
+
+=== local distinct σ_C in ±50 windows ===
+  center 1000: 17 distinct; values=[10, 23, 28, 31, 36, 41, 49, 54, 62, 67, 93, 98, 111, 124, 129, 142, 155]
+  center 10000: 12 distinct; values=[29, 42, 47, 65, 73, 91, 104, 117, 135, 166, 179, 210]
+  center 100000: 12 distinct; values=[53, 66, 89, 97, 115, 128, 159, 190, 203, 226, 234, 309]
+  center 1000000: 6 distinct; values=[108, 113, 139, 152, 165, 258]
+  center 9999950: 9 distinct; values=[114, 132, 137, 163, 176, 220, 326, 344, 556]

@@ -1,0 +1,30 @@
+== ../cycle27/pg2701.txt
+real full                                N= 219054 V= 16956 hapax=0.435 s10-1000=-1.100 s100-V/10=-1.100 top=0.0664 f1000/1e4=0.96
+  [nltk198] stopword token share=0.494, stop types present=146
+  real content-only (nltk198)            N= 110948 V= 16810 hapax=0.438 s10-1000=-0.785 s100-V/10=-0.872 top=0.0112 f1000/1e4=1.62
+  S2b on content slots (nltk198)         N= 110948 V= 16810 hapax=0.375 s10-1000=-0.534 s100-V/10=-0.619 top=0.0056 f1000/1e4=2.07
+  TWO-COMP full (nltk198)                N= 219054 V= 16956 hapax=0.372 s10-1000=-0.966 s100-V/10=-0.793 top=0.0664 f1000/1e4=1.14
+  [sklearn318] stopword token share=0.544, stop types present=297
+  real content-only (sklearn318)         N=  99917 V= 16659 hapax=0.442 s10-1000=-0.740 s100-V/10=-0.802 top=0.0181 f1000/1e4=1.70
+  S2b on content slots (sklearn318)      N=  99917 V= 16659 hapax=0.382 s10-1000=-0.491 s100-V/10=-0.583 top=0.0061 f1000/1e4=2.10
+  TWO-COMP full (sklearn318)             N= 219054 V= 16956 hapax=0.375 s10-1000=-0.997 s100-V/10=-0.843 top=0.0664 f1000/1e4=1.10
+== ../cycle27/pg1342.txt
+real full                                N= 128565 V=  6729 hapax=0.386 s10-1000=-1.131 s100-V/10=-1.102 top=0.0363 f1000/1e4=1.01
+  [nltk198] stopword token share=0.548, stop types present=134
+  real content-only (nltk198)            N=  58083 V=  6595 hapax=0.394 s10-1000=-0.818 s100-V/10=-0.848 top=0.0139 f1000/1e4=1.89
+  S2b on content slots (nltk198)         N=  58083 V=  6595 hapax=0.325 s10-1000=-0.630 s100-V/10=-0.666 top=0.0044 f1000/1e4=2.58
+  TWO-COMP full (nltk198)                N= 128565 V=  6729 hapax=0.319 s10-1000=-0.990 s100-V/10=-0.888 top=0.0363 f1000/1e4=1.24
+  [sklearn318] stopword token share=0.610, stop types present=285
+  real content-only (sklearn318)         N=  50098 V=  6444 hapax=0.400 s10-1000=-0.785 s100-V/10=-0.803 top=0.0161 f1000/1e4=2.00
+  S2b on content slots (sklearn318)      N=  50098 V=  6444 hapax=0.326 s10-1000=-0.569 s100-V/10=-0.597 top=0.0044 f1000/1e4=2.59
+  TWO-COMP full (sklearn318)             N= 128565 V=  6729 hapax=0.315 s10-1000=-0.988 s100-V/10=-0.859 top=0.0363 f1000/1e4=1.32
+== ../cycle27/pg84.txt
+real full                                N=  75328 V=  6977 hapax=0.428 s10-1000=-0.984 s100-V/10=-0.926 top=0.0557 f1000/1e4=1.19
+  [nltk198] stopword token share=0.540, stop types present=132
+  real content-only (nltk198)            N=  34684 V=  6845 hapax=0.435 s10-1000=-0.664 s100-V/10=-0.698 top=0.0059 f1000/1e4=2.31
+  S2b on content slots (nltk198)         N=  34684 V=  6845 hapax=0.378 s10-1000=-0.507 s100-V/10=-0.546 top=0.0057 f1000/1e4=2.59
+  TWO-COMP full (nltk198)                N=  75328 V=  6977 hapax=0.372 s10-1000=-0.896 s100-V/10=-0.744 top=0.0557 f1000/1e4=1.33
+  [sklearn318] stopword token share=0.591, stop types present=268
+  real content-only (sklearn318)         N=  30789 V=  6709 hapax=0.443 s10-1000=-0.622 s100-V/10=-0.662 top=0.0044 f1000/1e4=2.27
+  S2b on content slots (sklearn318)      N=  30789 V=  6709 hapax=0.392 s10-1000=-0.491 s100-V/10=-0.510 top=0.0045 f1000/1e4=2.60
+  TWO-COMP full (sklearn318)             N=  75328 V=  6977 hapax=0.379 s10-1000=-0.935 s100-V/10=-0.823 top=0.0557 f1000/1e4=1.33

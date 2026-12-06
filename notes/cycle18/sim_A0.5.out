@@ -1,0 +1,5 @@
+A=0.5 tau=1.0: <W>=2.6038±0.0147 kT, excess=1.9106, tau*excess=1.911, P(right)=1.0000
+A=0.5 tau=2.0: <W>=1.6764±0.0103 kT, excess=0.9832, tau*excess=1.966, P(right)=1.0000
+A=0.5 tau=4.0: <W>=1.2064±0.0073 kT, excess=0.5132, tau*excess=2.053, P(right)=1.0000
+A=0.5 tau=8.0: <W>=0.9584±0.0052 kT, excess=0.2652, tau*excess=2.122, P(right)=1.0000
+A=0.5 tau=16.0: <W>=0.8209±0.0036 kT, excess=0.1278, tau*excess=2.044, P(right)=1.0000

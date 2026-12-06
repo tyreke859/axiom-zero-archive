@@ -1,0 +1,15 @@
+# mode real LO 10 HI 12 N 20000000 rej 0  sd(o - K/2 ln n) 17.0677  mean c 0.15097 sd c 0.05245
+# mode real LO 15 HI 17 N 20000000 rej 0  sd(o - K/2 ln n) 19.9693  mean c 0.15256 sd c 0.05316
+# mode real LO 20 HI 22 N 20000000 rej 0  sd(o - K/2 ln n) 23.0647  mean c 0.15304 sd c 0.05272
+# mode real LO 30 HI 32 N 20000000 rej 0  sd(o - K/2 ln n) 28.4761  mean c 0.15299 sd c 0.05276
+# mode real LO 40 HI 42 N 20000000 rej 0  sd(o - K/2 ln n) 33.0192  mean c 0.15301 sd c 0.05275
+# mode real LO 50 HI 52 N 20000000 rej 0  sd(o - K/2 ln n) 37.0179  mean c 0.15298 sd c 0.05276
+# mode real LO 60 HI 62 N 20000000 rej 0  sd(o - K/2 ln n) 40.6214  mean c 0.15298 sd c 0.05275
+# mode brwx LO 10 HI 12 N 10000000 rej 11223298  sd(o - K/2 ln n) 17.8764  mean c 0.12199 sd c 0.07180
+# mode brw LO 10 HI 12 N 10000000 rej 0  sd(o - K/2 ln n) 17.8594  mean c 0.29806 sd c 0.19727
+# mode brwx LO 20 HI 22 N 10000000 rej 11213922  sd(o - K/2 ln n) 24.4827  mean c 0.12196 sd c 0.07189
+# mode brw LO 20 HI 22 N 10000000 rej 0  sd(o - K/2 ln n) 24.4891  mean c 0.29803 sd c 0.19727
+# mode brwx LO 40 HI 42 N 10000000 rej 11217499  sd(o - K/2 ln n) 34.0355  mean c 0.12194 sd c 0.07188
+# mode brw LO 40 HI 42 N 10000000 rej 0  sd(o - K/2 ln n) 34.0376  mean c 0.29806 sd c 0.19731
+# mode brwx LO 60 HI 62 N 10000000 rej 11208778  sd(o - K/2 ln n) 41.4439  mean c 0.12203 sd c 0.07189
+# mode brw LO 60 HI 62 N 10000000 rej 0  sd(o - K/2 ln n) 41.4589  mean c 0.29817 sd c 0.19731

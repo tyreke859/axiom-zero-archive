@@ -1,0 +1,19 @@
+block graph connected; degree range 5 12
+SGC PR MS unweighted=5.1936 (null mean 9.411); FH-weighted=2.6283 (null mean 7.630)
+sim=PR T=inf : unweighted mean MS=9.409 median null-pct=5.00e-01 frac>=SGC=0.0003 | FH-weighted mean=7.636 median null-pct=5.04e-01 frac>=SGC=0.0000 frac in top1e-3=0.001
+sim=PR T=1.0 : unweighted mean MS=8.497 median null-pct=2.65e-01 frac>=SGC=0.0012 | FH-weighted mean=6.891 median null-pct=2.82e-01 frac>=SGC=0.0000 frac in top1e-3=0.007
+sim=PR T=0.3 : unweighted mean MS=7.994 median null-pct=1.62e-01 frac>=SGC=0.0043 | FH-weighted mean=6.529 median null-pct=2.01e-01 frac>=SGC=0.0000 frac in top1e-3=0.013
+sim=PR T=0.1 : unweighted mean MS=7.973 median null-pct=1.58e-01 frac>=SGC=0.0043 | FH-weighted mean=6.517 median null-pct=2.04e-01 frac>=SGC=0.0000 frac in top1e-3=0.013
+sim=PR T=0.0 : unweighted mean MS=7.974 median null-pct=1.58e-01 frac>=SGC=0.0047 | FH-weighted mean=6.507 median null-pct=1.95e-01 frac>=SGC=0.0000 frac in top1e-3=0.013
+sim=KD T=1.0 : unweighted mean MS=8.933 median null-pct=3.81e-01 frac>=SGC=0.0010 | FH-weighted mean=7.254 median null-pct=3.85e-01 frac>=SGC=0.0000 frac in top1e-3=0.003
+sim=KD T=0.3 : unweighted mean MS=8.650 median null-pct=3.04e-01 frac>=SGC=0.0015 | FH-weighted mean=7.014 median null-pct=3.14e-01 frac>=SGC=0.0000 frac in top1e-3=0.007
+sim=KD T=0.1 : unweighted mean MS=8.650 median null-pct=3.01e-01 frac>=SGC=0.0010 | FH-weighted mean=7.025 median null-pct=3.20e-01 frac>=SGC=0.0002 frac in top1e-3=0.006
+sim=KD T=0.0 : unweighted mean MS=8.629 median null-pct=2.99e-01 frac>=SGC=0.0005 | FH-weighted mean=7.017 median null-pct=3.15e-01 frac>=SGC=0.0000 frac in top1e-3=0.005
+sim=HW T=1.0 : unweighted mean MS=8.697 median null-pct=3.11e-01 frac>=SGC=0.0015 | FH-weighted mean=7.068 median null-pct=3.30e-01 frac>=SGC=0.0000 frac in top1e-3=0.005
+sim=HW T=0.3 : unweighted mean MS=8.368 median null-pct=2.33e-01 frac>=SGC=0.0015 | FH-weighted mean=6.804 median null-pct=2.67e-01 frac>=SGC=0.0000 frac in top1e-3=0.007
+sim=HW T=0.1 : unweighted mean MS=8.273 median null-pct=2.17e-01 frac>=SGC=0.0013 | FH-weighted mean=6.751 median null-pct=2.54e-01 frac>=SGC=0.0000 frac in top1e-3=0.006
+sim=HW T=0.0 : unweighted mean MS=8.313 median null-pct=2.28e-01 frac>=SGC=0.0015 | FH-weighted mean=6.773 median null-pct=2.58e-01 frac>=SGC=0.0000 frac in top1e-3=0.007
+sim=MW T=1.0 : unweighted mean MS=9.549 median null-pct=5.37e-01 frac>=SGC=0.0002 | FH-weighted mean=7.736 median null-pct=5.30e-01 frac>=SGC=0.0000 frac in top1e-3=0.001
+sim=MW T=0.3 : unweighted mean MS=9.574 median null-pct=5.42e-01 frac>=SGC=0.0000 | FH-weighted mean=7.754 median null-pct=5.40e-01 frac>=SGC=0.0000 frac in top1e-3=0.001
+sim=MW T=0.1 : unweighted mean MS=9.597 median null-pct=5.52e-01 frac>=SGC=0.0000 | FH-weighted mean=7.747 median null-pct=5.36e-01 frac>=SGC=0.0000 frac in top1e-3=0.001
+sim=MW T=0.0 : unweighted mean MS=9.510 median null-pct=5.31e-01 frac>=SGC=0.0000 | FH-weighted mean=7.704 median null-pct=5.27e-01 frac>=SGC=0.0000 frac in top1e-3=0.001

@@ -1,0 +1,8 @@
+real David Copperfield                   N= 363811 V= 13952 hapax=0.378 s10-1000=-1.180 s100-V/10=-1.235 top=0.0377 f1000/1e4=0.88
+real Heaps V at N/64,N/16,N/4,N: [1426, 3311, 7134, 13952]  exponent: 0.549
+ZM TableI seed1                          N= 363811 V=  1861 hapax=0.307 s10-1000=-1.187 s100-V/10=-1.163 top=0.8743 f1000/1e4=0.05
+   model Heaps: [51, 159, 581, 1861]
+ZM TableI seed2                          N= 363811 V=  1869 hapax=0.299 s10-1000=-1.238 s100-V/10=-1.170 top=0.8659 f1000/1e4=0.08
+   model Heaps: [60, 185, 550, 1869]
+alpha0 needed at nu=0.85 to match real V(N): 0.222
+ZM nu=0.85 alpha0=0.222 (V-matched)      N= 363811 V= 13866 hapax=0.304 s10-1000=-1.006 s100-V/10=-1.073 top=0.0945 f1000/1e4=0.93

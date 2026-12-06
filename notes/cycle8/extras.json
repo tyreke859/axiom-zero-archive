@@ -1,0 +1,13 @@
+{
+  "frac_sigma_T_ge_heur": 0.4602700460270046,
+  "frac_sigma_C_ge_heur": 0.4602700460270046,
+  "top_decade_frac_T_ge_heur": 0.46040844444444445,
+  "top_decade_frac_C_ge_heur": 0.46040844444444445,
+  "max_C_below_1e6": 524,
+  "argmax_below_1e6": 837799,
+  "sigma_C_837799": 524,
+  "sigma_C_8400511": 685,
+  "sigma_T_8400511": 429,
+  "median_ratio_T_top": 6.5580077895024695,
+  "mean_ratio_T_top": 6.861733931012469
+}

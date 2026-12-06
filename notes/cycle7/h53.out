@@ -1,0 +1,55 @@
+Original CODATA |value|:
+  N=355 MAD=0.017216 decision=FAIL χ²=12.9390 p=0.1140
+  counts=[126, 65, 32, 29, 30, 25, 11, 18, 19]
+  E044 reference MAD=0.017216 counts=[126,65,32,29,30,25,11,18,19]
+
+Control global ×10^3: MAD=0.017216 (should equal original)
+  seed=20261106 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261107 MAD=0.017216 FAIL χ²p=0.1122
+  seed=20261108 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261109 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261110 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261111 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261112 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261113 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261114 MAD=0.017216 FAIL χ²p=0.1122
+  seed=20261115 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261116 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261117 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261118 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261119 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261120 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261121 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261122 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261123 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261124 MAD=0.017216 FAIL χ²p=0.1140
+  seed=20261125 MAD=0.017216 FAIL χ²p=0.1140
+
+Random K∈[−6,6] over 20 seeds:
+  MAD mean=0.017216 median=0.017216 min=0.017216 max=0.017216 std=0.000000
+  frac MAD < original (0.017216): 0.10
+  frac PASS (≤0.012): 0.00
+  frac MARGINAL-or-better (≤0.015): 0.00
+
+Random K∈[−12,12] over 20 seeds:
+  MAD mean=0.017216 median=0.017216 min=0.017216 max=0.017216
+  frac MAD < original: 0.00
+  frac PASS (≤0.012): 0.00
+
+Deterministic mixture K=-6..6: N=4615 MAD=0.017216 FAIL χ²=168.19 p=0
+  counts=[1637, 845, 416, 377, 390, 325, 143, 234, 248]
+
+Deterministic mixture K=-3..3: N=2485 MAD=0.017216 FAIL χ²=90.57 p=3.331e-16
+  counts=[882, 455, 224, 203, 210, 175, 77, 126, 133]
+
+Deterministic mixture K=-12..12: N=8875 MAD=0.017216 FAIL χ²=323.46 p=0
+  counts=[3149, 1625, 800, 725, 750, 625, 275, 450, 476]
+
+Deterministic mixture K=0 only (baseline): N=355 MAD=0.017216 FAIL χ²=12.94 p=0.114
+  counts=[126, 65, 32, 29, 30, 25, 11, 18, 19]
+
+Continuous U~Unif(-6,6) rescale (10^U), 10 seeds:
+  MAD mean=0.012383 min=0.006397 max=0.021183
+  frac PASS: 0.60
+
+Wrote /workspace/axiom-zero/notes/cycle7/h53_results.json

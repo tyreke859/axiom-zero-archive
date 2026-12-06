@@ -1,0 +1,1367 @@
+Systematic eﬀects in the measurement of the
+Cesium recoil frequency
+Jack Roth, UC Berkeley
+
+
+
+
+Precision Determinations of the Fine-structure Constant
+Mainz Institute for Theoretical Physics, 28 October 2025
+                                       1
+         Outline
+
+         • Review of the measurement technique
+         • Review of systematic eﬀects
+         • Approach to understanding diﬃcult systematics
+         • Outlook
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   2   Jack Roth, UC Berkeley
+         Bragg beamsplitters
+
+
+
+
+                                  Use AC Stark effect to
+                                create potential from laser
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   3   Jack Roth, UC Berkeley
+                                                                 sha1_base64="8RXFPbag4UQL3mphqCuCcNiXNDc=">AAACA3icdVDLSsNAFJ34rPVVdelmsAiuQmLbtNkVunFZwT6gDWUynbRDJ5MwMxFCyNIPcKuf4E7c+iF+gb/h9CFY0QMXDufcy733+DGjUlnWh7GxubW9s1vYK+4fHB4dl05OuzJKBCYdHLFI9H0kCaOcdBRVjPRjQVDoM9LzZ62537snQtKI36k0Jl6IJpwGFCOlpd5wRlRm5aNS2TIrTqXmNqBl1qu1qutq4riaVqBtWguUwQrtUelzOI5wEhKuMENSDmwrVl6GhKKYkbw4TCSJEZ6hCRloylFIpJctzs3hpVbGMIiELq7gQv05kaFQyjT0dWeI1FT+9ubiX94gUUHDyyiPE0U4Xi4KEgZVBOe/wzEVBCuWaoKwoPpWiKdIIKx0Qmtb4mkqKZZ5USfz/T78n3SvTdsxndtqudlaZVQA5+ACXAEb1EET3IA26AAMZuARPIFn48F4MV6Nt2XrhrGaOQNrMN6/AAcLmPY=</latexit>
+                                                                 <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 position
+
+
+
+
+                                                               |0→
+MITP Precision Determinations of the Fine-structure constant
+4
+               time
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            Simultaneous conjugate interferometer geometry
+
+
+
+
+Jack Roth, UC Berkeley
+                                                                 sha1_base64="8RXFPbag4UQL3mphqCuCcNiXNDc=">AAACA3icdVDLSsNAFJ34rPVVdelmsAiuQmLbtNkVunFZwT6gDWUynbRDJ5MwMxFCyNIPcKuf4E7c+iF+gb/h9CFY0QMXDufcy733+DGjUlnWh7GxubW9s1vYK+4fHB4dl05OuzJKBCYdHLFI9H0kCaOcdBRVjPRjQVDoM9LzZ62537snQtKI36k0Jl6IJpwGFCOlpd5wRlRm5aNS2TIrTqXmNqBl1qu1qutq4riaVqBtWguUwQrtUelzOI5wEhKuMENSDmwrVl6GhKKYkbw4TCSJEZ6hCRloylFIpJctzs3hpVbGMIiELq7gQv05kaFQyjT0dWeI1FT+9ubiX94gUUHDyyiPE0U4Xi4KEgZVBOe/wzEVBCuWaoKwoPpWiKdIIKx0Qmtb4mkqKZZ5USfz/T78n3SvTdsxndtqudlaZVQA5+ACXAEb1EET3IA26AAMZuARPIFn48F4MV6Nt2XrhrGaOQNrMN6/AAcLmPY=</latexit>
+                                                                 <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     position
+
+
+
+
+                                                               |0→
+MITP Precision Determinations of the Fine-structure constant
+4
+               time
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        population
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                Simultaneous conjugate interferometer geometry
+
+
+
+
+Jack Roth, UC Berkeley
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 time
+         Simultaneous conjugate interferometer geometry
+      position
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant
+                                                               time   4   Jack Roth, UC Berkeley
+                 Simultaneous conjugate interferometer geometry
+  THEORY        position                                                                     27
+
+                        ‫܉‬2         ‫܉‬2         ‫܉‬2±‫܉‬m              ‫܉‬2±‫܉‬m   uu
+
+
+                                                                         u`
+
+
+
+
+                                                      |n+Ni
+
+
+
+                                                       |2n+Ni
+
+                             |ni
+
+                                                        |–n–Ni
+                             |0i
+
+                                                      |–Ni
+     Position
+
+
+
+
+                             T          T1'   T2'        T
+                                                                         `u
+                        ‫܉‬1         ‫܉‬1 BO ‫܉‬1                       ‫܉‬1
+                                                                         ``
+                 Time
+
+  MITP Precisiondiagram
+                 Determinationsfor
+                                of the
+                                                                              time
+pace-time                            aFine-structure
+                                        conjugate    constant
+                                                         Ramsey-Bordé interferometer with4 Bloch   Jack Roth, UC Berkeley
+         Atomic fountain
+
+
+                                                                   Fluorescent detection
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   5                           Jack Roth, UC Berkeley
+         Outline
+
+         • Review of the measurement technique
+         • Review of systematic eﬀects
+         • Approach to negating/understanding diﬃcult systematics
+         • Outlook
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   6    Jack Roth, UC Berkeley
+                                                                  Table 1. Error budget. For each systematic effect, more discussion can be found in the listed
+
+
+         Overview of systematic eﬀects
+                                                                  section of the supplementary materials. N/A, not applicable.
+
+
+                                                                  Effect                                                                                                                                               Section                                da/a (ppb)
+                     “Straightforward”                                                                                                                           This study
+                                                                  .....................................................................................................................................................................................................................
+       Laser frequency                                            Laser        frequency                                                                                                                                        1                     –0.24 ± 0.03
+                                                                  .....................................................................................................................................................................................................................
+
+       Acceleration gradient                                      Acceleration                gradient                                                                                                                        4A                        –1.79 ± 0.02
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Gouy         phase                                                                                                                                           3                      –2.60 ± 0.03
+       Beam alignment                                             .....................................................................................................................................................................................................................
+                                                                  Beam          alignment                                                                                                                                      5                          0.05 ± 0.03
+       Bloch oscillation light shift                              .....................................................................................................................................................................................................................
+                                                                  Bloch        oscillation light shift                                                                                                                         6                                0 ± 0.002
+       Density shift
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Density          shift                                                                                                                                       7                                0 ± 0.003
+                                                                  .....................................................................................................................................................................................................................
+       Index of refraction                                        Index        of refraction                                                                                                                                   8                                 0 ± 0.03
+                                                                  .....................................................................................................................................................................................................................
+       Sagnac effect                                              Speckle           phase shift                                                                                                                               4B                                0 ± 0.04
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Sagnac           effect                                                                                                                                      9                                0 ± 0.001
+       Modulation frequency wavenumber                            .....................................................................................................................................................................................................................
+                                                                  Modulation               frequency wave number                                                                                                              10                                0 ± 0.001
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Thermal            motion of atoms                                                                                                                           11                               0 ± 0.08
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Non-Gaussian                   waveform                                                                                                                     13                                 0 ± 0.03
+                                                                  .....................................................................................................................................................................................................................
+                                     “Difficult”                  Parasitic           interferometers                                                                                                                         14                                 0 ± 0.03
+                                                                  .....................................................................................................................................................................................................................
+       Gouy phase                                                 Total       systematic error                                                                                                                      All previous                       –4.58 ± 0.12
+                                                                  .....................................................................................................................................................................................................................
+
+       Speckle phase                                              Statistical            error                                                                                                                              N/A                                     ±0.16
+                                                                  .....................................................................................................................................................................................................................
+                                                                                                                                                              Other studies
+       Thermal motion of atoms                                    .....................................................................................................................................................................................................................
+                                                                  Electron           mass (16)                                                                                                                               N/A                                     ±0.02
+       Non-Gaussian waveform                                      .....................................................................................................................................................................................................................
+                                                                  Cesium            mass (6, 15)                                                                                                                             N/A                                     ±0.03
+       Parasitic interferometers
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Rydberg            constant (6)                                                                                                                            N/A                                     ±0.003
+                                                                  .....................................................................................................................................................................................................................
+                                                                                                                                                           Combined result
+                                                                  .....................................................................................................................................................................................................................
+                                                                  Total       uncertainty in a                                                                                                                               N/A                                     ±0.20
+                                                                  .....................................................................................................................................................................................................................
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   Fig. 2. Simultaneous
+                                                                           7                                                                                                                                                                         Jack Roth, UC Berkeley
+                                                               conjugate atom interfer-
+         “Straightforward” systematics
+
+         • Laser frequency ∼0.24 ± 0.03 ppb
+         • Acceleration gradient
+         • Beam alignment
+         • Index of refraction                                 New comb will allow constant
+                                                                  frequency monitoring
+
+
+
+                                                               Aside: blind measurement of k
+
+
+
+MITP Precision Determinations of the Fine-structure constant                     8             Jack Roth, UC Berkeley
+                                                          with pulse separation times T varying between 60 and 100ms.
+
+
+         “Straightforward” systematics
+
+         • Laser frequency ∼0.24 ± 0.03 ppb
+         • Acceleration gradient ∼1.79 ± 0.02 ppb
+         • Beam alignment
+         • Index of refraction
+
+
+
+
+                                                          Fig. S7. Gradiometer Geometry.
+MITP Precision Determinations of the Fine-structure constant                    9        The interferometer geometry usedJacktoRoth,measure
+                                                                                                                                    UC Berkeley
+         “Straightforward” systematics
+
+         • Laser frequency ∼0.24 ± 0.03 ppb
+         • Acceleration gradient ∼1.79 ± 0.02 ppb
+         • Beam alignment
+         • Index of refraction
+                                                                      Backfiber coupling
+                                                                    constrains θ to 12 μrad
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   10                             Jack Roth, UC Berkeley
+         “Straightforward” systematics
+
+         • Laser frequency ∼0.24 ± 0.03 ppb                           Dispersion of laser due to background
+                                                                    Cesium atoms changes the refractive index
+
+         • Acceleration gradient ∼1.79 ± 0.02 ppb
+         • Beam alignment 0.05 ± 0.03 ppb
+         • Index of refraction                                          Bounded by assuming all vacuum
+                                                                           pressure is due to cesium.
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   11                                          Jack Roth, UC Berkeley
+         Overview of systematic eﬀects
+                     “Straightforward”
+       Laser frequency
+       Acceleration gradient
+       Beam alignment
+       Bloch oscillation light shift
+       Density shift
+       Index of refraction
+       Sagnac effect
+       Modulation frequency wavenumber
+
+
+                                     “Difficult”
+       Gouy phase
+       Speckle phase
+       Thermal motion of atoms
+       Non-Gaussian waveform
+       Parasitic interferometers
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   12   Jack Roth, UC Berkeley
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -1
+
+
+MITP Precision Determinations of the Fine-structure constant
+                                                               sha1_base64="l5rOLKY6w5aYsLdoU81e0PNOLNg=">AAAB/XicbVDLSsNAFL2pr1pfVZdugkVwVRKR6koKbly2YB/QhjKZ3rRDJ5MwMxFCKH6AW/0Ed+LWb/EL/A2nbRa29cCFwzn3cu89fsyZ0o7zbRU2Nre2d4q7pb39g8Oj8vFJW0WJpNiiEY9k1ycKORPY0kxz7MYSSehz7PiT+5nfeUKpWCQedRqjF5KRYAGjRBupKQblilN15rDXiZuTCuRoDMo//WFEkxCFppwo1XOdWHsZkZpRjtNSP1EYEzohI+wZKkiIysvmh07tC6MM7SCSpoS25+rfiYyESqWhbzpDosdq1ZuJ/3m9RAe3XsZEnGgUdLEoSLitI3v2tT1kEqnmqSGESmZutemYSEK1yWZpSzxOFaNqWjLJuKs5rJP2VdWtVWvN60r9Ls+oCGdwDpfgwg3U4QEa0AIKCC/wCm/Ws/VufVifi9aClc+cwhKsr1+7EZXx</latexit>
+                                                               <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               0
+                                                               n
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               3
+
+
+13
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Bragg beamsplitter problems
+
+
+
+
+Jack Roth, UC Berkeley
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               -1
+
+
+MITP Precision Determinations of the Fine-structure constant
+                                                               <latexit
+                                                               sha1_base64="l5rOLKY6w5aYsLdoU81e0PNOLNg=">AAAB/XicbVDLSsNAFL2pr1pfVZdugkVwVRKR6koKbly2YB/QhjKZ3rRDJ5MwMxFCKH6AW/0Ed+LWb/EL/A2nbRa29cCFwzn3cu89fsyZ0o7zbRU2Nre2d4q7pb39g8Oj8vFJW0WJpNiiEY9k1ycKORPY0kxz7MYSSehz7PiT+5nfeUKpWCQedRqjF5KRYAGjRBupKQblilN15rDXiZuTCuRoDMo//WFEkxCFppwo1XOdWHsZkZpRjtNSP1EYEzohI+wZKkiIysvmh07tC6MM7SCSpoS25+rfiYyESqWhbzpDosdq1ZuJ/3m9RAe3XsZEnGgUdLEoSLitI3v2tT1kEqnmqSGESmZutemYSEK1yWZpSzxOFaNqWjLJuKs5rJP2VdWtVWvN60r9Ls+oCGdwDpfgwg3U4QEa0AIKCC/wCm/Ws/VufVifi9aClc+cwhKsr1+7EZXx</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               0
+                                                               n
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               3
+
+
+13
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               4
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        population                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ≠ [!r ]
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           0.0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      0.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        0.4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              0.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 0.8
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       1.0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    20
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             0.0
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            sha1_base64="kCG/D2d+USdDz/jLIx1jQb/woPA=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4sSQi1WPRi8cK9gPaUDbbSbt0s4m7G6GE/gkvHhTx6t/x5r9x2+agrQ8GHu/NMDMvSATXxnW/nZXVtfWNzcJWcXtnd2+/dHDY1HGqGDZYLGLVDqhGwSU2DDcC24lCGgUCW8Hoduq3nlBpHssHM07Qj+hA8pAzaqzUPu8OA6rIqFcquxV3BrJMvJyUIUe9V/rq9mOWRigNE1Trjucmxs+oMpwJnBS7qcaEshEdYMdSSSPUfja7d0JOrdInYaxsSUNm6u+JjEZaj6PAdkbUDPWiNxX/8zqpCa/9jMskNSjZfFGYCmJiMn2e9LlCZsTYEsoUt7cSNqSKMmMjKtoQvMWXl0nzouJVK9X7y3LtJo+jAMdwAmfgwRXU4A7q0AAGAp7hFd6cR+fFeXc+5q0rTj5zBH/gfP4AU/qPhg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Bragg beamsplitter problems
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           0.2
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              sha1_base64="d5TWBXj5rxkWB0R158IoC8L4B74=">AAAB7nicbVBNS8NAEJ3Ur1q/qh69LBbBU0lEqseiF48V7Ae0oWy2m3bJZhN2J0IJ/RFePCji1d/jzX/jts1Bqw8GHu/NMDMvSKUw6LpfTmltfWNzq7xd2dnd2z+oHh51TJJpxtsskYnuBdRwKRRvo0DJe6nmNA4k7wbR7dzvPnJtRKIecJpyP6ZjJULBKFqpO5gEVJNoWK25dXcB8pd4BalBgdaw+jkYJSyLuUImqTF9z03Rz6lGwSSfVQaZ4SllER3zvqWKxtz4+eLcGTmzyoiEibalkCzUnxM5jY2ZxoHtjClOzKo3F//z+hmG134uVJohV2y5KMwkwYTMfycjoTlDObWEMi3srYRNqKYMbUIVG4K3+vJf0rmoe4164/6y1rwp4ijDCZzCOXhwBU24gxa0gUEET/ACr07qPDtvzvuyteQUM8fwC87HN+mMj08=</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            sha1_base64="kCG/D2d+USdDz/jLIx1jQb/woPA=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4sSQi1WPRi8cK9gPaUDbbSbt0s4m7G6GE/gkvHhTx6t/x5r9x2+agrQ8GHu/NMDMvSATXxnW/nZXVtfWNzcJWcXtnd2+/dHDY1HGqGDZYLGLVDqhGwSU2DDcC24lCGgUCW8Hoduq3nlBpHssHM07Qj+hA8pAzaqzUPu8OA6rIqFcquxV3BrJMvJyUIUe9V/rq9mOWRigNE1Trjucmxs+oMpwJnBS7qcaEshEdYMdSSSPUfja7d0JOrdInYaxsSUNm6u+JjEZaj6PAdkbUDPWiNxX/8zqpCa/9jMskNSjZfFGYCmJiMn2e9LlCZsTYEsoUt7cSNqSKMmMjKtoQvMWXl0nzouJVK9X7y3LtJo+jAMdwAmfgwRXU4A7q0AAGAp7hFd6cR+fFeXc+5q0rTj5zBH/gfP4AU/qPhg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ⊋k
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           0.4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   →⊋k →⊋k
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     0.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Cs
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         Cs
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Cs
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            sha1_base64="albLCHDz3NuRd11xpz5872LOHuc=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4KkmR6rHoxWMF+wFtKJvtpF262cTdjVBC/4QXD4p49e9489+4bXPQ1gcDj/dmmJkXJIJr47rfztr6xubWdmGnuLu3f3BYOjpu6ThVDJssFrHqBFSj4BKbhhuBnUQhjQKB7WB8O/PbT6g0j+WDmSToR3QoecgZNVbqVHujgCoy7pfKbsWdg6wSLydlyNHol756g5ilEUrDBNW667mJ8TOqDGcCp8VeqjGhbEyH2LVU0gi1n83vnZJzqwxIGCtb0pC5+nsio5HWkyiwnRE1I73szcT/vG5qwms/4zJJDUq2WBSmgpiYzJ4nA66QGTGxhDLF7a2EjaiizNiIijYEb/nlVdKqVrxapXZ/Wa7f5HEU4BTO4AI8uII63EEDmsBAwDO8wpvz6Lw4787HonXNyWdO4A+czx9bsY+L</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    time [!r°1 ]
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     sha1_base64="d5TWBXj5rxkWB0R158IoC8L4B74=">AAAB7nicbVBNS8NAEJ3Ur1q/qh69LBbBU0lEqseiF48V7Ae0oWy2m3bJZhN2J0IJ/RFePCji1d/jzX/jts1Bqw8GHu/NMDMvSKUw6LpfTmltfWNzq7xd2dnd2z+oHh51TJJpxtsskYnuBdRwKRRvo0DJe6nmNA4k7wbR7dzvPnJtRKIecJpyP6ZjJULBKFqpO5gEVJNoWK25dXcB8pd4BalBgdaw+jkYJSyLuUImqTF9z03Rz6lGwSSfVQaZ4SllER3zvqWKxtz4+eLcGTmzyoiEibalkCzUnxM5jY2ZxoHtjClOzKo3F//z+hmG134uVJohV2y5KMwkwYTMfycjoTlDObWEMi3srYRNqKYMbUIVG4K3+vJf0rmoe4164/6y1rwp4ijDCZzCOXhwBU24gxa0gUEET/ACr07qPDtvzvuyteQUM8fwC87HN+mMj08=</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             0.8
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               ⊋k
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     2⊋k
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           1.0
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     sha1_base64="kCG/D2d+USdDz/jLIx1jQb/woPA=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4sSQi1WPRi8cK9gPaUDbbSbt0s4m7G6GE/gkvHhTx6t/x5r9x2+agrQ8GHu/NMDMvSATXxnW/nZXVtfWNzcJWcXtnd2+/dHDY1HGqGDZYLGLVDqhGwSU2DDcC24lCGgUCW8Hoduq3nlBpHssHM07Qj+hA8pAzaqzUPu8OA6rIqFcquxV3BrJMvJyUIUe9V/rq9mOWRigNE1Trjucmxs+oMpwJnBS7qcaEshEdYMdSSSPUfja7d0JOrdInYaxsSUNm6u+JjEZaj6PAdkbUDPWiNxX/8zqpCa/9jMskNSjZfFGYCmJiMn2e9LlCZsTYEsoUt7cSNqSKMmMjKtoQvMWXl0nzouJVK9X7y3LtJo+jAMdwAmfgwRXU4A7q0AAGAp7hFd6cR+fFeXc+5q0rTj5zBH/gfP4AU/qPhg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              →⊋k
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           1.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=0
+
+
+
+
+Jack Roth, UC Berkeley
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 -4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 -3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 -2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 -1
+
+
+MITP Precision Determinations of the Fine-structure constant
+                                                                                 <latexit
+                                                                                 sha1_base64="l5rOLKY6w5aYsLdoU81e0PNOLNg=">AAAB/XicbVDLSsNAFL2pr1pfVZdugkVwVRKR6koKbly2YB/QhjKZ3rRDJ5MwMxFCKH6AW/0Ed+LWb/EL/A2nbRa29cCFwzn3cu89fsyZ0o7zbRU2Nre2d4q7pb39g8Oj8vFJW0WJpNiiEY9k1ycKORPY0kxz7MYSSehz7PiT+5nfeUKpWCQedRqjF5KRYAGjRBupKQblilN15rDXiZuTCuRoDMo//WFEkxCFppwo1XOdWHsZkZpRjtNSP1EYEzohI+wZKkiIysvmh07tC6MM7SCSpoS25+rfiYyESqWhbzpDosdq1ZuJ/3m9RAe3XsZEnGgUdLEoSLitI3v2tT1kEqnmqSGESmZutemYSEK1yWZpSzxOFaNqWjLJuKs5rJP2VdWtVWvN60r9Ls+oCGdwDpfgwg3U4QEa0AIKCC/wCm/Ws/VufVifi9aClc+cwhKsr1+7EZXx</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 0
+                                                                 n
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 3
+
+
+13
+                                                                 4
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          population                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ≠ [!r ]
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             0.0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        0.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          0.4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                0.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   0.8
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         1.0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      20
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               0.0
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              sha1_base64="kCG/D2d+USdDz/jLIx1jQb/woPA=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4sSQi1WPRi8cK9gPaUDbbSbt0s4m7G6GE/gkvHhTx6t/x5r9x2+agrQ8GHu/NMDMvSATXxnW/nZXVtfWNzcJWcXtnd2+/dHDY1HGqGDZYLGLVDqhGwSU2DDcC24lCGgUCW8Hoduq3nlBpHssHM07Qj+hA8pAzaqzUPu8OA6rIqFcquxV3BrJMvJyUIUe9V/rq9mOWRigNE1Trjucmxs+oMpwJnBS7qcaEshEdYMdSSSPUfja7d0JOrdInYaxsSUNm6u+JjEZaj6PAdkbUDPWiNxX/8zqpCa/9jMskNSjZfFGYCmJiMn2e9LlCZsTYEsoUt7cSNqSKMmMjKtoQvMWXl0nzouJVK9X7y3LtJo+jAMdwAmfgwRXU4A7q0AAGAp7hFd6cR+fFeXc+5q0rTj5zBH/gfP4AU/qPhg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Bragg beamsplitter problems
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             0.2
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                sha1_base64="d5TWBXj5rxkWB0R158IoC8L4B74=">AAAB7nicbVBNS8NAEJ3Ur1q/qh69LBbBU0lEqseiF48V7Ae0oWy2m3bJZhN2J0IJ/RFePCji1d/jzX/jts1Bqw8GHu/NMDMvSKUw6LpfTmltfWNzq7xd2dnd2z+oHh51TJJpxtsskYnuBdRwKRRvo0DJe6nmNA4k7wbR7dzvPnJtRKIecJpyP6ZjJULBKFqpO5gEVJNoWK25dXcB8pd4BalBgdaw+jkYJSyLuUImqTF9z03Rz6lGwSSfVQaZ4SllER3zvqWKxtz4+eLcGTmzyoiEibalkCzUnxM5jY2ZxoHtjClOzKo3F//z+hmG134uVJohV2y5KMwkwYTMfycjoTlDObWEMi3srYRNqKYMbUIVG4K3+vJf0rmoe4164/6y1rwp4ijDCZzCOXhwBU24gxa0gUEET/ACr07qPDtvzvuyteQUM8fwC87HN+mMj08=</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              sha1_base64="kCG/D2d+USdDz/jLIx1jQb/woPA=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4sSQi1WPRi8cK9gPaUDbbSbt0s4m7G6GE/gkvHhTx6t/x5r9x2+agrQ8GHu/NMDMvSATXxnW/nZXVtfWNzcJWcXtnd2+/dHDY1HGqGDZYLGLVDqhGwSU2DDcC24lCGgUCW8Hoduq3nlBpHssHM07Qj+hA8pAzaqzUPu8OA6rIqFcquxV3BrJMvJyUIUe9V/rq9mOWRigNE1Trjucmxs+oMpwJnBS7qcaEshEdYMdSSSPUfja7d0JOrdInYaxsSUNm6u+JjEZaj6PAdkbUDPWiNxX/8zqpCa/9jMskNSjZfFGYCmJiMn2e9LlCZsTYEsoUt7cSNqSKMmMjKtoQvMWXl0nzouJVK9X7y3LtJo+jAMdwAmfgwRXU4A7q0AAGAp7hFd6cR+fFeXc+5q0rTj5zBH/gfP4AU/qPhg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ⊋k
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             0.4
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     →⊋k →⊋k
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       0.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                Cs
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Cs
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      Cs
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              sha1_base64="albLCHDz3NuRd11xpz5872LOHuc=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4KkmR6rHoxWMF+wFtKJvtpF262cTdjVBC/4QXD4p49e9489+4bXPQ1gcDj/dmmJkXJIJr47rfztr6xubWdmGnuLu3f3BYOjpu6ThVDJssFrHqBFSj4BKbhhuBnUQhjQKB7WB8O/PbT6g0j+WDmSToR3QoecgZNVbqVHujgCoy7pfKbsWdg6wSLydlyNHol756g5ilEUrDBNW667mJ8TOqDGcCp8VeqjGhbEyH2LVU0gi1n83vnZJzqwxIGCtb0pC5+nsio5HWkyiwnRE1I73szcT/vG5qwms/4zJJDUq2WBSmgpiYzJ4nA66QGTGxhDLF7a2EjaiizNiIijYEb/nlVdKqVrxapXZ/Wa7f5HEU4BTO4AI8uII63EEDmsBAwDO8wpvz6Lw4787HonXNyWdO4A+czx9bsY+L</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      time [!r°1 ]
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       sha1_base64="d5TWBXj5rxkWB0R158IoC8L4B74=">AAAB7nicbVBNS8NAEJ3Ur1q/qh69LBbBU0lEqseiF48V7Ae0oWy2m3bJZhN2J0IJ/RFePCji1d/jzX/jts1Bqw8GHu/NMDMvSKUw6LpfTmltfWNzq7xd2dnd2z+oHh51TJJpxtsskYnuBdRwKRRvo0DJe6nmNA4k7wbR7dzvPnJtRKIecJpyP6ZjJULBKFqpO5gEVJNoWK25dXcB8pd4BalBgdaw+jkYJSyLuUImqTF9z03Rz6lGwSSfVQaZ4SllER3zvqWKxtz4+eLcGTmzyoiEibalkCzUnxM5jY2ZxoHtjClOzKo3F//z+hmG134uVJohV2y5KMwkwYTMfycjoTlDObWEMi3srYRNqKYMbUIVG4K3+vJf0rmoe4164/6y1rwp4ijDCZzCOXhwBU24gxa0gUEET/ACr07qPDtvzvuyteQUM8fwC87HN+mMj08=</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               0.8
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ⊋k
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       2⊋k
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             1.0
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       <latexit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       sha1_base64="kCG/D2d+USdDz/jLIx1jQb/woPA=">AAAB73icbVBNS8NAEJ34WetX1aOXxSJ4sSQi1WPRi8cK9gPaUDbbSbt0s4m7G6GE/gkvHhTx6t/x5r9x2+agrQ8GHu/NMDMvSATXxnW/nZXVtfWNzcJWcXtnd2+/dHDY1HGqGDZYLGLVDqhGwSU2DDcC24lCGgUCW8Hoduq3nlBpHssHM07Qj+hA8pAzaqzUPu8OA6rIqFcquxV3BrJMvJyUIUe9V/rq9mOWRigNE1Trjucmxs+oMpwJnBS7qcaEshEdYMdSSSPUfja7d0JOrdInYaxsSUNm6u+JjEZaj6PAdkbUDPWiNxX/8zqpCa/9jMskNSjZfFGYCmJiMn2e9LlCZsTYEsoUt7cSNqSKMmMjKtoQvMWXl0nzouJVK9X7y3LtJo+jAMdwAmfgwRXU4A7q0AAGAp7hFd6cR+fFeXc+5q0rTj5zBH/gfP4AU/qPhg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                →⊋k
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             1.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          n=0
+
+
+
+
+                                                               Problem #1: dynamics during pulse will effect imparted phase
+
+                                                               Problem #2: beamsplitter outputs unwanted momentum states
+
+Jack Roth, UC Berkeley
+MITP Precision Determinations of the Fine-structure constant
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Anomalous phase
+
+
+
+
+14
+
+
+
+
+                                                                                                                                  <latexit
+                                                                                                                                  sha1_base64="Vwsdy729EVqyXaitE3DSyg3ubI0=">AAAENHiclZNNa9swGMdVey9d9tJ0O+5iFlY6TIJtSttLoWyX3dbB0hZiz8iKnCiVZU+SC0b4Y+yr7LLr9iEGu41d+xkmJ16onQwygeHh/0j89HuwoowSIR3nx5Zh3rl77/72g87DR4+f7HR3n56LNOcID1FKU34ZQYEpYXgoiaT4MuMYJhHFF9HVm6p/cY25ICn7IIsMBwmcMBITBKWOwl1j4F+PUyn2LN/v+LpSqAyVU57sET/mECn/XYInMPQTKKc8UTiOy1J5pf9JFiMUqr5b4o+K7Pf9MaYS9g9eydLWeR3fSoMGwd2Y4DQA9l+A1wC43pKwRme2MWzW8rGPZ0ulmd2Uqlv/pLL+5pKs77W4bOFUgVkTy+zVcbL/ILUN2dKQtQ3ZimHY7TkDZ76s1cKtix6o11nYvdGXRHmCmUQUCjFynUwGCnJJEMVlx88FziC6ghM80iWDCRaBmv/YpfVSJ2MrTrn+mLTm6e0TCiZCFEmkd1a6ot2rwrW9bFoIgsS63iiX8XGgCMtyiRlaXCLOqSVTq3pB1phwjCQtdAERJ9rDQlOoRy/1O+voAbntcawW597APRwcvj/onb6uR7UNnoMXYB+44AicgrfgDAwBMj4bX41vxnfzi/nT/GX+Xmw1tuozz0BjmTd/ABd6ZVU=</latexit>
+                                                                         .
+                                                                        ..
+                                                                          .
+                                                                         ..
+                                                                           .
+                                                                          ..
+                                                                                                                               .
+                                                                                                                              ..
+
+
+
+
+                                                                  ċn =i
+                                                               ċn→1 =i
+                                                                   ċj =i
+                                                                  ċ1 =i
+                                                                  ċ0 =i
+
+
+
+
+                                                                              2
+                                                                              2
+                                                                              2
+                                                                              2
+                                                                              2
+
+
+
+
+                                                                             !e!
+                                                                             !e!
+                                                                             !e!
+
+
+
+
+                                                                                 !
+                                                                                 !
+                                                                                 !
+                                                                             !e! !
+
+
+                                                                                   c0 e
+                                                                                   c→1 e
+
+
+
+
+                                                                                   cj→1 e
+                                                                             !e! ! i(→ω+4)t
+                                                                                         i(→ω→4)t
+
+
+
+
+                                                                                          i(→ω+8j→4)t
+                                                                                                + c2 e
+                                                                                                  + c1 e
+
+                                                                                                       i(ω→12)t
+                                                                                                         i(ω→4)t
+
+
+
+
+                                                                                                       + cj+1 e
+                                                                                                                "
+                                                                                                                 "
+
+
+
+
+                                                                                   cn→2 ei(→ω+8n→12)t + cn ei(ω→8n+4)t
+                                                                                                                 i(ω→8j→4)t
+
+
+
+
+                                                                                                                           "
+
+
+                                                                                   cn→1 ei(→ω+8n→4)t + cn+1 ei(ω→8n→4)t
+                                                                                                                            "
+
+
+
+
+                                                                                                                              "
+
+
+
+
+Jack Roth, UC Berkeley
+MITP Precision Determinations of the Fine-structure constant
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  Anomalous phase
+
+
+
+
+14
+
+
+
+
+                                                                                                                                  <latexit
+                                                                                                                                  sha1_base64="Vwsdy729EVqyXaitE3DSyg3ubI0=">AAAENHiclZNNa9swGMdVey9d9tJ0O+5iFlY6TIJtSttLoWyX3dbB0hZiz8iKnCiVZU+SC0b4Y+yr7LLr9iEGu41d+xkmJ16onQwygeHh/0j89HuwoowSIR3nx5Zh3rl77/72g87DR4+f7HR3n56LNOcID1FKU34ZQYEpYXgoiaT4MuMYJhHFF9HVm6p/cY25ICn7IIsMBwmcMBITBKWOwl1j4F+PUyn2LN/v+LpSqAyVU57sET/mECn/XYInMPQTKKc8UTiOy1J5pf9JFiMUqr5b4o+K7Pf9MaYS9g9eydLWeR3fSoMGwd2Y4DQA9l+A1wC43pKwRme2MWzW8rGPZ0ulmd2Uqlv/pLL+5pKs77W4bOFUgVkTy+zVcbL/ILUN2dKQtQ3ZimHY7TkDZ76s1cKtix6o11nYvdGXRHmCmUQUCjFynUwGCnJJEMVlx88FziC6ghM80iWDCRaBmv/YpfVSJ2MrTrn+mLTm6e0TCiZCFEmkd1a6ot2rwrW9bFoIgsS63iiX8XGgCMtyiRlaXCLOqSVTq3pB1phwjCQtdAERJ9rDQlOoRy/1O+voAbntcawW597APRwcvj/onb6uR7UNnoMXYB+44AicgrfgDAwBMj4bX41vxnfzi/nT/GX+Xmw1tuozz0BjmTd/ABd6ZVU=</latexit>
+                                                                         .
+                                                                        ..
+                                                                          .
+                                                                         ..
+                                                                           .
+                                                                          ..
+                                                                                                                               .
+                                                                                                                              ..
+
+
+
+
+                                                                  ċn =i
+                                                               ċn→1 =i
+                                                                   ċj =i
+                                                                  ċ1 =i
+                                                                  ċ0 =i
+
+
+
+
+                                                                              2
+                                                                              2
+                                                                              2
+                                                                              2
+                                                                              2
+
+
+
+
+                                                                             !e!
+                                                                             !e!
+                                                                             !e!
+
+
+
+
+                                                                                 !
+                                                                                 !
+                                                                                 !
+                                                                             !e! !
+
+
+                                                                                   c0 e
+                                                                                   c→1 e
+
+
+
+
+                                                                                   cj→1 e
+                                                                             !e! ! i(→ω+4)t
+                                                                                         i(→ω→4)t
+
+
+
+
+                                                                                          i(→ω+8j→4)t
+                                                                                                + c2 e
+                                                                                                  + c1 e
+
+                                                                                                       i(ω→12)t
+                                                                                                         i(ω→4)t
+
+
+
+
+                                                                                                       + cj+1 e
+                                                                                                                "
+                                                                                                                 "
+
+
+
+
+                                                                                   cn→2 ei(→ω+8n→12)t + cn ei(ω→8n+4)t
+                                                                                                                 i(ω→8j→4)t
+
+
+
+
+                                                                                                                           "
+
+
+                                                                                   cn→1 ei(→ω+8n→4)t + cn+1 ei(ω→8n→4)t
+                                                                                                                            "
+
+
+
+
+                                                                                                                              "
+
+
+
+
+Jack Roth, UC Berkeley
+MITP Precision Determinations of the Fine-structure constant
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Anomalous phase
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | ϕn=4 |2 > 0.2
+
+
+
+
+14
+
+
+
+
+                                                                                                                                  <latexit
+                                                                                                                                  sha1_base64="Vwsdy729EVqyXaitE3DSyg3ubI0=">AAAENHiclZNNa9swGMdVey9d9tJ0O+5iFlY6TIJtSttLoWyX3dbB0hZiz8iKnCiVZU+SC0b4Y+yr7LLr9iEGu41d+xkmJ16onQwygeHh/0j89HuwoowSIR3nx5Zh3rl77/72g87DR4+f7HR3n56LNOcID1FKU34ZQYEpYXgoiaT4MuMYJhHFF9HVm6p/cY25ICn7IIsMBwmcMBITBKWOwl1j4F+PUyn2LN/v+LpSqAyVU57sET/mECn/XYInMPQTKKc8UTiOy1J5pf9JFiMUqr5b4o+K7Pf9MaYS9g9eydLWeR3fSoMGwd2Y4DQA9l+A1wC43pKwRme2MWzW8rGPZ0ulmd2Uqlv/pLL+5pKs77W4bOFUgVkTy+zVcbL/ILUN2dKQtQ3ZimHY7TkDZ76s1cKtix6o11nYvdGXRHmCmUQUCjFynUwGCnJJEMVlx88FziC6ghM80iWDCRaBmv/YpfVSJ2MrTrn+mLTm6e0TCiZCFEmkd1a6ot2rwrW9bFoIgsS63iiX8XGgCMtyiRlaXCLOqSVTq3pB1phwjCQtdAERJ9rDQlOoRy/1O+voAbntcawW597APRwcvj/onb6uR7UNnoMXYB+44AicgrfgDAwBMj4bX41vxnfzi/nT/GX+Xmw1tuozz0BjmTd/ABd6ZVU=</latexit>
+                                                                         .
+                                                                        ..
+                                                                          .
+                                                                         ..
+                                                                           .
+                                                                          ..
+                                                                                                                               .
+                                                                                                                              ..
+
+
+
+
+                                                                  ċn =i
+                                                               ċn→1 =i
+                                                                   ċj =i
+                                                                  ċ1 =i
+                                                                  ċ0 =i
+
+
+
+
+                                                                              2
+                                                                              2
+                                                                              2
+                                                                              2
+                                                                              2
+
+
+
+
+                                                                             !e!
+                                                                             !e!
+                                                                             !e!
+
+
+
+
+                                                                                 !
+                                                                                 !
+                                                                                 !
+                                                                             !e! !
+
+
+                                                                                   c0 e
+                                                                                   c→1 e
+
+
+
+
+                                                                                   cj→1 e
+                                                                             !e! ! i(→ω+4)t
+                                                                                         i(→ω→4)t
+
+
+
+
+                                                                                          i(→ω+8j→4)t
+                                                                                                + c2 e
+                                                                                                  + c1 e
+
+                                                                                                       i(ω→12)t
+                                                                                                         i(ω→4)t
+
+
+
+
+                                                                                                       + cj+1 e
+                                                                                                                "
+                                                                                                                 "
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      at Φtotal corresponds to ellipse angle to 3mRad
+
+
+
+
+                                                                                   cn→2 ei(→ω+8n→12)t + cn ei(ω→8n+4)t
+                                                                                                                 i(ω→8j→4)t
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    2018 measurement systematic uncertainty of 120ppt
+
+
+
+
+                                                                                                                           "
+
+
+                                                                                   cn→1 ei(→ω+8n→4)t + cn+1 ei(ω→8n→4)t
+                                                                                                                            "
+
+
+
+
+                                                                                                                              "
+
+
+
+
+Jack Roth, UC Berkeley
+      Anomalous phase previous analysis
+ CHAPTER 5. EXPERIMENT                                                                                                      0 ± 0.08 ppb                          128
+
+                                 0                                                                                      0
+                                                                                                                     −103
+
+
+
+
+                                                                                        Relative Uncertainty [ppb]
+       fm (T ) − fm (∞) [Hz]
+
+
+
+
+                               -0.5
+
+
+
+
+                                -1                                                                                   −104
+
+                                             n = 5, N = 16                                                                           n = 5, N = 16
+                                             n = 5, N = 0                                                                            n = 5, N = 0
+
+                               -1.5
+                                   ∞ 80 40     20            10                5                                             80 40     20             10      5
+                                                             T [ms]                                                                                  T [ms]
+
+                                                                      Source: Brian Estey thesis work                                                                   Source: Zack Pagel
+  Figure 5.8: Plots of the measured modulation frequency fm as a function of the pulse separa-
+  tion time T, with a 1/T scale to emphasize the asymptotic behavior and linear best fit lines
+  (black). Left: The di↵erence between the measured frequency                             fmΦ(T
+                                                                                       Zero     )
+                                                                                              SCI
+                                                                                                  and the extrapolated
+  frequency fm (1), for n = 5 with N = 0 and N = 16. Right: The relative uncertainty in the
+  recoil
+MITP         frequency
+     Precision Determinations of f
+                                   r = fm (Tconstant
+                                 the Fine-structure )/8(n + N ) due to the di↵raction15 phase.                                                                                      Jack Roth, UC Berkeley
+         Parasitic ports
+                                                               0.75≠
+                                                               1.00≠
+                                                               1.10≠optimal
+                                                               0.50≠
+                                                                              0.05
+
+                                                                              0.5
+
+                                                                              0.04
+
+                                                                              0.4
+
+
+                                                                              0.03
+
+
+
+
+                                                                                    |√(x, t)|22
+                                                                                    |√(x, t)|
+                                                                              0.3
+                                                       x
+
+
+
+
+                                                                              0.02
+                                                                              0.2
+
+
+
+                                                                              0.01
+                                                                              0.1
+
+
+
+                                                                              0.00
+                                                                    t
+MITP Precision Determinations of the Fine-structure constant             16                       Jack Roth, UC Berkeley
+         Parasitic ports
+                                                               0.75≠
+                                                               1.00≠optimal
+                                                               1.10≠
+                                                               0.50≠
+                                                                              0.05
+
+
+
+
+                                                                              0.04
+
+
+
+
+                                                                              0.03
+
+
+
+
+                                                                                     |√(x, t)|2
+                                                       x
+
+
+
+
+                                                                              0.02
+
+
+
+
+                                                                              0.01
+
+
+
+
+                                                                              0.00
+                                                                    t
+MITP Precision Determinations of the Fine-structure constant             16                       Jack Roth, UC Berkeley
+         Parasitic ports
+                                                               0.75≠
+                                                               0.50≠optimal
+                                                                              0.05
+
+
+
+
+                                                                              0.04
+
+
+
+
+                                                                              0.03
+
+
+
+
+                                                                                     |√(x, t)|2
+                                                       x
+
+
+
+
+                                                                              0.02
+
+
+
+
+                                                                              0.01
+
+
+
+
+                                                                              0.00
+                                                                    t
+MITP Precision Determinations of the Fine-structure constant             16                       Jack Roth, UC Berkeley
+         Parasitic ports
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   17   Jack Roth, UC Berkeley
+         Parasitic ports
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   17   Jack Roth, UC Berkeley
+         Parasitic ports
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   17   Jack Roth, UC Berkeley
+                                                               cupu = "2n + N|Ĥn,N |n + np + N #"n + np +N |Ĥn,N |n + N #
+                                                                                                                                                                2
+                                                                        ×"n|Ĥn |n − np #"n − np |Ĥn |0#,
+                                                                                                                                                               1.5                     95µs Pulse Duration
+
+
+
+
+         Parasitic ports
+                                                               cup# = "n + N |Ĥn,N |n + np + N #"n + np + N |Ĥn,N |n + N #
+                                                                                                                                                                1
+                                                                        ×"n|Ĥn |n − np #"n − np |Ĥn |0#,
+
+
+
+
+                                                                                                                                      Residual Phase (mrad)
+                                                                                                                                                               0.5
+                                                               c#pu = "−N |Ĥn,N | − np − N #2 "0|Ĥn |np #2 ,
+                                                                                 0 ± 0.03 ppb                                                                   0
+                                                               c#p#   = "−n − N |Ĥ | − n − N #"−n − N |Ĥ
+                                                                                     n,N        p        p         n,N | − N #
+                                                                                                                                                                     109µs Pulse
+                                                                        ×"0|Ĥn |np #2 ,                                                                      −0.5      Duration
+
+
+                                                               with the parasitic paths shown in Fig. 10. As before, the                                       −1
+                                                               coefficients cij k are calculated numerically by the Monte Carlo
+                                                               simulation. The two ports "             ˜ lp can also be included,
+                                                                                              ˜ up and "                                                      −1.5
+
+                                                               but are not significantly populated and therefore do not change                                 −2
+                                                               the results. The common-mode phase φc is modeled as a                                                 20   20.005 20.01 20.015 20.02 20.025 20.03 20.035 20.04
+                                                                                                                                                                                             T (ms)
+                                                               Gaussian distribution, with a spread produced by vibrations
+                                                               of the retroreflecting mirror [23].                                         FIG.
+                                                                  The effect of a parasitic interferometer is to produce a phase              R.11.
+                                                                                                                                                  H.Monte
+                                                                                                                                                      Parker Carlo
+                                                                                                                                                                et simulation
+                                                                                                                                                                    al, Phys.with Rev.Bragg durations
+                                                                                                                                                                                        A 94,     053618 of 95 and
+                                                                                                                                       109 µs. The effect of the parasitic interferometer is to produce a high-
+                                                               shift that oscillates in T at high frequency, as in Fig. 11. This       frequency oscillating phase, clearly visible when using a 95-µs pulse.
+                                                               can produce a systematic shift in a measurement of α as the             The parasitic interferometer is suppressed with the proper choice
+                                                               T ’s chosen will alias this oscillation, in general not averaging       of pulse duration. For this simulation, the overall Bragg intensity
+                                                               out the phase shifts. For example, with typical experimental            I /Iπ/2 = 1.0, and the common-mode phase is a Gaussian with width
+                                                               parameters an 8-mrad peak-to-peak oscillation can produce a             6 rad and offset 4 rad. The solid lines are sinusoidal fits (all parameters
+                                                               systematic shift in the measured α as large as 1 ppb.                   free).
+
+                                                                                                                                 053618-8
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant                               17                                                                                                                Jack Roth, UC Berkeley
+                                                               atoms
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                to a shift in k
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                Gouy Phase
+
+
+
+
+                                                                                                                    2
+                                                                                                        • Shift in k shifts ωr = −k /2m
+                                                                  • Also couples to thermal motion of
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         • k varies across Gaussian wavefront
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              • Small scale intensity fluctuations lead
+
+
+
+
+18
+
+
+
+
+                                                                                                                                          sha1_base64="FacUlpPWahqL0ooZB64CSNT24KU=">AAACHnicbVC7TsMwFHV4lvIqMLJYVEhMJUEVMFZiga1I9CE1oXLcm9aq4wTbQURR/4MR+Bg2xArfwoLbZqAtR7J0dM69usfHjzlT2ra/raXlldW19cJGcXNre2e3tLffVFEiKTRoxCPZ9okCzgQ0NNMc2rEEEvocWv7wauy3HkEqFok7ncbghaQvWMAo0Ua6H7oCHrAbhdAnp7RbKtsVewK8SJyclFGOerf04/YimoQgNOVEqY5jx9rLiNSMchgV3URBTOiQ9KFjqCAhKC+bpB7hY6P0cBBJ84TGE/XvRkZCpdLQN5Mh0QM1743F/7xOooNLL2MiTjQIOj0UJBzrCI8rwD0mgWqeGkKoZCYrpgMiCdWmqJkr8SBVjKqZj2RP0/xF05Yz380iaZ5VnPNK9bZart3kvRXQITpCJ8hBF6iGrlEdNRBFEj2jV/RmvVjv1of1OR1dsvKdAzQD6+sXdwKjtg==</latexit>
+                                                                                                                                          <latexit
+                                                                                                                             k 6= !/c
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             phase front has curvature
+
+
+
+
+Jack Roth, UC Berkeley
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Observation of Extra Photon Recoil in a Distorted Optical Field, S. Bade et al., Phys. Rev. Lett. (2018)
+                                                               atoms
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                to a shift in k
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Gouy Phase
+
+
+
+
+                                                                                                                                                                    2
+                                                                                                                                                        • Shift in k shifts ωr = −k /2m
+                                                                                                                  • Also couples to thermal motion of
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         • k varies across Gaussian wavefront
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ∼2.60 ± 0.03 ppb
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              • Small scale intensity fluctuations lead
+
+
+
+
+18
+                                                               R. H. Parker et al., Science 360, 191-195 (2018)
+
+
+
+
+                                                                                                                                                                                          <latexit
+                                                                                                                                                                                          sha1_base64="FacUlpPWahqL0ooZB64CSNT24KU=">AAACHnicbVC7TsMwFHV4lvIqMLJYVEhMJUEVMFZiga1I9CE1oXLcm9aq4wTbQURR/4MR+Bg2xArfwoLbZqAtR7J0dM69usfHjzlT2ra/raXlldW19cJGcXNre2e3tLffVFEiKTRoxCPZ9okCzgQ0NNMc2rEEEvocWv7wauy3HkEqFok7ncbghaQvWMAo0Ua6H7oCHrAbhdAnp7RbKtsVewK8SJyclFGOerf04/YimoQgNOVEqY5jx9rLiNSMchgV3URBTOiQ9KFjqCAhKC+bpB7hY6P0cBBJ84TGE/XvRkZCpdLQN5Mh0QM1743F/7xOooNLL2MiTjQIOj0UJBzrCI8rwD0mgWqeGkKoZCYrpgMiCdWmqJkr8SBVjKqZj2RP0/xF05Yz380iaZ5VnPNK9bZart3kvRXQITpCJ8hBF6iGrlEdNRBFEj2jV/RmvVjv1of1OR1dsvKdAzQD6+sXdwKjtg==</latexit>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      Beam profile measured, fed into Monte Carlo simulation
+
+
+
+
+                                                                                                                                                                             k 6= !/c
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             phase front has curvature
+
+
+
+
+Jack Roth, UC Berkeley
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   Observation of Extra Photon Recoil in a Distorted Optical Field, S. Bade et al., Phys. Rev. Lett. (2018)
+         Speckle                                        0 ± 0.04 ppb
+
+
+
+         • Causes small intensity ripples
+         • Causes shifts in k
+         • Suppressed via apodizing filter
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant           19   Jack Roth, UC Berkeley
+         Non-Gaussian waveform
+
+         • Deviation of Gaussian
+               intensity profile of
+               beamsplitter pulse
+
+
+                                                                                 PBS
+
+
+                            : S a
+                         Ti                                                 BS
+              C W
+                                                               to chamber
+MITP Precision Determinations of the Fine-structure constant    20                     Jack Roth, UC Berkeley
+         Non-Gaussian waveform
+
+         • Deviation of Gaussian
+               intensity profile of
+               beamsplitter pulse
+
+
+                                                                                 PBS
+
+
+                            : S a
+                         Ti                                                 BS
+              C W
+                                                               to chamber
+MITP Precision Determinations of the Fine-structure constant    20                     Jack Roth, UC Berkeley
+         Non-Gaussian waveform                                        0 ± 0.03 ppb
+
+
+
+
+         • Deviation of Gaussian
+               intensity profile of
+               beamsplitter pulse
+
+
+                                                                                     PBS
+
+
+                            : S a
+                         Ti                                                   BS
+              C W
+                                                               to chamber
+MITP Precision Determinations of the Fine-structure constant    20                         Jack Roth, UC Berkeley
+         Outline
+
+         • Review of the measurement technique
+         • Review of systematic eﬀects
+         • Approach to negating/understanding diﬃcult systematics
+         • Outlook
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   21   Jack Roth, UC Berkeley
+                                                                    0.4 m
+
+         New apparatus
+
+         • New chamber
+         • New simulation
+         • New team                                                                        4m
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   22           Jack Roth, UC Berkeley
+         Chamber hardware upgrades
+
+
+                                                                 Reduced eﬀect of thermal
+                                        Larger beam
+                                                               motion, Gouy phase, laser phase
+
+
+                  Larger chamber, baﬄes                        Reduced speckle
+
+
+              Atoms higher in chamber                          Reduced beam imperfections
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant           23                        Jack Roth, UC Berkeley
+                                                                                          Interferometry beamsplitters
+         Simulation approach
+
+                                                                                                                         single atom                clo
+         • One unified simulation for
+               understanding all beam
+               related systematics                                                                               0.03
+
+         • Attempting to verify each
+
+
+
+
+                                                                    phase deviation [º]
+                                                                                                                 0.02
+               stage of the simulation
+               before implementing next                                                                          0.01
+               stage
+                                                                                                                 0.00
+
+                                                                                           °0.01
+
+                                                                                           °0.02
+MITP Precision Determinations of the Fine-structure constant   24                                                                Jack Roth, UC Berkeley
+         Matching simulation and experiment
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   25   Jack Roth, UC Berkeley
+         Initial simulation results
+         • Completing simulation-experiment
+               matching of single Bragg pulses
+
+         • Beginning to verify simulations of
+               the full interferometer
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   26   Jack Roth, UC Berkeley
+         Initial simulation results
+         • Completing simulation-experiment
+               matching of single Bragg pulses
+
+         • Beginning to verify simulations of
+               the full interferometer
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   26   Jack Roth, UC Berkeley
+         Outline
+
+         • Review of the measurement technique
+         • Review of systematic eﬀects
+         • Approach to negating/understanding diﬃcult systematics
+         • Outlook
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   27   Jack Roth, UC Berkeley
+         Outlook
+         • Experiment can now run 24/7,
+               yields high quality datasets
+
+         • Next simulation-experiment
+               matching
+
+               • Gouy phase
+               • Input cloud shaping
+         • New interferometer geometries?
+
+
+
+
+MITP Precision Determinations of the Fine-structure constant   28   Jack Roth, UC Berkeley
+         Team members
+             Holger Mueller                    Madeline Bernstein   Andrew Christensen   Yuno Iwasaki   Nadia Sun
+
+
+
+
+Past team members: Zack Pagel, Yair Segev, Weicheng Zhong, Andrew Neely, Spencer Kofford, Aini Xu, Eric Planz,
+Ocean Zhou, Stephanie Bie
+LBL collaborators: David Brown, Roger Falcone, Azriel Goldschmidt, Ian Hinchliffe, Joseph Silber, Russel Wilcox
+MITP Precision Determinations of the Fine-structure constant                       29                               Jack Roth, UC Berkeley
+

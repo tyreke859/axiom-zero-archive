@@ -1,0 +1,535 @@
+                                                                                              Finite-time Landauer principle
+
+                                                                                   Karel Proesmans,1, 2, ∗ Jannik Ehrich,1 and John Bechhoefer1
+                                                                        1
+                                                                            Department of Physics, Simon Fraser University, Burnaby, B.C., V5A 1S6, Canada
+                                                                                           2
+                                                                                             Hasselt University, B-3590 Diepenbeek, Belgium
+                                                                      We study the thermodynamic cost associated with the erasure of one bit of information over a
+                                                                   finite amount of time. We present a general framework for minimizing the average work required
+                                                                   when full control of a system’s microstates is possible. In addition to exact numerical results, we
+arXiv:2006.03242v1 [cond-mat.stat-mech] 5 Jun 2020
+
+
+
+
+                                                                   find simple bounds proportional to the variance of the microscopic distribution associated with the
+                                                                   state of the bit. In the short-time limit, we get a closed expression for the minimum average amount
+                                                                   of work needed to erase a bit. The average work associated with the optimal protocol can be up
+                                                                   to a factor of four smaller relative to protocols constrained to end in local equilibrium. Assessing
+                                                                   prior experimental and numerical results based on heuristic protocols, we find that our bounds often
+                                                                   dissipate an order of magnitude less energy.
+
+
+                                                        Introduction.—Efficient computation hinges on the                 An important advance is the work of Aurell et al. [25,
+                                                     ability to erase a memory at minimal energetic cost. The          26], which uses full control over the potential landscape
+                                                     minimum amount of work needed to complete this pro-               to find protocols valid in both slow and fast limits that
+                                                     cess is given by the Landauer limit [1] stating that at           minimize entropy production for a final state constrained
+                                                     least kB T ln 2 of work is needed to erase a one-bit mem-         to a fixed microscopic probability distribution. However,
+                                                     ory. Here, kB is the Boltzmann constant and T is the              the need to specify the final distribution is also a limi-
+                                                     absolute temperature at which the erasure process takes           tation, as the entropy production might conceivably be
+                                                     place. Although Landauer’s result is a cornerstone in             reduced by a different (unknown) choice of final state.
+                                                     the thermodynamics of information [2] and was the key                Here, we introduce a framework that uses full control of
+                                                     to resolving the paradox around Maxwell’s demon [3, 4],           a potential to achieve efficient, fast bit erasure without
+                                                     it is achieved only for slow, quasi-static bit erasure. But       knowing in advance the “best” final state. Using this
+                                                     practical information processing requires fast erasure.           framework, we derive lower and upper bounds on work
+                                                        Over the last decade, several experiments have studied         dissipated during optimal bit erasure. The bounds are
+                                                     the thermodynamics of slow bit erasure and have shown             proportional to the initial microscopic variance of the
+                                                     that one can indeed saturate the Landauer bound in the            bit and confirm that the minimum entropy production
+                                                     quasi-static limit [5–9]. Those works, along with several         is inversely proportional to protocol duration. We also
+                                                     theoretical studies [10–12] have suggested that the mini-         show how to calculate the minimum work required for a
+                                                     mum amount of work needed to erase a bit over a finite            given potential shape and given erasure time. Compared
+                                                     amount of time is given by the Landauer limit plus a dis-         to previous experimental and numerical studies, taking
+                                                     sipative correction inversely proportional to the duration        advantage of full potential control can reduce the cost of
+                                                     of the protocol . The associated proportionality constant,        fast erasure by roughly an order of magnitude.
+                                                     however, depends on the dynamics of the system and the               In an accompanying manuscript [27], we give full de-
+                                                     constraints that one puts on the driving protocol. Differ-        tails of the calculations and generalize to the case of par-
+                                                     ent protocols lead to different proportionality constants,        tial erasure of information in the bit.
+                                                     raising the question of how to select the optimal proto-             Thermodynamic cost of finite-time transformations.—
+                                                     col that minimizes this constant and hence the costs of           Consider a bit encoded in a system described by a mi-
+                                                     finite-time bit erasure.                                          croscopic variable x. The bit is in state 1 if x > 0 and
+                                                        Within the fields of finite-time thermodynamics [13]           state 0 if x < 0. The probability density p(x, t) of x is
+                                                     and stochastic thermodynamics [14, 15] the search for             described by a Fokker-Planck equation,
+                                                     protocols that minimize the average dissipation of a                                                 
+                                                     mesoscopic thermodynamic system during finite-time                   ∂p(x, t)   ∂             ∂         ∂2
+                                                                                                                                   =       p(x, t) V (x, t) + 2 p(x, t) ,      (1)
+                                                     transformations has focused on the optimization of a fi-               ∂t       ∂x           ∂x         ∂x
+                                                     nite (and usually small) number of control parameters
+                                                     influencing the potential landscape of the system [16–            where V (x, t) is the potential energy landscape. In
+                                                     21]. For bit erasure, limiting control to a fixed set of                p we have scaled energy by kB T and lengths by
+                                                                                                                       Eq. (1),
+                                                     parameters may make it more costly or even impossible             x0 ≡ Var(x), the variance of the equilibrium distribu-
+                                                     to fully erase a bit [22–24].                                     tion for the potential V (x, 0) ≡ V0 (x). Time is scaled by
+                                                                                                                       x20 /D, with D the diffusion coefficient. This description
+                                                                                                                       applies to a broad class of systems, including colloidal
+                                                                                                                       particles trapped in a potential [5–8] and superconduct-
+                                                     ∗ email: Karel [email redacted]                                   ing fluxes [9]. In such systems, the microscopic state x(t)
+                                                                                                                                  2
+
+is coarse-grained to two (or more) macrostates that en-                (x < 0), so that PL = 1 and PR = 0 for t = τ . Conse-
+code information [1].                                                  quently,
+   Building on ideas from stochastic thermodynamics
+                                                                                                                
+[14, 15] and optimal-transport theory [28, 29], one can                             fτ (0) = 1, or Γ f0−1 (1) = 0 ,             (4)
+calculate the minimum average work to go from an initial               where the first condition again implies that all probability
+microscopic equilibrium distribution p0 (x) to a final mi-             density is in x < 0 and the second implies that at t = 0,
+croscopic distribution pτ (x) over a time interval of length           we have f0 (∞) = 1 and hence Γ(∞) = 0, since Γ maps
+τ for protocols having the same start and end point, with              positions at time τ to positions at t = 0. For boundary
+V (x, 0) = V (x, τ ) ≡ V0 (x). Assuming full control over              conditions appropriate to partial erasure, see Ref. [27].
+the potential V (x, t), one finds [25, 26, 30, 31]                       Using the calculus of variations, we find that the op-
+        Z ∞                                                            timal Γ(x), and therefore the optimal final microscopic
+                          pτ (x)                                       distribution, obeys the Euler-Lagrange equation [27]
+  W =        dx pτ (x) ln
+                          p0 (x)
+        | −∞      {z           }
+                   ∆F                                                                    V ′ (x)   Γ′′ (x)  2
+                              Z 1                                         V ′ (Γ(x)) −           −         + [Γ(x) − x] = 0 ,    (5)
+                          1                           2                                Γ′ (x)    Γ′ (x)2  τ
+                        +        dy f0−1 (y) − fτ−1 (y) , (2)
+                          τ    0
+                          |            {z               }              where we have assumed that at t = 0, the system is in
+                                       ∆i S
+                                                                       equilibrium, p0 (x) ∼ exp (−V0 (x)).
+                   Rx
+where f0/τ (x) = −∞ dx′ p0/τ (x′ ) are the associated cu-                 Bounds on finite-time bit erasure.—Having formulated
+mulative distributions and f −1 their inverses. The quan-              a general theory, we apply it to the problem of bit era-
+tity ∆F is the change in nonequilibrium free energy aris-              sure. We consider a system described by Eq. (1), with
+ing solely because the probability density is transformed              a potential that is initially symmetric, V0 (x) = V0 (−x).
+from p0 (x) to pτ (x), and ∆i S is the average entropy pro-            Although solving the minimization condition, Eq. (5),
+duction of the transformation [32]. A similar expression               cannot in general be done analytically, we can nonethe-
+holds for discrete systems [33, 34]                                    less place upper and lower bounds on Wmin .
+   For many practical applications, one is interested not                 To establish an upper bound for Wmin , we fix the fi-
+in the exact “microscopic” distribution of the system                  nal microscopic distribution to be the local-equilibrium
+but rather in a coarse-grained, “macroscopic” distribu-                distribution that fixes all probability to be in the region
+tion. For example, when erasing a bit of memory, one                   x < 0 (Fig. 1, bottom right),
+is not interested in the full distribution of the micro-                                               (
+scopic variable but only in the probability for the bit to                                                 2p0 (x) ,    x < 0,
+be in macrostate 0, PL = p(x < 0) or in macrostate                               pτ (x) = pleq (x) =                             (6)
+                                                                                                           0,           x > 0.
+1, PR = p(x > 0). This means that fully minimizing
+the amount of work to go from an initial macroscopic
+distribution to a different final macroscopic distribution             The local equilibrium distribution minimizes the first
+implies a second minimization of Eq. (2) over all possible             term in Eq. (3), in accordance with the boundary condi-
+microscopic distributions pτ (x) that are compatible with              tion of full erasure.
+the desired final macroscopic distribution. (The initial                  The optimal protocol for this case leads to an aver-
+distribution p0 (x) is fixed if we start in thermal equi-              age work Wmin,leq . We have Wmin ≤ Wmin,leq , because
+librium.) Following [25, 26, 30, 31], we change variables              constraining the final distribution to a local equilibrium
+from fτ (x) to Γ(x) ≡ fτ−1 (f0 (x)). The minimum amount                can only increase the work relative to the case where we
+of work required to complete the process is then                       allow the final distribution to be selected from a set of
+                                                                       distributions with pτ (x > 0) ≡ 0. In Ref. [27], we show
+                  Z ∞                                                  that
+  Wmin = min             dx p0 (x) ×
+           Γ(x)   −∞
+                   "                                       #                                                      2
+                                                       2                                    Wmin,leq ≤ ln 2 +       .            (7)
+                             p0 (x)       [Γ(x) − x]                                                              τ
+                       ln ′             +                      , (3)
+                         Γ (x)p0 (Γ(x))        τ
+                                                                       In Ref. [27], we also derive an alternate lower bound for
+where the minimization is done over all Γ(x) that corre-               Wmin,leq based on Ref. [35].
+spond to the correct macroscopic final distribution. For                 To derive a lower bound on Wmin , we observe that
+“full” bit erasure at time τ , the particle is always some-            Eq. (3) minimizes the sum of two terms. Minimizing
+where within the region corresponding to macrostate 0                  each term separately then gives a lower bound:
+                                                                                                                              3
+
+
+                                    Z ∞                                   Z ∞                       2
+                                                         p0 (x)                          [Γ(x) − x]
+                      Wmin ≥ min       dx p0 (x) ln ′               + min      dx p0 (x)
+                             Γ(x) −∞                Γ (x)p0 (Γ(x)) Γ(x) −∞                    τ
+                                   Z ∞                           Z ∞
+                                                    pτ (x)     1
+                           = min       dx pτ (x) ln         +        dx p0 (x)x2
+                             pτ (x) −∞              p0 (x)     τ 0
+                                     1
+                           = ln 2 +    .                                                                                     (8)
+                                    2τ
+
+
+
+   As with the upper bound, the first term of Eq. (8) is         is always ∼ τ −1 . We notice, in particular, that the up-
+also minimized by the local-equilibrium distribution. By         per and lower bounds to the entropy production differ
+contrast, the optimal choice of Γ in the second term is          by a factor of four. We can understand this numerical
+Γ(x) = x for x < 0 (which minimizes the integrand) and           factor by noting that an approximate expression for the
+= 0 for x ≥ 0 (because no probability is left at the end         dissipation is
+for x ≥ 0). More visually, the optimal protocol for the                                       
+second term “pushes” the probability initially in the right                 F ∆x      γ     ∆x          (∆x)2
+                                                                                   ∼             ∆x ∼          ,      (10)
+well to a spike at x ≈ 0− . The probability in the “wrong”                   kB T    kB T    τ           Dτ
+well is moved the minimum amount possible to be in
+the correct macrostate—pushed to its edge—while the              where we apply the friction force F = γ ẋ ≈ γ(∆x/τ )
+probability already in the macrostate is left untouched          and the Einstein relation, D = kB T /γ. The quantity ∆x
+(Fig. 1, top right). As τ → 0, the spike of probability at       is the typical distance a particle is transported during
+the edge of the macrostate approaches a delta function.          the protocol. In the long-time limit, the system stays in
+                                                                 local equilibrium, and the probability from the right well
+                                                                 is shifted to the left well. In the short-time limit, the
+                                                                 same probability is moved only half as far (by symmetry
+                                                         !"      of the potential) to x = 0. The factor-two reduction in
+                                                                 ∆x decreases the dissipation by a factor of four.
+                                                                    In special cases, we can saturate the bounds in Eq. (9).
+                                                      ##!"       In the fast-erasure limit τ ≪ 1, the τ −1 term in Eq. (8)
+         $%&'(                      $ &'(                        dominates, leading to saturation at the lower bound in
+                                                                 Eq. (9), giving a general, closed expression for the cost
+FIG. 1: Optimal protocols in the short- and long-time limits.    of fast erasure of a bit. In the slow-erasure limit τ ≫ 1,
+Starting from the equilibrium distribution p0 (x) for a sym-     the erasure cost reduces to the Landauer cost, as ex-
+metric potential V0 (x) at time t = 0 (left distribution), the   pected. For a first-order correction in 1/τ , one can verify
+system state is transformed to pτ (x) at time τ . For τ ≪ 1      that Wmin = Wmin,leq , saturating the second inequality
+(upper right distribution), the final distribution is approxi-   in Eq. (9) [27]. Finally, the last inequality in Eq. (9) is
+mately the sum of the initial probability density of the left
+                                                                 saturated for an initial “two-state” distribution,
+well plus a sharp peak composed of probability transported
+from the right well. For τ ≫ 1 (lower right distribution), the                   1                         
+final distribution is in local equilibrium in the left well.          p0 (x) =      δ x − 12 ∆x + δ x + 21 ∆x ,             (11)
+                                                                                 2
+   Piling the probability into a delta function leads to an      where ∆x is the difference in x between the two states.
+infinite contribution from the first term, since the free        Equation (11) is the limiting distribution for a broad class
+energy of a perfectly localized particle is infinite; how-       of double-well potentials with an infinite barrier between
+ever, in the limit τ → 0, the second term has an infinite        the wells.
+weight τ −1 → ∞, allowing for such singular behavior.               Example.—Let the initial energy landscape be (Fig. 2)
+   As the main result of this paper, we rewrite these                                          "                  #2
+                                                                                                         2
+bounds in terms of the original unscaled quantities:                                                 x
+                                                                                 V0 (x) = Eb                  −1        ,   (12)
+       Var(x)   Wmin   Wmin,leq         2Var(x)                                                     xm
+ ln 2+        ≤      ≤          ≤ ln 2+         . (9)
+        2Dτ     kB T    kB T              Dτ
+                                                                 with a barrier Eb = 4 between the wells and xm ≈ 1.04,
+That is, the cost to fully erase a bit over a finite amount of   which implies an equilibrium variance Var(x) = 1. Fig-
+time is equal to the Landauer cost, ln 2, plus a term that       ure 2 shows the optimal protocol V (x, t) and correspond-
+is determined by the initial variance of the distribution.       ing densities p(x, t) for τ = 0.2. The protocol has jump
+Remarkably, for all τ , the minimum entropy production           discontinuities when passing from V0 (x) (black curve) at
+                                                                                                                                                                   4
+
+t = 0− to V (x, t = 0+ ) (red curve) and similarly in pass-                   "                         !!"#$%& '(                                         +%
+                                                                                                                                 /
+ing from V (x, t = 1− ) to V1 (x) = V0 (x). At t = τ , we                                                                                                  ,
+
+
+
+
+                                                                                                                            &%$0'('0
+add a δ(0) barrier that keeps probability from leaking
+back into the right well for t > τ . Notice that no work                                                                                                   -
+
+
+
+
+                                                                         .'&-','+*)'('&%$#
+                                                                                     "                                           "
+is done for t > τ . The probability that is trapped in the
+left well then relaxes to a local equilibrium, after which                                                                             ! " '       "   '
+the barrier may be removed. See the bottom plots.
+                                                                                             "
+
+               '(%)*+                      ,(%)*+                                                      )&*"#$%& '(
+                               !
+                                   "
+                                                                                        !"
+                                                                                                 ! "      !"                "                  "
+                                                    *-. -/-
+
+                                                                    FIG. 3: Minimum entropy production in excess of Landauer
+                                                          01        bound. The shaded regions show upper (2τ −1 ) and lower
+                                                                    (τ −1 /2) bounds. The inset shows a ≡ τ (Wmin /kB T − ln 2)
+                                                                    relative to its lower bound. Red curves are plotted for Eb =
+                                                                    {0, 2, 4, 6, 8}. Heavier lines denote the Eb = 0, 8 cases.
+                                                         021
+                                   !
+                               #
+               #
+                   "                                                mental results are to the optimum. From Table I, we can
+                                                          #         see that the measured amount of entropy production ex-
+                                                                    ceeds the optimum by factors of 2–6 (see Supplemental
+         #                             &                            Material [38]).
+                                                                       Furthermore, we can also compare our bound to nu-
+                                                       33-#         merical studies of bit erasure. Zulkowski and DeWeese
+              $#
+                       %
+                           #               $# % #                   [10] calculate the amount of work to erase a bit in a
+                                                                    potential consisting of two flat wells of length ℓ, sep-
+FIG. 2: Erasure protocol for τ = 0.2 and Eb = 4. The original       arated by a thin wall of arbitrary height. If one con-
+and final double-well potentials V0 (x) are shown in black at       trols only the height of the wells and uses slow driv-
+the top and bottom of the left column. Red potentials V (x, t)      ing, they showed that the minimum amount of work
+denote the control. The control is carried out for 0+ < t/τ <       to erase  a bit isgiven by Dτ /Var(x)(W/kB T − ln 2) =
+1− , and the potential changes discontinuously at t = 0 and             √
+                                                                    3 ( 2 − 1)2 + 1 ≈ 3.51. By contrast, Boyd et al. [12]
+t/τ = 1. At t/τ = 1, an infinitesimally narrow, extra barrier
+δ(0) is added to V0 (x) to prevent probability from leaking back    derived a general framework to calculate the work to
+into the right well. It is removed at a later time t/τ ≫ 1, after   erase a bit via a protocol that keeps the system always
+the system has relaxed to local equilibrium. The right-hand         in local equilibrium. For the flat-well potential used by
+column shows corresponding probability distributions.               Zulkowski and DeWeese, this protocol actually performs
+                                                                    better than the limited-control protocol
+                                                                                                         √      used in [10],
+   We then numerically calculate the upper and lower                Dτ /Var(x)(W/kB T − ln 2) = π 2 (2 − 2)/2 ≈ 2.89. How-
+bounds, Eqs. (7) and (8), and Wmin and Wmin,leq for                 ever, for a double-well potential of the form of Eq. (12)
+full erasure. Figure 3 shows that the upper and lower               and Eb = 10, applying the method of Ref. [12] leads to
+bounds are satisfied. We also note that Wmin ≈ Wmin,leq             average work values that are several orders of magnitude
+in the slow-driving limit and that Wmin saturates the               larger.
+lower bound in the fast-driving limit. For Eb ≫ 1, the
+potential wells are quite steep, and the Boltzmann dis-             TABLE I: Comparison between work measurements found in
+tribution resembles quite well the two-delta-function dis-          the literature and Wmin in terms of Var(x)/Dτ [38].
+tribution, Eq. (11), which explains why Wmin,leq is close
+                                                                                                                W                      Wmin
+to the upper bound.                                                   Experiment/Numerics                      kB T
+                                                                                                                      − ln 2           kB T
+                                                                                                                                            − ln 2         ratio
+   Comparison with experimental and numerical re-                     Brut et al. [5, 36, 37]                        10.2                 1.80              5.67
+sults.— Over the last decade, several high-precision                  Gavrilov et al. [8]                            7.20                 1.82              3.96
+tests of the Landauer principle have been performed                   Jun et al. [6]                                 5.67                 1.82              3.11
+[5, 6, 8, 36, 37]. In general, those protocols satisfied              Zulkowski et al. [10]                          3.51                   1               3.51
+W/kB T − ln 2 ∼ τ −1 in the slow-driving limit. There-                Boyd et al. [12]                               2.89                   1               2.89
+fore, for large τ , the measured work in those experimental
+protocols has qualitatively the same form as the optimal
+protocol, raising the question of how close the experi-               All the above protocols were explored in the slow
+                                                                                                                             5
+
+(τ → ∞) limit. But we have shown here that the en-              [3] H. S. Leff and A. F. Rex, eds., Maxwell’s Demon: En-
+tropy production for optimal protocols, when scaled by              tropy, Information, Computing (Princeton University
+Var(x)/Dτ , drops to 1/2 for fast driving (τ → 0). Thus,            Press, Princeton, NJ, 1990).
+                                                                [4] A. Rex, Maxwell’s demon—A historical review,
+for fast erasure, our protocol can improve efficiency by
+                                                                    Entropy 19, 240 (2017).
+up to a further factor of four.                                 [5] A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto,
+   Conclusions and outlook.—When erasing a bit, dissi-              R. Dillenschneider, and E. Lutz, Experimental verifica-
+pation is minimized by moving probability as little as              tion of Landauer’s principle linking information and ther-
+possible, given the final-state constraint. Long protocols          modynamics, Nature 483, 187 (2012).
+are automatically in local equilibrium, but short proto-        [6] Y. Jun, M. Gavrilov, and J. Bechhoefer, High-Precision
+cols can increase performance by moving probability to              Test of Landauers Principle in a Feedback Trap,
+                                                                    Phys. Rev. Lett. 113, 190601 (2014).
+the edge of the desired macrostate. In one dimension, the       [7] M. Gavrilov and J. Bechhoefer, Erasure without
+move is half the distance compared to one that maintains            Work in an Asymmetric Double-Well Potential,
+local equilibrium, reducing dissipation by up to a factor           Phys. Rev. Lett. 117, 200601 (2016).
+of four.                                                        [8] M. Gavrilov, R. Chétrite, and J. Bechhoefer, Di-
+   We suggest three extensions of our formalism:                    rect measurement of weakly nonequilibrium sys-
+                                                                    tem entropy is consistent with Gibbs-Shannon form,
+                                                                    Proc. Natl. Acad. Sci. U.S.A. 114, 11097 (2017).
+• Higher dimensions. The factor-four improvement re-
+                                                                [9] O.-P. Saira, M. H. Matheny, R. Katti, W. Fon,
+  sults from the one-dimensional geometry.                          G. Wimsatt, J. P. Crutchfield, S. Han, and
+• Reduced damping. Bit erasure might be more efficient              M.     L.    Roukes,    Nonequilibrium thermodynam-
+  for critically damped systems [39].                               ics of erasure with superconducting flux logic,
+                                                                    Phys. Rev. Research 2, 013249 (2020).
+• Quantum effects. Landauer’s principle also holds for         [10] P. R. Zulkowski and M. R. DeWeese, Op-
+  quantum systems strongly interacting with their envi-             timal finite-time erasure of a classical bit,
+  ronment [40, 41].                                                 Phys. Rev. E 89, 052140 (2014).
+                                                               [11] P. R. Zulkowski and M. R. DeWeese, Optimal control of
+                                                                    overdamped systems, Phys. Rev. E 92, 032117 (2015).
+   A remarkable feature of the optimal solutions is the
+                                                               [12] A. B. Boyd, A. Patra, C. Jarzynski, and J. P. Crutchfield,
+existence of various discontinuities and singularities in           Shortcuts to thermodynamic computing: The cost of fast
+the control. Here, as elsewhere [16], there are discon-             and faithful erasure, arXiv:1812.11241 (2018).
+tinuities in the potential at the beginning and end of         [13] B. Andresen, Current trends in finite-time thermody-
+the protocol; in addition, the intermediate-time poten-             namics, Angew. Chem. Int. Ed. 50, 2690 (2011).
+tial can have near-discontinuities in the slope [26], which    [14] U.     Seifert,   Stochastic    thermodynamics,       fluc-
+become more pronounced for fast driving (Fig. 2). Unfor-            tuation      theorems    and      molecular     machines,
+                                                                    Rep. Prog. Phys. 75, 126001 (2012).
+tunately, experimental systems are likely unable to repro-
+                                                               [15] C. Van den Broeck and M. Esposito, Ensemble
+duce such protocols exactly [42, 43]. Moreover, optimal             and trajectory thermodynamics: A brief introduction,
+protocols assume a “perfect” model of the system un-                Physica A 418, 6 (2015).
+der control. But parameters are always uncertain, and          [16] T. Schmiedl and U. Seifert, Optimal Finite-
+the shape of the underlying potential V0 (x) may simplify           Time Processes In Stochastic Thermodynamics,
+a more complex reality. For such reasons, experiments               Phys. Rev. Lett. 98, 108301 (2007).
+can only approximate the optimal solutions derived here.       [17] M. V. Bonança and S. Deffner, Optimal driv-
+                                                                    ing of isothermal processes close to equilibrium,
+The challenge—and this is what makes optimal control
+                                                                    J. Chem. Phys. 140, 244119 (2014).
+a problem of physics as well as mathematics—is to find         [18] D. A. Sivak and G. E. Crooks, Thermodynamic metrics
+good approximations to the “best” control [44] that are             and optimal paths, Phys. Rev. Lett. 108, 190602 (2012).
+robust to imperfections of system models and to experi-        [19] S. Tafoya, S. J. Large, S. Liu, C. Bustamante, and
+mental constraints.                                                 D. A. Sivak, Using a system’s equilibrium behavior to re-
+   We thank David Sivak and Raphël Chétrite for helpful           duce its energy dissipation in nonequilibrium processes,
+                                                                    Proc. Natl. Acad. Sci. U.S.A. 116, 5920 (2019).
+comments. This work was supported by a Foundational
+                                                               [20] C. A. Plata, D. Guéry-Odelin, E. Trizac, and A. Prados,
+Questions Institute grant, FQXi-RFP-2019-IAF, and by                Finite-time adiabatic processes: Derivation and speed
+an NSERC Discovery Grant.                                           limit, Phys. Rev. E 101, 032129 (2020).
+                                                               [21] S. J. Bryant and B. B. Machta, Energy dissipa-
+                                                                    tion bounds for autonomous thermodynamic cycles,
+                                                                    Proc. Natl. Acad. Sci. U.S.A. 117, 3478 (2020).
+                                                               [22] G. Diana, G. B. Bagci, and M. Esposito, Finite-
+ [1] R. Landauer, Irreversibility and heat generation in the        time erasing of information stored in fermionic bits,
+     computing process, IBM J. Res. Develop. 5, 183 (1961).         Phys. Rev. E 87, 012111 (2013).
+ [2] J. M. R. Parrondo,           J. M. Horowitz, and          [23] A. B. Boyd, D. Mandal, and J. P. Crutchfield, Thermody-
+     T.   Sagawa,     Thermodynamics       of   information,        namics of modularity: Structural costs beyond the Lan-
+     Nature Phys. 11, 131 (2015).                                   dauer bound, Phys. Rev. X 8, 031036 (2018).
+                                                                                                                                  6
+
+[24] P. M. Riechers, A. B. Boyd, G. W. Wimsatt, and J. P.          [35] A. Dechant and Y. Sakurai, Thermodynamic interpreta-
+     Crutchfield, Balancing Error and Dissipation in Highly-            tion of Wasserstein distance, arXiv:1912.08405 (2019).
+     Reliable Computing, arXiv:1909.06650 (2019).                  [36] A. Bérut, A. Petrosyan, and S. Ciliberto, Detailed
+[25] E. Aurell, C. Mejı́a-Monasterio, and P. Muratore-                  Jarzynski equality applied to a logically irreversible pro-
+     Ginanneschi,       Optimal     Protocols     and     Opti-         cedure, Europhys. Lett. 103, 60002 (2013).
+     mal Transport in Stochastic Thermodynamics,                   [37] A. Bérut, A. Petrosyan, and S. Ciliberto, In-
+     Phys. Rev. Lett. 106, 250601 (2011).                               formation      and     thermodynamics:          experimen-
+[26] E. Aurell, K. Gawedzki, C. Mejia-Monasterio, R. Mo-                tal verification of Landauer’s Erasure principle,
+     hayaee, and P. Muratore-Ginanneschi, Refined second                J. Stat. Mech. 2015, P06015 (2015).
+     law of thermodynamics for fast random processes,              [38] See Supplemental Material at [link] for discussion of ex-
+     J. Stat. Phys. 147, 487 (2012).                                    perimental setups and parameter values, along with ac-
+[27] K. Proesmans, J. Ehrich, and J. Bechhoefer, Optimal                companying calculations on the various bounds.
+     finite-time bit erasure under full control, Accompanying      [39] A. Deshpande, M. Gopalkrishnan, T. E. Ouldridge,
+     manuscript (2020).                                                 and N. S. Jones, Designing the optimal bit:
+[28] C. Villani, Topics in optimal transportation , 58 (Ameri-          balancing energetic cost, speed and reliability,
+     can Mathematical Soc., 2003).                                      Proc. R. Soc. Lond. 473, 20170117 (2017).
+[29] B. Lévy and E. L. Schwindt, Notions of optimal trans-        [40] D. Reeb and M. M. Wolf, An improved Lan-
+     port theory and how to implement them on a computer,               dauer      principle     with    finite-size    corrections,
+     Computers & Graphics 72, 135 (2018).                               New J. Phys. 16, 103011 (2014).
+[30] Y. Zhang, Work needed to drive a thermo-                      [41] M. H. Mohammady, M. Mohseni, and Y. Omar, Minimis-
+     dynamic       system      between     two    distributions,        ing the heat dissipation of quantum information erasure,
+     Europhys. Lett. 128, 30002 (2019).                                 New J. Phys. 18, 015011 (2016).
+[31] Y. Zhang, Optimization of Stochastic Thermodynamic            [42] I. A. Martı́nez, A. Petrosyan, D. Guéry-Odelin, E. Trizac,
+     Machines, J. Stat. Phys. 178, 1336 (2020).                         and S. Ciliberto, Engineered swift equilibration of a
+[32] M. Esposito and C. Van den Broeck, Second                          Brownian particle, Nat. Phys. 12, 843 (2016).
+     law and Landauer principle far from equilibrium,              [43] M. Chupeau, B. Besga, D. Guéry-Odelin, E. Trizac,
+     Europhys. Lett. 95, 40004 (2011).                                  A. Petrosyan, and S. Ciliberto, Thermal bath engineering
+[33] N. Shiraishi, K. Funo, and K. Saito, Speed                         for swift equilibration, Phys. Rev. E 98, 010104 (2018).
+     limit      for      classical     stochastic     processes,   [44] T. R. Gingrich, G. M. Rotskoff, G. E. Crooks,
+     Phys. Rev. Lett. 121, 070601 (2018).                               and     P.    L.     Geissler,  Near-optimal      protocols
+[34] Y. Zhang, Comment on “Speed limit for classical stochas-           in     complex        nonequilibrium       transformations,
+     tic processes”, arXiv:1811.06978 (2018).                           Proc. Natl. Acad. Sci. U.S.A. 113, 10263 (2016).
+                                                                       Supplementary Material for Finite-time Landauer Principle
+
+                                                                                   Karel Proesmans,1, 2 Jannik Ehrich,1 and John Bechhoefer1
+                                                                       1
+                                                                           Department of Physics, Simon Fraser University, Burnaby, B.C., V5A 1S6, Canada
+                                                                                          2
+                                                                                            Hasselt University, B-3590 Diepenbeek, Belgium
+                                                                                                        (Dated: June 8, 2020)
+arXiv:2006.03242v1 [cond-mat.stat-mech] 5 Jun 2020
+
+
+
+
+                                                        In this Supplement, we give details for comparing our          s−1 and Eb = 13 kB T . They report
+                                                     results on the minimum average amount of work needed
+                                                                                                                           W            1.765(2xm)2        Var(x)
+                                                     for erasure with previous numerical and experimental                      − ln 2 ≈             ≈ 7.20        ,            (S5)
+                                                     studies. Those studies were typically conducted in the               kB T              Dt              Dτ
+                                                     slow-driving limit, where Wmin ≈ Wmin,leq. In physical            while the optimal protocol again gives
+                                                     units, these results all take the form
+                                                                                                                                     Wmin               Var(x)
+                                                                                                                                          − ln 2 = 1.82        .               (S6)
+                                                                     Wmin            Var(x)                                          kB T                Dt
+                                                                          − ln 2 = a        ,                 (S1)
+                                                                     kB T             Dτ
+                                                                                                                     • Jun et al. [6]: The potential V0 (x) was imposed by
+                                                     where a is a dimensionless constant whose value measures          a feedback trap, with xm = 2.5 µm, Eb = 13 kB T and
+                                                     the cost of a given protocol.                                     D = 1.7 µm2 s−1 . From the experiment,
+                                                        In experiments and simulations, the measured aver-                  W            1.39(2xm )2        Var(x)
+                                                     age work W has generally been found to follow the form                     − ln 2 ≈             ≈ 5.67        .           (S7)
+                                                                                                                           kB T              Dt              Dτ
+                                                     given in Eq. (S1). Although the focus of previous work
+                                                     has been to evaluate the τ → ∞ limit, to see whether the          On the other hand, an exact calculation leads to
+                                                     asymptotic work is consistent with the Landauer bound                           Wmin               Var(x)
+                                                     of ln 2, here we focus on the measured value of a, compar-                           − ln 2 ≈ 1.82        .               (S8)
+                                                                                                                                     kB T                Dt
+                                                     ing it to a predicted minimum value, amin . The results
+                                                     described here are collected in Table 1 in the paper.             We conclude with two theoretical studies:
+                                                        We consider five different cases. Three are experiments
+                                                                                                                     • Zulkowski & DeWeese [7]: The potential V0 (x) has
+                                                     where a single colloidal particle is immersed in water.
+                                                                                                                       two flat wells of length ℓ, separated by a thin wall, as
+                                                     The other two are theoretical studies supported by sim-
+                                                                                                                       shown in Fig. S1. One can easily check that
+                                                     ulations. We begin with the three experiments, which all
+                                                                                                                                                 Z
+                                                     use a potential at least approximately described by the                                  1 ℓ             ℓ2
+                                                     double-well form explored in the main text,                                   Var(x) =          dx x2 =     .        (S9)
+                                                                                                                                              2ℓ −ℓ           3
+                                                                                 "        2        #2
+                                                                                       x
+                                                                   V0 (x) = Eb                  −1        .   (S2)
+                                                                                      xm
+
+                                                     • Brut et al. [1–3]: The potential V0 (x), defined by
+                                                       an optical tweezer that rapidly hops back and forth
+                                                       between two positions (±xm ). The distance between            FIG. S1: Bit erasure in a flat-well potential, with τ ≫ 1. Pink
+                                                       the wells is given by xm = 0.45 µm, and the height            shaded areas represent p0 (x) at left and pτ (x) at right.
+                                                       of the energy barrier is Eb = 10 kB T . Furthermore,
+                                                       they report D = 0.25 µm2 s−1 . This leads to τ0 =               The authors showed that, if one has only control over
+                                                       Var(x)/D = 0.8 s. On the other hand, they report                the energy levels of the separate wells, the minimum
+                                                                                                                       amount of work associated with the full erasure of a
+                                                                 W            8.15 s        Var(x)                     bit is given by
+                                                                     − ln 2 ≈        = 10.3        .          (S3)
+                                                                kB T            τ            Dτ                                                                 
+                                                                                                                           W             3 Var(x) √      2
+                                                                                                                                − ln 2 =             2−1 +1 .          (S10)
+                                                       Meanwhile, one can numerically evaluate Wmin,leq from              kB T              Dτ
+                                                       Eq. (3) from the main text (see also Ref. [4]),
+                                                                                                                       On the other hand, erasure under full control can also
+                                                        Wmin          Wmin,leq               Var(x)                    be obtained using our framework. Indeed, as illus-
+                                                             − ln 2 ≈          − ln 2 = 1.80        .         (S4)
+                                                        kB T           kB T                   Dτ                       trated in Fig. S1, we have p0 (x) = 1/(2ℓ) and
+                                                                                                                                               (
+                                                                                                                                                 1
+                                                     • Gavrilov et al. [5]: The potential V0 (x) again has the                                        x<0
+                                                                                                                                       pτ (x) = ℓ                      (S11)
+                                                       form of Eq. (S2), with xm = 0.77 µm, D = 0.23 µm2                                         0 x > 0,
+                                                                                                                                     2
+
+  as the system ends up in local equilibrium in the slow-              We can also apply the protocol of Boyd et al. to a
+  driving limit. A straightforward calculation, using                  bit in a potential of the form of Eq. (S2). We choose
+  Eq. (3) from the main text (see also Ref. [4]) leads                 parameters Eb = 10 kB T , xm = 0.45 µm, D = 0.25
+  to                                                                   µm2 s−1 and ǫ = 0, to match those of Brut et al. [1].
+                                                                       With these numbers, we find
+                   Wmin          Var(x)
+                        − ln 2 =        .                  (S12)
+                   kB T           Dτ                                                                      Var(x)
+                                                                                       f1 [p0 (x)] ≈ 1312        ,       (S20)
+                                                                                                            D
+• Boyd et al. [8]: The probability distribution is always              and f2 [b(t)] is the same as in Eq. (S18). We then con-
+  kept in local equilibrium,                                           clude that
+                      (
+                        [1 − b(t)]p0 (x) x < 0                                         W                 Var(x)
+            p(x, t) =                               (S13)                                  − ln 2 = 3786        ,               (S21)
+                        b(t)p0 (x)       x > 0,                                       kB T                Dτ
+
+  where b(t) = p(x > 0, t) is the probability for the bit              which exceeds the optimal value, Eq. (S8), by a fac-
+  to be in state 1 at time t. The authors show that the                tor ≈ 2000. Similar results hold for the parameters
+  required work to erase a bit under such a constraint is              corresponding to the experiments of Yun et al. [6] and
+  given by                                                             Gavrilov et al. [5].
+
+ W
+     − ln 2 − ǫ ln ǫ − (1 − ǫ) ln(1 − ǫ) = f1 [p0 (x)] f2 [b(t)] ,
+kB T
+                                                           (S14)
+ with [? ]
+                                                                     [1] A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto, R. Dil-
+                    Z ∞      Z x      Z −x′                 ′′           lenschneider, and E. Lutz, Experimental verification of
+                 2                             p(x)p(x )                 Landauer’s principle linking information and thermody-
+  f1 [p0 (x)] =         dx       dx′      dx′′
+                D 0           0        −∞        p(x′ )                  namics, Nature 483, 187 (2012).
+                Z τ                2                                 [2] A. Bérut, A. Petrosyan, and S. Ciliberto, Detailed Jarzyn-
+                         [∂t b(t)]
+    f2 [b(t)] =     dt               .                 (S15)             ski equality applied to a logically irreversible procedure,
+                  0    b(t) − b(t)2                                      Europhys. Lett. 103, 60002 (2013).
+                                                                     [3] A. Bérut, A. Petrosyan, and S. Ciliberto, Information and
+  For the system discussed by Zulkowski and DeWeese                      thermodynamics: experimental verification of Landauer’s
+  [7], the initial density is p0 (x) = 1/(2ℓ), and one can               Erasure principle, J. Stat. Mech. 2015, P06015 (2015).
+  easily check that                                                  [4] K. Proesmans, J. Ehrich, and J. Bechhoefer, Optimal
+                                                                         finite-time bit erasure under full control, Accompanying
+                                    Var(x)                               manuscript (2020).
+                    f1 [p0 (x)] =          .               (S16)
+                                      D                              [5] M. Gavrilov, R. Chétrite, and J. Bechhoefer, Di-
+                                                                         rect measurement of weakly nonequilibrium sys-
+  On the other hand, following [8], we can set                           tem entropy is consistent with Gibbs-Shannon form,
+                                                                       Proc. Natl. Acad. Sci. U.S.A. 114, 11097 (2017).
+                        1    2  πt                                   [6] Y. Jun, M. Gavrilov, and J. Bechhoefer, High-Precision
+                 b(t) = cos           ,                    (S17)
+                        2       2τ                                       Test of Landauers Principle in a Feedback Trap,
+                                                                         Phys. Rev. Lett. 113, 190601 (2014).
+  which satisfies b(0) = 1/2 and b(τ ) = 0. This leads to            [7] P. R. Zulkowski and M. R. DeWeese, Optimal finite-time
+                                                                         erasure of a classical bit, Phys. Rev. E 89, 052140 (2014).
+                                          
+                        π 2 √      2                               [8] A. B. Boyd, A. Patra, C. Jarzynski, and J. P. Crutchfield,
+            f2 [b(t)] =        2−1 +1 .             (S18)                Shortcuts to thermodynamic computing: The cost of fast
+                        4τ
+                                                                         and faithful erasure, arXiv:1812.11241 (2018).
+                                                                     [9] f1 [p0 (x)] is different from Eq. (21) in Ref. [8] by a factor
+ Using these expressions for f1 and f2 , we find
+                                                                         2, because of a transcription error in Appendix B of that
+                        √                                                paper. In particular, a factor 2 is missed in going from the
+  W            π 2 (2 − 2) Var(x)         Var(x)                         first to the second line of the equation after (B1).
+      − ln 2 =                    ≈ 2.89         . (S19)
+ kB T                 2     Dτ             Dτ
+

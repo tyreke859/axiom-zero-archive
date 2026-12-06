@@ -1,0 +1,465 @@
+                                                     On the spacing distribution of the Riemann
+                                                     zeros: corrections to the asymptotic result
+arXiv:math/0602270v1 [math.NT] 13 Feb 2006
+
+
+
+
+                                                           E. Bogomolny†, O. Bohigas†, P. Leboeuf† and A. G. Monastra‡
+                                                        †Laboratoire de Physique Théorique et Modèles Statistiques ∗, Université de Paris XI,
+                                                                                   Bât. 100, 91405 Orsay Cedex, France
+                                                                ‡TU Dresden Institut für Theoretische Physik, 01062 Dresden, Germany
+
+                                                                                          November 19, 2018
+
+
+
+                                                                                                Abstract
+
+                                                           It has been conjectured that the statistical properties of zeros of the Riemann zeta
+                                                       function near z = 1/2 + iE tend, as E → ∞, to the distribution of eigenvalues of large
+                                                       random matrices from the Unitary Ensemble. At finite E numerical results show that
+                                                       the nearest-neighbour spacing distribution presents deviations with respect to the con-
+                                                       jectured asymptotic form. We give here arguments indicating that to leading order
+                                                       these deviations are the same as those of unitary random matrices of finite dimension
+                                                                         √
+                                                       Neff = log(E/2π)/ 12Λ, where Λ = 1.57314 . . . is a well defined constant.
+
+
+
+                                             1         Introduction
+                                             The study of connections between random matrix theory and properties of the Riemann zeta
+                                             function, ζ(z), has known recently significant developments [1]. A central point is Hugh Mont-
+                                             gomery’s (generalized) conjecture [2] that in the asymptotic limit (high on the critical line for
+                                             z = 1/2 + iE) the fluctuation properties of non-trivial Riemann zeros are the same as for the
+                                             circular unitary ensemble (CUEN ) of N × N random unitary matrices (with Haar measure)
+                                             in the limit of large dimensionality, N → ∞. In particular, the normalized pair correlation
+                                             function of the Riemann zeros with E → ∞ is conjectured to be
+                                                                                                               2
+                                                                                                      sin πs
+                                                                                                     
+                                                                                         R2 (s) = 1 −               ,                              (1)
+                                                                                                        πs
+                                             where s is the unfolded distance between zeros (i.e. the mean spacing is set to one). Andrew
+                                             Odlyzko, since the late 70’s, started accurate and extensive numerical computations of Riemann
+                                                 ∗
+                                                     Unité de recherche associée au CNRS.
+          1                                                    0.01
+
+
+
+        0.8
+                                           (a)                                               (b)
+                                                           0.005
+ p(s)
+
+
+
+
+                                                     δ p1(s)
+        0.6
+
+                                                     1110
+                                                     000
+                                                     111
+                                                     000
+        0.4
+
+
+                                                          -0.005
+        0.2
+
+
+
+         0                                                 -0.01
+              0   1         2          3         4                    0   1    2         3         4
+                            s
+                                           s                                                 s
+Figure 1: Nearest neighbour spacing distribution of the Riemann zeros located in a window near
+E = 2.5041178 × 1015 . (a) Numerical results (dots, from A. Odlyzko) compared to the asymptotic
+CUE curve (full line), almost indistinguishable. (b) Difference between the numerical result and the
+asymptotic CUE curve (dots) compared to the difference between the spacing distribution of CUE
+matrices of size N0 (Eq. (2)) and the asymptotic curve (dashed line).
+
+
+
+zeros in order to check this and other conjectures [3]. His main result is that in the limit E → ∞
+correlation functions of Riemann zeros do agree with random matrix predictions. For instance,
+in Fig. 1(a) the density distribution p(s) of spacings among consecutive zeros of ζ(z) (called the
+nearest–neighbour spacing distribution in random matrix literature) is plotted for a billion zeros
+around the 1016 -th zero. The agreement with the CUE asymptotic prediction p0 (s) (represented
+by a solid line in that figure) is remarkable.
+   It is interesting to look at the difference δp(s) = p(s) − p0 (s) between the computed and the
+conjectured distributions (see Fig. 1(b)). Though the difference is small (of order 10−2 ) it has
+a clear structure with a nontrivial s dependence.
+   One may wonder how this difference compares with the one obtained, within random matrix
+theory, between the asymptotic and a finite N calculation. To proceed, one needs a criterion
+for the size of the matrix to compare with. The simplest assumption is to choose N = N0 ,
+where
+                                                      E
+                                                        
+                                           N0 = log        .                                    (2)
+                                                      2π
+This matrix size is obtained by equating the local density of zeros at height E along the critical
+line to the density of eigenvalues of the N × N unitary matrix [4].
+   This dimensional correspondence has been successful when comparing statistical properties of
+ζ(1/2+iE) at finite E with those of characteristic polynomials of CUEN matrices of size N = N0
+[4]. The Riemann zeros in Fig. 1 are located in a window around E = 2.5041178 × 1015 , which
+gives N0 = 33.6188. The difference between the finite N (with N = N0 ) and the asymptotic
+nearest neighbour spacing distributions is represented by a dashed line in Fig. 1(b). Though
+the functional form of the correction is qualitatively correct, its amplitude is clearly too small
+(by a factor of order 20). In his paper [3], A. Odlyzko commented: ’Clearly there is structure
+in the difference graph, and the challenge is to understand where it comes from’. The purpose
+of this note is to provide some elements in this direction.
+
+
+2     Two–point correlation functions
+Let us first analyze the corrections to the asymptotic two–point function (1) for N × N random
+matrices from the circular unitary ensemble (CUEN ) and for zeros of the Riemann zeta function.
+The comparison between them will provide an effective set of rules or correspondences between
+both sequences.
+  We start first with random matrix theory. For N-dimensional unitary matrices the n–point
+correlation functions are given by [5]
+
+                             Rn(CUEN ) (x1 , . . . , xn ) = det(K(xi , xj ))|i,j=1...,n ;        (3)
+
+K(xi , xj ) is the corresponding kernel,
+                             sin(π(x − y))                  1
+             K(x, y) =                       = K0 (x − y) + 2 K1 (x − y) + O(N −4 )              (4)
+                           N sin(π(x − y)/N)               N
+where
+                                                           sin(πs)
+                                                K0 (s) =                                         (5)
+                                                              πs
+and
+                                              πs
+                                                 sin(πs) .
+                                               K1 (s) =                                          (6)
+                                               6
+In particular, the unfolded two–point correlation function takes the form
+                                                                             !2
+                                     (CUEN )               sin(πs)
+                                    R2         (s) = 1 −                          ;              (7)
+                                                         N sin(πs/N)
+the expansion (4) leads to
+                                    sin2 (πs)    1       2        (πs)2
+                                                                        sin2 (πs) + O(N −6 ) .
+              (CUEN )
+            R2          (s) = 1 −             −      sin   (πs) −                                (8)
+                                      π 2 s2    3N 2               N4
+This formula expresses the correlation function as the asymptotic result Eq. (1) plus corrections
+proportional to inverse even powers of the matrix dimension. Notice that the corresponding
+expansion for random hermitian matrices (Gaussian Unitary Ensemble) is different, it is non–
+analytic and includes a term proportional to N −1 (cf [5, 6]).
+  We now need an equivalent result for the Riemann zeros. An heuristic formula for the two-
+point correlation function for these zeros was obtained by Bogomolny and Keating in Ref.[7]
+using the Hardy-Littlewood conjecture for the distribution of prime pairs (for more details see
+[8, 9]). It states that the two-point correlation function of Riemann zeros, r2 (ǫ), is the sum of
+three terms
+                                                (diag)        (off)
+                                 r2 (ǫ) = ρ2 + r2      (ǫ) + r2 (ǫ) ,                          (9)
+where the smooth density of zeros, ρ, is asymptotically
+                                                     1     E
+                                                                         
+                                                 ρ=    log                    ,                              (10)
+                                                    2π     2π
+                   (diag)                                 (off)
+and the diagonal, r2        (ǫ), and off-diagonal, r2             (ǫ), parts are given by the following convergent
+expressions
+
+                                    1 ∂2
+                                             "                                                    #
+               (diag)                                     2
+                                                                XX ∞
+                                                                      1−r
+              r2      (ǫ) = −        2  2
+                                          log |ζ(1 + iǫ)|   + 2        2 r
+                                                                           cos(ǫr log p)                     (11)
+                                   4π ∂ǫ                        p r=1 r p
+
+and
+                                                                    (1 − piǫ )2
+                                                                      "               #
+                    (off)               1              2 i2πρǫ
+                                                               Y
+                   r2 (ǫ) =                 |ζ(1 + iǫ)| e        1−             + c.c. .                     (12)
+                                       4π 2                    p     (p − 1)2
+Here the summation and the product are taken over all primes p. In [9] it was checked that
+these formulas agree very well with Odlyzko’s results for the two-point correlation function of
+Riemann zeros.
+  The unfolded two–point correlation function is obtained by measuring distances between zeros
+in units of the local mean spacing,
+                                                                          !
+                                                          1    s
+                                                 R2 (s) = 2 r2                    .                          (13)
+                                                         ρ     ρ
+
+We are interested in the corrections to the asymptotic behavior of R2 (s) in the limit when
+E → ∞. In this limit ρ → ∞ and the argument of r2 in Eq.(13) becomes small (keeping s
+finite). Therefore, one can expand r2 (ǫ) for ǫ ≪ 1. To perform the expansion it is convenient
+to use the known series
+                                            1 X  ∞
+                                                    (−1)n
+                               ζ(1 + x) = +               γn xn ,
+                                            x n=0 n!
+where γi are the Stieljes constants, and the following auxiliary expansions:
+
+                                   ∂2 X X ∞
+                                             1−r                     ∞
+                                                                        cn ǫ2n
+                                                                    X
+                                                    cos(ǫr log p) =
+                                   ∂ǫ2 p r=1 r 2 pr                 n=0
+
+where
+                                         (−1)n X                 ∞
+                                                                    (r − 1)r 2n
+                                                  (log p)2(n+1)
+                                                                X
+                                  cn =                                          ,
+                                          (2n)! p               r=1     pr
+and
+                                         (1 − piǫ )2
+                                  "                  #
+                                                     = 1 + c0 ǫ2 + iQ ǫ3 + O(ǫ4 )
+                             Y
+                                      1−
+                              p           (p − 1)2
+with
+                                                         X  log3 p
+                                                  Q=               2
+                                                                     .
+                                                         p (p − 1)
+
+  Collecting the different terms in the expansion, one gets
+
+                              (diag)               1       (γ02 + 2γ1 + c0 )
+                             r2        (ǫ) = −           −                   + O(ǫ2 )                        (14)
+                                                 2π 2 ǫ2          2π 2
+and
+                         1 1
+                                                                          
+                  (off)
+                 r2 (ǫ) = 2   2
+                                + (γ02 + 2γ1 + c0 ) + iQǫ + O(ǫ2 ) ei2πρǫ + c.c. .           (15)
+                        4π ǫ
+The unfolded two–point correlation function takes therefore the form
+                         sin2 (πs) (γ02 + 2γ1 + c0 ) 2          Q
+          R2 (s) = 1 −      2  2
+                                  −        2 2
+                                                    sin (πs) − 2 3 s sin(2πs) + O(ρ−4 ) .    (16)
+                           π s           π ρ                  2π ρ
+Equation (16) expresses the two–point correlation function of Riemann zeros as the asymptotic
+random matrix result given by Eq. (1), plus corrections that are proportional to inverse powers
+of the average density of zeros.
+  The comparison of Eqs.(8) and (16) shows that the leading terms coincide, as conjectured by
+Montgomery. To relate sub-leading terms we proceed as follows. Up to O(ρ−4 ) in Eq. (16), the
+term of O(ρ−3 ) can be absorbed in the term of O(ρ−2 ) by rescaling the s variable. Equation
+(16) now takes the form
+                                 sin2 (πs) (γ02 + 2γ1 + c0 ) 2
+                  R2 (s) = 1 −       2 2
+                                          −        2 2
+                                                            sin (παs) + O(ρ−4 ) ,            (17)
+                                   π s           π ρ
+where
+                                              Q                        C
+                           α=1+                              =1+             ,               (18)
+                                     2πρ (γ02 + 2γ1 + c0 )         log(E/2π)
+C = Q/(γ02 + 2γ1 + c0 ) = 1.4720.... The comparison of Eqs. (8) and (17) leads to the following
+conclusions:
+
+    i) To leading order in 1/ρ the two–point correlation function of the Riemann zeros coincides
+       with that of eigenvalues of random CUEN matrices of effective dimension N = Neff , where
+                                              πρ     1       E
+                                                                      
+                                      Neff = √    =√     log               ,                 (19)
+                                               3Λ    12Λ     2π
+       where Λ ≡ γ02 + 2γ1 + c0 = 1.57314 . . ..
+
+    ii) The next-to-leading order is obtained by rescaling the variable s in the first correction
+        term according to
+                                               s → αs ,                                      (20)
+       where α is given by Eq.(18).
+
+The effective matrix size obtained from our analysis is, therefore, different from N0 (Eq. (2)),
+the relation between them being a multiplicative factor Neff = (12Λ)−1/2 N0 = 0.230158N0.
+
+
+3      The nearest–neighbour spacing distribution
+In general, to compute the nearest–neighbour spacing distribution it is necessary to know
+correlation functions of arbitrary number of points. Though for the Riemann zeros the Hardy-
+Littlewood conjecture is sufficient to obtain all correlation functions [10], the computations are
+cumbersome and for simplicity we shall use another method.
+        0.01                                                     0.002
+
+
+
+                                           (a)                                                     (b)
+       0.005                                                     0.001
+ δ p1(s)
+
+
+
+           0                                                          0
+
+
+
+
+      -0.005                                                     -0.001
+
+
+
+
+       -0.01                                                     -0.002
+               0       1              2                   3               0           1        2           3
+
+                                               s                                                   s
+Figure 2: (a) Difference between the nearest neighbour spacing distribution of the Riemann zeros and
+the asymptotic CUE distribution for a billion zeros located in a window near E = 2.5041178 × 1015
+(dots), compared to the theoretical prediction Eq.(24) (full line). The dashed line does not include
+the scaling of s. (b) Difference between the numerical values for the Riemann zeros (dots) and the
+full curve (theory) of part (a).
+
+
+
+  For CUE, the nearest–neighbour spacing distribution may be expressed as [5]
+
+                                                              d2 E(s)
+                                          p(CUEN ) (s) =                                                 (21)
+                                                                ds2
+where                                                                
+                                                         πs
+                                     
+                                               sin       N
+                                                            (j − k)
+                           E(s) = det δjk −                               , 1 ≤ j, k ≤ N .             (22)
+                                                     π(j − k)
+  Some physical arguments [11] indicate that to leading order, under quite general conditions
+deviations from standard random matrix theory in systems with no time reversal symmetry are
+reduced to a change of the kernel only, and that the correction term is the same as for CUEN
+matrices with an effective matrix size.
+  If we accept this conjecture then from the results of the previous section it follows that to
+leading order all correlation functions of the Riemann zeros are the same as those of CUEN
+matrices with effective dimension given by Eq. (19). In particular, it means that the nearest–
+neighbour spacing distribution of the Riemann zeros can be calculated as follows. First, find the
+expansion of the nearest–neighbour distribution for CUEN random unitary matrices in inverse
+powers of N, namely
+                                                     1
+                             p(CUEN ) (s) = p0 (s) + 2 p1 (s) + O(N −4 ) .                   (23)
+                                                    N
+(The fact that the first correction is of order N −2 follows from results in [6]). The expansion
+(23) is difficult to derive analytically. We have therefore computed numerically the spacing
+distribution p(CUEN ) (s) from Eqs. (21-22). The correction term is then obtained by computing
+          0.005                                        0.002
+
+
+
+                                        (a)                                              (b)
+                                                       0.001
+    δ p1(s)
+
+
+
+              0                                            0
+
+
+
+
+                                                       -0.001
+
+
+
+
+         -0.005                                       -0.002
+                  0   1            2            3               0      1            2            3
+                             s                                               s
+
+                                         s                                               s
+Figure 3: Same as in Fig. 2 but for a billion zeros located in a window near E = 1.30664344 × 1022 .
+
+
+p1 (s) = N 2 [p(CUEN ) (s) − p0 (s)] for increasing values of N. An alternative method would be to
+use a non-linear differential equation for p(CUEN ) (s) as derived in [6].
+  Second, to leading order, at a given height E above the real axis, replace in Eq. (23) N by Neff
+given by Eq. (19). Finally, we shall approximate the next-to-leading correction of p(s) according
+to the rule (20). In such an approximation the nearest–neighbour spacing distribution of the
+Riemann zeros equals the universal random matrix result, p0 (s), plus the correction δp(s),
+where
+                                               1
+                                     δp(s) = 2 p1 (αs) + O(Neff  −4
+                                                                    ).                        (24)
+                                              Neff
+Neff and α are given by Eq. (19) and (18), respectively.
+   Figure 2(a) shows the comparison between the numerical results and Eq.(24) for zeros located
+on a window around E = 2.5041178 × 1015 (as in Fig. 1). The effective matrix size is Neff =
+7.7376 (instead of N0 = 33.6188), and α = 1.0438. The agreement is quite good, and shows
+that Neff is the correct matrix size in this case. For comparison, we have plotted as a dashed
+curve the theoretical formula (24) without the rescaling of the variable s.
+   Figure 2(b) is a plot of the difference between Odlyzko’s results and the prediction (24). There
+is still some structure visible, which might be attributed to the O(Neff−4
+                                                                           ) correction. To test the
+convergence, we have made the same plot but now using one billion zeros located on a window
+around E = 1.30664344 × 1022 , which corresponds to Neff = 11.2976 (instead of N0 = 49.0864)
+and α = 1.0300 (Fig. 3(a)). Now the agreement is clearly improved. The difference between the
+prediction (24) and the numerical results, plotted in Fig. 3(b), shows a structureless remain.
+
+
+4        Conclusion
+For zeros of the Riemann zeta function located around z = 1/2 + iE, we derived an heuristic
+formula for the nearest–neighbour spacing distribution that contains finite–E corrections. We
+argued that to leading order the corrections are the same as for random matrices from the
+circular unitary ensemble of size Neff ≈ 0.230158 log(E/2π). We proposed to describe the next
+to leading order correction as a simple scaling of the dominant term.
+  Two main conjectures were used. The most important is the explicit expression for the
+two–point correlation function for the Riemann zeros (Eqs. (11) and (12)) obtained in [7]. The
+second is the statement that to leading order deviations from random matrix predictions reduce
+to a change of the kernel (4). It follows that our procedure to compute the finite–E corrections
+of the complex Riemann zeros from unitary matrices should be valid for any local statistics.
+  It is known that at finite heights E above the real axis the appropriate symmetry group of
+the Riemann zeta function is not CUEN . It has been conjectured [12] that ζ(z) is a member of
+a family obeying the symplectic symmetry USp(2N). The possible connections of our results
+with finite–E corrections associated to this symmetry deserve to be investigated.
+  We acknowledge discussions and data from A. Odlyzko.
+
+
+References
+ [1] P. J. Forrester, N. C. Snaith and J. J. M. Verbaarschot, eds, Special Issue: Random Matrix
+     Theory, J. Phys A 36 (2003) 2859-3646; F. Mezzadri, N. C. Snaith, eds, Recent Perspectives
+     in Random Matrix Theory and Number Theory, Cambridge University Press, Cambridge,
+     2005.
+
+ [2] H. L. Montgomery, The pair correlation of zeros of the zeta function, in Analytic Number
+     Theory 24 (1973) 181-193.
+
+ [3] A. M. Odlyzko, The 1022 -nd zero of the Riemann zeta function, in Dynamical, Spectral,
+     and Arithmetic Zeta Functions, M. van Frankenhuysen and M. L. Lapidus, eds., Amer.
+     Math. Soc., Contemporary Math. series 290 (2001) 139-144.
+
+ [4] J. P. Keating and N. Snaith, Random matrix theory and ζ(1/2 + it), Comm. Math. Phys.
+     214 (2000) 57-89.
+
+ [5] M. L. Mehta, Random Matrices, 2nd ed., Academic Press, New York, 1991.
+
+ [6] C. A. Tracy and H. Widom, Fredholm determinants, differential equations and matrix
+     models, Commun. Math. Phys. 179 (1996) 1-9.
+
+ [7] E. B. Bogomolny and J. P. Keating, Gutzwiller’s Trace Formula and Spectral Statistics:
+     Beyond the Diagonal Approximation, Phys. Rev. Lett. 77 (1996) 1472-1475.
+
+ [8] E. B. Bogomolny, Spectral statistics and periodic orbits, in New Directions in Quantum
+     Chaos, Proceedings of the International School of Physics “Enrico Fermi”, course CXLIII,
+     G. Casati, I. Guarneri and U. Smilansky, eds, Varenna, 2000, 333-368.
+ [9] E. Bogomolny, Quantum and Arithmetical Chaos, in Frontiers in Number Theory, Physics
+     and Geometry, Proceedings of Les Houches winter school 2003, Springer-Verlag, 2006.
+
+[10] E. B. Bogomolny and J. P. Keating, Random matrix theory and the Riemann zeros I:
+     three–and four–correlations, Nonlinearity 8 (1995) 1115-1131, ibid II: n–point correlations,
+     Nonlinearity 9 (1995) 911-935.
+
+[11] A. V. Andreev and B. L. Altshuler, Spectral statistics beyond random matrix theory, Phys.
+     Rev. Lett. 75 (1995) 902-905; S. M. Nishigaki, Level spacings at the metal-insulator tran-
+     sition, Phys. Rev. E 59 (1999) 2853-2862.
+
+[12] N. M. Katz and P. Sarnak, Zeros of zeta functions and symmetry, Bull. Am. Math. Soc.
+     36 (1999) 1-26.
+

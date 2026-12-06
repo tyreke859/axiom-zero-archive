@@ -1,0 +1,5 @@
+n including negatives 355 n negative 33
+N=355 MAD=0.017216 chi2=12.9390 p=0.113965
+counts [126, 65, 32, 29, 30, 25, 11, 18, 19]
+obs [0.3549, 0.1831, 0.0901, 0.0817, 0.0845, 0.0704, 0.031, 0.0507, 0.0535]
+electron g [('electron g factor', np.float64(-2.00231930436092))]

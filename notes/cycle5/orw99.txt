@@ -1,0 +1,735 @@
+Jumping Champions
+Andrew Odlyzko, Michael Rubinstein, and Marek Wolf
+
+
+CONTENTS
+                                          The asymptotic frequency with which pairs of primes below x
+1. Introduction                           differ by some fixed integer is understood heuristically, although
+2. The Heuristics                         not rigorously, through the Hardy–Littlewood k-tuple conjec-
+3. The Coefficients Ad,k                  ture. Less is known about the differences of consecutive primes.
+4. Additional Data                        For all x between 1000 and 1012 , the most common difference
+References                                between consecutive primes is 6. We present heuristic and em-
+                                          pirical evidence that 6 continues as the most common difference
+                                                                                       
+                                          (jumping champion) up to about x = 1.7427 1035 , where it is re-
+                                          placed by 30. In turn, 30 is eventually displaced by 210, which
+                                          is then displaced by 2310, and so on. Our heuristic arguments
+                                          are based on a quantitative form of the Hardy–Littlewood con-
+                                          jecture. The technical difficulties in dealing with consecutive
+                                          primes are formidable enough that even that strong conjecture
+                                          does not suffice to produce a rigorous proof about the behavior
+                                          of jumping champions.
+
+
+                                          1. INTRODUCTION
+                                          An integer D is called a jumping champion if it
+                                          is the most frequently occurring di erence between
+                                          consecutive primes  x for some x. Occasionally
+                                          there are several jumping champions. Since the ini-
+                                          tial primes are 2, 3, 5, 7, 11, the jumping champions
+                                          are: 1 for x = 3; 1 and 2 for x = 5; 2 for x = 7;
+                                          and 2 for x = 11. (It is clear that we only need to
+                                          consider prime values of x.)
+                                             Jumping champions for various x up to around
+                                          1000 are presented in Table 1. Initially 2 and 4
+                                          dominate, with 2 showing up more frequently than
+                                          4, and 6 showing up only a few times. However, at
+                                          x = 563, D = 6 takes over as jumping champion,
+                                          and except for x = 941, where it shares the leader-
+                                          ship with D = 4, it is the only champion at least up
+                                          to x = 1012 . One might therefore be led to conclude
+                                          that 6 should remain the jumping champion out to
+                                          in nity. However, this appears to be another of the
+                                          many number theoretic functions where the initial
+                                          behavior is misleading. We will present heuristics
+                                          that suggest that 6 does not remain a jumping cham-
+                                          pion forever.
+                                                                                             c A K Peters, Ltd.
+                                                                                1058-6458/1999 $0.50 per page
+                                                                         Experimental Mathematics 8:2, page 107
+108    Experimental Mathematics, Vol. 8 (1999), No. 2
+
+
+                                                          tools to prove it. Although Conjecture 1 is very
+      x Champion(s)                x        Champion(s)   simple and elegant, it is surprisingly deep.
+    5          12              421               26          The heuristics we develop are based on the fa-
+    7           2              431               26       mous Hardy{Littlewood k-tuple conjecture. Recall
+   11.          2.             433               2        that the twin prime conjecture says that there ex-
+     ..          ..            439               26
+   97           2              443               26       ist in nitely many primes p such that p + 2 is also
+  101          24              449               6        a prime. On the other hand, there is only a single
+  103           2              457               6        prime p such that p, p + 2, and p + 4 are all primes,
+  107          24              461               6        since at least one of these three integers is divisi-
+  109           2              463               26       ble by 3. The Hardy{Littlewood k-tuple conjecture
+  113          24              467             246        [1922] is that unless there is a trivial divisibility con-
+  127          24              479             246        dition that stops p, p + a1, . . . , p + ak from consisting
+  131           4              487             246        of primes in nitely often, then such prime tuples will
+  137           4              491
+                                 ..              4.       occur, and will even occur with a certain asympotic
+  139          24                 .               ..
+  149          24              541               4        density that is easy to compute in terms of the ai .
+  151           2              547               46       While there is a general belief that the k-tuple con-
+  157           2              557               46       jecture is true, it remains unproved.
+  163           2              563..             6.          There seems to be little hope of making any prog-
+  167          24                  .               ..     ress towards a proof of Conjecture 1 without as-
+  173          24              937               6        suming at least a quantitative form of the k-tuple
+  179         246              941               46       conjecture. However, as we will show, even assum-
+  181.          2.             947               6        ing the strongest form of that conjecture that seems
+      ..          ..           953               6
+  373           2              967               6        reasonable in view of our knowledge of prime num-
+  379          26              971               6        bers, we are still left with formidable obstacles that
+  383          26              977               6        prevent us from obtaining a complete proof of Con-
+  389           6              983 ..            6.       jecture 1. Still, in investigating jumping champions,
+  397           6                   .               ..    we are led to some nice combinatorics related to the
+  401           6          1:7427.  10  35
+                                               ? 30. ?    coecients in the k-tuple conjecture.
+  409           6                   ..               ..      A strong form of the k-tuple conjecture leads to an
+  419           6             10     425
+                                              ? 210 ?     explicit asymptotic formula for the frequency with
+         TABLE 1. Jumping champions for small x.          which an integer D appears as the di erence of con-
+                                                          secutive primes  x. This formula has some inter-
+Conjecture 1. The jumping champions are 4 and the         esting arithmetical properties, and it leads to the
+primorials 2, 6, 30, 210, 2310, . . . .                   \irregularly regular" behavior shown in Figure 1.
+                                                          Brent [1974] was the rst to suggest this formula
+The heuristics (see Section 2) suggest that 6 is the      and gave an algorithm for computing certain coe-
+jumping champion up to about x = 1:7427  1035 ,          cients that arise in it.
+where 30 becomes the jumping champion. (Harley               A conjecture that follows from Conjecture 1, but
+[1994], stimulated by a report on an early phase of       should be considerably easier to prove, and might
+our research, has independently computed this num-        conceivably be provable unconditionally, is the fol-
+ber as the point of transition between 6 and 30.) In      lowing.
+turn, 30 is displaced as jumping champion by 210          Conjecture 2. The jumping champions tend to in-
+around x = 10425 . This is substantiated by numer-          nity. Furthermore, any xed prime p divides all
+ical experimentation (see the end of Section 2 and        suciently large jumping champions.
+Table 3). It is likely that in the transition zones,
+the two contenders in all cases trade places as jump-     The rst part of Conjecture 2 was proved by Erd}os
+ing champions, but we have neither the computing          and Straus [1980] under the assumption of a quan-
+power to verify this numerically nor the theoretical      titative form of the k-tuple conjecture.
+                                                                  Odlyzko, Rubinstein, and Wolf: Jumping Champions       109
+
+
+  log10 N (x; d)
+
+    10
+
+     8
+
+     6                                                             x = 244
+
+     4
+
+     2
+           x = 220
+     0
+                          100                200                300                           400       500         2d
+  FIGURE 1. Log plot of log N (x; d), the number of jumps of length 2d between consecutive primes up to x, for
+  x = 220 ; 222 ; : : : ; 244 . Integrating (2{8) by parts and taking logarithms we see that, for xed x, the graph should
+  follow a straight line with small pertubations of size log Ad;1 (see text); this can be seen clearly in the gure. The
+  prominent bump at 2d = 210 re ects the relatively large size of A105;1 .
+   As far as we are aware, the rst question about the          2. THE HEURISTICS
+behavior of jumping champions was raised by Harry              The k-tuple Conjecture
+Nelson [1978{79] | though the term jumping cham-
+pion itself was introduced by John Horton Conway               Let 0 < m1 < m2 <    < mk . The k-tuple conjec-
+in 1993. Erd}os and Straus, motivated by Nelson's              ture predicts that the number of primes p  x such
+note, proved, under the assumption of a form of the            that p + 2m1 , p + 2m2 , . . . , p + 2mk are all prime is
+k-tuple conjecture, that jumping champions for x               P (x; m1; m2 ; : : : ; mk )
+tend to in nity with x. They also raised the ques-                                                    Z x
+                                                                                                               dt ; (2–1)
+tion of the rate at which champions tend to in n-                           C (m1; m2; : : : ; mk )            k+1 t
+                                                                                                        2 log
+ity. We answer this question in our note, assuming
+stronger conjectures, as Erd}os and Straus suggested           where
+might have to be done. Evidence suggests that the              C (m1; m2; : : : ; mk )
+size of the champion jumps from
+                                                                      = 2k (1 w(q(1        ; m1; m2 ; : : : ; mk )=q) : (2–2)
+                                                                            Y
+
+              (1 + o(1)) log x=(log log x)2                                       q             1=q)k+1
+to                                                             In Equation (2{2), q runs over all odd primes, and
+               (1 + o(1)) log x=(log log x)                    w(q; m ; m ; : : : ; mk ) denotes the number of distinct
+                                                                          1   2
+
+at the transition point, and then, as x increases,             residues of 0; m ; m ; : : : ; mk mod q. Note that if
+                                                                                          1     2
+
+slowly goes down again to                                      k = 1 then
+                                                                        C (m) = 2 q(q(q 1)2) ((qq 1)
+                                                                                      Y            Y
+              (1 + o(1)) log x=(log log x)2 :                                                                     (2–3)
+                                                                                        q
+                                                                                                    2
+                                                                                                   q jm   2)
+   Jumping champions have been thought about in-
+dependently several times since the work of Erd}os             depends only on the odd primes dividing m, and
+and Straus. We were led to look at them by Con-                C (m ) = C (m ) if and only if m and m have the
+                                                                      1               2                 1       2
+way. Meally and Leech have also asked about their              same odd prime factors (possibly raised to di erent
+behavior [Guy 1994].                                           powers).
+110   Experimental Mathematics, Vol. 8 (1999), No. 2
+
+
+   For a discussion on the k-tuple conjecture and ref-                        nicely with this binomial coecient. In fact, we
+erences to numerical computations in its support,                             show in Theorem 3 (Section 3) that for k xed,
+see [Halberstam and Richert 1974, Introduction].
+                                                                                       Ad;k+1  ( 1)k Ad;1 (2kd!) as d ! 1:
+                                                                                                                       k
+   Brent [1974; 1975] was apparently the rst one to
+study the size of the error term in the k-tuple con-
+jecture. Hardy and Littlewood did not make any                                This suggests, in conjuction with (2{6), that, for d
+predictions about its size, although the standard ar-                         large,
+guments that assume random cancellation       of vari-                                                  Z x
+                                         p
+ous terms suggest it should be about x for each                                      N (x; d)  Ad;1 exp( 2d=                log t) dt  (2–8)
+                                                                                                                     log t2
+
+k-tuple. Brent's computations [1975, Table 4] sup-                                                        2
+
+
+port this suggestion for tuples p; p +2 where we nd                           should approximate well the number of gaps of size
+a remainder with roughly half as many digits as the                           2d up to height x. However, not only does d have
+main term. See also the comment following (2{7).                              to be large for this to be a good approximation, but
+                                                                              x has to be large compared to d, and this restricts
+The Heuristics                                                                the range in which we may use (2{8).
+Let N (x; d) be the number of primes p  x such                                   The presence of the Ad;1 factor in (2{8) indicates
+that p + 2d is the smallest prime > p. By inclusion-                          that, in order to make N (x; d) huge, it is preferable
+exclusion we have, for each K = 0; 1; : : : ,                                 for d to have many small prime factors. On the other
+                                                                              hand, the exp( 2d= log t) term in the integrand tells
+             2K
+             X                           X                                    us that amongst all d that produce the same value
+N (x; d)          ( 1)k                          P (x; m ; : : : ; mk ; d)
+                                                           1                  for Ad;1 , the smallest one wins. More precisely, let
+             k=0                   <m1 <<mk <d
+                                                                                                   2d1 = 2a0 pa11    paj j ;
+                               0
+                                                                     (2–4)
+and                                                                                                2d2 = 2p1    pj ;
+             K +1
+             X
+             2
+                                         X                                                         2d3 = 2  3    qj ;
+N (x; d)          ( 1)k                          P (x; m ; : : : ; mk ; d)
+                                                                              where ai  1, the pi 's are odd primes, and qj is the
+                                                           1
+             k=0               0   <m1 <<mk <d
+                                                                     (2–5)    j -th odd prime (q1 = 3, q2 = 5, and so on). Note
+(here the k = 0 term is P (x; d)). So it is natural to                        that d3  d2  d1 .
+compare N (x; d) with                                                             Formula (2{8) tells us that, for d3 large enough,
+                                                                              we should expect
+                             M
+                          Z xX
+                                           Ad;k dt                                                 N (x; d2 )  N (x; d1)
+                                         logk t
+                                             +1
+                                                                     (2–6)
+                           2       k=1                                        (because Ad2 ;1 = Ad1 ;1 but d2  d1 ), and N (x; d3) 
+where M is a positive integer and                                             N (x; d2 ) (because Ad3 ;1  Ad2 ;1 and d3 < d2 ). So we
+                                     X                                        see that primorials are favored.
+Ad;k = ( 1)k     +1
+                                                  C (m ; : : : ; mk ; d)
+                                                       1            1             Furthermore, integrating Formula (2{8) by parts,
+                      0   <m1 <<mk 1 <d                                    we nd that N (x; 3    qj+1 ) should begin to overtake
+                                                                     (2–7)    N (x; 3    qj ) roughly when
+(here Ad;1 = C (d)).                                                                qj+1 1 exp 2  3    qj+1 > exp 2  3    qj ;
+  Computations of Brent [1974] indicate that tak-
+ing all the terms in (2{6) (that is, choosing M so                                  qj+1 2              log x                     log x
+that Ad;M +1 = 0) approximates N (x; d) to within                             that is, roughly when
+O(x1=2). This can be seen in [Brent 1974, Table 2],                                   x > exp(2  3    qj (qj+1 1)(qj+1 2)):
+which shows an agreement between theoretical ap-
+proximation and reality to roughly half the decimal                               These considerations justify Conjecture 1, at least
+places.                                                                      for suciently large gaps (and very large x). For
+  Now, the sum in (2{7) runs over kd 11 terms and it                          smaller d, rather than using (2{8), we could use the
+would not be unreasonable to guess that Ad;k grows                              rst few terms of (2{6) to study N (x; d).
+                                                                 Odlyzko, Rubinstein, and Wolf: Jumping Champions    111
+
+
+  For example, A1;1 = A2;1 , and A2;2 = 0 (since              Further, in the intervals [10400 ; 10400 + 107 ] we nd
+there are no triplets of primes p; p + 2; p + 4 other         that gaps of size 30 and 210 show up 50 and 33
+than 3; 5; 7). Hence both N (x; 1) and N (x; 2) should        times, respectively, and 26 and 34 times in the in-
+be very close to                                              terval [10450 ; 10450 +107 ]. These last results are only
+                           Z x                                roughly indicative of true behavior, since sample
+                    A;             dt :                       sizes are so small. In fact, in our data for 10450 ,
+                      11
+                            2    log t
+                                   2
+                                                              198 appears to be the champion, as it shows up as
+This explains why 4 also appears as a champion.               a gap of consecutive primes 40 times!
+   We can also determine roughly when 30 will take               Section 3 is devoted to studying the coecients
+over from 6 as champion, and when 210 will rst                Ad;k that appear in (2{6).
+beat 30. Using the coecients from [Brent 1974] to
+compute (2{6) with all the terms (M = 2 when 2d =             3. THE COEFFICIENTS Ad,k
+6 and M = 8 when 2d = 30), we nd that 30 should
+take over as champion roughly at x = 1:7427  1035.           We turn now to the problem of estimating the co-
+Further, taking M = 4 terms in (2{6), predicts that           ecients Ad;k that appear in (2{6). In this section
+210 will rst begin to beat 30 sometime in the in-             we use the O-notation: a = O(b) is equivalent to
+terval 10425 < x < 10426 . Numerical experimenta-             jaj  K jbj for some constant K , and a = Oc(b) is
+tion substantiates these claims. We used Maple's              equivalent to jaj  K (c) jbj for some K (c).
+probable prime function to test intervals of length              We can prove (unconditionally)
+107 . If all the probable primes that this function           Theorem 3. Let 1  k  c log log d, where c is a
+produced for us are indeed prime, then in the in-             constant . Then
+terval [1030 ; 1030 + 107 ] there are 5278 gaps of size
+6, and 5060 gaps of size 30, whereas in the interval
+[1040 ; 1040 + 107 ] there are 3120 gaps of size 6 and            Ad;k = Ad;k 2kd (1 + Oc (k= log log d))
+                                                                       +1                                           (3–1)
+3209 gaps of size 30. (Note that even if some of
+the probable primes we found are not prime, it is             Remark. Numerical data suggest (see Figure 2) that
+extremely likely there are few of them, so the statis-        the 1 + Oc (k= log log d) in this formula can be re-
+tics we produce would not be noticeably a ected.)             placed by 1 + O(k log d=d) or even 1 + o(k log d=d).
+             1:6
+
+             1:4
+
+             1:2
+
+                1
+
+             0:8
+
+             0:6
+                           50               100          150         200         250        300       350
+  FIGURE 2. A   gure substantiating      the   remark  that follows (3{1). It shows (superimposed on one another) the
+  graphs of d versus k1 + 21d AAd;kd;k+1 logd d , for k = 1; 2; 3. According to the remark, these graphs should all be
+  bounded. The picture suggests that they not only are bounded, but, for xed d, deviate from some constant
+  value by an amount proportional to 1=k.
+112      Experimental Mathematics, Vol. 8 (1999), No. 2
+
+
+Proof. First observe that if Ad;k = 0 then Ad;k+1 = 0               But
+and the theorem holds trivially. (Ad;k = 0 implies                       X 1             1
+                                                                                         X    1 < Z 1 dt =                 1       1
+that all p, p + 2m1 , . . . , p + 2mk 1, p + 2d tuples                         qm <           nm       d    tm        (m       1) dm 1 ;
+are ruled out. Hence, so are all the p, p + 2m1 , . . . ,                q>d          n=d+1
+p + 2mk , p + 2d tuples, because each one contains                  so
+(many) p, p +2m1 , . . . , p +2mk 1 , p +2d subtuples).                                           1                               
+                                                                           1 > P2 > exp
+                                                                                                   X        1        (k + 2)m 1
+Therefore, assume Ad;k =    6 0. To shorten the nota-                                              m=2 (m       1)     dm      1
+
+tion, we set wr;s (q; d) = w(q; mr ; mr+1; : : : ; ms ; d).
+From (2{2) and (2{7) we have                                                     = 1 k +d 2 ;
+                      P Q                          
+                 2              q 1 w1;k (q; d)=q                   for k + 2 < d, which is to say
+Ad;k+1 = P 0<m      <m1 <
+                        k <d
+  Ad;k              Q                                    :                            P2 = 1 + O(k=d);                  (3–6)
+                       q 1 w1;k 1 (q ; d)=q (1 1=q )
+              0<m <
+              <mk 1 1 <d                                            for k + 2 < d. In fact, a better estimate is not hard
+                                                                    to establish. Since (3{6) contributes less than the
+(If k =Q1, the sum in the
+                        denominator has a single                   error claimed in the theorem, we omit the proof and
+term, q 1 w(q; d)=q (1 1=q).) If q > d, we have                     simply state that
+w1;k (q; d) = k + 2 and w1;k 1 (q; d) = k + 1. So the                                                               
+quotient above is                                                                   k
+                                                                       P2 = 1 d log d + O d log d +  1          k      ; (3–7)
+                                                                                                            d log2 d
+                       Ad;k = 2P P ;
+                           +1
+
+                        Ad;k            1   2               (3–2)   for k < d=2.
+                                                                      Next, consider P1 . On scrutinizing (3{3), we see
+with                                                                that each term in the denominator may be matched
+                      P    Q                            
+                                qd 1   w ;k (q; d)=q
+                                            1
+                                                                    with terms in the numerator. We write
+                 <m <                                                       P           P       Q                         
+ P =             <mk1<d
+                  0
+                                                                                                     q d 1 w0;k 1 (q; d)=q
+              P     Q                                                        0<m1 <  0<m0 <d
+                      qd 1       w ;k (q; d)=q (1 1=q)
+                                                                    P1 = k1 <mP
+     1
+                                    1   1                                      k 1 <d m0 6=m1 ;:::;mk 1
+          0<m1 <                                                                    Q
+          <mk 1 <d
+                                                                                <m <  qd (1 w1;k 1 (q ; d)=q ) (1 1=q )
+                                                                                mk 11 <d
+                                                                                0
+                                                            (3–3)
+                                                                                                                                       (3–8)
+and
+                  Y   (1 (k + 2)=q)                                 and claim that each inner sum in the numerator is
+         P =                              :                         approximately d times its corresponding term in the
+               q>d (1 1=q )(1 (k + 1)=q )
+          2                                                 (3–4)
+                                                                    denominator. More precisely, we show that, for k 
+P poses little diculty and is easily estimated by
+ 2
+                                                                    c log log d, with c a constant,
+using the Taylor series for log(1 x),                                     X         Q                        
+                                                                                      qd 1 w0;k 1 (q ; d)=q
+          1                                                            0<m0 <d
+            X X 1  k +2 m  k +1 m 1 
+P = exp                                                             m0 6=m1 ;:::;m
+                                              m ;
+                                                                                   k 1
+ 2
+            m q>d =2
+                     m       q        q     q                            = d(1 + Oc (k= log log d))
+                                                                                                               
+for k + 2  d.
+                                                            (3–5)
+                                                                             Qqd 1 w1;k 1(q; d)=q (1 1=q): (3–9)
+  Now 0 < (k + 2)m (k + 1)m 1 < m(k + 2)m 1 ,                       The theorem would then follow on combining (3{9)
+for m  2, which can be seen by writing                             with (3{8), (3{6), and (3{2). Q
+(k + 2)m (k + 1)m                                                     To prove (3{9), break up qd into two pieces.
+                                                                    Let d  15 satisfy
+    = (k +2)m 1 +(k +2)m 2 (k +1)+    +(k +1)m 1 :
+                                                                                3  5    qa  d < 3  5    qa+1 ; (3–10)
+Hence
+                   1
+                     X               X 1
+                                                                   and write          Y         Y      Y
+      1 > P > exp        (k + 2) m 1
+                                               :                                             =                   :      (3–11)
+                                                q>d q
+              2                                         m
+                            m=2                                                            qd     qqa 1 qa qd
+                                                                                Odlyzko, Rubinstein, and Wolf: Jumping Champions         113
+
+
+By the Prime Number Theorem,                                                  But
+                           qa  log d:                               (3–12)
+                                                                                    Y        1 (k + 2)=q             
+                                                                                                                         Y
+                                                                                                                              fq
+                                                                                 qa qd (1 1=q )(1 (k + 1)=q ) qa qd
+  Now, if the right-hand side of (3{9) is zero (this
+happens if w1;k 1 (q; d) = q for some q  d) then                                                                     (1 11=q )L :
+                                                                                                                                 a
+so is the left-hand side (since then w0;k 1 (q; d) also
+equals q), and (3{9) is trivially true. So, assume                            The left-hand side above is roughly of the same
+that this isn't the case and consider                                         form as (3{4), and by (3{6), it is 1 + O(k=qa) =
+           X            Y        Y                                            1 + O(k= log d), (so long as k < (qa 2)  log d).
+                                      fq (m ; : : : ; mk ; d);
+                                                 0               1            Meanwhile,
+        <m0 <d qqa 1 qa qd
+       0
+   m0 6 m1 ;:::;mk 1                                                                  1        O(L=qA )
+                                                                               (1 1=qa )L = e
+      =
+                                                                     (3–13)
+where                                                                                       = eO(k= log log d) = 1 + Oc (k= log log d) ;
+fq (m ; : : : ; mk ; d) = (1 w(1 w (;kq; d)(=q
+      0             1
+                                            q; d)=q) :
+                                             0       1
+
+                                               ) (1 1=q)
+                                                                              assuming k  c log
+                                                                                               Q
+                                                                                                  log d, with c a constant. There-
+                                      1   ;k 1                                fore, pulling out qa qd fq from (3{14), we get
+To simplify things, (3{13) may be written as                                  S = (1 + Oc (k= log log d))
+d Y                                                                                            d
+X               Y
+                        fq (m ; : : : ; mk ; d) k
+                                                             Y    1 :                          X      Y
+                                                                                                            fq (m ; : : : ; mk ; d); (3–17)
+                                                             qd 1=q
+                                                                1
+                             0               1                                                                       0             1
+m0 =1 qqa 1 qa qd                                                                          m0 =1 qqa 1
+The second term above is O(k log d) (in fact, by a                            for k  c log log d. Next, write
+theorem of Mertens [Ingham 1932], it contributes                                            d = (3  5    qa 1 ) + = Q + ;
+ k2 e log d) and will be overshadowed by the rst
+term. So, let                                                                 where, by (3{10), ; 2 Z ,  qa , and 0                      <
+           d                                                                  3  5    qa 1 . Then break up the sum over m0 :
+           X     Y       Y
+  S=                             fq (m ; : : : ; mk ; d): (3–14)
+                                      0                  1                                        d
+                                                                                                  X          Q
+                                                                                                             X           d
+                                                                                                                         X
+          m0 =1 qqa 1 qa qd                                                                           =           +         :
+                                                                                                 m0 =1       m0 =1       Q+1
+Our goal is to show S = d(1 + O(k= log    Q
+                                             log d)). We
+  rst estimate the contribution from qa qd . The                            The contribution of the second sum on the right is
+value of w0;k 1 (q; d) is                                                     O( log log d), as can be seen from
+                                                                                          Y           Y
+w1;k 1 (q; d)                                                                                   fq       1=(1 1=q):
+                                                                                             qqa 1       qqa 1
+           if q j m0 (m1 m0 )    (mk 1 m0 )(d m0 ),
+w1;k 1 (q; d) + 1 otherwise.                                                  But < d=qa = O(d= log d), so the contribution
+                                                                              to (3{17) from this sum is O(d log log d= log d). To
+For most q (when k is small compared to d) the                                complete our proof we show that
+latter holds. In fact, let                                                    Q
+                                                                            X      Y
+            q such   that  qa  q   d and q divides                                         fq (m ; : : : ; mk ; d) = Q
+  L = # m (m m )    (m                              :                      m0 =1 qqa 1
+                                                                                                  0             1
+
+               0   1     0        k 1 m0 )(d m0 )                                                                    = d(1+ O(1= log d)):
+                                                                     (3–15)
+Now, m0 (m1 m0 )    (mk 1 m0 )(d m0 ) < dk+1,                                                                                       (3–18)
+so qaL < dk+1. Hence, from (3{12),                                            This in combination with all our other estimates will
+                                            
+                                                                              establish the theorem.
+                            k log d :
+                     L = O log                                                  To prove (3{18), break up the range of summation
+                               log d                                 (3–16)
+                                                                              m0 = 1; : : : ; Q into blocks of length Q (there are
+114          Experimental Mathematics, Vol. 8 (1999), No. 2
+
+
+  such blocks). Each block contributes the same                                                   Remarks. Gallagher [1976] studied the combinatorics
+amount to (3{18) because                                                                          of a related problem,P
+                                                                                                                          essentially that of the asymp-
+             Y                                                                                    totics of the sum dM Ad;k . His method can be
+                  fq (m0; : : : ; mk 1; d)                                                        adapted for our problem, albeit with messier combi-
+                         qqa 1                                                                   natorics. The remainder term obtained grows very
+depends only on the values modulo Q of its argue-                                                 quickly with k (though for small k, his method pro-
+ments. Next, we show by induction on a that                                                       vides a stronger result). On the other hand, The-
+        q1 
+           X   qa 1 Y                                                                             orem 3 can be used, along with Corollary 5 below
+                              fq (m ; : : : ; mk ; d) = Q:
+                                         0                       1                       (3–19)   andPsummation by parts, to obtain the asymptotics
+         m0 =1 qqa 1                                                                             of dM Ad;k (though, they are not needed for the
+If a 1 = 1, our sum is                                                                            champions problem).
+                          q1
+                          X
+                                                                                                  To establish Corollary 5 we rst give a general count-
+                                 fq1 (m ; : : : ; mk ; d)                                (3–20)   ing formula which is useful for averaging certain
+                                                                                                  types of products. As usual fxg = x bxc will
+                                             0                       1
+                         m0 =1
+We nd that (3{20) sums to                                                                         denote the fractional part of x, and empty products
+                                                                                                  are taken to be 1.
+w1;k 1 (q1; d) 1 11=q                                                                             Theorem 4. Let S be a set of pairwise relatively prime
+                      1
+                                                                                                  positive integers , and let f be a complex valued func-
+ + (q1 w1;k 1 (q1 ; d)) (1 1 w (w1;k(q 1;(dq)1=q
+                                              ; d) + 1)=q ;
+                                                  )(1 1=q )
+                                                                                                  tion on this set . Then
+                                                      ;k 1                                         M Y
+                                                                                                                             1 + 1 (f (a) 1)
+                                                     1               1           1            1
+                                                                                                  X                    Y                    
+which equals q1 . Now say that (3{19) has been                                                             f (a) = M                     a
+proved for a 1 and consider the a case                                                            d=1 ajd                  aM
+                                                                                                      a2S                  a2S
+                        1 qa Y
+                       qX                                                                                                        Xn          M   oY
+                                                                                                                                                         (f (a) 1);
+                                        fq (m ; : : : ; mk ; d):
+                                                 0                       1
+                                                                                                                                         Q
+                                                                                                                                             a2 a a2
+                       m0 =1 qqa                                                                                                
+Group the m0 's according to their values modulo qa                                               where  ranges over all nite non-empty subsets of
+                                                                                                  S whose elements are at most M .
+     qa q1 X
+     X        qa 1 1 Y
+                                    fq (nqa + n ; m ; : : : ; mk ; d):                            This formula can be derived using an inclusion-ex-
+                                                                                                  clusion argument as in the sieve of Eratosthenes.
+                                                         0           1               1
+     n0 =1      n=0          qqa
+Now, because fqa only depends on its values modulo                                                Corollary 5.
+qa, the expression above is                                                                       M
+                                                                                                  X                   Y  q(q 2)
+qa                                                                                                      Ad; = 2M
+                                                                                                                     q>M (q 1)
+X                                                                                                         1                          2
+        fqa (n ; m ; : : : ; mk ; d)
+                   0     1                   1
+                                                                                                  d=1
+n0 =1                                                                                                            (X
+                                                                                                                   M) 1 X                
+                                                                                                              A1;1                M                      1
+         
+              q1 X
+                    qa 1 1 Y
+                                         fq (nqa + n ; m ; : : : ; mk ; d):                                        i=1 q1 < q1    qi (q1      2)    (qi 2) :
+                                                                 0       1                1                            <qi M
+                       n=0 qqa 1
+                                                                                                  This implies
+As n runs from 0 to q1    qa 1 1, the value of nqa +                                                           M
+                                                                                                                  X
+n0 runs over the complete set of residues modulo                                                                         Ad; = 2M + O(log M ):
+q1    qa 1 , since qa is relatively prime to q1    qa 1 .                                                    d=1
+                                                                                                                           1
+
+
+Hence the inner sum is, by our induction hypothesis,                                              Proof. The rst part of the corollary follows from
+equal to q1    qa 1 , so the expression above equals                                           Theorem 4 and formulas (2{7) and (2{3).
+                   qa
+                   X                                                                                The second part follows by noting that
+q    qa
+ 1             1           fqa (n ; m ; : : : ; mk ; d)
+                                    0        1                       1                                       Y q (q 2)
+                   n0 =1
+                                                                                                                  q        = 1 + O(M 1 );
+                                             = q    qa qa = Q: 
+                                                             1               1                              q>M (     1) 2
+                                                               Odlyzko, Rubinstein, and Wolf: Jumping Champions     115
+
+
+and (M ) 1           
+                                                             x = 10 . Note, however, that, at x = 10 , the
+                                                                     425                                      450
+
+      X X       M                          1                 apparent champion seems to be 2d = 198, which
+  0          q    q (q             2)    (qi 2)       shows up 40 times! Such are the dangers of working
+         i=1 q1 <           i
+                                                             with small samples.
+                       1           1
+             <qi M
+               1 + q 1 2 = O(log M ):
+         Y                
+     <                                                      REFERENCES
+         qM
+This corollary was also proved in [Bombieri and Dav-         [Bombieri and Davenport 1966] E. Bombieri and H. Dav-
+enport 1966, p. 10], but with O(log2 M ) instead of             enport, \Small di erences between prime numbers",
+                                                                Proc. Roy. Soc. Ser. A 293 (1966), 1{18.
+O(log M ) for the remainder, and, with the stronger
+remainder, in [Montgomery 1971, Lemma 17.4].                 [Brent 1974] R. P. Brent, \The distribution of small gaps
+                                                                between successive primes", Math. Comp. 28 (1974),
+                                                                315{324.
+4. ADDITIONAL DATA
+                                                             [Brent 1975] R. P. Brent, \Irregularities in the distri-
+Table 2 compares two estimates for N (x; d) at x =              bution of primes and twin primes", Math. Comp. 29
+1012 . The rst estimate was computed using (2{6)                (1975), 43{56. Correction in 30 (1976), 198.
+with M = 4. The second was computed using (2{8).             [Erd}os and Straus 1980] P. Erd}os and E. G. Straus,
+The table shows that the higher terms in (2{6) are              \Remarks on the di erences between consecutive
+important for estimating N (x; d) if d is allowed to            primes", Elem. Math. 35:5 (1980), 115{118.
+grow (notice that the middle column gives a good             [Gallagher 1976] P. X. Gallagher, \On the distribution of
+approximation roughly up to d = 18). Brent [1974]               primes in short intervals", Mathematika 23:1 (1976),
+has observed this fact. His computations also show              4{9. Corrigendum in 28:1 (1981), 86.
+that taking all the terms in (2{6) gives numbers that
+agree very well with N (x; d). This is what (2{8)            [Guy 1994] R. K. Guy, Unsolved problems in number
+attempts to do (in closed form). However, d needs               theory, Second ed., Springer, New York, 1994.
+to be large for (2{8) to be a good approximation             [Halberstam and Richert 1974] H. Halberstam and H.-E.
+and x has to be large compared to d (though, even               Richert, Sieve methods, London Mathematical Society
+for small d and x not too huge, the table reveals               Monographs 4, Academic Press, New York, 1974.
+that (2{8) gives a decent, uniform approximation to          [Hardy and Littlewood 1922] G. H. Hardy and J. E.
+N (x; d)).                                                      Littlewood, \Some problems of `partitio numerorum',
+  Figure 3 plots N (x; d) log2 (x)=x versus x, for var-         III: On the expression of a number as a sum of primes",
+ious values of d, with emphasis on the primorials               Acta Math. 44 (1922), 1{70. Reprinted as pp. 561{630
+2d = 6 and 2d = 30. (The log2 (x)=x factor was in-              in Collected Papers of G. H. Hardy, vol. 1, Oxford
+cluded to stabilize the curves.) The picture shows              Univ. Press, 1966.
+6 dominating as champion for x > 941, presumably             [Harley 1994] R. Harley, \Some estimates by Richard
+until roughly x = 1:7427  1035.                                Brent applied to the \high jumpers" problem", 1994.
+  Table 3 on page 117 shows the number g2d (x)                  See http://pauillac.inria.fr/~harley/wnt.html.
+of gaps of size 2  2d  240 presumed to lie in              [Ingham 1932] A. E. Ingham, The distribution of
+the intervals [x; x +107 ], for x = 1030 , 1040 , 10400 ,       prime numbers, Cambridge tracts in mathematics and
+10450 . These values of x are chosen to illustrate              mathematical physics 30, Cambridge Univ. Press,
+the predicted transitions. At x = 1030 , g6 (1030 ) =           Cambridge, 1932. Reprinted by Stechert-Hafner, New
+5278 dominates g30 (1030 ) = 5060, but g30 (1040 ) =            York, 1964; Cambridge Univ. Press, 1990.
+3209 beats g6 (1040 ) = 3120. Next, g30 (10400 ) =           [Montgomery 1971] H. L. Montgomery, Topics in
+50 and g210 (10400 ) = 33, but g30 (10450 ) = 26 and            multiplicative number theory, Lecture Notes in Math.
+g210 (10450) = 34. These numbers are consistent with            227, Springer, 1971.
+our predictions that 30 begins to beat 6 as cham-            [Nelson 1978{79] H. Nelson, \Problem 654", J. Rec.
+pion near x = 1035 , and that 210 rst beats 30 near             Math. 11 (1978{79), 231.
+116         Experimental Mathematics, Vol. 8 (1999), No. 2
+
+
+N (x; d) log2 (x)=x
+       2                                                                                                               2d = 6
+
+
+      1:5
+
+
+       1
+
+
+      0:5
+                                                                                                                       2d = 30
+       0                                                                                                                 x
+                        101               102               103                    104              105              106
+  FIGURE 3. N (x; d) log2 (x)=x as a function of x, for 2d = 2; 4; : : : ; 30 (in order or increasing x-coordinate of starting
+  point: 2d = 2, 4, 6, 8, 14, 10, 12, 18, 20, 22, 24, 16, 26, 28, 30; in order of decreasing y-coordinate along the
+  right-hand edge: 2d = 6, 2, 4, 12, 10, 8, 18, 14, 16, 24, 20, 22, 30, 28, 26). The two curves in bold represent
+  2d = 6 and 2d = 30.
+
+      d         N (1012 ; d)    (2{6); M =4          (2{8)           d      N (1012 ; d)     (2{6); M =4          (2{8)
+       1       1870585221       1870559866:       1734571973:        26     299020127           19357608:      287761502:
+       2       1870585458       1870559866:       1608489045:        27     511589763          117485659:      489342519:
+       3       3435528229       3435458600:       2983176210:        28     276101593          190236598:      272337270:
+       4       1573331564       1573293311:       1383199071:        29     238482555          159446866:      218306665:
+       5       2052293026       2052377278:       1710267841:        30     521616486          872270696:      520705710:
+       6       2753597777       2753698149:       2379035785:        31     173395125          542475987:      187370709:
+       7       1556469349       1556538305:       1323739864:        32     174696822          466395227:      168010801:
+       8       1202533145       1202481778:       1023002316:        33     337881160         1472349367:      346327794:
+       9       2246576317       2246300116:       1897433561:        34     144475047          901708546:      154203810:
+      10       1298682892       1297504207:       1173113388:        35     209257685         1446734637:      214563934:
+      11       1105634145       1104842257:        906625819:        36     225244356         2345640221:      248794573:
+      12       1754011594       1748689938:       1513472556:        37     112410088         1279821387:      118692508:
+      13        866077378         860228350:       765617165:        38     103953673         1562442677:      113342851:
+      14        946685406         940272873:       781065469:        39     202872036         3480363786:      216657899:
+      15       1803413614       1768917778:       1609765148:        40     109107891         2536053455:      122824166:
+      16        596278790         571983719:       559868265:        41      79287666         2097549341:       87646234:
+      17        629634308         602935653:       553874113:        42     169541709         5569989899:      190259148:
+      18       1069300358         994461819:       963192792:        43      63992940         2740157702:       75335519:
+      19        520188423         469051756:       472946539:        44      67022921         3106662564:       75804586:
+      20        626694626         549365467:       552378496:        45     141957467         8653244845:      168777258:
+      21        979052296         757589403:       922195739:        46      49878328         3851360864:       61511925:
+      22        414087760         277381704:       395992947:        47      46375798         3982359526:       55682088:
+      23        366906343         217998577:       346302520:        48      83989444         8412724248:      101068993:
+      24        651790197         305395231:       613209321:        49      45681754         5553974513:       56258792:
+      25        386726111          71637118:       379182356:        50      48416676         6460114606:       57992596:
+                                     TABLE 2. A comparison of two estimates for   N (1012 ; d).
+                                                                Odlyzko, Rubinstein, and Wolf: Jumping Champions   117
+
+
+
+
+ 2d         g2d (10k ) for k =            2d         g2d (10k ) for k =             2d        g2d (10k ) for k =
+        30       40      400 450                 30       40       400 450                 30      40    400 450
+  2    2769     1539      25 11           82     932      654       12 12           162    509     582    27 16
+  4    2772     1473      20 29           84    1982     1582       44 20           164    264     297    16 13
+  6    5278     3120      32 26           86     882      674       18 12           166    252     247    11 15
+  8    2630     1520      17 13           88     835      652       12   8          168    619     622    44 24
+ 10    3462     1998      15 19           90    2119     1664       49 29           170    328     389     8   8
+ 12    5016     2761      37 28           92     769      634       13 11           172    247     235    13 12
+ 14    2900     1644      19 18           94     813      609       12 12           174    466     550    28 25
+ 16    2392     1397      20 13           96    1452     1101       19 22           176    242     239    17 11
+ 18    4578     2681      27 17           98     804      648       25 14           178    225     233     9 15
+ 20    2866     1760      23 11          100     916      706       27 16           180    526     641    27 26
+ 22    2450     1460      14 22          102    1392     1118       27 18           182    255     273    20 16
+ 24    4305     2544      25 24          104     692      559       10   9          184    205     211    10   7
+ 26    2241     1315      23 12          106     672      532       21   9          186    372     386    29 19
+ 28    2410     1472      21 10          108    1207     1047       33 15           188    180     206    11 10
+ 30    5060     3209      50 26          110     884      705       18 21           190    240     279    13 16
+ 32    1828     1217      17 13          112     707      631       15 19           192    342     413    22 16
+ 34    1938     1257      18   9         114    1145      967       24 15           194    161     186    11 10
+ 36    3518     2268      19 22          116     567      432       16 14           196    215     243    13   9
+ 38    1758     1129      17 15          118     512      471       22   4          198    323     423    33 40
+ 40    2260     1397      20 19          120    1285     1162       40 30           200    207     234    13 16
+ 42    3718     2536      25 24          122     447      439       17 12           202    130     154     7   6
+ 44    1798     1124      13 13          124     463      436       13   5          204    305     354    36 21
+ 46    1655     1066       6 14          126    1051     1011       28 22           206    151     170    12   5
+ 48    2919     1974      32 21          128     466      408        8   6          208    152     190    11 16
+ 50    1968     1255      18 12          130     647      595       14 17           210    438     512    33 34
+ 52    1475     1068      19   9         132     892      831       25 23           212    112     159     8   7
+ 54    2748     1826      23 21          134     380      367       11 10           214    121     155    14 12
+ 56    1557     1051      18 14          136     406      361       10 15           216    212     301    27 25
+ 58    1312      924      11 11          138     765      802       18 16           218     99     149    10   6
+ 60    3305     2269      38 30          140     598      543       19 17           220    173     208    24 14
+ 62    1270      825      15   8         142     369      345       10   8          222    222     300    14 24
+ 64    1214      863      13   8         144     662      664       32 16           224    139     156    14 14
+ 66    2588     1739      29 17          146     333      318        9   9          226    113     131    11 11
+ 68    1107      816       8 14          148     336      361       15 15           228    216     292    28 27
+ 70    1658     1231      21 18          150     876      833       37 29           230    129     169    19 11
+ 72    2008     1456      25 25          152     311      332       15 15           232     95     103    15   4
+ 74     984      785      14 13          154     398      418       20 13           234    184     251    20 20
+ 76    1036      777      13   8         156     650      629       26 23           236     87     116    14 15
+ 78    2130     1588      28 25          158     286      302       10 12           238     97     160    14 10
+ 80    1238      940      25 15          160     364      369       17 12           240    211     276    33 23
+TABLE 3. Gap histograms. The columns show the presumed value of     g2d (x) = N (x +107; d) N (x; d) (as calculated
+by Maple's probabilistic prime function), for values of 2d in the range 2  2d  240.
+118   Experimental Mathematics, Vol. 8 (1999), No. 2
+
+
+Andrew Odlyzko, AT&T Labs { Research, 180 Park Avenue, Florham Park, NJ 07932, United States
+ ([email redacted])
+Michael Rubinstein, Department of Mathematics, University of Texas, Austin, TX, 78712, United States
+ ([email redacted])
+Marek Wolf, Institute of Theoretical Physics, University of Wroclaw, pl. M. Brona 9, Wroclaw, PL-50-204, Poland
+ ([email redacted])
+
+
+Received February 2, 1998; accepted July 6, 1998
+

@@ -1,0 +1,20 @@
+/workspace/axiom-zero/notes/cycle7/h53_followup.py:105: RuntimeWarning: overflow encountered in multiply
+  scaled_ext = np.abs(vals) * (10.0 ** K_ext.astype(float))
+Base: N=355 MAD=0.0172160205 counts=[126, 65, 32, 29, 30, 25, 11, 18, 19]
+Integer random K∈[-20,20]: digits identical 355/355; different 0; nonfinite/zero 0
+  MAD after=0.0172160205 counts=[126, 65, 32, 29, 30, 25, 11, 18, 19]
+Extreme |K|=300: nonfinite/zero=48/355 (float64 overflow risk)
+Continuous U~Unif(-1,1), 200 seeds: MAD mean=0.012307 med=0.012031 [0.004618,0.023865] frac<base=0.930 PASS=0.495
+Continuous U~Unif(-3,3), 200 seeds: MAD mean=0.012604 med=0.012361 [0.004846,0.021778] frac<base=0.905 PASS=0.455
+Continuous U~Unif(-6,6), 200 seeds: MAD mean=0.012505 med=0.012436 [0.003849,0.022557] frac<base=0.865 PASS=0.445
+Continuous U~Unif(-12,12), 200 seeds: MAD mean=0.012215 med=0.011691 [0.004298,0.023336] frac<base=0.910 PASS=0.515
+
+Null Benford bootstrap N=355, 5000 draws:
+  mean MAD=0.012481 med=0.012230 p95=0.018842
+  frac null MAD ≥ base 0.017216: 0.0996
+
+Random choice from 16 unit-conversion factors, 200 seeds:
+  MAD mean=0.012215 med=0.012096 [0.003793,0.027107] frac<base=0.920 PASS=0.490
+Deterministic stack × 14 non-decade factors: N=4970 MAD=0.005187 χ²p=0.06673 counts=[1443, 884, 668, 515, 376, 317, 262, 281, 224]
+
+Wrote /workspace/axiom-zero/notes/cycle7/h53_followup.json

@@ -1,0 +1,1 @@
+| E087 | 2026-11-22 | Cycle 49: T19 / H19.3 — hinge-near-2011 beats quadratic under realistic-noise null (p≈0.005–0.01) but rests on the 2010–11 La Niña dip (excluded → p≈0.05) and TOPEX-A calibration; Nerem 2018 raw 0.097 → corrects E086 NOAA-processing inference | T19 |

@@ -1,0 +1,7 @@
+000 https://fred.stlouisfed.org
+000 https://simbad.cds.unistra.fr/simbad/
+000 https://vizier.cds.unistra.fr
+000 https://www.minorplanetcenter.net
+200 https://api.unpaywall.org/v2/10.1038/nature12373?email=[email redacted]
+200 https://doaj.org/api/search/articles/entropy
+202 https://ui.adsabs.harvard.edu

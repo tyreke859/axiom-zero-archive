@@ -1,0 +1,1 @@
+Cycle 67: T26 — H26.1 (detected particle) not testable: beam p-vs-e τ contrast 2.4σ rests on J-PARC alone and is confounded with normalisation; aCORN 2021→2024 λ shift = a-vs-a0 recoil-order mapping (2.3% in a, 0.0084 in λ, comparable to the 3.0σ A-vs-a gap); Nab a not yet published; PDG 2026 τ 878.3 ± 0.4

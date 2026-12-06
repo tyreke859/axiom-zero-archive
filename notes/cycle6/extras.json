@@ -1,0 +1,89 @@
+{
+  "codata_total": 355,
+  "codata_parsed": 322,
+  "codata_skipped": 33,
+  "skip_reasons_sample": [
+    [
+      "nomatch",
+      "deuteron-electron mag. mom. ratio                           -4.664 345 550 e-4  "
+    ],
+    [
+      "nomatch",
+      "deuteron-neutron mag. mom. ratio                            -0.448 206 52       "
+    ],
+    [
+      "nomatch",
+      "electron charge to mass quotient                            -1.758 820 008 38 e1"
+    ],
+    [
+      "nomatch",
+      "electron-deuteron mag. mom. ratio                           -2143.923 4921      "
+    ],
+    [
+      "nomatch",
+      "electron g factor                                           -2.002 319 304 360 9"
+    ],
+    [
+      "nomatch",
+      "electron mag. mom.                                          -9.284 764 6917 e-24"
+    ],
+    [
+      "nomatch",
+      "electron mag. mom. to Bohr magneton ratio                   -1.001 159 652 180 4"
+    ],
+    [
+      "nomatch",
+      "electron mag. mom. to nuclear magneton ratio                -1838.281 971 877   "
+    ],
+    [
+      "nomatch",
+      "electron-proton mag. mom. ratio                             -658.210 687 89     "
+    ],
+    [
+      "nomatch",
+      "electron to shielded proton mag. mom. ratio                 -[phone redacted]       "
+    ],
+    [
+      "nomatch",
+      "helion g factor                                             -4.255 250 6995     "
+    ],
+    [
+      "nomatch",
+      "helion mag. mom.                                            -1.074 617 551 98 e-"
+    ],
+    [
+      "nomatch",
+      "helion mag. mom. to Bohr magneton ratio                     -1.158 740 980 83 e-"
+    ],
+    [
+      "nomatch",
+      "helion mag. mom. to nuclear magneton ratio                  -2.127 625 3498     "
+    ],
+    [
+      "nomatch",
+      "muon g factor                                               -2.002 331 841 23   "
+    ]
+  ],
+  "pop_bootstrap_N217": {
+    "mean_mad": 0.015946468407482494,
+    "median": 0.0156501355181758,
+    "p95": 0.023629671374223414,
+    "p99": 0.027318696446390504,
+    "obs_mad": 0.015212,
+    "frac_null_ge_obs": 0.5414
+  },
+  "gr_energy_alpha": 1.6666666666666665,
+  "gr_theory_digit_probs": [
+    0.23638712254278105,
+    0.09531815625439397,
+    0.13040162185381463,
+    0.16265193235286413,
+    0.11606004730872936,
+    0.08770101213596636,
+    0.06901581086272524,
+    0.05598022546054878,
+    0.046484071228176375
+  ],
+  "gr_theory_MAD": 0.0323146613161083,
+  "alpha1_same_window_MAD": 8.480870326997724e-18
+}

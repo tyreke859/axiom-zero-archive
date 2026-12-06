@@ -1,0 +1,575 @@
+                                        PHYSICAL REVIEW C 110, 015502 (2024)
+
+
+
+                          Recoil-order and radiative corrections to the aCORN experiment
+
+                     F. E. Wietfeldt ,1 W. A. Byron,1,* B. Collett ,2 M. S. Dewey ,3 T. R. Gentile,3 F. Glück,4
+                          M. T. Hassan,1 G. L. Jones ,2 A. Komives,5 J. S. Nico ,3 and E. J. Stephenson 6
+                 1
+                     Department of Physics and Engineering Physics, Tulane University, New Orleans, Louisiana 70118, USA
+                                     2
+                                       Physics Department, Hamilton College, Clinton, New York 13323, USA
+                             3
+                               National Institute of Standards and Technology, Gaithersburg, Maryland 20899, USA
+                                 4
+                                   Karlsruhe Institute of Technology, IAP, POB 3640, 76021 Karlsruhe, Germany
+                         5
+                           Department of Physics and Astronomy, DePauw University, Greencastle, Indiana 46135, USA
+                                          6
+                                            CEEM, Indiana University, Bloomington, Indiana 47408, USA
+
+                                      (Received 5 March 2024; accepted 14 June 2024; published 8 July 2024)
+
+                  The aCORN experiment measures the electron-antineutrino correlation a coefficient in free neutron decay.
+               We update the previous aCORN results [G. Darius et al., Phys. Rev. Lett. 119, 042502 (2017) and M. T. Hassan
+               et al., Phys. Rev. C 103, 045502 (2021)] to include radiative and recoil corrections to first order, and discuss a
+               key issue in the comparison of results from different a-coefficient experimental methods when these effects are
+               considered. The corrected combined result is a = −0.10779 ± 0.00125 (stat) ± 0.00134 (sys), averaged over the
+               full Fermi neutron beta spectrum. The corresponding corrected result for the ratio of weak coupling constants
+               λ = GA /GV is λ = −1.2712 ± 0.0061, and the corresponding value of a0 , useful for comparing to proton recoil
+               measurements, is a0 = −0.1053 ± 0.0018. This improves agreement with previous a-coefficient experiments, in
+               particular the 2020 aSPECT result [M. Beck et al., Phys. Rev. C 101, 055506 (2020)].
+
+               DOI: 10.1103/PhysRevC.110.015502
+
+                         I. INTRODUCTION                                  electron-antineutrino correlation a coefficient. Precise exper-
+                                                                          imental values of neutron decay parameters are important in
+   Beta decay of the free neutron n → p + e + νe is the sim-
+                                                                          cosmology, astrophysics, and neutrino detection [2–5]. GV is
+plest nuclear beta decay system and as such it is a useful
+                                                                          used to determine the element Vud of the Cabibbo-Kobayashi-
+laboratory for precise studies of the weak nuclear force and
+                                                                          Maskawa (CKM) quark mixing matrix and test its unitarity
+low energy tests of the standard model of particle physics
+                                                                          [6]. The currently most precise determinations of λ are from
+(SM). The key experimental features of neutron decay are
+                                                                          the UCNA [7] and PERKEO III [8] beta asymmetry (A-
+given by the formula of Jackson, Treiman, and Wyld [1], the
+                                                                          coefficient) experiments.
+neutron decay probability as a function of the emitted electron
+                                                                              Recoil-order and radiative corrections to Eq. (1) enter at
+(e) and antineutrino (ν) momentum vectors pe , pν and total
+                                                                          about the 0.1% level (i.e., an ≈1% relative contribution to the
+energies Ee , Eν , and the neutron spin polarization vector P
+                                                                          a coefficient), important at the precision level of recent and
+                                  
+         1           max      2        pe · pν     me                   future experiments, especially for comparing the value of λ
+ d  ∝ Ee |pe | Ee − Ee 1 + a
+   3
+                                                 +b                       obtained using different methods. The purpose of this paper
+         τn                               Ee Eν      Ee                   is to describe and apply these corrections to previous results
+                                                                       of the aCORN experiment [9,10] and make a comparison to
+                    pe      pν      (pe × pν )
+        +P· A +B               +D                 dEe de dν ,           other related experimental results.
+                    Ee      Eν        Ee Eν
+                                                              (1)
+                                                                                        II. RECOIL-ORDER CORRECTION
+where τn is the neutron lifetime and Eemax = 1292 keV is
+the endpoint energy. The parameters a, A, B, and D are                       The charged weak hadronic current between a neutron and
+experimentally measured correlation coefficients. In the SM               proton contains six Lorentz-invariant terms (see for example
+these depend on λ = GA /GV , the ratio of the weak axial                  Ref. [11]),
+vector (GA ) and vector (GV ) couplings between free protons
+and neutrons. The Fierz interference parameter b is zero in               p(p2 )|V μ − Aμ |n(p1 )
+the SM; it would be generated by the presence of scalar or                              
+tensor weak currents. The aCORN experiment measures the                                                  f2 (q2 ) μν    f3 (q2 ) μ
+                                                                             = u p (p2 ) f1 (q2 )γ μ + i         σ qν +         q
+                                                                                                           Mn             Mn
+                                                                                                       g2 (q2 ) μν       g3 (q2 )
+  *
+                                                                                − g1 (q2 )γ μ γ5 − i           σ γ5 qν −          γ5 qμ un (p1 ),
+    Present address: Dept. of Physics, University of Washington, Seat-                                  Mn                Mn
+tle, Washington 98195, USA.                                                                                                                  (2)
+
+2469-9985/2024/110(1)/015502(8)                                    015502-1                                   ©2024 American Physical Society
+F. E. WIETFELDT et al.                                                                          PHYSICAL REVIEW C 110, 015502 (2024)
+
+where q = p1 − p2 is the four-momentum transfer and Mn is                electromagnetic current and so is given by the difference of
+the neutron mass. The form factors f1 , f2 , f3 are associated           the anomalous magnetic dipole moments of the proton and
+with the vector weak current V μ with f1 (q2 → 0) = GV . The             neutron.
+recoil order f2 , f3 terms are smaller by a factor of q/Mn ≈                The beta decay matrix element including the weak
+10−3 . Similarly the form factors g1 , g2 , g3 are associated            hadronic and leptonic currents is
+with the axial vector weak current Aμ with g1 (q2 → 0) = GA ,
+and g2 , g3 at recoil order. In the SM the “second class” cur-                GF
+rents g2 and f3 and the induced pseudoscalar form factor g3               M = √ p(p2 )|V μ − Aμ |n(p1 ) [ue (pe )γμ (1 + γ5 )uν (pν )].
+are known to be very small, so we will omit them in what                       2
+                                                                                                                                      (3)
+follows. According to the conserved vector current (CVC)
+hypothesis [12,13] of the SM, the f2 “weak magnetism” factor
+must equal the corresponding magnetic form factor in the                 Harrington [14] derived the beta-decay differential decay rate
+
+
+                               G2F        |pe ||pν |
+                  d 3 =                                    [C1 + P · [C2 pe + C3 pν + C4 (pe × pν )]]dEe de dν ,                   (4)
+                             2(2π ) Mn − Ee + |pe | cos θeν
+                                   5
+
+where GF = 1.16638 × 10−5 GeV−2 is the Fermi weak coupling constant. The Ci are complicated expressions, defined in
+Ref. [14], that contain the form factors of Eq. (2) and θeν is the angle between the electron and antineutrino momentum vectors
+in the decay frame. Equations (1) and (4) can be related by expanding Eq. (4) in (q/Mn ) and adding the first recoil order terms
+to the correlation coefficients in Eq. (1), which then become functions of Ee . The result for the a coefficient has been given by
+several authors [15–17]:
+                             1 − λ2       1
+        a(Ee , θeν , λ) =           +                      (1 − λ2 )(1 + 2|λ| + λ2 + 4|λ| f˜2 ) + 4R(1 + λ2 )(λ2 + |λ| + 2|λ| f˜2 )
+                            1 + 3λ2   (1 + 3λ2 )2     Rx
+
+                            − Rx[3(1 + 3λ2 )2 + 8|λ|(1 + λ2 )(1 + 2 f˜2 ) + 3(1 − λ2 )(1 + 3λ2 )β cos θeν ] .                         (5)
+
+
+
+Here R = Eemax /Mn = 1.37539 × 10−3 ,           = (me /Mn )2 =              The presence of a real bremsstrahlung photon changes the
+2.95792 × 10−7 , x = Ee /Eemax , β = 1 − (me /Ee )2 , f˜2 = f2           final state kinematics from three-body to four-body. This is
+(0)/ f1 (0) = 1.85295, and me is the electron mass. The                  significant for experiments such as aCORN that determine
+approximation q2 ≈ 0 is appropriate here because the q2                  the a coefficient from a momentum correlation between the
+dependence of the form factors enters at next-to-leading                 electron and recoil proton. Because the cold neutron effec-
+recoil order.                                                            tively decays at rest and the antineutrino is not observed,
+   Because the recoil correction is theoretical in nature, the           we have pe · pν = −pe · (pe + pproton ). If a bremsstrahlung
+uncertainty in the correction is dominated by the neglect of             photon with momentum k is added to the final state this be-
+second order and higher recoil effects in Eq. (5), which is              comes pe · pν = −pe · (pe + pproton + k) and averaging over
+about 10−4 , negligible compared to the statistical uncertainty          k makes the observed electron-antineutrino correlation differ
+of the result.                                                           from that implied by Eq. (1). The result is very sensitive to
+                                                                         details of the experiment so the radiative correction must be
+                                                                         included in the experimental analysis; it cannot be simply
+               III. RADIATIVE CORRECTION
+                                                                         applied after the fact.
+   We will focus on the “outer” radiative correction that af-
+fects the beta spectrum and decay correlations such as the
+                                                                                 IV. CORRECTIONS TO THE aCORN RESULT
+a coefficient. This correction accounts for virtual photons
+exchanged between final state particles (proton, electron)                  The aCORN neutron decay experiment ran on the
+as well as real bremsstrahlung photons that are emitted. A               NG-6 and NG-C cold neutron beam lines at the NIST Center
+recent paper [18] emphasized that the outer radiative cor-               for Neutron Research from 2013 to 2016. The collabora-
+rection for an a-coefficient measurement depends on the                  tion published a combined result for the a coefficient with
+experiment. In particular a different result is obtained if the          uncertainty 1.7% in 2021 [10]. Details of the method, ex-
+photon degrees of freedom are integrated while fixing the                perimental apparatus, data analysis, and systematic effects
+antineutrino momentum (referred to as “neutrino type” in                 can be found in previous publications [9,10,19–21]. aCORN
+Ref. [18]) compared to the calculation where the proton mo-              detects the beta electron and recoil proton from neutron decay
+mentum is fixed (“recoil type”). Both types can be found in              in delayed coincidence. For each coincidence event the beta
+the literature on beta decay radiative corrections, but in any           energy and proton time-of-flight (TOF) relative to electron
+practical neutron decay a-coefficient experiment the proton is           detection are recorded and plotted as shown in Fig. 1. The
+detected, not the antineutrino, so the recoil type correction is         momentum acceptances created by the aCORN magnetic field
+needed.                                                                  and collimators cause these events to form a wishbone-shaped
+
+                                                                  015502-2
+RECOIL-ORDER AND RADIATIVE CORRECTIONS TO THE …                                                                    PHYSICAL REVIEW C 110, 015502 (2024)
+
+                                                                                            correction δ1 (E ) is given by
+                  5.0
+
+                                                            Monte Carlo simulation                          δ1 (E ) = − 21 av[φ I (E ) + φ II (E )]         (9)
+                  4.5
+                                                                                            and has a numerical value <5 × 10−3 . The other small energy-
+                                                 II
+                                             N                                              dependent correction δ2 (E ) is the piece of the wishbone
+proton TOF (µs)
+
+
+
+
+                  4.0                                                                       asymmetry X (E ) that is independent of the a-coefficient. It
+                            group II                                                        arises when the proton kinetic energy, about 0.1% of the
+                                                                                            beta decay energy, is included. It also obtains a contribution
+                  3.5                            I                                          from the momentum of inner bremsstrahlung photons in the
+                                             N
+                                                                                            radiative correction.
+                  3.0
+                            group I                                                            It is important to note that our strategy in analyzing the
+                                                                                            data was to regard the experimental inputs to the calculation
+                                                                                            of fa and δ2 as ideal; for example a uniform magnetic field and
+                  2.5                                                                       perfect collimator alignment are assumed. Therefore there are
+                        0              200               400             600         800    no experimental uncertainties associated with these parame-
+                                                                                            ters. We analyzed many individual experimental effects such
+                                                 electron energy (keV)                      as the magnetic field shape, collimator alignment errors, and
+                                                                                            others as systematic corrections and uncertainties and applied
+   FIG. 1. A plot of proton TOF vs electron energy for Monte Carlo                          them directly to the final result, in some cases via their affects
+aCORN data. The asymmetry in count rate of the upper and lower                              on fa and δ2 . These are summarized in the error budget in
+branches of the wishbone is used to determine the a coefficient.
+                                                                                            Table I of Ref. [10] which is still valid for the updated result
+                                                                                            described here.
+distribution with the lower (upper) branch containing decays                                   Due to the electron and proton transverse momentum con-
+where the electron and antineutrino were emitted into the                                   straints in aCORN, analytical or semianalytical calculation of
+same (opposite) hemisphere. For a vertical slice at each elec-                              the bremsstrahlung integral part of the radiative correction
+tron energy, the “wishbone asymmetry” X (E ) of the lower                                   is very difficult, so instead we used a Monte Carlo method.
+(N I ) and upper (N II ) branch event rates is approximately                                Many (order 1013 ) neutron decay events without and with
+proportional to the a coefficient times a geometric function                                bremsstrahlung photons were generated and selected using the
+ fa (E ), a momentum space acceptance function that depends                                 momentum constraints in a model of the aCORN experiment.
+on the magnetic field shape and collimator geometry                                         We used the recently written C++ Monte Carlo code called
+                                                                                            GENDER [GEneration of polarized Neutron (and nuclear beta)
+                              N I − N II
+                  X (E ) =               = a fa (E )[1 + δ1 (E )] + δ2 (E )          (6)    Decay Events with Radiative and recoil corrections] [22].
+                              N I + N II                                                    The Monte Carlo generation method is similar to the older
+with                                                                                        FORTRAN code that is described in Ref. [23]:
+
+                                fa (E ) = 21 v[φ I (E ) − φ II (E )]                 (7)         (1) Electron and neutrino direction vectors are gener-
+                                                                                                     ated for zeroth-order and virtual soft bremsstrahlung
+and                                                                                                  events with three-body decay kinematics. Here the
+                                                  de I dν cos θeν                                  bremsstrahlung photon energy is very small.
+                              φ I (E ) =                            ,                            (2) Electron, neutrino and photon direction vectors are
+                                                      e Iν
+                                                                                                     generated for hard bremsstrahlung (BR) events with
+                                                  de II dν cos θeν                                 four-body decay kinematics.
+                             φ II (E ) =                             ,               (8)
+                                                      e II
+                                                           ν
+                                                                                                 (3) Importance sampling is used in the case of hard BR
+                                                                                                     generation.
+and v is the electron velocity in units of c. Equations (8)
+can be understood as the average value of cos θeν over the                                  Nevertheless GENDER contains some improvements: rela-
+momentum acceptances for lower branch (I) and upper branch                                  tivistic kinematics are exact, both in the soft and hard
+(II) events. They are computed as a function of electron en-                                bremsstrahlung cases; and recoil-order corrections are in-
+ergy by Monte Carlo integration. The small energy-dependent                                 cluded in the zeroth-order calculations. In GENDER there are
+
+   TABLE I. A summary of results for a0 and λ from neutron a-coefficient experiments. In the case of aCORN, a0 is calculated from λ using
+Eq. (16).
+
+Experiment                                   Year                  Ref.                Method                         a0                              λ
+Stratowa et al.                              1978                   [28]              p spectrum           −0.101 ± 0.0051                     −1.259 ± 0.017
+Byrne et al.                                 2002                   [27]              p spectrum           −0.1054 ± 0.0055                    −1.271 ± 0.019
+aSPECT                                       2020                   [29]              p spectrum           −0.10430 ± 0.00084                  −1.2678 ± 0.0028
+aCORN                                        2023                this work            asymmetry            −0.1053 ± 0.0018                    −1.2712 ± 0.0061
+
+
+                                                                                      015502-3
+F. E. WIETFELDT et al.                                                                                    PHYSICAL REVIEW C 110, 015502 (2024)
+
+
+   0.8                                                                 0.0020
+
+
+   0.7
+                                                                       0.0015
+
+   0.6
+
+                                                                       0.0010
+   0.5
+
+
+   0.4                                                                 0.0005                                                                   2, no RC
+                                                                                                                                                2R, with RC
+         0         100          200                 300   400
+                            electron energy (keV)
+1.0020
+                                                                       0.0000
+                                                                                  0                 100                  200                300               400
+1.0015
+                                                                                                                  electron energy (keV)
+1.0010
+                                                                          FIG. 3. The aCORN correction function δ2 with and without the
+1.0005                                                                 radiative correction.
+
+1.0000
+
+
+0.9995
+         0         100          200                 300   400
+                            electron energy (keV)
+
+
+   FIG. 2. Top: The aCORN geometric function faR (E ), that in-        30000
+cludes the outer radiative correction. Bottom: The ratio of faR (E )
+and the uncorrected fa (E ).
+
+                                                                       20000
+
+two possibilities (C++ class member functions) for the neu-
+tron decay event generation: unweighted and weighted event
+generators. The unweighted event generator is easier to use            10000
+but leads to larger statistical errors for the radiative correc-
+tions. On the other hand, the weighted event generator is
+somewhat more demanding to use but the radiative corrections
+                                                                              0
+have much smaller statistical errors. GENDER was thoroughly                                                                                                                 -3
+                                                                                      -0.4   -0.2         0.0      0.2         0.4    0.6         0.8      1.0   1.2 x 10
+tested using various test computations such as comparisons                                                 proton axial velocity (units of c)
+with analytical radiative correction results in the literature (see
+Ref. [24] and references therein), and comparisons with var-
+ious numerical radiative correction results [24]. The GENDER
+code results are also in good agreement with the analytical                 300
+radiative correction results of reference [25].
+   Figures 2 and 3 show the results of our calculations
+for the order-α outer (model-independent) radiative-corrected               200
+aCORN functions faR (E ) and δ2R (E ) and comparisons to the
+uncorrected versions fa (E ) and δ2 (E ) for 15 electron energy
+bins (each bin has 20 keV width). For these computations                    100
+we used the GENDER weighted event generator. Due to the
+presence of the bremsstrahlung photons and their influence
+on the decay kinematics, the radiative correction results are                 0
+generally sensitive to experimental details; this statement is                        -0.4   -0.2         0.0      0.2         0.4    0.6         0.8      1.0              -3
+                                                                                                                                                                 1.2 x 10
+especially pertinent for the aCORN experiment. Figure 4                                                    proton axial velocity (units of c)
+shows the axial velocity distribution of neutron decay protons
+for the 110–130 keV electron energy bin for two cases: the                 FIG. 4. Top: The Monte Carlo aCORN proton axial velocity dis-
+zeroth-order calculation without bremsstrahlung photons, and           tribution, without the radiative correction, for wishbone events with
+when a bremsstrahlung photon >20 keV was emitted. One                  beta energy 110–130 keV. Bottom: The same distribution with the
+can see that without photons the low and high velocity peaks           radiative correction, where a hard bremsstrahlung photon of energy
+are clearly separated, but with higher energy photons there            >20 keV was emitted in the decay (note change of vertical scale).
+
+                                                                 015502-4
+RECOIL-ORDER AND RADIATIVE CORRECTIONS TO THE …                                                                               PHYSICAL REVIEW C 110, 015502 (2024)
+
+
+        1.025                                                                                 0.00
+                                                                                                           a = -0.10898 ± 0.00301 (stat)                         NG-6 data
+                                                   GENDER 0                                                    2
+        1.020                                      GENDER 1                                                        = 19.76 / 14 = 1.41
+                                                                                              -0.05
+        1.015
+
+
+
+
+                                                                              a-coefficient
+        1.010                                                                                 -0.10
+XR/X0
+
+
+
+
+        1.005
+                                                                                              -0.15
+        1.000
+
+        0.995                                                                                 -0.20
+                                                                                                      0                     100           200            300     400         500
+        0.990                                                                                                                            electron energy (keV)
+                100   150       200          250          300   350
+                                  electron energy (keV)                          FIG. 6. A weighted average of the experimental a-coefficient
+                                                                              data, including the outer radiative correction, from the NG-6 run.
+   FIG. 5. The ratio of Monte Carlo wishbone asymmetries with
+the radiative correction XR and without X0 calculated three different
+ways: using the GENDER code and separating the wishbone branches              the discussion in Ref. [9]). These were fit to a constant to
+simply by the average proton energy (GENDER 0); using the GENDER              obtain the weighted average of the a-coefficient. Figure 7
+code and separating the wishbone branches at the same points used in          presents a similar analysis of the NG-C data, except the Bup
+the aCORN analysis (GENDER 1, the correct method); and using the              and Bdown data are shown separately and fit together, as the
+semianalytical formulation in reference Glück93 [24] which does not           residual polarization on NG-C was found to be negligible
+consider the proton energy acceptance of the experiment.
+                                                                              [21]. Combining the NG-6 and NG-C results, including the
+                                                                              systematic uncertainties discussed in Refs. [9,10], we ob-
+are events also between the peaks. Therefore both the sign                    tain a = −0.10785 ± 0.00125 (stat) ± 0.00133 (sys) which is
+and magnitude of the radiative correction to aCORN depends                    essentially unchanged from the combined aCORN result re-
+sensitively on how the wishbone branches are separated in                     ported in Ref. [10]. While one may expect a priori to see
+the analysis and care must be taken to do this correctly. To                  a shift in the a coefficient at the level of 1% due to the
+illustrate this point, Fig. 5 shows three different results for the           radiative correction, both the direction and magnitude of
+ratio of Monte Carlo wishbone asymmetries XR (with radiative                  the shift depend sensitively on details of the experiment. In
+correction) and X0 (without). For the green dashed line labeled               the case of aCORN the corrections to fa (E ) and δ2 (E ) are
+“GENDER 0” the wishbone branches were separated simply by                     small and work in opposite directions. We also discovered
+the average proton energy. For the red solid line labeled “GEN-               and corrected a small inaccuracy in the method of calculating
+DER 1” the wishbone branches were separated at the same                       δ2 (E ) in Ref. [10] that causes a 0.2% change in the result. The
+points used in the aCORN analysis, which were optimized to                    combination of all these happen to effectively cancel.
+minimize the systematic error. This is the result appropriate                     To assign an uncertainty to the radiative correction, we
+for the aCORN correction. As a comparison, the blue dotted                    follow the same policy described in Ref. [10] to apply a
+line shows the result using the semianalytical formulation in                 standard 20% relative uncertainty to each correction obtained
+Ref. [24], Sec. 4 (Table 5). In that calculation, the electron                by a Monte Carlo calculation. Monte Carlo uncertainties are
+energy and the experimentally defined electron-neutrino angle                 difficult to estimate accurately, but we believe 20% to be a
+(Eq. (4.1) in Ref. [24]) are fixed and the proton energy is
+integrated out during the bremsstrahlung photon phase space
+integration part of the radiative correction calculation. There-                              0.00
+fore, although having some kind of similarity with the aCORN                                              a = -0.10762 ± 0.00136 (stat)
+                                                                                                           2                                                     NG-C data
+experimental details, this radiative correction calculation can-                                               = 32.53/ 29 = 1.12
+
+not be applied for the analysis of the aCORN experiment                                       -0.05
+
+where the proton’s transverse energy is constrained.
+                                                                              a-coefficient
+
+
+
+
+    With the radiative-corrected functions faR (E ) and δ2R (E )                              -0.10
+in hand, the data are analyzed in the same manner as described
+in Ref. [10]. The experimental result for the a coefficient is
+found from the wishbone asymmetry in each energy bin with                                     -0.15
+                                                                                                                    Bup
+                                                                                                                    Bdown
+                                  X (E ) − δ2R (E )
+                      a(E ) =                         .               (10)
+                                faR (E )[1 + δ1 (E )]                                         -0.20
+                                                                                                      0                     100           200            300     400         500
+The result a(E ) for the NG-6 data is shown in Fig. 6. Here                                                                              electron energy (keV)
+the simple average of X (E ) for the magnetic field up (Bup )
+and down (Bdown ) data was taken to correct for the observed                     FIG. 7. A weighted average of the experimental a-coefficient
+difference we attributed to residual neutron polarization (see                data, including the outer radiative correction, from the NG-C run.
+
+                                                                        015502-5
+F. E. WIETFELDT et al.                                                                                                   PHYSICAL REVIEW C 110, 015502 (2024)
+
+
+             0.00                                                                                     0.00
+                        = 1.2752 ± 0.0101 (stat)                  NG-6 data                                      = 1.2704 ± 0.0046 (stat)                    NG-C data
+                        2                                                                                        2
+                          = 20.23/14 = 1.44                                                                        = 30.90/29 = 1.07
+            -0.05                                                                                    -0.05
+a(Ee, )
+
+
+
+
+                                                                                          a(Ee, )
+            -0.10                                                                                    -0.10
+
+
+
+            -0.15                                                                                    -0.15                                                   NG-C B up
+                                                                 NG-6 combined
+                                                                                                                                                             NG-C B dn
+                                                                 best fit a(Ee, )
+                                                                                                                                                             best fit a(Ee, )
+
+            -0.20                                                                                    -0.20
+                    0         100          200          300         400             500                      0         100           200          300          400               500
+                                         electron energy (keV)                                                                    electron energy (keV)
+
+    FIG. 8. A fit of the experimental a-coefficient data from the NG-                        FIG. 9. A fit of the experimental a-coefficient data from the NG-
+6 run, including the outer radiative correction, to the recoil corrected                  C run, including the outer radiative correction, to the recoil corrected
+function a(Ee , λ) of Eq. (5), varying λ as a free parameter.                             function a(Ee , λ) of Eq. (5), varying λ as a free parameter.
+
+
+                                                                                          for which we introduce the notation a
+generous overestimate. Because the radiative corrections to fa
+and δ2 tend to cancel here, we assign each a separate 20%                                           a = −0.10779 ± 0.00125 (stat) ± 0.00134 (sys).                              (13)
+uncertainty and add those in quadrature. This gives σa (Rad) =
+                                                                                          We note that adding the recoil effect had a very small effect on
+1.6×10−4 which is added as a systematic uncertainty to our
+                                                                                          the value of the a coefficient because the energy dependence
+result.
+                                                                                          is relatively weak, but the resulting value of λ due to the
+    To include the first recoil order correction, we fit the
+                                                                                          combined radiative and recoil corrections shifts by 0.66%
+experimental a-coefficient data in Figs. 6 and 7 to the energy-
+                                                                                          relative to that reported in Ref. [10].
+dependent function a(Ee , θeν , λ) given by Eq. (5), varying λ as
+a free parameter to minimize the chi-squared value. In Eq. (1)
+we are concerned with the decay correlation that is linear in                                       V. COMPARISON TO PREVIOUS EXPERIMENTS
+cos θeν , so it is appropriate to average over the domain of
+                                                                                              Previous experiments since the 1970s obtained the a co-
+cos θeν in Eq. (5) to remove the quadratic dependence in the
+                                                                                          efficient from the shape of the neutron decay recoil proton
+last term. For all neutron decays, and in most previous exper-
+                                                                                          energy spectrum. Before making a comparison we will briefly
+iments, this averages to zero. For aCORN, due to the limited
+                                                                                          review what those experiments measured and how they differ
+momentum acceptances for detecting protons and electrons,
+                                                                                          from aCORN. The theoretical proton recoil spectrum, correct
+the average is nonzero and energy dependent. This average,
+                                                                                          to first recoil order, was derived by Pietschmann [26] and
+calculated by Monte Carlo, has been included but it is negligi-
+                                                                                          Nachtmann [16]:
+bly small: the last term in Eq. (5) makes a relative contribution
+of 0.3% to the full recoil correction. The results of these fits                                              (2)
+                                                                                                      G2 Mn Ee
+are shown in Figs. 8 and 9. They are in good agreement so                                   N (T ) = V 3             F (Ee − me ) 2( − Ee )Ee (1 + λ2 )
+we combine them to give an overall result for λ, including the                                         4π      Ee(1)
+systematic uncertainties described in Refs. [9,10]:                                                              1 2     
+                                                                                                             −      − me2 (1 − λ2 ) + (1 − λ2 )Mn T dEe ,
+                                                                                                                 2
+                                                                                                                                                                                (14)
+                             λ = −1.2712 ± 0.0061.                              (11)
+                                                                                          where
+With this result for λ we can update our combined result for                                                                  ( ∓         2M p T )2 + me2
+the a coefficient using Eq. (5) with a weighted average over                                                      Ee(1,2) =                                                     (15)
+                                                                                                                                 2( ∓         2M p T )
+the aCORN energy range 100–380 keV
+                                                                                          are the limits of the kinematically allowed range of Ee for a
+                                                                                          given value of the proton kinetic energy T . Here  = Mn −
+          a = −0.10785 ± 0.00125 (stat) ± 0.00134 (sys).                      (12)      M p is the neutron-proton mass difference. The Fermi function
+                                                                                          F (Ee − me ) includes Coulomb corrections. Note that Eq. (14)
+                                                                                          depends on λ2 but not directly on the neutron a coefficient of
+An alternative way to present this result, that may be generally                          Eq. (1). Now defining [27]
+more useful given the energy dependence at recoil order, is
+the extrapolated average value of the a-coefficient weighted                                                                          1 − λ2
+by the full theoretical Fermi beta spectrum for neutron decay,                                                                a0 ≡           ,                                  (16)
+                                                                                                                                     1 + 3λ2
+
+                                                                                    015502-6
+RECOIL-ORDER AND RADIATIVE CORRECTIONS TO THE …                                                   PHYSICAL REVIEW C 110, 015502 (2024)
+
+
+    -1.23                                                                  is a function of electron energy and depends in first recoil
+             Stratowa et al.                                               order on the weak magnetism form factor f2 , while a0 does
+    -1.24
+                                                                           not. This distinction has often been disregarded in the previous
+    -1.25                                                                  literature, where “a” was typically used to refer both. Here
+                                                                           we will use a0 to refer to the expression in Eq. (16), and a
+    -1.26                                         aSPECT
+                                                                           to refer to the result measured by aCORN averaged over the
+    -1.27                                                                  Fermi beta spectrum and β cos θeν as described in Sec. IV. We
+                                                                           emphasize in this context that a0 and a, while different, are
+    -1.28
+                                                           aCORN
+                                                                           both complete to first recoil order.
+    -1.29                                                                      In light of this it is not meaningful to directly compare
+                               Byrne et al.                                the aCORN result for a to a0 measured by the proton re-
+    -1.30
+                                                                           coil spectrum experiments. It is better to compare the results
+   FIG. 10. A summary of the results for λ = GA /GV from neutron           for λ, or equivalently a0 , determined by all the experiments.
+a-coefficient experiments. The horizontal line is the weighted av-         This comparison is shown in Table I, and for λ in Fig. 10.
+erage: λ = −1.2686 ± 0.0025. The shaded region shows the 2022              The aCORN result for a0 , calculated from λ using Eq. (16),
+PDG recommended value λ = −1.2754 ± 0.0013.                                differs from the a result Eq. (13) by 2.4%. Results from
+                                                                           these four experiments are in good agreement and yield the
+Eq. (14) can be rewritten as [28]                                          weighted average λ = −1.2682 ± 0.0025. There is some ten-
+                             (2)                                         sion between this and the Particle Data Group (PDG) 2022
+          GV2 Mn       1       Ee                                          [31] recommended value λ = −1.2754 ± 0.0013 (expanded
+N (T ) =                             F (Ee −me )4(−Ee )Ee dEe             uncertainty). The a-coefficient average disagrees with the
+           4π 3 1 + 3a0       Ee(1)
+                                                                           PERKEO III beta asymmetry result [8], λ = −1.27641 ±
+                Ee(2)
+                                                                          0.00056, by more than 3σ , a discrepancy driven mainly by
+         + a0          F (Ee − me ) 4( − Ee )Ee                           the aSPECT result [29].
+                   Ee(1)
+                                                  
+                                            
+            − 2 2 − me + 4Mn T dEe .
+                           2
+                                                                   (17)
+                                                                                                ACKNOWLEDGMENTS
+Previous experiments that obtained the neutron a-coefficient                  We thank S. Baeßler and S. Gardner for helpful discus-
+from the recoil proton spectrum [27–29] measured a0 as de-                 sions. This work was supported by the National Institute
+fined by Eqs. (16) and (17) [complete to first recoil order per            of Standards and Technology (NIST), U.S. Department of
+Eq. (14)]. Experiments that obtain the a coefficient from the              Commerce; National Science Foundation Grants No. PHY-
+angular correlation of beta electrons and recoil protons, such             2012395 and No. PHY-1714461; and U.S. Department of
+as aCORN and the currently running Nab experiment [30]                     Energy, Office of Nuclear Physics Interagency Agreement
+measure a(Ee , θeν , λ) given by Eq. (5) to first recoil order.            89243019SSC000025. We acknowledge support from the
+These are not the same, but are equivalent functions of λ2                 NIST Center for Neutron Research, U.S. Department of Com-
+when recoil order terms are omitted. In particular a(Ee , θeν , λ)         merce, in providing the neutron facilities used in this work.
+
+
+
+
+ [1] J. D. Jackson, S. B. Treiman, and H. W. Wyld, Nucl. Phys. 4,          [14] D. R. Harrington et al., Phys. Rev. 120, 1482 (1960).
+     206 (1957).                                                           [15] S. M. Bilen’kii et al., J. Exp. Theor. Phys. 37, 1241 (1960).
+ [2] D. Dubbers, Nucl. Phys. A 527, 239 (1991).                            [16] O. Nachtmann, Z. Phys. 215, 505 (1968). In this paper a sepa-
+ [3] J. Barranco, G. Miranda, and T. I. Rashba, J. High Energy Phys.            rate coefficient b (not to be confused with the Fierz interference
+     12 (2005) 021.                                                             b) is used for the cos2 θ term.
+ [4] R. H. Cyburt, B. D. Fields, K. A. Olive, and T.-H. Yeh, Rev.          [17] S. Gardner and C. Zhang, Phys. Rev. Lett. 86, 5666 (2001).
+     Mod. Phys. 88, 015004 (2016).                                              Note that the difference in the last term between our expression
+ [5] D. Dubbers and B. Märkisch, Annu. Rev. Nucl. Part. Sci. 71,                and this reference is due to how the recoil-order cos2 θ term is
+     139 (2021).                                                                treated. The result in this reference cannot be directly applied
+ [6] J. C. Hardy and I. S. Towner, Phys. Rev. C 102, 045501 (2020).             to the aCORN analysis, although the difference is negligibly
+ [7] M. Brown et al., Phys. Rev. C 97, 035505 (2018).                           small.
+ [8] B. Märkisch et al., Phys. Rev. Lett. 122, 242501 (2019).              [18] F. Glück, J. High Energy Phys. 09 (2023) 188.
+ [9] G. Darius et al., Phys. Rev. Lett. 119, 042502 (2017).                [19] B. Collett et al., Rev. Sci. Instrum. 88, 083503 (2017).
+[10] M. T. Hassan et al., Phys. Rev. C 103, 045502 (2021).                 [20] T. Hassan et al., Nucl. Instrum. Methods A 867, 51 (2017).
+[11] E. D. Commins and P. H. Bucksbaum, Weak Interactions of               [21] B. C. Schafer et al., Nucl. Instrum. Methods A 988, 164862
+     Leptons and Quarks (Cambridge University Press, Cambridge,                 (2021).
+     1983), Chap. 4.                                                       [22] F. Glück, GENDER: GEneration of polarized Neutron (and nu-
+[12] R. P. Feynman and M. G. Mann, Phys. Rev. 109, 193 (1958).                  clear beta) Decay Events with Radiative and recoil corrections
+[13] M. G. Mann, Phys. Rev. 111, 362 (1958).                                    (unpublished).
+
+
+                                                                     015502-7
+F. E. WIETFELDT et al.                                                                 PHYSICAL REVIEW C 110, 015502 (2024)
+
+[23] F. Glück, Comput. Phys. Commun. 101, 223 (1997).            [28] C. Stratowa, R. Dobrozemsky, and P. Weinzierl, Phys. Rev. D
+[24] F. Glück, Phys. Rev. D 47, 2840 (1993).                          18, 3970 (1978).
+[25] C.-Y. Seng, Phys. Rev. C 109, 035501 (2024).                [29] M. Beck et al., Phys. Rev. C 101, 055506 (2020).
+[26] H. Pietschmann, Acta Phys. Austriaca Suppl. 5, 88 (1968).   [30] J. Fry et al., EPJ Web Conf. 219, 04002 (2019).
+[27] J. Byrne et al., J. Phys. G: Nucl. Part. Phys. 28, 1325     [31] R. L. Workman et al. (Particle Data Group), Prog. Theor. Exp.
+     (2002).                                                          Phys. 2022, 083C01 (2022).
+
+
+
+
+                                                           015502-8
+

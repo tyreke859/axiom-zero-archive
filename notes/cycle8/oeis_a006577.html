@@ -1,0 +1,584 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20260927">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A006577 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A006577"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()"><a href="https://oeis.org/cdn-cgi/content?id=6MnEwYRPT1VxQKBRZKMHLW4uK9pz4DPX9zEtE38k0Os-1793995774.8744967-1.2.1.1-nV0V6eKQwBffmTiBcGiTORS4nHB9krJn76Z46G9PlGrNoXyCjstq87mw1j7BZ_Dk" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA006577" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+
+    <source media="(min-width: 830px)" srcset="/oeis-400k-banner.png 1x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-400k-banner.png" srcset="/oeis-400k-banner.png 1x" alt="A006577 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        <div class="motd">
+            <p><a href="https://oeis.org/wiki/A400K_Winners">Winners in the A400K Celebration</a></p>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A006577
+                    
+                </div>
+                <div class=seqname>
+                    Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.
+                    <br><font size=-1>(Formerly M4323)</font>
+                </div>
+            </div>
+            <div class=scorerefs>
+                        
+                        273
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>0, 1, 7, 2, 5, 8, 16, 3, 19, 6, 14, 9, 9, 17, 17, 4, 12, 20, 20, 7, 7, 15, 15, 10, 23, 10, 111, 18, 18, 18, 106, 5, 26, 13, 13, 21, 21, 21, 34, 8, 109, 8, 29, 16, 16, 16, 104, 11, 24, 24, 24, 11, 11, 112, 112, 19, 32, 19, 32, 19, 19, 107, 107, 6, 27, 27, 27, 14, 14, 14, 102, 22</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A006577/list">list</a>;
+                
+                
+                
+                    <a href="/A006577/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A006577+-id:A006577">refs</a>;
+                <a href="/A006577/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A006577">history</a>;
+                
+                <a href="/search?q=id:A006577&fmt=text">text</a>;
+                <a href="/A006577/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,3</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>The 3x+1 or Collatz problem is as follows: start with any number n. If n is even, divide it by 2, otherwise multiply it by 3 and add 1. Do we always reach 1? This is a famous unsolved problem. It is conjectured that the answer is yes.</div>
+                             
+                                 <div class=sectline>It seems that about half of the terms satisfy a(i) = a(i+1). For example, up to 10000000, 4964705 terms satisfy this condition.</div>
+                             
+                                 <div class=sectline>n is an element of row a(n) in triangle <a href="/A127824" title="Triangle in which row n is a sorted list of all numbers having total stopping time n in the Collatz (or 3x+1) iteration.">A127824</a>. - <a href="/wiki/User:Reinhard_Zumkeller">Reinhard Zumkeller</a>, Oct 03 2012</div>
+                             
+                                 <div class=sectline>The number of terms that satisfy a(i) = a(i+1) for i less than a power of ten from 10^1 through 10^10 are: 0, 31, 365, 4161, 45022, 477245, 4964705, 51242281, 526051204, 5378743993. - <a href="/wiki/User:John_Mason">John Mason</a>, Mar 02 2018</div>
+                             
+                                 <div class=sectline>5 seems to be the only number whose value matches its total number of steps (checked to n &lt;= 10^9). - <a href="/wiki/User:Peter_Woodward">Peter Woodward</a>, Feb 15 2021</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>REFERENCES</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>R. K. Guy, Unsolved Problems in Number Theory, E16.</div>
+                             
+                                 <div class=sectline>N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>N. J. A. Sloane, <a href="/A006577/b006577.txt">Table of n, a(n) for n = 1..10000</a></div>
+                             
+                                 <div class=sectline>David Eisenbud and Brady Haran, <a href="https://www.youtube.com/watch?v=5mFpVDpKX70">UNCRACKABLE? The Collatz Conjecture</a>, Numberphile video, 2016.</div>
+                             
+                                 <div class=sectline>Geometry.net, <a href="http://www.geometry.net/theorems_and_conjectures/collatz_problem.html">Links on Collatz Problem</a></div>
+                             
+                                 <div class=sectline>Christian Hercher, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html">There are no Collatz m-Cycles with m &lt;= 91</a>, J. Int. Seq. (2023) Vol. 26, Article 23.3.5.</div>
+                             
+                                 <div class=sectline>Jason Holt, <a href="/A006577/a006577_1Blog.png">Log-log plot of first billion terms</a></div>
+                             
+                                 <div class=sectline>Jason Holt, <a href="/A006577/a006577_1B.png">Plot of 1 billion values of the number of steps to drop below n</a> (<a href="/A060445" title="&quot;Dropping time&quot; in 3x+1 problem starting at 2n+1 (number of steps to reach a lower number than starting value). Also called ...">A060445</a>), log scale on x axis</div>
+                             
+                                 <div class=sectline>Jason Holt, <a href="/A006577/a006577_10B.png">Plot of 10 billion values of the number of steps to drop below n</a> (<a href="/A060445" title="&quot;Dropping time&quot; in 3x+1 problem starting at 2n+1 (number of steps to reach a lower number than starting value). Also called ...">A060445</a>), log scale on x axis</div>
+                             
+                                 <div class=sectline>A. Krowne, <a href="https://planetmath.org/collatzproblem">Collatz problem</a>, PlanetMath.org.</div>
+                             
+                                 <div class=sectline>J. C. Lagarias, <a href="http://www.cecm.sfu.ca/organics/papers/lagarias/paper/html/paper.html">The 3x+1 problem and its generalizations</a>, Amer. Math. Monthly, 92 (1985), 3-23.</div>
+                             
+                                 <div class=sectline>J. C. Lagarias, <a href="http://www.cfrd.cl/~moises/DVD/05Bibliografia%20-%20Geometria%20Sagrada/Matematica%20Recreativa/Martin%20Gardner/Martin%20Gardner%20-%20The%20Mathemagician%20and%20Pied%20Puzzler%20-%20A%20Collection%20in%20Tribute%20to%20Martin%20Gardner.pdf">How random are 3x+1 function iterates?</a>, in The Mathemagician and the Pied Puzzler - A Collection in Tribute to Martin Gardner, Ed. E. R. Berlekamp and T. Rogers, A. K. Peters, 1999, pp. 253-266.</div>
+                             
+                                 <div class=sectline>J. C. Lagarias, <a href="https://arxiv.org/abs/math/0608208">The 3x+1 Problem: an annotated bibliography, II (2000-2009)</a>, arXiv:0608208 [math.NT], 2006-2012.</div>
+                             
+                                 <div class=sectline>J. C. Lagarias, ed., <a href="http://www.ams.org/bookstore-getitem/item=mbk-78">The Ultimate Challenge: The 3x+1 Problem</a>, Amer. Math. Soc., 2010.</div>
+                             
+                                 <div class=sectline>Jeffrey C. Lagarias, <a href="https://arxiv.org/abs/2111.02635">The 3x+1 Problem: An Overview</a>, arXiv:2111.02635 [math.NT], 2021.</div>
+                             
+                                 <div class=sectline>M. Le Brun, <a href="/A006577/a006577.pdf">Email to N. J. A. Sloane, Jul 1991</a></div>
+                             
+                                 <div class=sectline>Mathematical BBS, <a href="http://felix.unife.it/Root/d-Mathematics/d-Number-theory/b-3x+1">Biblography on Collatz Sequence</a></div>
+                             
+                                 <div class=sectline>P. Picart, <a href="http://trucsmaths.free.fr/js_syracuse.htm">Algorithme de Collatz et conjecture de Syracuse</a></div>
+                             
+                                 <div class=sectline>E. Roosendaal, <a href="http://www.ericr.nl/wondrous/index.html">On the 3x+1 problem</a></div>
+                             
+                                 <div class=sectline>J. L. Simons, <a href="https://doi.org/10.1090/S0025-5718-04-01728-4">On the nonexistence of 2-cycles for the 3x+1 problem</a>, Math. Comp. 75 (2005), 1565-1572.</div>
+                             
+                                 <div class=sectline>N. J. A. Sloane, <a href="https://arxiv.org/abs/2301.03149">&quot;A Handbook of Integer Sequences&quot; Fifty Years Later</a>, arXiv:2301.03149 [math.NT], 2023, p. 8.</div>
+                             
+                                 <div class=sectline>G. Villemin's Almanach of Numbers, <a href="https://translate.google.com/translate?hl=en&amp;sl=fr&amp;u=http://villemin.gerard.free.fr/Wwwgvmm/Iteration/Syracuse.htm#top">Cycle of Syracuse</a></div>
+                             
+                                 <div class=sectline>Eric Weisstein's World of Mathematics, <a href="https://mathworld.wolfram.com/CollatzProblem.html">Collatz Problem</a>.</div>
+                             
+                                 <div class=sectline>Eric Weisstein's World of Mathematics, <a href="https://mathworld.wolfram.com/CollatzStoppingTime.html">Collatz Stopping Time</a>.</div>
+                             
+                                 <div class=sectline>Wikipedia, <a href="https://en.wikipedia.org/wiki/Collatz_conjecture">Collatz Conjecture</a></div>
+                             
+                                 <div class=sectline><a href="/index/3#3x1">Index entries for sequences related to 3x+1 (or Collatz) problem</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>FORMULA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(n) = <a href="/A006666" title="Number of halving steps to reach 1 in '3x+1' problem, or -1 if this never happens.">A006666</a>(n) + <a href="/A006667" title="Number of tripling steps to reach 1 from n in '3x+1' problem, or -1 if 1 is never reached.">A006667</a>(n).</div>
+                             
+                                 <div class=sectline>a(n) = <a href="/A112695" title="Number of steps needed to reach 4,2,1 in Collatz' 3*n+1 conjecture.">A112695</a>(n) + 2 for n &gt; 2. - <a href="/wiki/User:Reinhard_Zumkeller">Reinhard Zumkeller</a>, Apr 18 2008</div>
+                             
+                                 <div class=sectline>a(n) = <a href="/A008908" title="a(n) = (1 + number of halving and tripling steps to reach 1 in the Collatz (3x+1) problem), or -1 if 1 is never reached.">A008908</a>(n) - 1. - <a href="/wiki/User:L._Edson_Jeffery">L. Edson Jeffery</a>, Jul 21 2014</div>
+                             
+                                 <div class=sectline>a(n) = <a href="/A135282" title="Largest k such that 2^k appears in the trajectory of the Collatz 3x+1 sequence started at n.">A135282</a>(n) + <a href="/A208981" title="Number of iterations required to reach a power of 2 in the 3x+1 sequence starting at n.">A208981</a>(n) (after <a href="/wiki/User:Alonso_del_Arte">Alonso del Arte</a>'s comment in <a href="/A208981" title="Number of iterations required to reach a power of 2 in the 3x+1 sequence starting at n.">A208981</a>), if 1 is reached, otherwise a(n) = -1. - <a href="/wiki/User:Omar_E._Pol">Omar E. Pol</a>, Apr 10 2022</div>
+                             
+                                 <div class=sectline>a(n) = 2*<a href="/A007814" title="Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.">A007814</a>(n + 1) + a(<a href="/A085062" title="a(n) = A085060(n)/9 - 1/3.">A085062</a>(n)) + 1 for n &gt; 1. - <a href="/wiki/User:Wing-Yin_Tang">Wing-Yin Tang</a>, Jan 06 2025</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(5)=5 because the trajectory of 5 is (5,16,8,4,2,1).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MAPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/A006577" title="Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.">A006577</a> := proc(n)</div>
+                             
+                                 <div class=sectline>        local a, traj ;</div>
+                             
+                                 <div class=sectline>        a := 0 ;</div>
+                             
+                                 <div class=sectline>        traj := n ;</div>
+                             
+                                 <div class=sectline>        while traj &gt; 1 do</div>
+                             
+                                 <div class=sectline>                if type(traj, 'even') then</div>
+                             
+                                 <div class=sectline>                        traj := traj/2 ;</div>
+                             
+                                 <div class=sectline>                else</div>
+                             
+                                 <div class=sectline>                        traj := 3*traj+1 ;</div>
+                             
+                                 <div class=sectline>                end if;</div>
+                             
+                                 <div class=sectline>                a := a+1 ;</div>
+                             
+                                 <div class=sectline>        end do:</div>
+                             
+                                 <div class=sectline>        return a;</div>
+                             
+                                 <div class=sectline>end proc: # <a href="/wiki/User:R._J._Mathar">R. J. Mathar</a>, Jul 08 2012</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MATHEMATICA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>f[n_] := Module[{a=n, k=0}, While[a!=1, k++; If[EvenQ[a], a=a/2, a=a*3+1]]; k]; Table[f[n], {n, 4!}] (* <a href="/wiki/User:Vladimir_Joseph_Stephan_Orlovsky">Vladimir Joseph Stephan Orlovsky</a>, Jan 08 2011 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>Table[Length[NestWhileList[If[EvenQ[#], #/2, 3#+1]&amp;, n, #!=1&amp;]]-1, {n, 80}] (* <a href="/wiki/User:Harvey_P._Dale">Harvey P. Dale</a>, May 21 2012 *)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>PROG</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(PARI) a(n)=if(n&lt;0, 0, s=n; c=0; while(s&gt;1, s=if(s%2, 3*s+1, s/2); c++); c)</div>
+                             
+                                 <div class=sectline>(PARI) step(n)=if(n%2, 3*n+1, n/2);</div>
+                             
+                                 <div class=sectline><a href="/A006577" title="Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.">A006577</a>(n)=if(n==1, 0, <a href="/A006577" title="Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.">A006577</a>(step(n))+1); \\ <a href="/wiki/User:Michael_B._Porter">Michael B. Porter</a>, Jun 05 2010</div>
+                             
+                                 <div class=sectline>(Haskell)</div>
+                             
+                                 <div class=sectline>import Data.List (findIndex)</div>
+                             
+                                 <div class=sectline>import Data.Maybe (fromJust)</div>
+                             
+                                 <div class=sectline>a006577 n = fromJust $ findIndex (n `elem`) a127824_tabf</div>
+                             
+                                 <div class=sectline>-- <a href="/wiki/User:Reinhard_Zumkeller">Reinhard Zumkeller</a>, Oct 04 2012, Aug 30 2012</div>
+                             
+                                 <div class=sectline>(Python)</div>
+                             
+                                 <div class=sectline>def a(n):</div>
+                             
+                                 <div class=sectline>    if n==1: return 0</div>
+                             
+                                 <div class=sectline>    x=0</div>
+                             
+                                 <div class=sectline>    while True:</div>
+                             
+                                 <div class=sectline>        if n%2==0: n//=2</div>
+                             
+                                 <div class=sectline>        else: n = 3*n + 1</div>
+                             
+                                 <div class=sectline>        x+=1</div>
+                             
+                                 <div class=sectline>        if n&lt;2: break</div>
+                             
+                                 <div class=sectline>    return x</div>
+                             
+                                 <div class=sectline>print([a(n) for n in range(1, 101)]) # <a href="/wiki/User:Indranil_Ghosh">Indranil Ghosh</a>, Jun 05 2017</div>
+                             
+                                 <div class=sectline>(Python)</div>
+                             
+                                 <div class=sectline>def <a href="/A006577" title="Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.">A006577</a>(n):</div>
+                             
+                                 <div class=sectline>    ct = 0</div>
+                             
+                                 <div class=sectline>    while n != 1: n = <a href="/A006370" title="The Collatz or 3x+1 map: a(n) = n/2 if n is even, 3n + 1 if n is odd.">A006370</a>(n); ct += 1</div>
+                             
+                                 <div class=sectline>    return ct # <a href="/wiki/User:Ya-Ping_Lu">Ya-Ping Lu</a>, Feb 22 2024</div>
+                             
+                                 <div class=sectline>(R) collatz&lt;-function(n) ifelse(n==1, 0, 1+ifelse(n%%2==0, collatz(n/2), collatz(3*n+1))); sapply(1:72, collatz) # <a href="/wiki/User:Christian_N._K._Anderson">Christian N. K. Anderson</a>, Oct 09 2024</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>See <a href="/A070165" title="Irregular triangle read by rows giving trajectory of n in Collatz problem.">A070165</a> for triangle giving trajectories of n = 1, 2, 3, ....</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A006370" title="The Collatz or 3x+1 map: a(n) = n/2 if n is even, 3n + 1 if n is odd.">A006370</a>, <a href="/A125731" title="a(n) = minimal number of steps to get from 1 to n, where a step is x -&gt; 3x+1 if x is odd, or x -&gt; either x/2 or 3x+1 if x is...">A125731</a>, <a href="/A127885" title="a(n) = minimal number of steps to get from n to 1, where a step is x -&gt; 3x+1 if x is odd, or x -&gt; either x/2 or 3x+1 if x is...">A127885</a>, <a href="/A127886" title="Steps saved by choice in &quot;3x+1&quot; iteration.">A127886</a>, <a href="/A008908" title="a(n) = (1 + number of halving and tripling steps to reach 1 in the Collatz (3x+1) problem), or -1 if 1 is never reached.">A008908</a>, <a href="/A112695" title="Number of steps needed to reach 4,2,1 in Collatz' 3*n+1 conjecture.">A112695</a>, <a href="/A135282" title="Largest k such that 2^k appears in the trajectory of the Collatz 3x+1 sequence started at n.">A135282</a>, <a href="/A208981" title="Number of iterations required to reach a power of 2 in the 3x+1 sequence starting at n.">A208981</a>, <a href="/A025586" title="Largest value in the '3x+1' trajectory of n, or 0 if the orbit is unbounded.">A025586</a>.</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A008884" title="3x+1 sequence starting at 27: trajectory under iterations of the Collatz map A006370.">A008884</a>, <a href="/A161021" title="Collatz (or 3x+1) trajectory starting at 703.">A161021</a>, <a href="/A161022" title="Collatz (or 3x+1) trajectory starting at 10087.">A161022</a>, <a href="/A161023" title="Collatz trajectory starting at 35655.">A161023</a>.</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A006878" title="Record number of steps to reach 1 in '3x+1' problem, corresponding to starting values in A006877.">A006878</a> (records), <a href="/A006877" title="In the '3x+1' problem, these starting values set new records for the number of steps to reach 1.">A006877</a> (starting values for records).</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A337357" title="&quot;Choix de Collatz&quot;: a(n) is the least number of steps required to reach 1 starting from n under substring substitutions of t...">A337357</a> <a href="/A340420" title="The number of steps that n requires to reach 1 under the map: m -&gt; m/2 if m is even, m-&gt; 3*m + 1 if m is an odd prime, other...">A340420</a> <a href="/A127885" title="a(n) = minimal number of steps to get from n to 1, where a step is x -&gt; 3x+1 if x is odd, or x -&gt; either x/2 or 3x+1 if x is...">A127885</a> * <a href="/A337150" title="Nonnegative integers in the order in which they appear first in A006577.">A337150</a> <a href="/A280234" title="Decimal expansion of log(27)/log(27/4).">A280234</a> <a href="/A368383" title="a(n) = index of n in A368382, or -1 if n is missing from that sequence.">A368383</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A006574" title="Number of domino n-tuples.">A006574</a> <a href="/A006575" title="Number of primitive (aperiodic, or Lyndon) asymmetric rhythm cycles: ones having no nontrivial shift automorphism.">A006575</a> <a href="/A006576" title="Primitive repfigit numbers.">A006576</a> * <a href="/A006578" title="Triangular numbers plus quarter squares: n*(n+1)/2 + floor(n^2/4) (i.e., A000217(n) + A002620(n)).">A006578</a> <a href="/A006579" title="a(n) = Sum_{k=1..n-1} gcd(n,k).">A006579</a> <a href="/A006580" title="a(n) = Sum_{k=1..n-1} lcm(k,n-k).">A006580</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span>,<span title="an exceptionally nice sequence">nice</span>,<span title="it is very easy to produce terms of sequence">easy</span>,<span title="sequence makes an interesting sound"><a href="/A006577/listen">hear</a></span>,<span title="sequence has an interesting graph"><a href="/A006577/graph">look</a></span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, <a href="/wiki/User:Bill_Gosper">Bill Gosper</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXTENSIONS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>More terms from Larry Reeves (larryr(AT)acm.org), Apr 27 2001</div>
+                             
+                                 <div class=sectline>&quot;Escape clause&quot; added to definition by <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Jun 06 2017</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified November  6 15:05 EST 2026.  Contains 401106 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a566bc98fb18910b',t:'MTc5Mzk5NTc3NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a566bc98fb18910b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

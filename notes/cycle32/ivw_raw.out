@@ -1,0 +1,10 @@
+       sn  m_b_corr_err_DIAG  m_b_corr_err_RAW  m_b_corr_err_VPEC
+0  2011fe           1.516210            0.0991             1.4960
+1  2011fe           1.517230            0.0971             1.4960
+2  2012cg           0.781906            0.0399             0.7134
+3  2012cg           0.798612            0.0931             0.7134
+5   1981B           0.613941            0.0732             0.5763
+6  2013aa           0.594070            0.1104             0.5586
+cols with DIST: ['CEPH_DIST']
+full ivw H0 72.96 cchp 71.73 near 72.46 far 73.24
+WLS slope M vs mu 0.0171 +- 0.0180 median et near 0.109 far 0.112

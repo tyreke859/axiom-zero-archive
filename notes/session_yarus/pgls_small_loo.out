@@ -1,0 +1,12 @@
+{'Lagomorpha': 11, 'Didelphimorphia': 11, 'Afrosoricida': 10, 'Peramelemorphia': 8, 'Macroscelidea': 8, 'Cingulata': 7, 'Pilosa': 6, 'Pholidota': 5, 'Hyracoidea': 3, 'Monotremata': 3}
+drop None               small diff -0.0650±0.0359  z=-1.81
+drop Lagomorpha         small diff -0.0677±0.0378  z=-1.79
+drop Didelphimorphia    small diff -0.0970±0.0407  z=-2.38
+drop Afrosoricida       small diff -0.0117±0.0403  z=-0.29
+drop Peramelemorphia    small diff -0.0731±0.0362  z=-2.02
+drop Macroscelidea      small diff -0.0716±0.0364  z=-1.97
+drop Cingulata          small diff -0.0687±0.0383  z=-1.79
+drop Pilosa             small diff -0.0588±0.0382  z=-1.54
+drop Pholidota          small diff -0.0597±0.0367  z=-1.63
+drop Hyracoidea         small diff -0.0660±0.0359  z=-1.84
+drop Monotremata        small diff -0.0663±0.0365  z=-1.81

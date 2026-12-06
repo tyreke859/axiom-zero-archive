@@ -1,0 +1,257 @@
+REPORTS
+      17. J. Alroy et al., Proc. Natl. Acad. Sci. U.S.A. 98, 6261 (2001).               N. Bonuso, P. Borkow, B. Brenneis, M. Clapham, L. Fall,            Barbara. This is Paleobiology Database publication
+      18. R. K. Bambach, A. H. Knoll, J. J. Sepkoski, Proc. Natl.                       C. Ferguson, M. Foote, M. Gibson, T. Hanson, N. Heim,              number 44.
+          Acad. Sci. U.S.A. 99, 6854 (2002).                                            D. Hempfling, A. Hendy, S. Hicks, S. Holland, C. Jamet,
+      19. A. K. Behrensmeyer et al., Paleobiology 31, 607 (2005).                       K. Koverman, Z. Krug, K. Layou, E. Leckey, A. McGowan,        Supporting Online Material
+      20. J. R. Pawlik, Chem. Rev. 93, 1911 (1993).                                     P. Novack-Gottshall, S. Nürnberg, J. Sessa, C. Simpson,      www.sciencemag.org/cgi/content/full/312/5775/897/DC1
+      21. J. J. Sepkoski, Bull. Am. Paleo. 363, 1 (2002).                               A. Tomasovych, and P. Wall for data collection. B. Kroeger    Materials and Methods
+      22. M. A. Buzas, C. F. Koch, S. J. Culver, N. F. Sohl,                            and D. Korn helped to categorize the life habits of the       Table S1
+          Paleobiology 8, 143 (1982).                                                   Cephalopoda. This work was conducted at the National          References
+      23. E. S. Vrba, S. J. Gould, Paleobiology 12, 217 (1986).                         Center for Ecological Analysis and Synthesis, a center
+      24. We thank D. Bottjer, S. Holland, L. Ivany, A. Miller, and                     funded by NSF grant DEB-0072909, the University of            8 December 2005; accepted 24 March 2006
+          M. Patzkowsky for helpful discussions, and M. Apel,                           California, and the University of California at Santa         10.1126/science.1123591
+
+
+
+
+      Fall in Earth’s Magnetic Field Is Erratic Earth has only two), a single intensity measure-
+                                                ment determines the field uniquely. The poor
+                                                                                                                                                      geographical coverage of intensity is therefore
+      David Gubbins,* Adrian L. Jones, Christopher C. Finlay†                                                                                         largely irrelevant, provided the global coverage
+                                                                                                                                                      of direction is good. Here we assume that g10 (t)
+      Earth’s magnetic field has decayed by about 5% per century since measurements began in 1840.                                                    fell linearly from 1590 to 1840 and fix its value at
+      Directional measurements predate those of intensity by more than 250 years, and we combined the                                                 1840 to be that of the historical field model. This
+
+
+
+
+                                                                                                                                                                                                                Downloaded from www.sciencemag.org on November 19, 2009
+      global model of directions with paleomagnetic intensity measurements to estimate the fall in                                                    leaves just one parameter, the slope of the line, to
+      strength for this earlier period (1590 to 1840 A.D.). We found that magnetic field strength was nearly                                          be determined from 315 measurements. This
+      constant throughout this time, in contrast to the later period. Extrapolating to the core surface                                               large number of data are able to produce a mean-
+      showed that the fall in strength originated in patches of reverse magnetic flux in the Southern                                                 ingful estimate of a single unknown, the slope,
+      Hemisphere. These patches were detectable by directional data alone; the pre-1840 model showed                                                  despite the large errors on an individual datum.
+      little or no evidence of them, supporting the conclusion of a steady dipole up to 1840.                                                             We use the iterative maximum likelihood
+                                                                                                                                                      method of Williamson (4), closely related to
+
+
+      J
+           ackson et al._s historical model of the geo-                     states that, given perfect directional information                        that described by Press et al. (5), to fit a straight
+           magnetic field (1) covers the period 1590                        and no more than two dip-poles (places where                              line through data having errors in both mag-
+           A.D. to the present (Fig. 1). Measurements                       the magnetic field is vertical, of which the                              nitude and time. g10 (t 0 1840) is constrained by
+      of direction (declination and inclination) are
+      available throughout this period, although in-                                   -36000                                                                           Fig. 1. Fall of the geomagnetic
+      clination is scarce in the 17th century. No ab-                                                                                                                   coefficient g10 (in nT) since mea-
+      solute intensity data are available until 1837,                                  -35000
+                                                                                                               (a) 15 nT/yr                                             surements began in 1590. g10 is
+      when C. F. Gauss devised the first method to                                                                                                                      proportional to the Earth’s dipole
+                                                                                       -34000
+      measure it; intensity measurements became                                                                                                                         moment. Intensity measurements
+                                                                            g10 (nT)
+
+
+
+
+      widespread by 1840. The EarthRef Digital Ar-                                     -33000     (b) 2.28 (+/-1) nT/yr                                                 became available in 1840; the two
+      chive (ERDA) has an internally consistent pa-                                                                                                                     slopes before 1840 are (a) the
+      leointensity database compiled by Korte et al. (2).                              -32000                                                                           extrapolation back in time based
+      It contains 315 measurements on rock samples                                                                                                                      on the average fall since 1840 and
+                                                                                       -31000
+      and archaeological remains from the interval                                                                                                                      (b) paleointensity measurements
+      1590 to 1840 A.D., and we can, in principle, use                                 -30000                                                                           using the method described in
+      these to determine field strength during the early                                                                                                                the present study. Shaded area
+      period when there were no direct measurements.                                   -29000                                                                           gives the T1 SD slopes.
+                                                                                           1590      1640   1690     1740     1790    1840     1890    1940   1990
+          The paleointensity data have error estimates
+                                                                                                                            Date A.D.
+      on both intensity and age. Dating errors vary from
+      1 year, when historical records date the specimen
+      precisely, to centuries, when only radiocarbon
+      dates are available. Geographical coverage is
+      poor (Fig. 2), with concentration in Europe and
+      very little representation in the Southern Hem-
+      isphere, but temporal coverage is good (Fig. 3).
+      Intensities have typical errors of 4000 nT, or
+      about 10%. This error is comparable with any
+      change expected during the entire period, so
+      paleointensity measurements provide no usable
+      information on intensity variation at a single site.
+      However, given good directional information
+      from the historical model, each intensity mea-
+      surement can be converted to an estimate of the
+      dipole moment, or g10 (t), because a theorem (3)
+      School of Earth and Environment, University of Leeds,
+      Leeds LS2 9JT, UK.
+      *To whom correspondence should be addressed. E-mail:
+      [email redacted]                                             Fig. 2. Geographical distribution of the paleointensity data from 1590 to 1840 A.D. Data are
+      †Present address: Institut für Geophysik, ETH Zürich,               mostly from the Northern Hemisphere, but the Southern Hemisphere is well covered by directional
+      Switzerland.                                                          measurements.
+
+
+900                                                           12 MAY 2006                   VOL 312           SCIENCE           www.sciencemag.org
+                                                                                                                                                             REPORTS
+                                                                                                                  adding a single data point with very high ac-
+                                                                                                                  curacy. The method produces an estimate of the
+                      -15,000
+                                                                                                                  slope, its standard deviation, and a c2 goodness-
+                                                                                                                  of-fit parameter; it requires the data errors to be
+                                                                                                                  independent and normally distributed, which we
+                      -25,000                                                                                     confirmed by plotting histograms. The fit pro-
+                                                                                                                  duced a slope of ġ 10 0 2:28 T 2:72 nT=year
+                                                                                                                  (Fig. 1) and c2 0 258. This value of c2, with 314
+      g10 (nT)
+
+
+
+
+                                                                                                                  degrees of freedom, indicates a good fit; the
+                      -35,000                                                                                     probability of c2 e 258 occurring by chance is
+                                                                                                                  0.99. We conclude that a straight line fits the data
+                                                                                                                  well and a more complicated curve is not justified.
+                                                                                                                  A Student_s t test indicates that the derived
+      RMS g10 error
+
+
+
+
+                      -45,000
+                                                                                                                  slope of 2.28 nT/year differs significantly from
+                                                                                                                  the post-1840 average of 15 nT/year with better
+                                                                                                                  than 99.999% confidence. This result is vulnerable
+                      -55,000                                                                                     to small systematic errors in the paleointensity
+                           1590          1640         1690            1740           1790            1840         data; they would need to be systematically slightly
+
+
+
+
+                                                                                                                                                                               Downloaded from www.sciencemag.org on November 19, 2009
+                              RMS age error                   Date A.D.                                           low in early times to account for the small slope.
+Fig. 3. Paleointensity data converted to g10. The line is tied to the value at 1840 (black square),               We find no reason for such a systematic error nor
+which is accurately determined by historical measurements. Root mean square (RMS) g10 and age                     any systematic correlation with experimental
+errors are shown as bars along the axes; they are 1943 nT and 35 years, respectively.                             procedure, author, or geographical site. Our result
+
+
+ A                                                                                           A
+
+
+
+
+ −mT                                                                        +mT             +nT/yr                                                          −nT/yr
+     −1.0                       −0.5            0       0.5               1.0
+                                                Z                                                                          Zcos θ
+
+
+
+
+ B                                                                                           B
+
+
+
+
+ −mT                                                                        +mT             +nT/yr                                                          −nT/yr
+      −1.0                      −0.5            0       0.5               1.0
+                                                Z                                                                          Zcos θ
+
+Fig. 4. (left). Vertical component of magnetic field Z on the core-mantle               Contributions to the changing dipole moment over the interval 1840 to
+boundary in Lambert equal-area projection averaged over the interval 1840               1980 (A) and 1590 to 1840 (B). Shown is Ż cosq, where Ż is the secular
+to 1980 (A) and 1590 to 1840 (B). The general dipolar structure is reflected            variation of the vertical component of magnetic field at the core-mantle
+in the dominance of blue (inward flux) in the Northern Hemisphere (left) and            boundary and q is the colatitude, in Lambert equal-area projection, averaged
+orange (outward flux) in the Southern Hemisphere (right). Reverse-flux                  over each time interval. The fall in dipole moment over the period is given
+patches show up as blue in the Southern Hemisphere in 1980; these have                  by the integral over both hemispheres (Eq. 1). The predominance of blue in
+been growing and moving south in recent decades and are the major                       the Southern Hemisphere from 1840 to 1980 [(A), right], associated with the
+contributor to the present fall in dipole moment. They are largely absent               growth and southward movement of reverse-flux patches, is responsible for
+from the 1780 map and are not seen in earlier times. Fig. 5. (right).                   almost all of the fall in dipole moment during this period.
+
+
+                                                    www.sciencemag.org            SCIENCE    VOL 312        12 MAY 2006                                                  901
+REPORTS
+      is consistent with Korte and Constable_s low-                  Paleomagnetic data from the past 2500 years                      3. G. Hulot, A. Khokhlov, J. L. LeMouel, Geophys. J. Int. 129,
+      resolution geomagnetic field model CALS7K.2                suggest a 40% fall in moment (6, 10), or 1.6% per                       347 (1997).
+                                                                                                                                      4. J. H. Williamson, Can. J. Phys. 46, 1846 (1968).
+      (6, 7), which has a slower decay of the dipole             century. This is smaller than the present fall (5%                   5. W. H. Press, B. P. Flannery, S. A. Teukolsky, W. T. Vetterling,
+      moment from 1600 to 1800 A.D. compared with                per century) and is consistent with periods of                          Numerical Recipes in FORTRAN (Cambridge Univ. Press,
+      that from 1800 to 1950 A.D. Their model, which             rapid fall, as at present, interspersed with periods                    Cambridge, UK, 2002).
+      spans the interval 5000 B.C. to 1950 A.D., was             of little or no activity, as during 1590 to 1840                     6. M. Korte, C. G. Constable, Geochem. Geophys. Geosyst.
+                                                                                                                                         10.1029/2004GC000801 (1 February 2005).
+      constructed from paleointensity and paleodirection         A.D. Patches of reverse flux almost certainly arise                  7. M. Korte, C. G. Constable, Earth Planet. Sci. Lett. 236,
+      data only (2, 6) and therefore lacks information           from expulsion of toroidal flux (11), and our                           348 (2005).
+      from the vastly more accurate historical measure-          present result suggests a quiet period up to 1800                    8. J. Bloxham, D. Gubbins, A. Jackson, Philos. Trans. R. Soc.
+      ments included in the present study.                       when toroidal flux was brought up close to the core                     London 329, 415 (1989).
+                                                                                                                                      9. G. Hulot, C. Eymin, B. Langlais, M. Mandea, N. Olsen,
+          What changed to precipitate the present fall           surface followed by active periods of expulsion                         Nature 416, 620 (2002).
+      in dipole moment? More insight comes from di-              through the core surface. The challenge now is to                   10. M. W. McElhinny, W. E. Senanayake, J. Geomagn.
+      rectional data, which are excellent from 1700              understand the magnetohydrodynamics of how                              Geoelectr. 34, 39 (1980).
+      A.D. and suggest a change occurring around                 such behavior can come about and to discover                        11. D. Gubbins, Phys. Earth Planet. Int. 98, 193
+                                                                                                                                         (1996).
+      1800 A.D. The geomagnetic field originates in              similar, earlier intervals of dipole decay interspersed
+                                                                                                                                     12. This work formed part of A.L.J.’s undergraduate project,
+      the liquid core, and its dipole moment may be              with quiescence in the paleomagnetic record.                            which was supported by a Local Education Authority
+      written as an average of the magnetic field at the                                                                                 grant. C.C.F. was supported by a Ph.D. studentship from
+                                                                      References and Notes                                               the Natural Environment Research Council (NER/S/A/
+      core surface
+
+
+
+
+                                                                                                                                                                                                           Downloaded from www.sciencemag.org on November 19, 2009
+                                                                  1. A. Jackson, A. R. T. Jonkers, M. R. Walker, Philos. Trans. R.       2001/06265).
+                                                                     Soc. London A 358, 957 (2000).
+                            3c                                    2. M. Korte, A. Genevey, C. G. Constable, U. Frank,
+                   g10 0        XS Z cos qdS              ð1Þ        E. Schnepp, Geochem. Geophys. Geosyst. 10.1029/                 11 January 2006; accepted 14 March 2006
+                           8pa3                                      2004GC000800 (1 February 2005).                                 10.1126/science.1124855
+
+      where Z is the downward component of mag-
+      netic field; q is colatitude; a and c are Earth and
+      core radii, respectively; and the integral is taken
+      over the surface S of the liquid core. The source
+                                                                 Impaired Control of IRES-Mediated
+      of any change in dipole moment can therefore
+      be found from the change in Zcosq on the core              Translation in X-Linked
+      surface, which comes mostly from growth and
+      southward migration of patches of reversed flux
+      in the Southern Hemisphere (Fig. 4). No in-
+                                                                 Dyskeratosis Congenita
+      tensity information is required to identify these          Andrew Yoon,1* Guang Peng,1* Yves Brandenburg,1* Ornella Zollo,1 Wei Xu,1
+      reverse-flux patches; they are imaged well by              Eduardo Rego,2 Davide Ruggero1†
+      the early directional data. One distinct patch
+      first appeared in about 1780 A.D. (8) and con-             The DKC1 gene encodes a pseudouridine synthase that modifies ribosomal RNA (rRNA). DKC1 is
+      tinues to grow and drift south today (8, 9).               mutated in people with X-linked dyskeratosis congenita (X-DC), a disease characterized by bone
+          An equal-area plot of Ż cosq reveals the              marrow failure, skin abnormalities, and increased susceptibility to cancer. How alterations in
+      regions on the core surface responsible for the            ribosome modification might lead to cancer and other features of the disease remains unknown.
+      fall (Fig. 5). The interval 1840 to 1980 (Fig.             Using an unbiased proteomics strategy, we discovered a specific defect in IRES (internal ribosome
+      5A) is dominated by the blue patch between                 entry site)–dependent translation in Dkc1m mice and in cells from X-DC patients. This defect results
+      Antarctica and the tip of South America, with              in impaired translation of messenger RNAs containing IRES elements, including those encoding the
+      additional contributions from other blue patches           tumor suppressor p27(Kip1) and the antiapoptotic factors Bcl-xL and XIAP (X-linked Inhibitor of
+      in the Southern Hemisphere. Orange and blue                Apoptosis Protein). Moreover, Dkc1m ribosomes were unable to direct translation from IRES
+      patches in the Northern Hemisphere are of simi-            elements present in viral messenger RNAs. These findings reveal a potential mechanism by which
+      lar size and cancel out. The separate contribu-            defective ribosome activity leads to disease and cancer.
+      tions of the two hemispheres to the change in
+      g10 is ðġN ; ġS ; ġ10 Þ 0 ðj0:1; 16:2; 16:1Þ nT/year,
+
+                                                                 X
+                                                                         -linked dyskeratosis congenita (X-DC)                       RNA (rRNA) through the conversion of uridine
+      showing that almost all of the dipole decay has                    is a rare and often fatal disease charac-                   (U) to pseudouridine (Y) (3, 4). X-DC patient
+      come from the Southern Hemisphere.                                 terized by multiple pathological features,                  cell lines and mouse embryonic stem cells
+          The interval 1590 to 1840 A.D. (Fig. 5B),              including bone marrow failure and increased                         harboring knocked-in DKC1 point mutations
+      which uses the mean fall in g10 of 2.28 nT/year            susceptibility to cancer (1). X-DC is caused by                     exhibit reduced rRNA pseudouridylation (2, 5).
+      obtained in this study, shows much smaller                 mutations in the DKC1 gene that encodes                             Hypomorphic Dkc1m mice recapitulate many of
+      amplitudes, and the patch between Antarctica               dyskerin, a protein associated with small RNAs                      the clinical features of X-DC and display
+      and South America is almost balanced by the                that share the HþACA RNA motif, including                           reductions in rRNA modification, suggesting
+      patches of opposite sign to the west, indicating           the telomerase RNA (TR), Cajal body RNAs                            that impairments in ribosome function may
+      longitudinal drift rather than southward move-             (scaRNAs), and small nucleolar RNAs (snoRNAs)                       have a causative effect on X-DC pathogenesis
+      ment or growth. The separate contributions of              (2). When associated with snoRNAs, dyskerin                         (6). However, the role of rRNA modifications
+      the integral for this interval are ðġN ; ġS ; ġ10 Þ 0   acts as a pseudouridine synthase to mediate                         in the control of protein synthesis remains
+      ðj0:8; 3:1; 2:3Þ; the Northern Hemisphere                  posttranscriptional modification of ribosomal                       poorly understood. In addition, how alterations
+      value is again effectively zero, but the Southern          1
+                                                                                                                                     in the translational apparatus could lead to
+      Hemisphere value is much lower than in the 19th             Human Genetics Program, Fox Chase Cancer Center, Philadel-         specific pathological features associated with
+                                                                 phia, PA 19111, USA. 2Center for Cell Based Therapy, Fundac$ão
+      and 20th centuries. This is consistent with a              Hemocentro de Ribeirão Preto, University of Sao Paulo, Brazil.     human disease remains unknown. We inves-
+      change in Southern Hemisphere behavior starting            *These authors contributed equally to this work.
+                                                                                                                                     tigated the role of rRNA modifications in the
+      around 1800 A.D.; before that date the two                 †To whom correspondence should be addressed. E-mail:                control of protein synthesis in order to under-
+      hemispheres behaved in a similar manner.                   [email redacted]                                             stand the molecular basis of X-DC.
+
+
+902                                                  12 MAY 2006           VOL 312          SCIENCE            www.sciencemag.org
+

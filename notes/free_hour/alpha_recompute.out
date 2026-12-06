@@ -1,0 +1,56 @@
+== 1. alpha^-1 reconstructed from inputs ==
+  Rb, Morel inputs (CODATA18 + Morel Ar)     137.0359992063
+  Rb, CODATA22 Rinf/Ar(e) + AME2020          137.0359992052
+  Cs, CODATA14 inputs (as Parker 2018)       137.035999045
+  Cs, CODATA22 Rinf/Ar(e) + AME2020          137.0359990455
+  published: Rb 137.035999206(11)  Cs 137.035999046(27)
+  relative unc on alpha: Rb 7.99e-11  Cs 2.03e-10
+
+== 2. tensions (alpha^-1 - 137.035999, units 1e-9) ==
+  Rb                         - Cs                         =  +160e-9  (+1.168 ppb)   5.5 sigma
+  g-2 corrected (E015)       - Cs                         =  +113e-9  (+0.825 ppb)   3.7 sigma
+  g-2 Fan2023 as published   - Cs                         =  +120e-9  (+0.876 ppb)   3.9 sigma
+  CODATA2022                 - Cs                         =  +131e-9  (+0.956 ppb)   3.8 sigma
+  g-2 corrected (E015)       - Rb                         =   -47e-9  (-0.343 ppb)   2.5 sigma
+  g-2 Fan2023 as published   - Rb                         =   -40e-9  (-0.292 ppb)   2.2 sigma
+  CODATA2022                 - Rb                         =   -29e-9  (-0.212 ppb)   1.2 sigma
+  g-2 Fan2023 as published   - g-2 corrected (E015)       =    +7e-9  (+0.051 ppb)   0.3 sigma
+  CODATA2022                 - g-2 corrected (E015)       =   +18e-9  (+0.131 ppb)   0.7 sigma
+  CODATA2022                 - g-2 Fan2023 as published   =   +11e-9  (+0.080 ppb)   0.4 sigma
+
+== 3. units check for E002 / E015 ==
+  Rb - Cs in alpha^-1 = 1.6e-7 = 1.60e-7 (NOT 1.6e-10); relative 1.168 ppb
+  g-2(corr) - Cs      = 1.13e-7 = 1.13e-7 (E015 wrote 1.13e-8); relative 0.8246 ppb
+
+== 4. what-if: dominant beam-profile correction mis-modelled ==
+  gap = 1.168 ppb on alpha
+  Cs: closing gap by Gouy alone needs a 45% error in the Gouy term = 39x its quoted unc; by total systematic: 25% of it, 10x its quoted unc
+  Rb: closing gap by Gouy alone needs a 108% error in the Gouy term = 22x its quoted unc; total systematic: 182%, 17x its quoted unc
+  Direction: only one sign of error closes the gap; which sign depends on the (unverified) table sign conventions.
+  Precedent: LKB 2011 -> 2020 shifted h/m(Rb) by about -3 ppb (alpha about -1.5 ppb) from previously unrecognised
+  systematics (CODATA 2022 Sec. VI). Ratio to current gap: 1.28
+
+== 5. Gaussian on-axis Gouy order of magnitude, 2/(k^2 w^2) per beam ==
+  Rb 780 nm, w=5 mm (Gaudout 2025)     2/(k w)^2 = 1.23 ppb
+  Cs 852 nm, w=5.7 mm (my E-note)      2/(k w)^2 = 1.13 ppb
+  Both ~1 ppb: the same order as the Cs-Rb gap. Factor-2 mapping to alpha differs per geometry; not resolved.
+
+== 6. delta a_e implied (leading order d a_e/d alpha = 1/2pi) ==
+  a_e,th(alpha_Cs) - a_e,th(alpha_g2corr) ~ 9.58e-13  -> delta a_e = exp - th ~ -9.58e-13
+  a_e,th(alpha_Rb) - a_e,th(alpha_g2corr) ~ -3.98e-13  -> delta a_e = exp - th ~ 3.98e-13
+  a_e,th(alpha_g-2 corr) - a_e,th(alpha_g2corr) ~ 0.0e-13  -> delta a_e = exp - th ~ 0.0e-13
+
+== 7. common same-sign model error f in BOTH beam corrections (both raise alpha) ==
+  f=-0.50: gap changes by +0.76 ppb -> new gap +1.93 ppb
+  f=+0.25: gap changes by -0.38 ppb -> new gap +0.79 ppb
+  f=+0.50: gap changes by -0.76 ppb -> new gap +0.41 ppb
+  f=+0.77: gap changes by -1.17 ppb -> new gap -0.00 ppb
+  f=+1.00: gap changes by -1.52 ppb -> new gap -0.35 ppb
+  Parker Eq.S2 on-axis 2/(k w)^2 = 2.26 ppb  ->  Gaussian-equivalent w = 4.04 mm
+
+== 8. Parker Fig. S6 two-beam check, digitised by me from the 300-dpi render (notes/free_hour/figS6-24.png) ==
+  apodized   :  -93.1 +- 27.1  (x1e-9 on 1/alpha - 137.035999139)  -> 1/alpha = 137.035999046
+  unapodized :  -50.7 +- 46.3
+  unapod - apod = 42 +- 54 e-9 = 0.31 +- 0.39 ppb  (independent-error assumption; shared systematics would shrink sd)
+  if both beam corrections are off by the same fraction f: unapod-apod = f*1.47 ppb -> f = +0.21 +- 0.27
+  f needed to close the Cs-Rb gap via Cs Gouy alone = +0.45: 0.9 sigma from the fitted f; f=0 is 0.8 sigma away

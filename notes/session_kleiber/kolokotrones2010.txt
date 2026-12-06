@@ -1,0 +1,2449 @@
+Vol 464 | 1 April 2010 | doi:10.1038/nature08920
+
+
+
+
+                                                                                                                                        LETTERS
+Curvature in metabolic scaling
+Tom Kolokotrones1, Van Savage2, Eric J. Deeds1 & Walter Fontana1
+
+
+For more than three-quarters of a century it has been assumed1 that                          found that this is not the case (Supplementary Information). We
+basal metabolic rate increases as body mass raised to some power p.                          repeated our analysis using data from Savage4 and Sieg16. Both data
+However, there is no broad consensus regarding the value of p:                               sets give essentially the same results as the analysis presented
+whereas many studies have asserted that p is 3/4 (refs 1–4;                                  below (Supplementary Information). In all regressions, we use units
+‘Kleiber’s law’), some have argued that it is 2/3 (refs 5–7), and others                     of grams for mass, watts for basal metabolic rate, and kelvin for
+have found that it varies depending on factors like environment                              temperature.
+and taxonomy6,8–16. Here we show that the relationship between                                  On a logarithmic scale, a power law, like equation (1), but with an
+mass and metabolic rate has convex curvature on a logarithmic                                arbitrary scaling exponent b1, becomes:
+scale, and is therefore not a pure power law, even after accounting
+for body temperature. This finding has several consequences. First,                                                  log10B 5 b0 1 b1log10M 1 e                               (2)
+it provides an explanation for the puzzling variability in estimates
+of p, settling a long-standing debate. Second, it constitutes a strin-                       where b0 is the logarithm of B0 in equation (1), and e is the error term.
+gent test for theories of metabolic scaling. A widely debated model17                        A fit to equation (2) accounts for a significant amount of the trend,
+based on vascular system architecture fails this test, and we suggest                        but poorly describes the data for both small and large mammals
+modifications that could bring it into compliance with the observed                          (Fig. 1a, Supplementary Information). This suggests considering a
+curvature. Third, it raises the intriguing question of whether the                           nonlinear model (on the logarithmic scale). As every analytic func-
+scaling relation limits body size.                                                           tion can be expanded as a power series, the natural next candidate is a
+   In 1932, Max Kleiber found that basal metabolic rate (B)—the                              quadratic model:
+power produced by a fasting, inactive organism—scales with body
+mass (M) across animal species1. Based on 13 data points, Kleiber                                           log10B 5 b0 1 b1log10M 1 b2(log10M)2 1 e                          (3)
+concluded that this relationship was well described by a 3/4-power
+law:                                                                                            This model results in a visibly better fit for mammals with
+                                                                                             M . 50 g (Fig. 1a, Supplementary Information), which is confirmed
+                                      B 5 B0M3/4                                    (1)      by the extremely small P value for b2 of 9.0 3 10210 (Table 1).
+                                                                                             Although the quadratic term explains only an additional 0.3%
+This apparently simple relationship underlies and constrains an                              (96.1% versus 95.8%) of the total variation (7% of the unexplained
+extensive web of scaling relationships, ranging from growth rates to                         variation), its impact is clearly seen in both residual and partial
+lifespans to trophic dynamics18–20.                                                          residual plots (Supplementary Information). The quadratic term is
+    Since ‘Kleiber’s law’ was first proposed, significant amounts of data                    also necessary to correctly predict the metabolic rate of megafauna
+have been collected and analysed4,7,8,13,15, fuelling debate about the                       such as the orca and elephant (Fig. 1a). Importantly, the addition of
+value of the exponent19,21–23, a quantity that is crucial for understand-                    higher-order terms beyond the quadratic does not significantly
+ing the physical origins of metabolic scaling. An exponent of 2/3 has                        improve the fit (Supplementary Information), suggesting that the
+often been suggested5–7,15,24 based on a simple surface-to-volume argu-                      scaling relationship for the mammals in this data set is well approxi-
+ment. In contrast, a 3/4 exponent emerges from a theory proposed by                          mated by a quadratic function of log10M.
+West, Brown and Enquist based on the properties of optimized                                    Despite the improved fit, there is still considerable residual vari-
+resource distribution networks, such as the cardiovascular system17.                         ation in the data (Supplementary Information). Several studies have
+Additionally, some investigators have noted deficiencies in the overall                      demonstrated that temperature affects metabolic rate7,14,25,26. We
+fit of the power law and suggested that the exponent itself might vary                       attempt to capture this effect by including a Boltzmann–Arrhenius
+with factors such as taxonomic group or environment6,8–16.                                   factor, that is, B 5 f(M)exp(2E/RT), where R is the gas constant and
+    We show that the widely held assumption of a scale-free power law                        T is body temperature in kelvin. When f is a pure power law, equation
+is incorrect. In our analysis, we utilize McNab’s recently compiled                          (2), this new model fits significantly better, but still poorly describes
+data set8 of measurements made reliably under basal conditions                               the data for small and large mammals (Supplementary Information).
+(inactive, thermoneutral, post-absorptive adults). It contains mea-                          However, when f is given by equation (3), the resulting temperature-
+surements of mean metabolic rate from 637 species of mammals                                 corrected quadratic model:
+spanning 6 orders of magnitude, making it one of the largest such
+                                                                                                                                                     bT
+collections yet assembled. To estimate the effect of body temperature                                    log10 B~b0 zb1 log10 Mzb2 (log10 M)2 z         ze         ð4Þ
+on metabolic rate, we extracted temperature measurements from the                                                                                    T
+original papers used in McNab’s compilation. The resulting data set                          shows dramatically improved fit over the entire range of the data
+of 447 species spans 5 orders of magnitude in mass (Supplemen-                               (Supplementary Information). A plot of the residuals (Supplemen-
+tary Information) and was used for those fits that take into account                         tary Information) shows that the fit for mammals of intermediate size
+temperature effects. We excluded the orca because its large size                             (between 25 g and 10 kg) is extremely good and that the deviation in
+has the potential to disproportionately influence the fit, though we                         the upper tail is small, though still increasing. All of the terms in the
+1
+    Harvard Medical School, Boston, Massachusetts 02115, USA. 2David Geffen School of Medicine at the University of California at Los Angeles, Los Angeles, California 90024, USA.
+                                                                                                                                                                             753
+                                                       ©2010 Macmillan Publishers Limited. All rights reserved
+LETTERS                                                                                                                                            NATURE | Vol 464 | 1 April 2010
+
+
+
+      a                                                                                                  regression are extremely significant (P , 3 3 1027 or better), sug-
+                                     Linear                                                              gesting that both the temperature and quadratic terms are important
+                             3       Quadratic
+                                     Orca (not included in fit)                                          predictors of metabolic rate. From the value of bT (the coefficient of
+                                     Elephant4 (not included in fit)                                     the inverse temperature term) obtained from the quadratic fit, we
+                                                                                                         calculate an effective activation energy of 21.9 6 3.2 kcal mol21 or
+                             2                                                                           0.95 6 0.14 eV (95% confidence intervals). This value is less than
+                                                                                                         the free energy of the full hydrolysis of ATP to AMP under standard
+              log10[B (W)]
+
+
+
+
+                                                                                                         cellular conditions (26 kcal mol21 or 1.13 eV; ref. 27), indicating that
+                             1                                                                           the model produces a biologically realistic coefficient.
+                                                                                                            In addition to temperature, previous studies have attempted to
+                                                                                                         control for other factors that may affect metabolic rate, such as shared
+                             0                                                                           evolutionary history16,28, habitat, climate and food type8. To account
+                                                                                                         for these potential effects, we analyse the data using phylogenetic
+                                                                                                         generalized least squares regression29 and by conditioning on catego-
+                         −1
+                                                                                                         rical variables (Supplementary Information). For both analyses, we
+                                                                                                         find that the quadratic and temperature terms remain significant, with
+                                                                                                         some changes in the magnitude of the coefficients (Supplementary
+                                      1           2       3            4         5        6
+                                                                                                         Information). We also find that no single study or group of points is
+      b                                                                                                  responsible for the curvature in the data, and that the quadratic and
+                   0.90
+                                     2/3 and 3/4                                                         temperature terms remain significant across a variety of subsets of the
+                                     Power law                                                           data (Supplementary Information). These results suggest that the
+                   0.85              Quadratic
+                                                                                                         nonlinearity of the relationship between basal metabolic rate and mass
+                                                                                                         on a logarithmic scale is highly robust.
+                   0.80                                                                                     The local scaling exponent, defined as the derivative of the scal-
+                                                                                                         ing relationship (equation (4)) with respect to log10M, increases
+                   0.75                                                                                  significantly—from 0.57 to 0.87—over the range of the fitted data
+      Slope
+
+
+
+
+                                                                                                         (Fig. 1b). This stands in sharp contrast to the constant exponent of a
+                   0.70                                                                                  pure power law, and indicates that the relationship between meta-
+                                                                                                         bolic rate and mass is quite different for large and small animals. This
+                   0.65
+                                                                                                         finding explains the long-standing disagreement regarding the value
+                                                                                                         of the scaling exponent, because assuming a power law at the outset
+                                                                                                         results in linear fits to curved data. Carrying out such fits yields
+                   0.60
+                                                                                                         scaling exponents similar to the slopes of tangent lines at the mean
+                                                                                                         of the log10M distribution of the underlying data sets (Supplemen-
+                   0.55                                                                                  tary Information). Indeed, performing linear fits over partial mass
+                                                                                                         ranges confirms this increasing trend and reveals different regions of
+                                 0        1           2        3             4        5         6        the data that are consistent with either 2/3 or 3/4 (Fig. 2). Using the
+                                                          log10[M (g)]
+                                                                                                         values of b1 and b2 from the fit of the full model (equation (4)), we
+Figure 1 | Curvature in metabolic scaling. a, Linear (red) and quadratic                                 can predict the scaling exponents obtained in previous studies using
+(blue) fits (not including temperature) of log10B versus log10M. The orca                                only the first three moments of their log10M distributions (Fig. 2d,
+(green square) and Asian elephant (ref. 4; turquoise square at larger mass)                              Supplementary Information). In general, we find that data sets with
+are not included in the fit, but are predicted well. Differences in the quality of                       fewer large mammals7,14 tend to exhibit smaller exponents than ones
+fit are best seen in terms of the conditional mean of the error, estimated by                            weighting large mammals more heavily1,4. Together, these results
+the lowess (locally-weighted scatterplot smoothing) fit of the residuals                                 indicate that curvature in the data is a major factor underlying the
+(Supplementary Information). See Table 1 for the values of the coefficients
+obtained from the fit. b, Slope of the quadratic fit (including temperature)
+                                                                                                         historical variation in estimates of the scaling exponent (Supplemen-
+with pointwise 95% confidence intervals (blue). The slope of the power-law                               tary Information).
+fit (red) and models with fixed 2/3 and 3/4 exponents (black) are included for                              Our findings have critical implications for theories of metabolic
+comparison. This panel suggests that exponents estimated by assuming a                                   scaling. The West, Brown and Enquist (WBE) model17 derives equa-
+power law will be highly sensitive to the mass range of the data set used, as                            tion (1) as a consequence of the relationship between the volume of a
+shown in Fig. 2.                                                                                         vascular network (which is proportional to mass) and the number of
+                                                                                                         capillaries (which is proportional to metabolic rate). However, it
+                                                                                                         predicts pure 3/4-power scaling only as an asymptotic law in the limit
+Table 1 | Regression coefficients without and with temperature correction                                of infinite body mass. For animals of finite size, the model instead
+Regression coefficient                        Estimate          Standard error        P value            yields an (implicit) scaling relation that exhibits curvature on a log-
+Without temperature correction*                                                                          arithmic scale30:
+b0                       21.5078                                0.0377                ,2 3 10216
+b1                       0.5400                                 0.0295                ,2 3 10216                                     M 5 c0B 1 c1B4/3                         (5)
+b2                       0.0322                                 0.0053                8.9560 3 10210
+With temperature correction{
+b0                       14.0149                                1.1826                ,2 3 10216         Under the assumptions of West et al., both coefficients in the
+b1                       0.5371                                 0.0305                ,2 3 10216         extended model (equation (5)) are positive, predicting concave
+b2                       0.0294                                 0.0057                2.5680 3 1027      curvature—not the convex curvature found in the data—and result-
+bT                       24,799.0                               362.22                ,2 3 10216
+                                                                                                         ing in a relatively poor fit (Fig. 3a and Supplementary Information).
+Regression coefficients, standard errors, and P values for quadratic models without and with             This raises the question of whether the theory can be adapted to agree
+temperature correction (for mass in grams, basal metabolic rate in watts, and temperature in
+kelvin). The former use the full McNab data set (minus the orca) of 636 species; the latter use a        with the data.
+subset of 447 species for which we obtained temperature data. All coefficients are highly                  The WBE model posits that evolution resulted in a hierarchical
+significant.
+* log10B 5 b0 1 b1log10M 1 b2(log10M)2 1 e.                                                              vascular system that minimizes energy loss in the transport of blood.
+{ log10B 5 b0 1 b1log10M 1 b2(log10M)2 1 bT/T 1 e.                                                       This assumption appears as an energy minimization criterion that
+754
+                                                                           ©2010 Macmillan Publishers Limited. All rights reserved
+NATURE | Vol 464 | 1 April 2010                                                                                                                                                                                                                  LETTERS
+
+
+                      a                                                                                                    c
+                                               0.90                                                                                               0.90
+
+
+                                               0.85         Slope = 2/3             Slope = 3/4                                                   0.85                                              Slope = 3/4
+
+
+
+                     Slope from linear model
+
+
+
+
+                                                                                                                        Slope from linear model
+                                               0.80                                                                                               0.80
+
+                                               0.75                                                                                               0.75
+
+                                               0.70
+                                                                                                                                                  0.70
+
+                                               0.65                                                                                               0.65
+
+                                               0.60
+                                                                                                                                                  0.60
+                                                      1.5     2.0      2.5       3.0         3.5         4.0     4.5
+                                                                                                                                                           0.5         1.0         1.5        2.0         2.5        3.0        3.5        4.0
+                                                                              log10[M (g)]                                                                                                   log10[M (g)]
+                     b                                                                                                                            d
+                                               0.80                                                                                                               Estimated
+                                                                                                                                                  0.74            McNab8
+                                                                                                                                                                  Sieg16
+                                                                                                                                                                  Savage4
+                     Slope from linear model
+
+
+
+
+                                               0.75
+                                                                                                                                                  0.72
+
+
+
+
+                                                                                                                                    Exponent
+                                               0.70                  Slope = 2/3                                                                  0.70
+
+
+                                                                                                                                                  0.68
+                                               0.65
+                                                                                                                                                  0.66
+
+                                               0.60
+                                                                                                                                                  0.64
+                                                        2.5    3.0      3.5     4.0     4.5        5.0     5.5    6.0
+                                                                                                                                                           e 13
+
+
+                                                                                                                                                                       e 14
+
+
+                                                                                                                                                                                    0
+
+
+
+                                                                                                                                                                                               8
+
+
+
+                                                                                                                                                                                                          4
+
+
+
+
+                                                                                                                                                                                                                                16
+
+
+
+                                                                                                                                                                                                                                           8
+                                                                                                                                                                                                                     n
+                                                                                                                                                                                  te 1
+
+
+                                                                                                                                                                                             te 2
+
+
+                                                                                                                                                                                                         ge
+
+
+
+
+                                                                                                                                                                                                                                         ab
+                                                                                                                                                                                                                 bi
+
+                                                                                                                                                                                                                           eg
+                                                                              log10[M (g)]
+                                                                                                                                                       ov
+
+
+                                                                                                                                                                  ov
+
+
+
+
+                                                                                                                                                                                                                 4
+                                                                                                                                                                                                     va
+
+
+
+
+                                                                                                                                                                                                                                      cN
+                                                                                                                                                                              hi
+
+
+                                                                                                                                                                                         hi
+
+
+
+
+                                                                                                                                                                                                                           Si
+                                                                                                                                                                                                                ge
+                                                                                                                                                      gr
+
+
+                                                                                                                                                                  gr
+
+                                                                                                                                                                              W
+
+
+                                                                                                                                                                                         W
+
+                                                                                                                                                                                                    Sa
+
+
+
+
+                                                                                                                                                                                                                                     M
+                                                                                                                                                                                                           va
+                                                                                                                                                  ve
+
+
+                                                                                                                                                             ve
+
+
+
+
+                                                                                                                                                                                                         Sa
+                                                                                                                                             Lo
+
+
+                                                                                                                                                           Lo
+
+
+
+
+                                                                                                                                                                                                Data set
+
+Figure 2 | Scaling exponent depends on mass range. a, Slope estimated by                                                                 estimates. d, Exponents estimated for eight historical data sets using linear
+linear regression within a three log-unit mass range (smaller near the                                                                   regression (black filled circles): Lovegrove13, Lovegrove14, White10, White28,
+boundaries). Values on the abscissa denote mean log10M within the range.                                                                 Sieg16, McNab8, and Savage4 using species average data (‘Savage4’) and
+When the 95% confidence regions (dashed lines) include the 2/3 or 3/4 lines,                                                             binned data (‘Savage4 bin’). Exponents predicted using coefficients from
+the local slope is consistent with a 2/3 or 3/4 exponent, respectively. These                                                            quadratic fits to McNab’s (red), Sieg’s (green), or Savage’s (blue) data and
+cases are indicated by the shaded regions (2/3 on the left and 3/4 on the                                                                the first three moments of log10M (Supplementary Information). Thick lines
+right). b, Slope estimated by using all data points with M , x. The shaded                                                               represent uncorrected 95% confidence intervals. Thin lines are multiplicity
+region is consistent with 2/3 slope estimates. c, Slope estimated by using all                                                           corrected intervals.
+data points with M . x. The shaded region is consistent with 3/4 slope
+
+
+fixes the vessel geometry (Supplementary Information). In the model,                                                                     data (Fig. 3a and b). However, the fit of the FH model is almost as poor
+the vascular system is composed of two parts: large vessels with                                                                         as the original WBE model (Fig. 3a, Supplementary Information). In
+pulsatile blood flow and small vessels with smooth blood flow. The                                                                       contrast, the PT model fits nearly as well as the quadratic model,
+transition between these regions happens abruptly a constant number                                                                      suggesting that it merits further investigation. These modifications
+of levels from the capillaries. Together, these assumptions yield equa-                                                                  demonstrate that the WBE model can, in principle, be brought into
+tion (5) (Supplementary Information). However, the calculation                                                                           agreement with the observed curvature, while still preserving core
+neglects physical effects, such as the attenuation of pulses as they                                                                     assumptions, such as the primacy of resource distribution networks.
+travel away from the heart, which may affect the behaviour of                                                                            A more detailed energy minimization calculation should help to
+large vessels and the position and nature of the transition between                                                                      determine if these adaptations represent physically realistic cases or
+vessel types. This suggests several modifications to the model (Sup-                                                                     suggest alternative corrections.
+plementary Information).                                                                                                                    The WBE model and its variants necessarily predict an asymptotic
+   We first relax the assumptions about vessel geometry (model RG,                                                                       scaling exponent, suggesting that metabolic rate does not limit
+‘relaxed geometry’) in the pulsatile regime, resulting in a version of                                                                   animal size without additional assumptions, such as the existence
+equation (5) in which the asymptotic exponent is no longer 3/4, but c0                                                                   of a minimal cellular metabolic rate. On the other hand, the quadratic
+and c1 are still positive, thus failing to produce convex curvature. Next,                                                               model with temperature (equation (4)), which provides the best fit to
+we modify the location of the transition between flow regimes. In one                                                                    the data, predicts that the slope of the scaling function increases
+possibility, the transition occurs a constant number of levels from the                                                                  without bound (though this apparent behaviour may be due to the
+heart (model FH, ‘from heart’), rather than from the capillaries. In                                                                     paucity of data for large animals). If this is correct, the metabolic
+another possibility, the transition occurs a constant fraction of levels                                                                 scaling relationship may directly determine maximum animal size.
+from the heart (model PT, ‘proportional transition’). Both modifica-                                                                     This limit might occur at the mass at which the slope equals 1. Beyond
+tions lead to models that predict convex curvature, as detected in the                                                                   this point, bigger is no longer better, meaning that an x% increase in
+                                                                                                                                                                                                                                                     755
+                                                                              ©2010 Macmillan Publishers Limited. All rights reserved
+LETTERS                                                                                                                                                   NATURE | Vol 464 | 1 April 2010
+
+
+
+   a                                                                                                 Received 1 November 2009; accepted 12 February 2010.
+                                 WBE
+                                 Proportional transition                                             1.  Kleiber, M. Body size and metabolism. Hilgardia 6, 315–353 (1932).
+                        3                                                                            2.  Bartels, H. Metabolic rate of mammals equals the 0.75 power of their body
+                                 Fixed from heart
+                                 Quadratic                                                               weight. Exp. Biol. Med. 7, 1–11 (1982).
+                                 Orca (not included in fit)                                          3. Feldman, H. A. & McMahon, T. A. The 3/4 mass exponent for energy metabolism
+                                                                                                         is not a statistical artifact. Respir. Physiol. 52, 149–163 (1983).
+                        2                                                                            4. Savage, V. M. et al. The predominance of quarter-power scaling in biology. Funct.
+                                                                                                         Ecol. 18, 257–282 (2004).
+                                                                                                     5. Heusner, A. A. Energy metabolism and body size. I. Is the 0.75 mass exponent of
+         log10[B (W)]
+
+
+
+
+                                                                                                         Kleiber’s equation a statistical artifact? Respir. Physiol. 48, 1–12 (1982).
+                        1                                                                            6. Dodds, P. S., Rothman, D. H. & Weitz, J. S. Re-examination of the ‘‘3/4-law’’ of
+                                                                                                         metabolism. J. Theor. Biol. 209, 9–27 (2001).
+                                                                                                     7. White, C. R. & Seymour, R. S. Mammalian basal metabolic rate is proportional to
+                                                                                                         body mass2/3. Proc. Natl Acad. Sci. USA 100, 4046–4049 (2003).
+                        0                                                                            8. McNab, B. K. An analysis of the factors that influence the level and scaling of
+                                                                                                         mammalian BMR. Comp. Biochem. Physiol. A 151, 5–28 (2008).
+                                                                                                     9. Glazier, D. S. A unifying explanation for diverse metabolic scaling in animals and
+                                                                                                         plants. Biol. Rev. Camb. Phil. Soc. 85, 111–138 (2009).
+                        −1                                                                           10. White, C. R., Phillips, N. F. & Seymour, R. S. The scaling and temperature
+                                                                                                         dependence of vertebrate metabolism. Biol. Lett. 2, 125–127 (2006).
+                                                                                                     11. McNab, B. K. Complications inherent in scaling the basal rate of metabolism in
+                                                                                                         mammals. Q. Rev. Biol. 63, 25–54 (1988).
+                                   1           2        3         4          5         6
+                                                                                                     12. Bokma, F. Evidence against universal metabolic allometry. Funct. Ecol. 18, 184–187
+   b                                                                                                     (2004).
+               0.20                                                    Power law                     13. Lovegrove, B. G. The zoogeography of mammalian basal metabolic rate. Am. Nat.
+                                                                       Proportional transition           156, 201–219 (2000).
+                                                                       Fixed from heart              14. Lovegrove, B. G. The influence of climate on the metabolic rate of small mammals:
+               0.15                                                    Quadratic                         a slow-fast metabolic continuum. J. Comp. Physiol. B 173, 87–112 (2003).
+                                                                                                     15. Heusner, A. A. Size and power in mammals. J. Exp. Biol. 160, 25–54 (1991).
+                                                                                                     16. Sieg, A. E. et al. Mammalian metabolic allometry: do intraspecific variation,
+               0.10                                                                                      phylogeny, and regression models matter? Am. Nat. 174, 720–733 (2009).
+                                                                                                     17. West, G. B., Brown, J. H. & Enquist, B. J. A general model for the origin of allometric
+   Curvature
+
+
+
+
+                                                                                                         scaling laws in biology. Science 276, 122–126 (1997).
+               0.05                                                                                  18. Lindstedt, S. L. & Calder, W. A. Body size, physiological time, and the longevity of
+                                                                                                         homeothermic mammals. Q. Rev. Biol. 56, 1–16 (1981).
+                                                                                                     19. Schmidt-Nielsen, K. Scaling: Why Is Animal Size So Important? (Cambridge Univ.
+                                                                                                         Press, 1983).
+               0.00                                                                                  20. Brown, J. H., Gillooly, J. F., Allen, A. P., Savage, V. M. & West, G. B. Toward a
+                                                                                                         metabolic theory of ecology. Ecology 85, 1771–1789 (2004).
+                                                                                                     21. McMahon, T. A. & Bonner, J. T. On Size and Life (Scientific American Library,
+         −0.05                             Finite size WBE and relaxed geometry                          1983).
+                                                                                                     22. Peters, R. H. The Ecological Implications of Body Size (Cambridge Univ. Press, 1983).
+                                                                                                     23. Calder, W. A. Size, Function, and Life History (Dover, 1996).
+         −0.10                                                                                       24. Heusner, A. A. Energy metabolism and body size. II. Dimensional analysis and
+                                                                                                         energetic non-similarity. Respir. Physiol. 48, 13–25 (1982).
+                             0         1           2        3           4          5             6   25. Robinson, W. R., Peters, R. H. & Zimmermann, J. The effects of body size and
+                                                       log10[M (g)]                                      temperature on metabolic rate of organisms. Can. J. Zool. 61, 281–288 (1983).
+                                                                                                     26. Gillooly, J. F. & Allen, A. P. Changes in body temperature influence the scaling of
+Figure 3 | Modified WBE models. a, Fits of the ‘proportional transition’ (PT,
+                                                                                                         VO2,max and aerobic scope in mammals. Biol. Lett. 3, 99–102 (2007).
+green) and ‘from heart’ (FH, magenta) models. Fits of the quadratic (blue)                           27. Alberts, B. et al. Molecular Biology of the Cell 4th edn (Garland Science, 2002).
+and WBE (red) models are included for comparison. The FH model posits                                28. White, C. R., Blackburn, T. M. & Seymour, R. S. Phylogenetically informed analysis
+that the transition from large to small vessels occurs a fixed number of levels                          of the allometry of mammalian basal metabolic rate supports neither geometric
+from the heart. This is in contrast to the WBE model, which assumes that this                            nor quarter-power scaling. Evolution 63, 2658–2667 (2009).
+transition occurs a fixed number of levels from the capillaries. The PT model                        29. Grafen, A. The phylogenetic regression. Phil. Trans. R. Soc. Lond. B 326, 119–157
+represents another possibility, in which the transition occurs a fixed fraction                          (1989).
+of levels from the heart. b, Curvatures, as measured by the second derivative,                       30. Savage, V. M., Deeds, E. J. & Fontana, W. Sizing up allometric scaling theory. PLoS
+achievable by the models considered in the main text. The quadratic model                                Comp. Biol. 4, e1000171 (2008).
+(blue) provides an estimate of the empirical curvature of the data itself.                           Supplementary Information is linked to the online version of the paper at
+Dashed lines represent 95% confidence intervals. Pure power-law models                               www.nature.com/nature.
+(red) have no curvature, which is inconsistent with the data. The finite-size
+corrected WBE and ‘relaxed geometry’ (RG) models (the latter is the variant                          Acknowledgements We thank the staff of the library of the Museum of
+with relaxed geometry for large vessels) exhibit negative or concave curvature                       Comparative Zoology at Harvard University for their assistance and access to their
+                                                                                                     resources. A. Duncan assisted in indexing and copying original printed materials.
+(not shown in a), which is also inconsistent with the data. The PT (green) and
+FH (magenta) variants of WBE have mass-dependent positive or convex                                  Author Contributions T.K. carried out the statistical analysis, performed the
+curvature, consistent with the data, and asymptotically have no curvature                            analytical calculations, and annotated the data of ref. 8; T.K., V.S. and E.J.D.
+(meaning that they become pure power laws for very large animals).                                   extended and analysed vascular scaling models; T.K., V.S., E.J.D. and W.F.
+                                                                                                     interpreted the results and wrote the paper.
+body mass requires a greater than x% increase in metabolic rate. Our
+                                                                                                     Author Information Reprints and permissions information is available at
+fit suggests that this point occurs around 108 g (100 t): intriguingly,                              www.nature.com/reprints. The authors declare no competing financial interests.
+this is about the size of the blue whale, which is believed to be the                                Correspondence and requests for materials should be addressed to W.F.
+largest animal that has ever lived.                                                                  ([email redacted]).
+
+
+
+
+756
+                                                                      ©2010 Macmillan Publishers Limited. All rights reserved
+   doi: 10.1038/nature08920
+
+                                              Supplementary Information for
+                                              Curvature inSUPPLEMENTARY    INFORMATION
+                                                           Metabolic Scaling
+                                Tom Kolokotrones1 , Van Savage2 , Eric J. Deeds1 and Walter Fontana1
+
+                                                     1
+                                                         Harvard Medical School, Boston MA 02115, USA
+                                 2
+                                     University of California at Los Angeles Medical Center, Los Angeles, CA 90024, USA
+
+
+
+
+               Contents
+
+               1 Regression Coeﬃcients for Various Data Sets                                                                3
+                  1.1   Data from McNab (2008) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            3
+                        1.1.1        Without temperature (636 species) . . . . . . . . . . . . . . . . . . . . . . . .      3
+                        1.1.2        With cubic term (636 species) . . . . . . . . . . . . . . . . . . . . . . . . . . .    4
+                        1.1.3        With orca (637 species) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    4
+                        1.1.4        With temperature (447 species) . . . . . . . . . . . . . . . . . . . . . . . . . .     4
+                  1.2   Data from Sieg (2009) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         5
+                        1.2.1        Without temperature (695 species) . . . . . . . . . . . . . . . . . . . . . . . .      5
+                        1.2.2        With temperature (535 species) . . . . . . . . . . . . . . . . . . . . . . . . . .     6
+                  1.3   Data from Savage (2004) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         6
+                        1.3.1        Without elephant (625 species) . . . . . . . . . . . . . . . . . . . . . . . . . .     7
+                        1.3.2        With elephant (626 species) . . . . . . . . . . . . . . . . . . . . . . . . . . . .    7
+
+               2 Regression Diagnostics                                                                                     7
+                  2.1   Analysis of Residuals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       7
+                  2.2   Sensitivity Analysis (Robustness of Results) . . . . . . . . . . . . . . . . . . . . . . .          9
+                        2.2.1        Data Sources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   9
+                        2.2.2        Identifying Inﬂuential Points . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+                        2.2.3        Controlling for Environmental and Physiological Factors . . . . . . . . . . . . 13
+                        2.2.4        Accounting for Phylogenetic Information . . . . . . . . . . . . . . . . . . . . . 16
+
+
+                                                                             1
+
+
+
+
+www.nature.com/nature                                                                                                           1
+   doi: 10.1038/nature08920                                                         SUPPLEMENTARY INFORMATION
+
+
+
+
+       3 Linear Regression and the Slope of a Quadratic Function                                               19
+           3.1   Derivation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+           3.2   Estimated and Predicted Exponents . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+
+       4 Extending the West-Brown-Enquist model                                                                23
+           4.1   The ﬁnite-size WBE model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+           4.2   Modiﬁcations to WBE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+                 4.2.1   Generic scale-free ratio of large-vessel radii (RG) . . . . . . . . . . . . . . . . 26
+                 4.2.2   Flow-mode transition close to the capillaries . . . . . . . . . . . . . . . . . . . 26
+                 4.2.3   Flow-mode transition a constant number of levels from the heart (FH) . . . . 27
+                 4.2.4   Flow-mode transition proportional to organism size (PT) . . . . . . . . . . . 27
+           4.3   Residuals of WBE Modiﬁcations          . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+
+
+
+
+www.nature.com/nature                                                                                                2
+   doi: 10.1038/nature08920                                                        SUPPLEMENTARY INFORMATION
+
+
+
+
+          1     Regression Coeﬃcients for Various Data Sets
+          In place of standard linear regression, we use generalized estimating equations with an
+          independent working correlation [1], considering each data point as its own cluster. This method
+          gives identical coeﬃcient estimates to those found by standard linear regression, but uses a robust
+          estimator for the variance that attempts to correct for heteroscedasticity. Generally, this method
+          gives larger estimates for the variance of the coeﬃcients (and thus larger conﬁdence intervals)
+          than standard linear regression, reﬂecting the fact that the data contains less information than if
+          it were homoscedastic. All statistical analysis utilized R [2].
+          When analyzing the subset of the metabolic data for which temperature measurements are
+          available, we also report coeﬃcients for (linear and quadratic) ﬁts that do not include the
+          temperature term (1/T ), for comparison.
+
+
+          1.1     Data from McNab (2008)
+          The data set is described in [3]. Since we exclude the orca, 636 of the 637 species are used in all
+          ﬁts that do not include temperature. However, inclusion of the orca does not disproportionately
+          inﬂuence the ﬁt, as shown in Section 1.1.3. For 447 species, we also extracted temperature
+          measurements from the original papers. This smaller data set is used for those ﬁts that include
+          temperature eﬀects. For a phylogenetic generalized least squares (PGLS) analysis of the McNab
+          data set, see Section 2.2.4.
+
+
+          1.1.1    Without temperature (636 species)
+                                            log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                              Estimate   Standard Error       p-value
+                                      βˆ0      -1.7092           0.0179    < 2 · 10−16
+                                      βˆ1       0.7181           0.0076    < 2 · 10−16
+
+
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                             Estimate    Standard Error         p-value
+                                     βˆ0      -1.5078            0.0377      < 2 · 10−16
+                                     βˆ1       0.5400            0.0295      < 2 · 10−16
+                                     βˆ2       0.0322            0.0053    8.956 · 10−10
+
+
+
+
+                                                               3
+
+www.nature.com/nature                                                                                           3
+   doi: 10.1038/nature08920                                                         SUPPLEMENTARY INFORMATION
+
+
+
+
+             1.1.2   With cubic term (636 species)
+                        log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + β3 (log10 (M ass))3 + 
+
+                                                 Estimate    Standard Error         p-value
+                                         βˆ0      -1.6144            0.0811      < 2 · 10−16
+                                         βˆ1       0.6863            0.0985    3.170 · 10−12
+                                         βˆ2      -0.0250            0.0363     4.922 · 10−1
+                                         βˆ3       0.0066            0.0041     1.083 · 10−1
+
+
+             1.1.3   With orca (637 species)
+                                                log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                                  Estimate   Standard Error       p-value
+                                          βˆ0      -1.7133           0.0179    < 2 · 10−16
+                                          βˆ1       0.7201           0.0076    < 2 · 10−16
+
+
+                                  log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                                 Estimate    Standard Error         p-value
+                                         βˆ0      -1.5094            0.0355      < 2 · 10−16
+                                         βˆ1       0.5415            0.0269      < 2 · 10−16
+                                         βˆ2       0.0319            0.0046    6.278 · 10−12
+
+
+             1.1.4   With temperature (447 species)
+                                                log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                                  Estimate   Standard Error       p-value
+                                          βˆ0      -1.7003           0.0226    < 2 · 10−16
+                                          βˆ1       0.7057           0.0099    < 2 · 10−16
+
+
+                                  log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                                 Estimate    Standard Error        p-value
+                                          βˆ0     -1.5434            0.0467     < 2 · 10−16
+                                          βˆ1      0.5632            0.0371     < 2 · 10−16
+                                          βˆ2      0.0269            0.0068    8.470 · 10−5
+
+
+                                                                   4
+
+
+
+
+www.nature.com/nature                                                                                          4
+   doi: 10.1038/nature08920                                                          SUPPLEMENTARY INFORMATION
+
+
+
+
+                                                                                  β3
+                                        log10 (BM R) = β0 + β1 log10 (M ass) +       +
+                                                                                  T
+
+                                                Estimate   Standard Error       p-value
+                                        βˆ0      13.6265           1.1963    < 2 · 10−16
+                                        βˆ1       0.6927           0.0085    < 2 · 10−16
+                                        βˆ3     -4731.87           367.96    < 2 · 10−16
+
+                                                                                             β3
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 +      +
+                                                                                             T
+
+                                               Estimate    Standard Error        p-value
+                                        βˆ0     14.0149            1.1826     < 2 · 10−16
+                                        βˆ1      0.5371            0.0305     < 2 · 10−16
+                                        βˆ2      0.0294            0.0057    2.568 · 10−7
+                                        βˆ3    -4798.95            362.22     < 2 · 10−16
+
+
+          1.2     Data from Sieg (2009)
+          The data set is described in [4]. For a PGLS analysis of the Sieg data set, see Section 2.2.4.
+
+
+          1.2.1    Without temperature (695 species)
+                                              log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                                Estimate   Standard Error       p-value
+                                        βˆ0       0.5852           0.0187    < 2 · 10−16
+                                        βˆ1       0.7152           0.0077    < 2 · 10−16
+
+
+                                log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                               Estimate    Standard Error         p-value
+                                       βˆ0       0.8010            0.0391      < 2 · 10−16
+                                       βˆ1       0.5262            0.0295      < 2 · 10−16
+                                       βˆ2       0.0340            0.0050    1.724 · 10−11
+
+
+
+
+                                                                 5
+
+
+www.nature.com/nature                                                                                        5
+   doi: 10.1038/nature08920                                                              SUPPLEMENTARY INFORMATION
+
+
+
+
+         1.2.2    With temperature (535 species)
+                                              log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                                Estimate   Standard Error       p-value
+                                        βˆ0       0.6291           0.0218    < 2 · 10−16
+                                        βˆ1       0.6861           0.0092    < 2 · 10−16
+
+
+                                log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                               Estimate    Standard Error        p-value
+                                        βˆ0      0.7528            0.0488     < 2 · 10−16
+                                        βˆ1      0.5707            0.0402     < 2 · 10−16
+                                        βˆ2      0.0226            0.0076    3.104 · 10−3
+
+                                                                                  β3
+                                        log10 (BM R) = β0 + β1 log10 (M ass) +       +
+                                                                                  T
+
+                                                Estimate   Standard Error       p-value
+                                        βˆ0      15.3303           1.0671    < 2 · 10−16
+                                        βˆ1       0.6741           0.0077    < 2 · 10−16
+                                        βˆ3     -4540.90           328.52    < 2 · 10−16
+
+                                                                                             β3
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 +      +
+                                                                                             T
+
+                                               Estimate    Standard Error        p-value
+                                        βˆ0     15.8313            1.0792     < 2 · 10−16
+                                        βˆ1      0.5311            0.0304     < 2 · 10−16
+                                        βˆ2      0.0279            0.0057    8.750 · 10−7
+                                        βˆ3    -4648.40            331.38     < 2 · 10−16
+
+
+         1.3     Data from Savage (2004)
+         The data set is described in [5]. We exclude the Asian Elephant from most analyses involving this
+         data set, leaving 625 species. However, including the elephant leads to very similar results, as
+         shown in Section 1.3.2.
+
+
+
+
+                                                                 6
+
+
+www.nature.com/nature                                                                                            6
+   doi: 10.1038/nature08920                                                           SUPPLEMENTARY INFORMATION
+
+
+
+
+        1.3.1    Without elephant (625 species)
+                                           log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                             Estimate   Standard Error       p-value
+                                     βˆ0      -1.6769           0.0192    < 2 · 10−16
+                                     βˆ1       0.7091           0.0080    < 2 · 10−16
+
+
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                            Estimate    Standard Error        p-value
+                                     βˆ0     -1.4789            0.0421     < 2 · 10−16
+                                     βˆ1      0.5324            0.0323     < 2 · 10−16
+                                     βˆ2      0.0324            0.0057    1.019 · 10−8
+
+
+        1.3.2    With elephant (626 species)
+                                           log10 (BM R) = β0 + β1 log10 (M ass) + 
+
+                                             Estimate   Standard Error       p-value
+                                     βˆ0      -1.6816           0.0193    < 2 · 10−16
+                                     βˆ1       0.7115           0.0081    < 2 · 10−16
+
+
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                            Estimate    Standard Error         p-value
+                                    βˆ0      -1.4812            0.0393      < 2 · 10−16
+                                    βˆ1       0.5347            0.0291      < 2 · 10−16
+                                    βˆ2       0.0320            0.0049    8.014 · 10−11
+
+
+        2     Regression Diagnostics
+        2.1     Analysis of Residuals
+        The analysis of residuals plays a major role in analyzing the quality of ﬁt of a regression model.
+        As noted in the main text, the linear model ﬁts the data quite badly, a fact that is evident from a
+        plot of the residuals vs. log10 (M ass) (Figure 1a). In a correctly speciﬁed model, the conditional
+        mean of the error, estimated by the lowess ﬁt of the residuals [6], is close to zero. The conditional
+        mean here deviates signiﬁcantly from zero, indicating that the pure power-law model is incorrect.
+        Adding a quadratic term signiﬁcantly improves the ﬁt, but the conditional mean still diverges
+        substantially from zero (Figure 1b). This suggests that we determine whether the behavior of the
+
+                                                              7
+
+
+www.nature.com/nature                                                                                           7
+   doi: 10.1038/nature08920                                                                                                                        SUPPLEMENTARY INFORMATION
+
+
+
+
+                                                    Residuals from Linear Fit                                                           Residuals from Quadratic Fit
+
+                                                                                                                           Linear
+
+
+
+
+                                                                                                                 0.6
+                                                                                                                           Quadratic
+                             0.4
+
+
+
+
+                                                                                                                 0.4
+                             0.2
+
+
+
+
+                                                                                                                 0.2
+                 Residual
+
+
+
+
+                                                                                                     Residual
+                             0.0
+
+
+
+
+                                                                                                                 0.0
+                                                                                                                 -0.2
+                             -0.2
+
+
+
+
+                                                                                                                 -0.4
+                             -0.4
+
+
+
+
+                                            1         2            3            4        5                                     1              2             3               4       5
+
+                                                           log10(Mass) in g                                                                       log10(Mass) in g
+            a                                                                                  b
+                                                 Residuals from Quadratic Fit                                              Residuals from Quadratic Fit with Temperature
+                                                                                                                 0.4
+                             0.4
+
+
+
+
+                                                                                                                 0.2
+                             0.2
+                 Residual
+
+
+
+
+                                                                                                    Residual
+
+                                                                                                                 0.0
+                             0.0
+
+
+
+
+                                                                                                                 -0.2
+                             -0.2
+                             -0.4
+
+
+
+
+                                                                                                                 -0.4
+
+
+
+
+                                    0.00320     0.00322      0.00324       0.00326   0.00328                            0.00320        0.00322      0.00324          0.00326    0.00328
+
+                                                               1/T in K                                                                               1/T in K
+            c                                                                                  d
+                                        Residuals from Quadratic Fit with Temperature                                                         Lowess Lines Alone
+                                                                                                                0.20
+                             0.6
+
+
+
+
+                                       Linear without Temperature                                                         Linear without Temperature
+                                       Quadratic without Temperature                                                      Quadratic without Temperature
+                                       Linear with Temperature                                                            Linear with Temperature
+                                       Quadratic with Temperature                                                         Quadratic with Temperature
+                                                                                                                0.15
+                             0.4
+
+
+
+
+                                                                                                                0.10
+                             0.2
+                  Residual
+
+
+
+
+                                                                                                   Residual
+
+                                                                                                                0.05
+                             0.0
+
+
+
+
+                                                                                                                0.00
+                             -0.2
+
+
+
+
+                                                                                                                -0.05
+                             -0.4
+
+
+
+
+                                                                                                                -0.10
+
+
+
+
+                                        1            2            3            4         5                                 1              2             3               4          5
+
+                                                            log10(Mass) in g                                                                      log10(Mass) in g
+             e                                                                                 f
+
+                                                                                               8
+
+
+
+
+www.nature.com/nature                                                                                                                                                                     8
+   doi: 10.1038/nature08920                                                             SUPPLEMENTARY INFORMATION
+
+
+
+
+        Figure 1: a: Residuals from the linear ﬁt with lowess line (red). b: Residuals from the quadratic ﬁt with
+        lowess line (blue). The lowess line for the linear ﬁt (red) is overlaid for comparison. c: Residuals from the
+        quadratic ﬁt plotted against inverse temperature with lowess line (green). d: Residuals from the full model
+        (quadratic plus temperature) plotted against inverse temperature with lowess line (green). e: Residuals from
+        the full model with lowess line (thick blue). Lowess lines for the linear (thin red), quadratic (thin blue), and
+        linear with temperature (thick red) models are overlaid for comparison. f: Lowess lines from e presented
+        alone to emphasize diﬀerences.
+
+
+        residuals corresponds to other known predictors. Temperature is one potential factor. Indeed,
+        reﬁtting a quadratic model using the subset of the data with associated temperature information
+        and plotting the residuals vs. inverse Temperature shows a strong linear trend (Figure 1c).
+        Adding Temperature (as a 1/T term) to the model shows a dramatic improvement, as can be seen
+        when plotting the new residuals vs. 1/T (Figure 1d). From the residuals we see that the 1/T
+        term appears to fully account for the eﬀect of Temperature without the need for higher order
+        terms. Figure 1e shows the residuals from the full model vs. log10 (M ass) and the lowess lines for
+        the linear and quadratic models with and without temperature. As indicated by the thick blue
+        lowess line, the full model provides a superior ﬁt to any of the submodels, as discussed in the
+        main text. Figure 1f emphasizes the diﬀerence in ﬁts by focusing on the lowess lines alone. Figure
+        2 shows partial residual plots (also called residual plus component plots) for the quadratic term.
+        These plots separate the eﬀect of one term of a regression from the others. Figure 2a shows the
+        partial residuals for the quadratic term of the quadratic model without temperature
+        (log10 (BM R) − β0 − β1 log10 (M ass)). Figure 2b shows the partial residuals for the quadratic
+        term of the full model (log10 (BM R) − β0 − β1 log10 (M ass) − βT3 ). These plots show that, with or
+        without temperature, the curvature captured by the quadratic term occurs over approximately
+        one order of magnitude. This is signiﬁcantly less than the four orders of magnitude that are
+        largely explained by the linear trend, but nevertheless constitutes an important property of the
+        data.
+
+
+        2.2     Sensitivity Analysis (Robustness of Results)
+        In this section we check whether our ﬁndings are valid in general, or are just artifacts of the data.
+        We do this by testing for and removing inﬂuential points, controlling for a collection of
+        environmental and physiological factors, and accounting for phylogeny. All data points are from
+        McNab [3], as in the main text.
+
+
+        2.2.1    Data Sources
+        If some or all of the data points share an unnoticed commonality, the estimates obtained from the
+        data could be biased, since the data may not be reﬂective of mammals in general. One way in
+        which this could occur would be if the data includes one or more large studies that systematically
+        diﬀer from the others. Fortunately, this is not the case for McNab’s, Sieg’s, or Savage’s data.
+        McNab’s data comes from 321 primary sources of which the majority (212) contribute only a
+        single data point. Only 18 sources contribute more than 5 data points. The largest four studies
+
+
+                                                               9
+
+
+
+
+www.nature.com/nature                                                                                                      9
+   doi: 10.1038/nature08920                                                                                                                     SUPPLEMENTARY INFORMATION
+
+
+
+
+                                                Partial Residual Plot for Quadratic Term                                         Partial Residual Plot for Quadratic Term
+
+
+
+
+                                                                                                                      1.0
+                                      1.0
+
+
+
+
+                                                                                                                      0.8
+                                                                                                                      0.6
+                    log10(BMR) in W
+
+
+
+
+                                                                                                    log10(BMR) in W
+                                      0.5
+
+
+
+
+                                                                                                                      0.4
+                                                                                                                      0.2
+                                                                                                                      0.0
+                                      0.0
+
+
+
+
+                                                                                                                      -0.2
+                                            1            2          3           4          5                                 1            2          3           4          5
+
+                                                             log10(Mass) in g                                                                 log10(Mass) in g
+                a                                                                               b
+        Figure 2: Partial residual plots for the quadratic term for models without (a) and with (b) temperature.
+        These plots remove the eﬀects of the other terms in the model and show the change in BMR that is directly
+        attributable to the quadratic term. In both cases, the blue line is β2 (log10 (M ass))2 . See text for details.
+
+
+        are authored by McNab and contain 20, 20, 15, and 11 animals. Perhaps not surprisingly,
+        McNab’s compilation is enriched for measurements taken from his own work. It is important to
+        note that the data sets from Savage et al. [5] and Sieg et al. [4] are not as strongly enriched for
+        McNab’s data, but nonetheless yield essentially the same results (Sections 1.2 and 1.3).
+        Additionally, since McNab has selected the points in his compilation, the other studies included
+        should be the ones that are most consistent with his methods, potentially removing some
+        confounding factors. Speciﬁcally, McNab has attempted to select only adult, post-absorptive,
+        resting individuals within their thermoneutral zones, since these criteria are required for
+        metabolic rate measurements to be basal.
+
+
+        2.2.2   Identifying Inﬂuential Points
+        We next consider whether any points appear to be unduly inﬂuential as measured by a collection
+        of standard diagnostic statistics: DFBETAS, DFFITS, covariance ratio, Cook’s Distance, and the
+        magnitude of the diagonal entries of the hat matrix. These statistics detect whether a point
+        inﬂuences individual coeﬃcient values, the ﬁt at that point, the covariance matrix, or all
+        coeﬃcient values or has high leverage, respectively. If any of these quantities suggest that a point
+        might be inﬂuential, we consider it as such. Points so identiﬁed are shown in red in Figure 3a.
+        A total of 59 potentially inﬂuential points come from 45 diﬀerent studies, of which only 8
+        contribute more than one animal and the largest contributor contains 5. Figure 3a shows that
+        large animals may have a pronounced inﬂuence on the ﬁt, which is to be expected since the eﬀect
+        of curvature will increase as mass increases. There is a second group of potentially inﬂuential
+        points that seem to be separated from the main concentration of data, primarily at small masses.
+        A third group is composed of points that simply appear to be isolated from the rest of the data.
+        In order to determine the eﬀect of these points on the ﬁt, we simply remove them and reﬁt. The
+
+                                                                                               10
+
+
+
+www.nature.com/nature                                                                                                                                                           10
+   doi: 10.1038/nature08920                                                                                                                                        SUPPLEMENTARY INFORMATION
+
+
+
+
+                                                                Potentially Influential Points                                            Influential Points Removed and Mass Range Restricted
+
+                                           Typical Points
+                                           Influential Points
+                                      2
+
+
+
+
+                                                                                                                                 1.0
+                                                                                                                                 0.5
+                    log10(BMR) in W
+
+
+
+
+                                                                                                               log10(BMR) in W
+                                      1
+
+
+
+
+                                                                                                                                 0.0
+                                      0
+
+
+
+
+                                                                                                                                 -0.5
+                                      -1
+
+
+
+
+                                                  1                2           3           4     5                               -1.0   1.5       2.0        2.5           3.0    3.5        4.0
+
+                                                                        log10(Mass) in g                                                                      log10(Mass) in g
+                a                                                                                          b
+        Figure 3: a: Plot of the data with potentially inﬂuential points marked in red. b: Data with potentially
+        inﬂuential points removed and mass range restricted to 2.5 orders of magnitude.
+
+
+        data appears much more uniform with these points removed, yet the ﬁt is largely unchanged. The
+        quadratic term remains signiﬁcant, though its magnitude has decreased somewhat, which is not
+        surprising considering that we have eliminated many of the points that contribute most to the
+        curvature. To determine how the signiﬁcance of the quadratic term responds to further reductions
+        in the data set, we remove points from both ends of the remaining data (.5 orders of magnitude at
+        a time). Again, we see that the quadratic term remains signiﬁcant even after reducing the range
+        of the data to 2.5 orders of magnitude in mass (1.5 to 4). At this point the data appears very
+        regular with no apparent outliers (Figure 3b), but the magnitude of the quadratic coeﬃcient
+        begins to ﬂuctuate and its standard error starts to increase. Given that the quadratic term
+        remains signiﬁcant despite the removal of inﬂuential points and a considerable reduction of the
+        mass range, we conclude that the signiﬁcance of the quadratic term is due to an inherent property
+        of the data rather than a particular set of inﬂuential points.
+
+                                           Model: log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+        Complete McNab data set (636 species), without temperature
+
+                                                                                   Estimate          Standard Error                                p-value
+                                                                       βˆ0          -1.5078                  0.0377                             < 2 · 10−16
+                                                                       βˆ1           0.5400                  0.0295                             < 2 · 10−16
+                                                                       βˆ2           0.0322                  0.0053                           8.956 · 10−10
+
+
+
+
+                                                                                                          11
+www.nature.com/nature                                                                                                                                                                              11
+   doi: 10.1038/nature08920                                                      SUPPLEMENTARY INFORMATION
+
+
+
+
+          Species remaining (577) after removal of inﬂuential points
+
+                                           Estimate   Standard Error         p-value
+                                     βˆ0    -1.5871           0.0407      < 2 · 10−16
+                                     βˆ1     0.6051           0.0350      < 2 · 10−16
+                                     βˆ2     0.0205           0.0070     3.190 · 10−3
+
+          Restriction to mass range 1 ≤ log10 (M ass) ≤ 4.5
+
+                                           Estimate   Standard Error         p-value
+                                     βˆ0    -1.5010           0.0508      < 2 · 10−16
+                                     βˆ1     0.5402           0.0439      < 2 · 10−16
+                                     βˆ2     0.0315           0.0088     3.521 · 10−4
+
+          Restriction to mass range 1.5 ≤ log10 (M ass) ≤ 4
+
+                                           Estimate   Standard Error         p-value
+                                     βˆ0    -1.4461           0.1013      < 2 · 10−16
+                                     βˆ1     0.4980           0.0818     1.149 · 10−9
+                                     βˆ2     0.0390           0.0157     1.280 · 10−2
+
+          We repeat the analysis for the full model (quadratic with temperature). In this case, only 47
+          points from 37 studies are potentially inﬂuential. Of these, only 6 studies are represented more
+          than once (the largest contribution consists of 5 data points). Proceeding as before, we ﬁrst
+          remove the potentially inﬂuential points and then incrementally restrict the mass range. The
+          quadratic and temperature terms remain signiﬁcant even after the mass range is reduced to 3
+          orders of magnitude (1 to 4).
+
+                        Model: log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + βT3 + 
+
+          McNab data set with temperature (447 species)
+
+                                           Estimate   Standard Error         p-value
+                                     βˆ0    14.0149           1.1826      < 2 · 10−16
+                                     βˆ1     0.5371           0.0305      < 2 · 10−16
+                                     βˆ2     0.0294           0.0057     2.568 · 10−7
+                                     βˆ3   -4798.95           362.22      < 2 · 10−16
+
+
+
+
+                                                            12
+
+
+www.nature.com/nature                                                                                        12
+   doi: 10.1038/nature08920                                                        SUPPLEMENTARY INFORMATION
+
+
+
+
+          Species remaining (400) after removal of inﬂuential points
+
+                                           Estimate   Standard Error            p-value
+                                     βˆ0    13.0989           1.1865         < 2 · 10−16
+                                     βˆ1     0.5858           0.0374         < 2 · 10−16
+                                     βˆ2     0.0198           0.0077        9.681 · 10−3
+                                     βˆ3   -4532.04           364.87         < 2 · 10−16
+
+          Restriction to mass range 1 ≤ log10 (M ass) ≤ 4.5
+
+                                           Estimate   Standard Error            p-value
+                                     βˆ0    12.9510           1.1701         < 2 · 10−16
+                                     βˆ1     0.5377           0.0428         < 2 · 10−16
+                                     βˆ2     0.0286           0.0086        8.731 · 10−4
+                                     βˆ3   -4467.64           360.22         < 2 · 10−16
+
+          Restriction to mass range 1 ≤ log10 (M ass) ≤ 4
+
+                                           Estimate   Standard Error            p-value
+                                     βˆ0    12.8797           1.1681         < 2 · 10−16
+                                     βˆ1     0.5342           0.0455         < 2 · 10−16
+                                     βˆ2     0.0294           0.0093        1.533 · 10−3
+                                     βˆ3   -4444.50           358.92         < 2 · 10−16
+
+
+          2.2.3   Controlling for Environmental and Physiological Factors
+          There are likely to be factors besides temperature that impact metabolic rate. Brian McNab
+          includes seven environmental and physiological factors in his data set. In order to test whether
+          the quadratic and temperature terms remain signiﬁcant, even after accounting for these factors,
+          we employ conditional regression. This approach estimates the quadratic and temperature terms
+          for all the data points while allowing the intercept or both the intercept and slope to vary
+          between groups. Conditional regression requires a likelihood for its deﬁnition, so, for this analysis,
+          we employ standard linear regression, since generalized estimating equations do not, in general,
+          possess a true likelihood. For each conditioning variable, the ﬁrst table includes conditioning only
+          for the intercept while the second table includes the eﬀects of conditioning for both the intercept
+          and linear slope.
+
+                        Model: log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + βT3 + 
+
+
+
+
+                                                            13
+
+www.nature.com/nature                                                                                              13
+   doi: 10.1038/nature08920                                                     SUPPLEMENTARY INFORMATION
+
+
+
+
+                    No Conditioning
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ0    14.0149           1.0991     < 2 · 10−16
+                                              βˆ1     0.5371           0.0275     < 2 · 10−16
+                                              βˆ2     0.0294           0.0051    1.209 · 10−8
+                                              βˆ3   -4798.95           338.85     < 2 · 10−16
+
+                    Conditioning on Food Type
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ1     0.4891           0.0296     < 2 · 10−16
+                                              βˆ2     0.0364           0.0053   2.594 · 10−11
+                                              βˆ3   -3974.54           384.48     < 2 · 10−16
+
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ2     0.0360           0.0079    7.918 · 10−6
+                                              βˆ3   -3654.50           408.08     < 2 · 10−16
+
+                    Conditioning on Climate
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ1     0.5424           0.0271     < 2 · 10−16
+                                              βˆ2     0.0289           0.0050    1.524 · 10−8
+                                              βˆ3   -4349.98           350.00     < 2 · 10−16
+
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ2     0.0294           0.0053    4.483 · 10−8
+                                              βˆ3   -4319.37           352.67     < 2 · 10−16
+
+                    Conditioning on Habitat
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ1     0.5563           0.0270     < 2 · 10−16
+                                              βˆ2     0.0245           0.0050    1.582 · 10−6
+                                              βˆ3   -4757.88           331.65     < 2 · 10−16
+
+
+                                                    Estimate   Standard Error        p-value
+                                              βˆ2     0.0225           0.0052    2.081 · 10−5
+                                              βˆ3   -4743.92           331.96     < 2 · 10−16
+
+                                                                    14
+
+
+
+
+www.nature.com/nature                                                                                   14
+   doi: 10.1038/nature08920                                                     SUPPLEMENTARY INFORMATION
+
+
+
+
+                Conditioning on Substrate
+
+                                                  Estimate   Standard Error       p-value
+                                            βˆ1     0.5549           0.0270    < 2 · 10−16
+                                            βˆ2     0.0255           0.0049   3.211 · 10−7
+                                            βˆ3   -4406.43           336.03    < 2 · 10−16
+
+
+                                                  Estimate   Standard Error       p-value
+                                            βˆ2     0.0295           0.0053   4.887 · 10−8
+                                            βˆ3   -4365.08           335.47    < 2 · 10−16
+
+                Conditioning on Torpor
+
+                                                  Estimate   Standard Error        p-value
+                                         βˆ1        0.5050           0.0282     < 2 · 10−16
+                                         βˆ2        0.0334           0.0051   1.309 · 10−10
+                                         βˆ3      -4381.96           349.00     < 2 · 10−16
+
+
+                                                  Estimate   Standard Error        p-value
+                                         βˆ2        0.0375           0.0057   1.024 · 10−10
+                                         βˆ3      -4395.69           347.88     < 2 · 10−16
+
+                Conditioning on Exclusive Island Residence
+
+                                                  Estimate   Standard Error       p-value
+                                            βˆ1     0.5350           0.0275    < 2 · 10−16
+                                            βˆ2     0.0297           0.0050   8.295 · 10−9
+                                            βˆ3   -4702.22           344.06    < 2 · 10−16
+
+
+                                                  Estimate   Standard Error       p-value
+                                            βˆ2     0.0289           0.0051   2.686 · 10−8
+                                            βˆ3   -4713.43           344.24    < 2 · 10−16
+
+                Conditioning on Exclusive Mountain Residence
+
+                                                  Estimate   Standard Error       p-value
+                                            βˆ1     0.5403           0.0274    < 2 · 10−16
+                                            βˆ2     0.0290           0.0050   1.569 · 10−8
+                                            βˆ3   -4728.19           338.12    < 2 · 10−16
+
+
+
+                                                                  15
+
+
+
+
+www.nature.com/nature                                                                                   15
+   doi: 10.1038/nature08920                                                    SUPPLEMENTARY INFORMATION
+
+
+
+
+                                          Estimate   Standard Error       p-value
+                                    βˆ2     0.0284           0.0050   2.518 · 10−8
+                                    βˆ3   -4596.52           340.94    < 2 · 10−16
+
+         We next allow either the intercept or both the intercept and slope to vary as linear functions of
+         all categorical variables.
+
+                                          Estimate   Standard Error        p-value
+                                   βˆ1      0.5128           0.0288     < 2 · 10−16
+                                   βˆ2      0.0309           0.0051    2.971 · 10−9
+                                   βˆ3    -2777.22           381.54   1.839 · 10−12
+
+                                          Estimate   Standard Error       p-value
+                                    βˆ2     0.0361           0.0083   1.911 · 10−5
+                                    βˆ3   -2402.39           429.08   4.374 · 10−8
+
+         In all these regressions, the quadratic and temperature terms remain extremely signiﬁcant. The
+         quadratic term also remains within the 95% conﬁdence interval from the regression of the full
+         model. The same cannot be said for the temperature coeﬃcient, which increases signiﬁcantly
+         when conditioning on food type to > −4000. In the case of the linear model for the intercept, or
+         the intercept and slope, the coeﬃcient increases to > −2800. This suggests that part of the eﬀect
+         of temperature on the regression may be as a surrogate for the inﬂuence of environmental or
+         physiological factors.
+
+
+         2.2.4   Accounting for Phylogenetic Information
+         Standard linear regression does not account for the fact that data points for diﬀerent species are
+         not truly independent, since diﬀerent animals share environments and resources, as well as
+         evolutionary history. The previous section considered the eﬀects of the ﬁrst two factors; here we
+         attempt to account for the third.
+         If the covariance structure for the data is known, regression methods can include it in the ﬁtting
+         process. However, one of the greatest diﬃculties with trying to account for covariance due to
+         evolution is selecting this structure. Early attempts to do this assumed that the evolution of
+         quantitative traits could be modeled as a diﬀusion process and that the theory of Brownian
+         motion could be used to deﬁne the covariance structure. Such strong assumptions about the
+         nature of evolution do not always ﬁt the data well. One solution, originally proposed by
+         Freckleton, Harvey and Pagel [7], is to weaken these assumptions by including an extra
+         parameter, λ, in the covariance structure, thereby attenuating the correlation between species,
+         while still modeling the variance for a particular species with pure Brownian motion. λ typically
+         ranges from 0 to 1, where 0 corresponds to complete independence between points and 1
+         corresponds to the original diﬀusion model. The ﬁtting process determines this parameter by
+         attempting to ﬁnd the optimal value for the data. Due to its increased ﬂexibility, we use Pagel’s
+         covariance structure for the following phylogenetic generalized least squares (PGLS) regressions.
+
+                                                           16
+
+
+www.nature.com/nature                                                                                         16
+   doi: 10.1038/nature08920                                                         SUPPLEMENTARY INFORMATION
+
+
+
+
+         In order to use phylogenetic regression, we had to link McNab’s data to a phylogenetic tree. We
+         did this by ﬁrst harmonizing his species names with the third edition of Wilson and Reeder [8].
+         Since the supertree we used [9] is based on the second edition of Wilson and Reeder we then
+         matched changed spellings, species, and genus names to that edition. With this done, we
+         attempted to associate any species that were separated from another species between the second
+         and third editions with the original species, if this species was not already represented in McNab’s
+         data. After this procedure, we were able to link all but eight species to the supertree.
+         For ﬁtting the models, we use REstricted Maximum Likelihood (REML) instead of standard
+         Maximum Likelihood (ML), since it accounts for the loss of degrees of freedom in the estimation
+         process. We ﬁt the models using the APE and NLME packages for R [2, 10].
+
+
+                                log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                              Estimate   Standard Error        p-value
+                                        βˆ0    -1.7964           0.1078     < 2 · 10−16
+                                        βˆ1     0.6614           0.0290     < 2 · 10−16
+                                        βˆ2     0.0126           0.0050    1.162 · 10−2
+
+                                                                                             β3
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 +      +
+                                                                                             T
+
+                                              Estimate   Standard Error        p-value
+                                       βˆ0      7.2170           1.3310    9.750 · 10−8
+                                       βˆ1      0.6054           0.0327     < 2 · 10−16
+                                       βˆ2      0.0218           0.0058    1.759 · 10−4
+                                       βˆ3    -2748.12           406.85   4.582 · 10−11
+
+         Both the quadratic and temperature terms remain signiﬁcant using PGLS. Interestingly, while the
+         magnitude of the quadratic coeﬃcient decreases signiﬁcantly in the ﬁt without temperature, its
+         value is much more stable when temperature is included. As in the case of conditioning on
+         categorical factors (Section 2.2.3), the value of the temperature coeﬃcient increases dramatically,
+         suggesting that part of the apparent eﬀect of temperature is to act as a surrogate for the role of
+         shared evolution. However, when conditioning on categorical factors, the magnitude of the
+         quadratic term increased, while in this case it decreases. The meaning of this is unclear.
+         We can also allow the intercept to vary as a linear function of the categorical variables within the
+         PGLS framework. Unfortunately, attempting to also treat the slope in this manner leads to
+         singularities in the ﬁtting process.
+
+
+
+
+                                                              17
+
+www.nature.com/nature                                                                                           17
+   doi: 10.1038/nature08920                                                       SUPPLEMENTARY INFORMATION
+
+
+
+
+         PGLS and categorical variables (intercept variation only)
+
+
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                           Estimate   Standard Error        p-value
+                                     βˆ1     0.6261           0.0291     < 2 · 10−16
+                                     βˆ2     0.0123           0.0048    1.063 · 10−2
+
+                                                                                         β3
+                          log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 +      +
+                                                                                         T
+
+                                           Estimate   Standard Error        p-value
+                                     βˆ1     0.5694           0.0348     < 2 · 10−16
+                                     βˆ2     0.0223           0.0059    1.648 · 10−4
+                                     βˆ3   -1688.89           430.20    1.023 · 10−4
+
+         Interestingly, the inclusion of the categorical variables does not seem to aﬀect the values or
+         signiﬁcances of the coeﬃcients, with the exception of the temperature term, which increases
+         further. This may be an indication that the eﬀect of temperature is partially due to its role as a
+         surrogate for evolutionary and environmental factors. The relative constancy of the other
+         coeﬃcients may indicate that the covariance between points in the PGLS model captures much of
+         the information encoded by the categorical variables (at least when they are only allowed to aﬀect
+         the intercept).
+         Finally, we repeated our PGLS analysis on data from Sieg et al. [4], using the same supertree as
+         above [9]. 685 and 529 data points were used for PGLS without and with temperature,
+         respectively. As one can see from the tables below, Sieg’s data yields similar results to McNab’s.
+         PGLS for the data from Sieg (2009)
+
+
+                              log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 + 
+
+                                           Estimate   Standard Error        p-value
+                                     βˆ0     0.5577           0.1135    1.121 · 10−6
+                                     βˆ1     0.6171           0.0320     < 2 · 10−16
+                                     βˆ2     0.0199           0.0054    2.314 · 10−4
+
+                                                                                         β3
+                          log10 (BM R) = β0 + β1 log10 (M ass) + β2 (log10 (M ass))2 +      +
+                                                                                         T
+
+                                           Estimate   Standard Error         p-value
+                                    βˆ0     10.2386           1.3540    1.787 · 10−13
+                                    βˆ1      0.5879           0.0353      < 2 · 10−16
+                                    βˆ2      0.0211           0.0065     1.279 · 10−3
+                                    βˆ3    -2955.96           414.37    3.260 · 10−12
+
+
+                                                           18
+
+
+
+
+www.nature.com/nature                                                                                         18
+   doi: 10.1038/nature08920                                                               SUPPLEMENTARY INFORMATION
+
+
+
+
+       3     Linear Regression and the Slope of a Quadratic Function
+       3.1    Derivation
+       We show that a (misspeciﬁed) linear regression of a quadratic function estimates its tangent at
+       the mean of the data.
+       Let Y = α0 + α1 X + α2 X 2 +  be a correctly speciﬁed model for a data set (X, Y ), such that the
+       errors, , satisfy E(|X) = 0 (i.e. their conditional mean is 0). Note that the  terms in the
+       derivation below correspond to the errors of the quadratic model, and not the errors for the linear
+       model. If we consider ﬁtting a linear model E(Y |X) = β0 + β1 X for (X, Y ), the estimated slope
+       of the linear regression βˆ1 will be given by:
+                                                  
+                      (Y   −  Y  )(X    −  X)        i (α0 + α1 Xi + α2 Xi + i − (α0 + α1 X + α2 X ))(Xi − X)
+                                                                         2                         2
+           βˆ1 =
+                         i            i
+                    i
+                                              =                           
+                          i (Xi − X)                                         i (Xi − X)
+                                         2                                               2
+                  
+                      (α1 (Xi − X) + α2 (Xi2 − X 2 ) + i )(Xi − X)
+               = i                       
+                                           i (Xi − X)
+                                                        2
+                  
+                      (α1 (Xi − X)2 + α2 (Xi2 − X 2 )(Xi − X) + i (Xi − X))
+               = i                             
+                                                 i (Xi − X)
+                                                               2
+                                                                         
+                       i (Xi − X)                 i (Xi − X )(Xi − X)           i (Xi − X)
+                                       2               2       2
+               = α1                      + α2                          + i
+                       i (Xi − X)                       i (Xi − X)             i (Xi − X)
+                                       2                            2                      2
+                                                     
+                               i (Xi − X )Xi               i (Xi − X)
+                                     2       2
+               = α1 + α2                           + i                                                       (1)
+                                  i (Xi − X)              i (Xi − X)
+                                               2                      2
+
+
+       The second term can be further simpliﬁed:
+                                                                                                
+                 i (Xi − X )Xi              i (Xi − X Xi )               i (Xi − X X)                i (Xi − XXi )
+                      2      2                   3        2                    3     2                    3       2
+              α2                  = α  2                      =  α2                      =  α 2  
+                   i (Xi − X)                 i (Xi − X)                   i (Xi − X)                  i (Xi − X)
+                               2                             2                          2                        2
+                      
+                          (X 3 − XXi2 − 2X(Xi − X)2 + 2X(Xi − X)2 )
+                = α2 i i                  
+                                            i (Xi − X)
+                                                           2
+                                                                   2               
+                        i (Xi − XXi − 2X(Xi − 2XXi + X ))                             i (Xi − X)
+                             3       2             2                                               2
+                = α2                                                    +   2α 2 X 
+                                        i (Xi − X)                                    i (Xi − X)
+                                                       2                                           2
+                                                           2          3
+                                   (X 3 − 3XX 2 + 4X Xi − 2X )
+                = 2α2 X + α2 i i  i
+                                              i (Xi − X)
+                                                             2
+                                                           2        2            3
+                                 i (Xi − 3XXi + 3X Xi + X Xi − 2X )
+                                      3           2
+                = 2α2 X + α2                     
+                                                     i (Xi − X)
+                                                                 2
+                                                           2        3        3
+                                 i (Xi − 3XXi + 3X Xi + X − 2X )
+                                      3           2
+                = 2α2 X + α2                   
+                                                  i (Xi − X)
+                                                               2
+                                                           2        3                     
+                                 i (Xi − 3XXi + 3X Xi − X )                                  i (Xi − X)
+                                      3           2                                                       3
+                = 2α2 X + α2                                            =   2α 2 X + α  2 
+                                             i (Xi − X)                                      i (Xi − X)
+                                                            2                                             2
+
+
+
+
+                                                               19
+
+
+www.nature.com/nature                                                                                                 19
+   doi: 10.1038/nature08920                                                        SUPPLEMENTARY INFORMATION
+
+
+
+
+         Equation (1) thus becomes:
+                                                                     
+                                                        i (Xi − X)       i (Xi − X)
+                                                                  3
+                                  ˆ
+                                  β1 = α1 + 2α2 X + α2             + i             ,
+                                                        i (Xi − X)      i (Xi − X)
+                                                                  2                2
+
+         or                                                            
+                                                          i (Xi − X)       i (Xi − X)
+                                                                    3
+                                  ˆ
+                                  β1 − (α1 + 2α2 X) = α2             + i             .                       (2)
+                                                          i (Xi − X)      i (Xi − X)
+                                                                    2                2
+
+         Let M ≥ sup |Xi − X|. Then:
+                                                                     
+                     |    (Xi − X)3 | ≤   |Xi − X|3 ≤   M |Xi − X|2 = M   (Xi − X)2                            (3)
+                          i                   i               i                       i
+
+         Taking the expectation of equation (2) conditional on X and using (3) yields:
+
+         |E(βˆ1 |X) − (α1 + 2α2 X)| = |E(βˆ1 − (α1 + 2α2 X)|X)|
+                                                                                                      
+                   i (Xi − X)          i E(i (Xi − X)|X) 
+                               3                                     i (Xi − X)3   i E(i (Xi − X)|X) 
+                                 +                                                                         
+          ≤ α2                                            ≤ |α2 |   (X − X)2  +                       
+                   i (Xi − X)               i (Xi − X)                                       i (Xi − X)
+                                2                       2                                                 2
+                                                                         i  i
+                                                                                                          
+                    i M (Xi − X)
+                                    2    i E(i |X)(Xi − X)                 i (Xi − X)
+                                                                                        2  i E(i |X)(Xi − X) 
+                                      +                                                                      
+          ≤ |α2 | 
+                        (X   − X) 2
+                                              
+                                                  (X   − X)2     = |α2 |M  (X − X)2 +        
+                                                                                                    (X   −  X)2  
+                      i    i                    i    i                        i   i               i    i
+                                        
+                            0(Xi − X) 
+          = |α2 |M +  i                  = |α2 |M
+                          i  (X − X)2 
+                              i
+
+         Thus,
+                                            |E(βˆ1 |X) − (α1 + 2α2 X)| ≤ |α2 |M                                (4)
+         The absolute diﬀerence between the conditional expectation of βˆ1 given X and the tangent of the
+         quadratic curve at the mean of the data is thus less than or equal to |α2 |M . This means that, as
+         M gets larger (i.e., as the maximum diﬀerence between the Xi ’s and the mean of X increases), βˆ1
+         will, in general, become a less accurate estimate for the slope of the tangent. The larger the range
+         of the Xi ’s, the more sensitive the results become to the distribution of the data.
+         Under independent homoscedastic errors (for heteroscedastic  with variance bounded by σ 2 the
+         following result will be an upper bound) we obtain:
+                                                                                                
+                                                            i (Xi − X)          i i (Xi − X)
+                                                                        3
+                      ˆ
+                 Var(β1 |X) = Var α1 + 2α2 X + α2                        +                    |X
+                                                            i (Xi − X)           i (Xi − X)
+                                                                        2                     2
+                                                          
+                                         i i (Xi − X)             i,j Cov(i (Xi − X), j (Xj − X)|X)
+                            = Var                      |X    =            �                  
+                                          i (Xi − X)
+                                                      2                                       2 2
+                                                                                i (Xi − X)
+                                                                              
+                                  i,j (Xi − X)(Xj − X)Cov(i , j |X)              i,j (Xi − X)(Xj − X)σ δi,j
+                                                                                                         2
+                            =                �                           =            �            
+                                                            2 2                                      2 2
+                                                i (Xi − X)                                 i (Xi − X)
+                                   
+                                σ2      (Xi − X)2
+                            = � i                
+                                                 2 2
+                                    i (Xi − X)
+
+
+
+
+                                                            20
+
+
+
+www.nature.com/nature                                                                                                20
+   doi: 10.1038/nature08920                                                   SUPPLEMENTARY INFORMATION
+
+
+
+
+         Therefore:
+                                                                  σ2
+                                            Var(βˆ1 |X) =                                               (5)
+                                                              i (Xi − X)
+                                                                        2
+
+
+         Together, equations (4) and (5) imply that βˆ1 is a reasonable estimator of the slope of the
+         quadratic function at the mean of the data, α1 + 2α2 X, and that this estimate can be made
+         arbitrarily accurate by choosing
+                                         a suﬃciently small region (resulting in a small M) and suﬃciently
+         large n. Also note that i (Xi − X)3 is a measure of the asymmetry of the sample and therefore,
+         for symmetrically distributed X, the estimator may still be accurate, even over large regions.
+
+
+         3.2   Estimated and Predicted Exponents
+         Using the formulae derived above, we can attempt to predict the exponents that would be
+         estimated for various data sets by using simple linear regression (as is frequently done). Taking
+         the expectation of equation (2) conditional on X gives:
+                                                                
+                                       ˆ                           (Xi − X)3
+                                     E(β1 |X) = α1 + 2α2 X + α2 i           .                           (6)
+                                                                 i (Xi − X)
+                                                                           2
+
+
+         Using equation (6) we predict the exponents for seven well known data sets: Lovegrove
+         (2000) [11], Lovegrove (2003) [12], White (2006) [13], White (2009) [14], Sieg (2009) [4], McNab
+         (2008) [3] and Savage (2004) [5] (using both species average data and binned data).
+         We compare these predictions to the exponents that would be estimated by simply applying a
+         standard linear ﬁt (in log-log space) to each data set. (Note that these estimates may not match
+         the actual results reported in a particular paper, since the investigators may have used more
+         complex methods.) The estimated exponents are shown in Figure 4a. Indeed, the exponents
+         appear to increase with log10 (M ass), as predicted by equation (6). Figure 4a indicates that this
+         trend is not perfectly linear, presumably because some data sets have a skewed log10 (M ass)
+         distribution. We therefore include the last term of equation (6) when calculating our predictions.
+         Since we do not have true values for α1 and α2 , we estimate them by ﬁtting a quadratic model to
+         McNab’s, Sieg’s, or Savage’s data. Panels C and D of Figure 4 show that our predicted exponents
+         using (6) are reasonably close to the estimated exponents, regardless of the data set we use when
+         ﬁtting the quadratic model. In all cases, the predicted exponents fall within the 95% multiplicity
+         corrected conﬁdence intervals of the estimated exponents, and in all but two cases (both using
+         McNab’s data), they fall within the uncorrected conﬁdence intervals. Since both the estimated
+         and predicted exponents are random variables, it is the conﬁdence interval for the diﬀerence
+         between the two exponents that matters. Figure 4b shows that, for all data sets considered, this
+         diﬀerence is always included within the uncorrected 95% conﬁdence interval, meaning that our
+         predictions are consistent with the data, even without correcting for multiplicity.
+         We conclude that the quadratic model not only ﬁts the data better than the linear model, but
+         seems to be able to predict the exponent that is observed in a given study, using only information
+         about the ﬁrst three moments of the log10 (M ass) distribution. Although these predictions are
+         quite good, and are consistent with the data, they are not perfect, and appear to be biased
+         upwards. This is likely because, as we have shown, the quadratic model does not completely
+
+                                                         21
+
+
+
+www.nature.com/nature                                                                                          21
+   doi: 10.1038/nature08920                                                                                                                               SUPPLEMENTARY INFORMATION
+
+
+
+
+                                                        Estimated Exponents                                                  Confidence Intervals for Predicted - Estimated Exponents
+
+                                      Lovegrove 2000                                                                                                                                      McNab
+                                      Lovegrove 2003                                                                                                                                      Sieg
+                               0.74
+
+
+
+
+                                                                                                                    0.04
+                                      White 2006                                                                                                                                          Savage
+                                      White 2009
+                                      Savage 2004
+                                      Savage Binned
+                               0.72
+
+
+
+
+                                      Sieg 2009
+
+
+
+
+                                                                                                                    0.02
+                                      McNab 2008
+                               0.70
+                    Exponent
+
+
+
+
+                                                                                                         Exponent
+
+                                                                                                                    0.00
+                               0.68
+
+
+
+
+                                                                                                                    -0.02
+                               0.66
+
+
+
+
+                                                                                                                    -0.04
+                               0.64
+
+
+
+
+                                      1.8         2.0    2.2          2.4         2.6   2.8   3.0                           L '00    L '03      W '06   W '09   Savage   Sav Bin   Sieg    McNab
+
+                                                               log10(Mass) in g
+                a                                                                                    b
+                                                                                                                                                           Data Set
+
+
+
+                                                  Estimated and Predicted Exponents                                                          Estimated and Predicted Exponents
+
+                                      Estimated                                                                                Estimated
+                                      McNab                                                                                    McNab
+                               0.74
+
+
+
+
+                                                                                                                    0.74
+
+
+
+
+                                      Sieg                                                                                     Sieg
+                                      Savage                                                                                   Savage
+                               0.72
+
+
+
+
+                                                                                                                    0.72
+                               0.70
+
+
+
+
+                                                                                                                    0.70
+                    Exponent
+
+
+
+
+                                                                                                         Exponent
+                               0.68
+
+
+
+
+                                                                                                                    0.68
+                               0.66
+
+
+
+
+                                                                                                                    0.66
+                               0.64
+
+
+
+
+                                                                                                                    0.64
+
+
+
+
+                                      1.8         2.0    2.2         2.4          2.6   2.8   3.0                           L '00    L '03      W '06   W '09   Savage   Sav Bin   Sieg    McNab
+
+                                                               log10(Mass) in g
+                c                                                                                    d
+                                                                                                                                                           Data Set
+
+
+
+
+        Figure 4: a: Exponents estimated for various data sets using simple linear regression. b: Exponents of the
+        data sets mentioned in the text were predicted using equation (6) with α1 and α2 estimated by the coeﬃcients
+        obtained from quadratic ﬁts to McNab’s, Sieg’s, or Savage’s data. The panel shows the 95% uncorrected
+        conﬁdence intervals for the diﬀerences between the predicted exponents and exponents estimated using linear
+        regression. All diﬀerences fall within the 95% conﬁdence intervals. The displayed conﬁdence intervals are
+        computed using McNab’s data, but are almost identical for Sieg’s or Savage’s data. c: Estimated and
+        predicted exponents vs. log10 (M ass). Thick lines represent uncorrected 95% conﬁdence intervals. Thin
+        lines are multiplicity corrected intervals. In this panel, only ﬁve of eight data sets are included (Lovegrove
+        (2000 and 2003), Savage (unbinned and binned), and McNab (2008)), since the masses of the other three
+        data sets are very similar to some of those plotted and are therefore obscured. d: As in c, but estimated
+        and predicted exponents are now organized by data set. (This panel also appears in the main text as Figure
+        2d.)
+
+
+
+
+                                                                                                    22
+
+
+
+
+www.nature.com/nature                                                                                                                                                                              22
+   doi: 10.1038/nature08920                                                                 SUPPLEMENTARY INFORMATION
+
+
+
+
+        explain BMR. Temperature is also an important predictor that must be included, and there will
+        certainly be additional factors that inﬂuence BMR, like those considered by McNab. Despite this,
+        the simple quadratic model predicts scaling exponents remarkably well. Much of the variance in
+        observed exponents obtained in previous large-scale studies can therefore be attributed to the
+        curvature in the data (which is captured by the coeﬃcient of the quadratic term). As seen in
+        equation (6), due to diﬀerences in body mass distributions between studies, the nonlinearity in
+        the true scaling relationship can result in divergent estimates of “the scaling exponent.”
+
+
+        4     Extending the West-Brown-Enquist model
+        For many symbolic computations we utilized Mathematica [15].
+
+
+        4.1    The ﬁnite-size WBE model
+        We provide a brief summary of the derivation of the West-Brown-Enquist (WBE) model [16, 17]
+        to provide context for the modiﬁcations detailed in Section 4.2. These new models result in
+        several functions that we ﬁt in the main text, in order to identify WBE variants that can produce
+        the convex dependence on body mass observed in the data. A full explanation of the model’s
+        assumptions and its derivation can be found in [17].
+        The central assumption of WBE is that the basal metabolic rate of an organism, B, is determined
+        by the structure of the network it uses to distribute resources throughout its body. In the case of
+        mammals, this network is the arterial vascular system, which the model assumes to be a
+        hierarchical tree beginning with a single vessel at level 0 (the aorta). At each level, the vessels
+        branch into n symmetric daughter vessels of identical radius and length. This process continues
+        until the network reaches the capillaries, which are assumed to have the same size (radius and
+        length) across species. To service every part of the organism, the network is assumed to be space
+        ﬁlling. This means that, at each branch point, the sum of the cubed lengths of the daughter
+        vessels will be equal to
+                               nthe 3cubed length  of the parent vessel: for the branching of a vessel k levels
+        from the aorta, lk = i=0 lk+1,i = nlk+1 (where i indexes daughter vessels and the second
+                          3                     3
+
+        equality holds because the daughter vessels have identical lengths). Deﬁning γ as the ratio of the
+        length of a daughter vessel to its parent, gives γ ≡ lk+1 /lk = n−1/3 . Given the length of the aorta
+        (l0 ), we can calculate the length of the vessels at level k as lk = l0 (l1 /l0 )(l2 /l1 ) . . . (lk /lk−1 ) = l0 γ k .
+        The WBE model also assumes that vascular networks have evolved to minimize energy loss as
+        blood ﬂows through the network. Combining this assumption with the space ﬁlling constraint
+        allows one to calculate how the radii of daughter vessels are related to the radii of parent vessels.
+        The energy minimization calculation is quite involved and is discussed in detail elsewhere [17],
+        but we provide a brief sketch. In order to simplify the calculation, WBE separates the network
+        into two regions. The ﬁrst region includes vessels near the heart, where blood ﬂow is pulsatile due
+        to the action of the heart. The second region includes small vessels near the capillaries, where
+        blood ﬂow is smooth (i.e. Poiseuille) and dominated by viscous forces. In the WBE model, the
+        pulse is not damped in the large vessels, but instead abruptly ceases at level k̄, where the ﬂow
+        becomes smooth.
+
+
+                                                                  23
+
+
+
+www.nature.com/nature                                                                                                             23
+   doi: 10.1038/nature08920                                                      SUPPLEMENTARY INFORMATION
+
+
+
+
+         Under these assumptions, energy loss in large vessels is minimized by eliminating the reﬂection of
+         waves at branch points, which occurs if the impedance to ﬂow in the parent vessel is exactly equal
+         to the total impedance nof the daughter vessels. This “impedance matching” leads to the
+         constraint that rk = i=0 rk+1,i = nrk+1
+                           2           2        2 , so that β ≡ r
+                                                              <    k+1 /rk = n
+                                                                              −1/2 for k ≤ k̄. For small
+
+         vessels, energy loss is minimized by minimizing the viscous drag of the ﬂuid
+                                                                                     against   the vessel
+         walls. Combined with other assumptions, this yields the constraint rk3 = ni=0 rk+1,i
+                                                                                          3     = nrk+1
+                                                                                                     3 ,
+
+         which is known as Murray’s Law [18–20]. Therefore, β> ≡ rk+1 /rk = n−1/3 for k > k̄. Using the
+         assumption that capillary radius is constant across species, these ratios can be used to directly
+         compute the radius of any vessel in the network.
+         Using the ratios deﬁned above we can determine the volume of a vascular network, which is
+         equivalent to the volume of blood in the body (i.e. Vb , neglecting a factor of 2 that would arise
+         from including the blood in the venous system). To do so, we calculate the volume of vessels at
+         each level k (each of which is considered to be a cylinder, with Vk = πrk2 lk ), multiply this volume
+         by the number of vessels at that level, and sum over all levels k while respecting the transition
+         between β< and β> at k̄. For an organism with N total levels of vasculature, this yields:
+                                                                                         
+                                                     k̄                N
+                            Vb = Nc Vc (nγβ>   )
+                                              2 k̄−N
+                                                         (nγβ< )
+                                                              2 k−k̄
+                                                                     +       (nγβ>2 k−N 
+                                                                                    )                       (7)
+                                                     k=0               k=k̄+1
+
+         where Nc is the number of capillaries in the network and Vc is the volume of a capillary. From the
+         relationships above, we obtain nγβ<    2 = nn−1/3 n−1 = n−1/3 and nγβ 2 = nn−1/3 n−2/3 = 1.
+                                                                                  >
+         Substituting these results into equation (7), we obtain:
+                                                                                                 
+                                    k̄                  N
+                                                                           (k̄+1)/3 − 1
+                                                                          n
+                     V b = Nc V c      (n−1/3 )(k−k̄) +     1 = Nc Vc                  + (N − k̄)     (8)
+                                    k=0
+                                                                             n1/3 − 1
+                                                     k=k̄+1
+
+         Evaluating equation (8) depends on the deﬁnition of k̄. In WBE, the transition between the two
+         regimes occurs at a constant radius, rtrans [16]. Since WBE assumes that the radius and length of
+         capillaries do not vary signiﬁcantly across organisms of diﬀerent sizes, this transition must occur a
+         constant number of levels before the capillaries. In this case, we can deﬁne a new constant,
+         N̄ ≡ N − k̄, that does not depend on the size of the organism in question. Noting that Nc = nN ,
+         we have:
+                                                                                              
+                                                                            1/3
+                                       n(N −N̄ +1)/3 − 1                  Nc n(1−N̄ )/3 − 1
+                        V b = Nc V c                     + N̄ = Nc Vc                       + N̄
+                                           n1/3 − 1                            n1/3 − 1
+                                                                        
+                                                   1        n(1−N̄ )/3 1/3
+                            = Nc V c    N̄ − 1/3          + 1/3       N                                    (9)
+                                               n −1          n −1 c
+
+         The ﬁnal set of assumptions in the model is that the metabolic rate of an organism is
+         proportional to its number of capillaries (i.e. B = cB NC ) and that body mass is proportional to
+
+
+
+
+                                                           24
+
+
+
+
+www.nature.com/nature                                                                                             24
+   doi: 10.1038/nature08920                                                       SUPPLEMENTARY INFORMATION
+
+
+
+
+        blood volume (M = cM Vb ). This yields:
+                                                                  
+                              cM                   1     n(1−N̄ )/3 B 1/3
+                        M=         BVc     N̄ − 1/3     + 1/3
+                              cB                n −1     n − 1 cB
+                                                                         
+                                 cM Vc           1           cM Vc n(1−N̄ )/3
+                           =             N̄ − 1/3       B+                      B 4/3
+                                  cB          n −1            c
+                                                               4/3 n −1
+                                                                    1/3
+                                                                       B
+                               = c0 B + c1 B   4/3
+                                                                                                            (10)
+
+        where c0 and c1 represent the two constant terms multiplying B and B 4/3 , respectively. Equation
+        (10) is equation (5) of the main text. In the limit of inﬁnite B (or, equivalently, the limit of
+        inﬁnite mass), equation (10) reduces to the pure power-law relationship B = (M/c1 )3/4 , i.e.
+        3/4-power scaling.
+        The proportionality constants relating M to Vb and B to Nc are unknown, making c0 and c1 free
+        parameters. Given n ≥ 2 and that VC , cB and cM are all positive, it is clear that c1 > 0.
+        Equation (10) implies that c0 > 0 if and only if N̄ > n1/31 −1 . The value of N̄ can be estimated by
+        using known parameters of the vascular system (such as the viscosity of the blood, the size of the
+        capillaries, etc.) to calculate rtrans . For n = 2 (which is reasonable for the mammalian
+        vasculature), one obtains N̄ ≈ 24 [16, 17]. This is consistent with measurements of actual vessels
+        in mammals, in which N̄ is at least 7 [20]. Thus, for the WBE model as originally formulated, we
+        have the additional constraint that c0 > 0.
+        Since equation (10) is a quartic function in B 1/3 (i.e. M = c0 (B 1/3 )3 + c1 (B 1/3 )4 ), we can invert
+        it to ﬁnd a function f such that B = f (M, c0 , c1 ). We use standard non-linear least squares ﬁtting
+        procedures to ﬁt this function to our data and estimate c0 and c1 under the constraint that both
+        constants are positive. Given this restriction on the values of c0 and c1 , it is clear that equation
+        (10) has negative (concave) curvature, which is exactly the opposite of the positive (convex)
+        curvature observed in the data. It is therefore not surprising that the constrained non-linear ﬁt
+        results in ĉ0 = 0, producing a pure power law with a ﬁxed exponent of 3/4. This ﬁt is displayed in
+        Figure 3a in the main text (labeled “WBE”) and is considerably worse than a standard power-law
+        ﬁt with a free exponent (Figure 1a).
+
+
+        4.2    Modiﬁcations to WBE
+        The energy minimization calculation in WBE is quite involved and ignores a number of physical
+        eﬀects that could inﬂuence network geometry. Perhaps most prominent among these eﬀects is the
+        attenuation of pulse waves as blood travels away from the heart. In WBE, the wave number and
+        angular frequency of blood pulses is constant from level 0 to level k̄. At exactly that level, the
+        blood ﬂow abruptly changes from pulsatile to perfectly smooth. Such a sudden transition seems
+        unphysical. Although one could, in principle, include attenuation eﬀects to produce a more
+        realistic model, such calculations are far beyond the scope of this work. We can, however, explore
+        how relaxing various WBE constraints that are directly related to the energy minimization
+        calculation (particularly in large vessels) might inﬂuence the overall scaling function obtained
+        from equation (7).
+
+
+                                                           25
+
+
+
+
+www.nature.com/nature                                                                                               25
+   doi: 10.1038/nature08920                                                     SUPPLEMENTARY INFORMATION
+
+
+
+
+         4.2.1   Generic scale-free ratio of large-vessel radii (RG)
+         We ﬁrst consider a simple case in which we set β< = n−r , preserving the scale-free ratio of β<
+         without specifying the exact relationship between the radii of parent and daughter vessels in the
+         large-vessel regime. Given that Murray’s law has been observed empirically [18–20], it is
+         reasonable to assume nγβ> = 1. Following the derivation that led to equation (8), but using this
+         modiﬁed β< , we obtain:
+                                                                      
+                                   cM                 1       n(1−N̄ )q B q
+                              M=      BVc      N̄ − q       + q
+                                   cB              n −1        n − 1 cB
+                                                                             
+                                     cM Vc          1             cM Vc n(1−N̄ )q
+                                =            N̄ − q        B+                       B q+1
+                                      cB          n −1            cBq+1 nq − 1
+
+                                  = c0 B + c1 B q+1                                                      (11)
+
+         where q = 2r − 2/3 is a new free parameter. If we have c0 > 0 and c1 > 0, the curvature of
+         equation (11) is again concave, opposite to the curvature observed in the data. Since the above
+         equation cannot be analytically inverted for arbitrary values of q, we determine its inverse using
+         standard numerical root-ﬁnding techniques. The numerical inverse is then used to perform a
+         non-linear ﬁt of equation (11) to the data, providing us with estimates of c0 , c1 and q. As in the
+         case of the original WBE model, the mismatch in curvature between the model and the data
+         forces ĉ0 = 0, reducing equation (11) to a standard power-law ﬁt. We conclude that simply
+         relaxing the radius scaling relationship for large vessels does not result in a model that is
+         consistent with the empirical data.
+
+
+         4.2.2   Flow-mode transition close to the capillaries
+         As mentioned previously, one aspect of the WBE model that appears to be worth exploring is the
+         level at which the transition from pulsatile to smooth ﬂow occurs. If it is suﬃciently close to the
+         capillaries (i.e. if N̄ is suﬃciently small), c0 will become negative, resulting in a model with
+         curvature equivalent to that observed in the data. As one might expect, performing ﬁts for
+         equations (10) or (11) without the constraint that c0 ≥ 0 results in negative estimates for this
+         parameter. In the case of equation (11) the ﬁt appears to be remarkably good and is superior to a
+         pure power law, though it is not quite as good as the ﬁt of the quadratic model discussed in the
+         main text. (This ﬁt is identical to the optimal ﬁt of the Proportional Transition Model, seen in
+         the main text, so Figure 3 may be used for comparison.) In order for c0 to be negative, however,
+         we must have N̄ < nq1−1 . Using the estimated value for q obtained from this ﬁt, and a branching
+         ratio of n = 2, implies that N̄ ≤ 6 for this to be true. However, physiological measurements
+         indicate that N̄ is at least 7 [20], suggesting that this small-N̄ scenario may not represent a
+         biologically realistic case, no matter how well it ﬁts the empirical data.
+
+
+
+
+                                                              26
+
+
+www.nature.com/nature                                                                                           26
+   doi: 10.1038/nature08920                                                                  SUPPLEMENTARY INFORMATION
+
+
+
+
+        4.2.3   Flow-mode transition a constant number of levels from the heart (FH)
+        Here we consider the possibility that k̄ might be constant: that is, the transition occurs a
+        constant number of levels away from the aorta, rather than a constant number of levels from the
+        capillaries. In this case, the ﬁrst term in equation (7) becomes a constant, yielding:
+                                                                              
+                                                         n(k̄+1)q − 1
+                                          V b = Nc V c                − k̄ + N                       (12)
+                                                            nq − 1
+
+        Since Nc = nN , and therefore N = log Nc
+                                           log n , we have:
+                                                                                        
+                                                            n(k̄+1)q − 1        log Nc
+                                         V b = Nc V c                    − k̄ +                              (13)
+                                                               n −1
+                                                                q                log n
+
+        Using B = cB Nc , M = cM Vb , as before, results in:
+                                                                  
+                            cM         n(k̄+1)q − 1        log cBB
+                      M=       BVc                  − k̄ +
+                            cB            nq − 1            log n
+                                                                          
+                            cM Vc      n(k̄+1)q − 1        log cB      log B
+                          =                         − k̄ −           +         B
+                             cB           nq − 1            log n      log n
+                                                                                 
+                              cM Vc n(k̄+1)q − 1           log cB             cM Vc
+                          =                         − k̄ −            B+                B log B
+                               cB         nq − 1            log n            cB log n
+                              = c0 B + c1 B log B                                                            (14)
+
+        where c0 and c1 are again free parameters in the model. In this scenario, it is clear that c1 > 0,
+        while the sign of c0 will vary depending on the values of k̄ and cB , neither of which can be
+        estimated independently at this time. Equation (14) can be inverted analytically to yield:
+                                                                            −1
+                                                                  ec0 /c1 M
+                                              B=M            c1 W                                            (15)
+                                                                      c1
+
+        where the function W is the inverse of xex and is known as the Lambert W function or the
+        product log. In the limit of small mass, equation (15) has a slope of 0. The value of the slope
+        increases up to a value of 1 in the limit of inﬁnite mass (where the smooth-ﬂow regime
+        dominates). The FH model thus displays convex curvature, matching that of the data. Non-linear
+        ﬁts of this model, however, do not appear to ﬁt the data well (Figure 3a). It is interesting to note
+        that, despite the large diﬀerence in asymptotic exponents (1 for FH and 3/4 for the original WBE
+        model [17]), both the FH and WBE models seem to ﬁt the data similarly poorly (Figure 3a).
+
+
+        4.2.4   Flow-mode transition proportional to organism size (PT)
+        Finally, we consider a model in which the transition point in the network is some function of N
+        (the number of total levels in the network hierarchy), with the simplest case being k̄ = αN . Then,
+
+                                                                  27
+
+
+
+www.nature.com/nature                                                                                               27
+   doi: 10.1038/nature08920                                                       SUPPLEMENTARY INFORMATION
+
+
+
+
+        from equation (8) we have:
+                                                                  N αq q              
+                                  n(αN +1)q − 1                     n    n −1
+                   V b = Nc V c                 + (1 − α)N = Nc Vc            + (1 − α)N
+                                     nq − 1                           nq − 1
+                                 αq q                        
+                                  Nc n − 1             log Nc
+                       = N c Vc              + (1 − α)                                                   (16)
+                                    nq − 1              log n
+
+        Rewriting the equation in terms of M and B, as before, yields:
+                               αq                              
+                       cM  c B
+                                  B
+                                        nq − 1            log cBB
+                 M=       Vc                    + (1 − α)         B
+                       cB           nq − 1                 log n
+                                                                                                
+                       cM Vc        nq                  1       (1 − α) log cB       (1 − α)
+                    =                       B αq
+                                                 −           +                    +          log B   B
+                        cB     cαq
+                                 B (n − 1)
+                                     q               nq − 1         log n             log n
+                                                                                   
+                          cM Vc       1      (1 − α) log cB              (1 − α)cM Vc
+                    = −                    +                      B +                     B log B
+                            cB     nq − 1         log n                     cB log n
+                                         
+                          c M Vc    nq
+                      +    αq+1 (nq − 1) B
+                                              αq+1
+                          cB
+                        = c0 B + c1 B log B + c2 B p                                                     (17)
+
+        where c0 , c1 , c2 and p = αq + 1 are all free parameters. This large number of parameters gives the
+        model great ﬂexibility. Since c1 and c2 are necessarily greater than 0, the scaling function can
+        produce convex curvature, with an asymptotic exponent of p−1 . Since the expression has so many
+        parameters, one cannot deﬁnitively estimate values for them, and indeed the model can result in
+        very similar ﬁts for diﬀerent sets of parameters. Interestingly, nearly optimal ﬁts of the scaling
+        function (17), in particular the best ﬁt (for which ĉ1 = 0), tend to have shapes nearly identical to
+        the small N̄ case (Section 4.2.2). Equation (11) for the small N̄ model is a special case of
+        equation (17), which explains the performance of the small N̄ model, despite its apparently
+        unphysical nature. It is important to note here that, while equation (17) is capable of ﬁtting the
+        data well for large sets of parameters, it is unclear whether any of these parameters represent
+        physically realistic cases. We leave further evaluation of the PT model and other modiﬁcations of
+        WBE to future work.
+
+
+        4.3    Residuals of WBE Modiﬁcations
+        In order to evaluate the quality of ﬁt of each of the above models, we examine their residuals.
+        Figure 5a and 5b clearly demonstrate that both the WBE and FH models ﬁt the data poorly, as
+        claimed. The PT model appears to ﬁt the data nearly as well as the quadratic model, though it
+        requires one more parameter to do so.
+
+
+
+
+                                                           28
+
+
+
+www.nature.com/nature                                                                                           28
+   doi: 10.1038/nature08920                                                                                                 SUPPLEMENTARY INFORMATION
+
+
+
+
+                                        Residuals from Proportional Transition Model                                    Lowess Lines Alone
+
+
+
+
+                                                                                                            0.10
+                                       WBE
+                                       Proportional Transition
+                                0.6
+
+
+
+
+                                       Fixed From Heart
+                                       Quadratic
+
+
+
+
+                                                                                                            0.05
+                                0.4
+
+
+
+
+                                                                                                            0.00
+                                0.2
+                     Residual
+
+
+
+
+                                                                                                 Residual
+
+                                                                                                            -0.05
+                                0.0
+
+
+
+
+                                                                                                            -0.10
+                                -0.2
+
+
+
+
+                                                                                                            -0.15
+                                                                                                                                                   WBE
+                                -0.4
+
+
+
+
+                                                                                                                                                   Proportional Transition
+                                                                                                                                                   Fixed From Heart
+
+
+
+
+                                                                                                            -0.20
+                                                                                                                                                   Quadratic
+
+
+                                          1             2               3           4   5                           1   2          3           4              5
+
+                                                                 log10(Mass) in g                                           log10(Mass) in g
+                 a                                                                           b
+         Figure 5: a: Plot of residuals from PT Model with lowess line (green). Lowess lines for the WBE (red), FH
+         (magenta), and quadratic (blue) models are overlaid for comparison. b: Lowess lines from a presented alone
+         in order to accentuate diﬀerences.
+
+
+         References
+          1. Liang, K. Y. and Zeger, S. L. Biometrika 73(1), 13–22 (2004).
+
+          2. R Development Core Team. R: A Language and Environment for Statistical Computing. R
+             Foundation for Statistical Computing, Vienna, Austria, (2009). ISBN 3-900051-07-0.
+
+          3. McNab, B. Comparative Biochemistry and Physiology A-Molecular & Integrative Physiology
+             151, 5–28 (2001).
+
+          4. Sieg, A. E., O’Conner, M. P., McNair, J. N., Grant, B. W., Agosta, S. J., and Dunham, A. E.
+             American Naturalist 174, 720–733 (2009).
+
+          5. Savage, V. M., Gillooly, J. F., Woodruﬀ, W. H., West, G. B., Allen, A. P., Enquist, B. J., and
+             Brown, J. H. Func. Ecol. 18(2), 257–282 (2004).
+
+          6. Cleveland, W. A. Journal of the American Statistical Association 74, 829–836 (1979).
+
+          7. Freckleton, R. P., Harvey, P., and Pagel, M. American Naturalist 160, 712–726 (2002).
+
+          8. Wilson, D. E. and Reeder, D. M. Mammal Species of the World. A Taxonomic and
+             Geographic Reference (3rd ed). Johns Hopkins University Press, Baltimore, Maryland, (2005).
+
+          9. Bininda-Emonds, O. R., Cardillo, M., Jones, K. E., MacPhee, R. D., Beck, R. M., Grenyer,
+             R., Price, S. A., Vos, R. A., Gittleman, J. L., and Purvis, A. Nature 446(7135), 507–512
+             (2007).
+
+         10. Paradis, E., Claude, J., and Strimmer, K. Bioinformatics 20, 289–290 (2004).
+
+         11. Lovegrove, B. The American Naturalist 156 (2000). 201–219.
+
+
+                                                                                            29
+
+
+
+
+www.nature.com/nature                                                                                                                                                        29
+   doi: 10.1038/nature08920                                                  SUPPLEMENTARY INFORMATION
+
+
+
+
+            12. Lovegrove, B. Journal of Comparative Physiology B 173 (2003). 87–112.
+
+            13. White, C. R., Phillips, N. F., and Seymour, R. S. Biol Lett 2, 125–127 (2006).
+
+            14. White, C. R., Blackburn, T. M., and Seymour, R. S. Evolution 63, 2658–2667 (2009).
+
+            15. Wolfram Research, Inc. Mathematica Edition: Version 7.0. Wolfram Research, Inc.,
+                Champaign, Illinois, (2008).
+
+            16. West, G. B., Brown, J. H., and Enquist, B. J. Science 276, 122–126 (1997).
+
+            17. Savage, V. M., Deeds, E. J., and Fontana, W. PLoS Comp. Biol. 4, e1000171 (2008).
+
+            18. Zamir, M. The Physics of Coronary Blood Flow. Springer, New York, (2005).
+
+            19. Murray, C. D. Proc. Natl. Acad. Sci. USA 12(1), 207–214 (1926).
+
+            20. Sherman, T. F. J. Gen. Physiol. 78, 431–453 (1981).
+
+
+
+
+                                                           30
+
+www.nature.com/nature                                                                                30
+

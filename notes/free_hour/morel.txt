@@ -1,0 +1,1160 @@
+           Determination of the fine-structure constant with an
+                    accuracy of 81 parts per trillion
+                    Léo Morel, Zhibin Yao, Pierre Cladé, Saïda Guellati-Khélifa
+
+
+
+      To cite this version:
+     Léo Morel, Zhibin Yao, Pierre Cladé, Saïda Guellati-Khélifa. Determination of the fine-structure constant
+     with an accuracy of 81 parts per trillion. Nature, 2020, 588 (7836), pp.61-65. ⟨10.1038/s41586-020-2964-7⟩.
+     ⟨hal-03107990⟩
+
+
+
+
+                                        HAL Id: hal-03107990
+                              https://hal.science/hal-03107990v1
+                                           Submitted on 27 Nov 2021
+
+
+
+
+    HAL is a multi-disciplinary open access archive             L’archive ouverte pluridisciplinaire HAL, est des-
+for the deposit and dissemination of scientific re-        tinée au dépôt et à la diffusion de documents scien-
+search documents, whether they are published or not.       tifiques de niveau recherche, publiés ou non, émanant
+The documents may come from teaching and research          des établissements d’enseignement et de recherche
+institutions in France or abroad, or from public or pri-   français ou étrangers, des laboratoires publics ou
+vate research centers.                                     privés.
+
+
+                                              HAL Authorization
+Determination of the fine-structure constant with 81 parts-per-trillion accuracy
+Léo Morel,1 Zhibin Yao,1 Pierre Cladé1 and Saı̈da Guellati-Khélifa1,2 *
+
+         1 Laboratoire Kastler Brossel, Sorbonne University, CNRS, ENS-PSL University, Collège de
+
+         France, 4 place Jussieu, 75005 Paris, France
+         2 Conservatoire National des Arts et Métiers, 292 rue Saint Martin, 75003 Paris, France
+
+
+
+         The Standard Model of particle physics is remarkably successful and is consistent with (al-
+         most) all experimental results. However, it fails to explain dark matter, dark energy or the
+         imbalance between matter and anti-matter in the universe. Any discrepancy between Stan-
+         dard Model predictions and experimental observations is scrutinized by physicists as it
+         may reveal clues of new physics. An accurate evaluation of these predictions needs highly
+         precise values of the fundamental physical constants. Among them, the fine-structure
+         constant α has an important status in physics as it sets the strength of the electromag-
+         netic interaction between light and charged elementary particles, such as the electron
+         or the muon. Here we report a new determination of the fine-structure constant α−1 =
+         137.035999206 (11) with an unprecedented relative accuracy of 81 ppt (parts-per-trillion),
+         obtained from the measurement by matter-wave interferometry of the recoil velocity of a
+         rubidium atom that absorbs a photon. For the first time, the value of α is known with an
+         accuracy of eleven digits which leads to a new value of the electron g-factor 1, 2 - the most
+         precise prediction of the Standard Model. Our result significantly reduces the discrep-
+         ancy between the calculated electron g-factor and the direct measurement. Most notably,
+         our new value of the fine-structure constant differs by more than 5σ from the best value
+         available based on cesium recoil measurement 3 . It imposes new constraints on possi-
+         ble candidate particles from the dark sector proposed to explain the anomalous decays
+         of excited states of 8 Be nuclei4 and paves the way for testing the persistent puzzle of the
+         magnetic moment of the muon5 in the electron sector6 .
+
+
+
+   The fine-structure constant α is the pillar of our system of fundamen-
+tal constants. As the measure of the strength of the electromagnetic                  Wash. 1987                  ae
+interaction in the low energy limit, it has been measured using diverse
+physical phenomena: quantum Hall effect, Josephson effect, atomic fine              Stanford 2002        h/m(133Cs)
+structure, atomic recoil and electron magnetic moment anomaly7 . Com-
+parison of results across sub-fields of physics is a powerful test of the
+                                                                                        LKB 2011         h/m(87Rb)                                        h/m(87Rb)
+consistency between theory and the experiment. In particular, the fine-
+structure constant is a crucial parameter for testing quantum electro-               Harvard 2008                                                          ae
+dynamics (QED) and the Standard Model (SM). This test relies on the                   RIKEN 2019                      ae
+comparison between the measured value of the electron gyromagnetic                                                                       h/m(133Cs)
+anomaly ae = (ge − 2)/2 and its theoretical value. The Standard Model               Berkeley 2018         h/m(133Cs)
+prediction ae (SM) is dominated by the QED term given by a perturbation                                                                                     h/m(87Rb)
+series of (α/π). It also contains additional contributions from hadronic                 LKB 2020            h/m(87Rb)
+                                                                                       (This work)                                 8.9         9.0        9.1          9.2
+and weak interactions. Numerical and analytical evaluations of the coef-
+ficients of the QED series are firmly established up to the eighth order                             8                9               10             11               12
+                                                                                                                           (   1   137.035990) × 106
+and the accuracy of the tenth-order has been improved over the last
+years1, 2, 8 . Assuming that the prediction of the SM is correct, compari-
+son of the theory with the most accurate measurement of the electron               Figure 1: Precision measurements of the fine-structure constant.
+magnetic moment9 leads to a value of the fine-structure constant with a            A comparison of most precise determinations of the fine-structure con-
+relative accuracy of 2.4 × 10−10 dominated by experimental precision9              stant. The red points are from ge − 2 measurements and QED calcu-
+(see Fig. 1).                                                                      lations, the green and blue points are respectively obtained from the
+   From a different point of view, to test the prediction of the Standard          measurement of cesium and rubidium atomic recoil. Errors bars corre-
+Model, we need independent measurements of α with a similar precision              spond to ±1σ uncertainty. References: UW 198710 , Stanford 200211 ,
+to evaluate ae (SM). The most successful independent approach is based             LKB 201112 , Harvard 20089 , RIKEN 20192 , Berkeley 20183
+on the measurement of the recoil velocity (vr = h̄k/m) of an atom of
+mass m that absorbs a photon momentum h̄k11, 13 . Here h̄ is the reduced
+Planck constant (h̄ = h/2π) and k = 2π/λ is the photon wave vector
+(where λ is the laser wavelength). Such a measurement yields the ratio               In this paper, we present a measurement of the recoil velocity on ru-
+h/m and then α via the relation                                                    bidium atoms. We measured h/m87 Rb = 4.59135925890(65) × 10−9
+                                                                                   m2 s−1 . In the international system of units adopted in 2019 where h
+                                2R∞   m    h
+                         α2 =       ×    ×                               (1)       has a fixed value, we obtain m87 Rb = 1.44316089776(21) × 10−25 kg.
+                                 c    me   m                                       This is the most accurate atomic mass measurement. This results leads
+The Rydberg constant R∞ is determined from hydrogen spectroscopy                   to a new determination of the fine-structure constant α:
+with an accuracy of 1.9 ppt14 . The atom-to-electron mass ratio m/me is
+obtained from the ratio of the relative atomic mass Ar (m) of the atom                                      α−1 = 137.035999206(11)
+(known at 69 ppt for rubidium15, 16 ) and the relative atomic mass Ar (me )
+of the electron (known at 30 ppt17 ). The speed of the light in the vacuum         The contribution of the uncertainty from the ratio h/m87 Rb is 2.4×10−11
+c has a fixed value.                                                               (statistical) and 6.8 × 10−11 (systematic). Our result improves the
+
+
+                                                                               1
+     a                                              b                                                           c
+                  Interferometer area
+
+
+
+
+  Detec�on zone
+
+
+
+
+                                         Op�cal
+                                        molasses
+
+
+
+
+Figure 2: Schematics of the experiment. a Design of the vacuum chamber, the atom interferometer takes place in the upper area, a 70 cm long
+tube magnetically shielded. b Sequence of Bloch oscillations (B.O., red) and Raman pulses (yellow) used to control the trajectory of the atoms
+before starting the atom interferometer. c Atom interferometer light pulse sequence. The atomic trajectories for upwards (blue) and downwards
+(purple) accelerations are previously calculated to mitigate gravity gradient effect. In order to be visible, the separation between the two paths of
+each interferometer is exaggerated.
+
+
+
+accuracy on α by a factor of 2.5 over the previous cesium recoil                    the main chamber. Then atoms are transported to the interferome-
+measurement3 but most notably it reveals a 5.4 σ tension with this latest           try area embodied by a 70 cm long tube surrounded by a two-layer
+measurement.                                                                        magnetic shield. The magnetic field is controlled to within 50 nT. For
+   We have built a new experimental setup and implemented robust                    that, we use an atomic elevator based on two Bloch oscillations pulses
+methods to control systematic effects. Accelerating atoms up to 6 m s−1             (acceleration/deceleration)20 . They are performed using two vertical
+in 6 ms and using usual two-photon Raman transitions as beamsplitters               counter-propagating laser beams whose frequency difference is swept
+for the matter-waves, we obtained a relative sensitivity on the recoil ve-          to create an accelerated standing wave. Atomic trajectories are pre-
+locity of 0.6 ppb in one hour of integration (0.3 ppb on α). This sensitivity       cisely adjusted by controlling this frequency difference. In between the
+is more than three times better than that obtained on the best atom in-             two Bloch oscillations pulses of the elevator, we apply two Raman pulses
+terferometer based on multi-photon beamsplitters 3 although the latter              to prepare atoms in a well-defined atomic internal state (see Fig. 2b).
+technique is expected to provide a significant gain in sensitivity with re-         Raman transitions occur between the two hyperfine levels of the ground
+spect to Raman transitions18, 19 .                                                  state of the rubidium atom and are also implemented using two verti-
+   The unprecedented sensitivity of our atom interferometer enables us              cal counter-propagating laser beams (with wave vectors ~k1 = −~k2 and
+to experimentally evaluate and mitigate several systematic biases. We               k1 ≃ k2 = kR ). Their frequency difference ωR is controlled to com-
+recorded data with different experimental parameters, reinforcing the               pensate precisely the Doppler shift induced by the accelerations of the
+overall confidence of our error budget. We have also implemented a                  atoms.
+Monte Carlo simulation that includes both the Ramsey-Bordé atom in-                   The atom interferometer is illustrated in Fig. 2c. It is implemented with
+terferometer and the Bloch oscillations process. This code models pre-              two pairs of π/2 Raman pulses. Each pulse acts as a beamsplitter by
+cisely the underlying physics of our interferometer and provides accurate           transferring to an atom a momentum of 2h̄kR with probability of 50%.
+evaluation of systematic effects consistent with experimental results.              The first pair creates a coherent superposition of two spatially separated
+                                                                                    wave packets in the same internal state with same momentum. The
+Experiment                                                                          second pair recombines the two wave packets. Between the second and
+Our experimental method is illustrated in Fig. 2. The basic tools of our            third π/2 pulses, a Bloch oscillations pulse transfers a momentum of
+experiment are Bloch oscillations in an accelerated optical lattice that en-        2NB h̄kB to both wave packets. The overall phase Φ of the interferometer
+able to coherently transfer a precise number of photon momenta to the               is given by
+atoms (typically 1000 h̄k), and a matter-wave interferometer that mea-                                                                        
+sures the phase shift due to the change in velocity of the atoms. As                                                 2NB h̄kB
+                                                                                              Φ = TR R 2kR B                 − gT − δωR + φLS              (2)
+in the optical domain, atom interferometry needs tools to split and re-                                                 m
+combine atomic wave packets. This is accomplished by a sequence of
+light pulses. The probability of detecting atoms in a given internal state          where TR is the time between the π/2 pulses of each pair, T is the time
+at the output of the interferometer is a sinusoidal function of the accu-           between the first and the third π/2 pulses, g is gravity, φLS represents
+mulated phase difference along the two paths. Thus, the measurement                 the phase due to parasitic atomic level shifts and δωR is the difference
+of atomic populations enables the evaluation of the phase shift. Using              of the Raman frequencies between the first and the third π/2 pulses.
+the combination of the Ramsey-Bordé interferometer configuration and               R and B determine respectively the orientation of Raman and Bloch
+Bloch oscillations, the phase shift is proportional to the ratio h/m20 .            lasers wave vectors.
+   We produce a cold rubidium sample using an optical molasses in                     Fluorescence signal collected in the detection zone tells us the number
+                                                                                    of atoms in each atomic level at the output of the interferometer. Atomic
+
+
+                                                                                2
+fringes are obtained by measuring the fraction of atom in given internal                  Source                                     Correction [10−11 ]
+                                                                                                                                                                Relative
+                                                                                                                                                           uncertainty [10−11 ]
+state varying δωR . Using a mean square adjustment we calculate δωR,0 ,                   Gravity gradient                                      -0.6               0.1
+the frequency for which Φ = 0. Gravity is cancelled between upward                        Alignment of the beams                                0.5                0.5
+                                                                                          Coriolis acceleration                                                    1.2
+(B = 1) and downward (B = −1) acceleration (see Fig 2). Constant                        Frequencies of the lasers                                                0.3
+levels shifts φLS are mitigated by inverting Raman beams direction (R =                  Wave front curvature                                  0.6                0.3
+                                                                                          Wave front distortion                                 3.9                1.9
+±1). The shot-to-shot parameters of the interferometer (δωR , R , B ) are               Gouy phase                                           108.2               5.4
+executed randomly to avoid drifts. We record four spectra (Fig. 3a) that                  Residual Raman phase shift                            2.3                2.3
+                                                                                          Index of refraction                                    0               < 0.1
+yield                                                                                     Internal interaction                                   0               < 0.1
+                                                                                          Light shift (two-photon transition)                  -11.0               2.3
+                               P                                                          Second order Zeeman effect                                               0.1
+                      h̄   1      R ,B |δωR,0 (R , B )|                               Phase shifts in Raman phase lock loop                 -39.8              0.6
+                         =                                                   (3)          Global systematic effects                             64.2               6.8
+                      m    4           4NB kB kR                                          Statistical uncertainty                                                  2.4
+                                                                                          Relative mass of 87 Rb 16 : 86.909 180 531 0(60)                         3.5
+Data Analysis                                                                             Relative mass of the electron 14 : 5.485 799 090 65(16) · 10−4           1.5
+                                                                                          Rydberg constant 14 : 10 973 731.568 160(21)m−1                          0.1
+For the conditions of Fig 3a, the typical uncertainty on δωR,0 is 55 mHz.                 Total:     α−1 = 137.035 999 206(11)                                     8.1
+This leads to statistical uncertainty on h/m below 2 ppb in 5 min. The
+behavior of Allan deviation calculated with a set of h/m measurements
+over 56 hours (Fig. 3b) shows that data are independent (no correlations                Table 1: Error budget on α. For each systematic effect, more discus-
+or long-term drift). It also tell us that the sensitivity of our setup on α, is         sion can be found in the listed section of the Methods.
+8 × 10−11 in 14 hours.
+   Table 1 presents our error budget. Several systematic effects already
+                                                                                          Using our measurement of the fine-structure constant, the Standard
+identified in our previous measurement12 have been reduced by at least
+                                                                                        Model prediction of the anomalous magnetic moment of the electron be-
+one order of magnitude. By controlling the experimental parameters of
+                                                                                        comes
+the atomic elevator, we are able to adjust precisely the altitude of atomic
+trajectories within 100 µm in such way that the gravity gradient cancels                                                    ge − 2
+out between configurations B = 1 and B = −1 (see Fig 2c). The effect                             ae (αLKB2020 ) =                = 1159652180.252 (95) × 10−12
+                                                                                                                               2
+of Earth’s rotation is suppressed by rotating continuously one of the Ra-
+man beam during the interferometric pulse sequence21 . The long-term                    The relative uncertainty on ge is for the first time below 0.1 part-per-
+drift of the beams alignment is corrected with an accuracy better than                  trillion, this is the most accurate prediction of the Standard Model. The
+4 µrad every 45 min by controlling the retro-reflection of laser beams                  comparison with direct experimental measurement 9 is δae = ae (Exp)−
+via a single-mode optical fiber. Our lasers are locked on a stabilized                  ae (αLKB2020 ) = (4.8 ± 3.0) × 10−13 (+1.6 σ), while using cesium recoil
+Fabry-Perot cavity and their frequencies are regularly measured using a                 measurement δae (αBerkeley ) = (−8.8 ± 3.6) × 10−13 (-2.4 σ). The
+frequency comb with an accuracy of less than 4 kHz. The low density of                  uncertainty on δae is now dominated by ae (Exp).
+our atomic sample makes effects of index of refraction and atom-atom
+interaction22 less than 1 part-per-trillion. Effects related to the geomet-             Discussion
+rical parameters of the laser beams (Gouy phase and wave front cur-                     Our measurement enables new limits to be placed on theories beyond
+vature) are mitigated by utilizing a 4.9 mm beam passing through an                     the SM that lead to a contribution to ae . Using a Bayes method26 , our
+apodizing filter and by adjusting the curvature with a shearing interfer-               result implies that for a theory where δae is positive, we can reject with a
+ometer.                                                                                 95% confidence level δae > 9.8 × 10−13 and for a theory where δae is
+   Among the new systematic effects, the most subtle is related to corre-               negative, we can reject with a 95% confidence level δae < −3.4×10−13 .
+lations between the efficiency of Bloch oscillations and short-scale spa-                  For example, our result places new limits on a possible substructure
+tial fluctuations in laser intensity. This effect raises the tricky question of         within the electron. If the electron is composed of constituent particles
+the photon momentum in a distorted optical field. Relying on the work                   of mass m∗ bound together by some unknown attraction, its natural size
+we have done in reference23 , we reduce its contribution to the error bud-              should be R = h̄/(m∗ c) and it would manifest a modification of its mag-
+get to less than 0.02 ppb. Because of the expansion of the atomic cloud,                netic moment δae ≃ me /m∗ using the simplest analysis. According to
+there is a residual phase shift which is due the variation of the inten-                the chirally invariant model 27 our result excludes with a confidence level
+sity perceived by the atoms. This phase shift depends on the velocity                   of 95% regions where m∗ < 520 GeV/c2 or size R > 4 × 10−19 m.
+distribution24, 25 . We have implemented a compensation of the mean                     These are stringent limits set by low energy experiments, although they
+intensity variation and use the Monte Carlo simulation to evaluate the                  are not yet at the LEP (largest e+ e− collider) limits 28 .
+residual bias due to this Raman phase shift.                                               Moreover, our result sets the stage for testing whether the persistent
+   During the interferometer sequence we apply a frequency ramp to                      discrepancy of 3.6 σ between the experimental value5 and the Standard
+compensate the Doppler shift induced by gravity. Non-linearity in the                   Model prediction of the magnetic moment of the muon29, 30 exits in the
+delay of the optical phase lock loop induces a residual phase shift that                electron sector. If the δaµ discrepancy is the signature of new physics,
+has been measured and corrected for each spectrum. These new sys-                       similar effects could be observable in electron sector. Using a naive scal-
+tematic effects were not considered in our previous measurement12 (see                  ing, the effects on the electron will be of the order of (me /mµ )2 δaµ 6 .
+Fig. 1). This could explain the 2.4 σ discrepancy between our new mea-                  Fig. 4a summarizes contributions of overall experiments involved in the
+surement and αLKB2011 . Unfortunately we do not have available data to                  determination of δae . We also include the largest theoretical contribu-
+evaluate retrospectively the contributions of the phase shift in the Raman              tions from the fifth order of the QED series and the hadronic term. The
+phase lock loop and of short scale fluctuations of laser intensity to the               dominant contribution comes from the Penning trap measurement. For
+2011 measurement. Thus, we cannot firmly state that these two effects                   the first time, the contribution of the recoil measurement is at the level of
+are the cause of the 2.4 σ discrepancy between our two measurements.                    (me /mµ )2 δaµ ≃ 6.5 × 10−14 , the value of δae deduced from the naive
+   Overall systematic errors contribute an uncertainty of 6.8 × 10−11 .                 scaling (horizontal green bar). In the next years, improvement of one or-
+Fig. 3c shows our data used for the determination of α. Each point                      der of magnitude is expected for the measurement of ae 31 , it will then be
+represents about 10 hours of data. We took advantage of the sensitivity                 possible to probe physics beyond the SM with comparable information
+and reproducibility of our setup to study systematic effects by varying the             from both the electron and muon.
+experimental parameters (pulse-separation time, number of Bloch oscil-                     Finally, the anomaly reported in the angular distribution of e+ e− pro-
+lations, duration of Bloch pulse, laser intensity, atomic trajectories. . . ). In       duced in 8 Be nuclear transitions4 could be explained by the emission
+parallel, theoretical modeling and numerical simulations were performed                 of a hypothetical protophobic gauge boson X with a mass of 16.7 MeV
+to interpret the experimental observations. The measurement campaign                    followed by a decay through X → e+ e− 32 . The X-boson is parameter-
+lasted one year and ended when consistent values for the different con-                 ized by a mixing strength  with electrons and a nonzero mass mX . The
+figurations were obtained.                                                              Fig 4b represents exclusions space for those parameters. At 16.7 MeV,
+
+
+                                                                                    3
+a                                                                               b
+
+
+
+
+                                                                          c
+
+
+
+
+Figure 3: Data analysis. a Typical set of four spectra recorded by inverting directions of Raman and Bloch beams for TR = 20 ms, NB = 500. Each
+spectrum displays the variation of the relative atomic population with respect to the parameter δωR . b Allan deviation σα of measurement     √ of the
+fine-structure constant α at maximum sensitivity (TR = 20 ms, NB = 500) as a function of the integration time τ . Line : σα (τ ) = 3 · 10−10 / τ with τ
+expressed in hours. c Data set used for the determination of the value of the fine-structure constant α. Data are obtained by changing experimental
+parameters: the pulse separation time TR , the number of Bloch oscillations NB and their total duration τB . The circles and diamonds correspond to
+two different laser intensities during the π/2 pulses of the interferometer. Error bar denote the ±1σ and are estimated by the standard deviation of
+the mean. The blue band represents the overall ±1σ standard deviation. The reduced χ2 for combined data is 1.4.
+
+
+
+the upper limit of  is set by the ge − 2 of the electron and its lower limit       Main references
+by electron beam dump experiments (E141 and NA64 collaborations).                    1. Aoyama, T., Hayakawa, M., Kinoshita, T. & Nio, M. Tenth-Order QED
+Recently, new results from NA64 collaboration33 excluded  values lower                 Contribution to the Electron g - 2 and an Improved Value of the Fine
+than 6.8 × 10−4 . Because a vector coupling implies δae > 0, the re-                    Structure Constant. Phys. Rev. Lett. 109, 111807 (2012).
+sult from cesium recoil imposes strong constraints on . Combined with
+NA64, it rejects at 90 % C.L. purely vector coupling of X(16.7). On the              2. Aoyama, T., Kinoshita, T. & Nio, M. Theory of the Anomalous Mag-
+contrary, our measurement of α leads to δae > 0 and favored a value                     netic Moment of the Electron. Atoms 7, 28 (2019).
+a purely vector coupling with  = (8 ± 3) × 10−4 that could explain the
+8 Be anomaly.
+                                                                                     3. Parker, R. H., Yu, C., Zhong, W., Estey, B. & Müller, H. Measure-
+                                                                                        ment of the fine-structure constant as a test of the Standard Model.
+Acknowledgement This work has been supported by the U.S. Na-                            Science 360, 191–195 (2018).
+tional Institute of Standards and Technlology (NIST) Precision Measure-
+ment Grant Program under Award Number 60NANB16D271 and by the                        4. Krasznahorkay, A. J. et al. Observation of anomalous internal pair
+LABEX Cluster of Excellence FIRST-TF (ANR-10-LABX-48-01), within                        creation in 8 Be: A possible indication of a light, neutral boson. Phys.
+the Program Investissements d’Avenir operated by the French National                    Rev. Lett. 116, 042501 (2016).
+Research Agency (ANR). We are particularly grateful to R. Jannin and
+C. Courvoisier who participate actively to the construction of the experi-           5. Bennett, G. W. et al. Final report of the E821 muon anomalous
+mental setup initially funded by the ANR, INAQED Project No. ANR-12-                    magnetic moment measurement at BNL. Phys. Rev. D 73, 072003
+JS04-0009.                                                                              (2006).
+
+                                                                                     6. Terranova, F. & Tino, G. M. Testing the a µ anomaly in the electron
+Contributions The experiment was performed by L. M, Y. Z, P. C                          sector through a precise measurement of h / M. Phys. Rev. A 89,
+and S. G-K. The data were analyzed by L. M, P. C and S. G-K. The                        052118 (2014).
+manuscript was written by S. G-K and the Methods by L. M. and P. C. All
+authors discussed and approved the data as well as the manuscript and                7. Mohr, P. J., Newell, D. B. & Taylor, B. N. CODATA recommended val-
+the Methods.                                                                            ues of the fundamental physical constants: 2014. Rev. Mod. Phys.
+                                                                                        88, 035009 (2016).
+Competing interests The authors declare no competing interests.
+                                                                                     8. Laporta, S. High-precision calculation of the 4-loop contribution to
+                                                                                        the electron g -2 in QED. Physics Letters B 772, 232–238 (2017).
+Data availability statement The datasets generated during and/or
+analysed during the current study are available from the corresponding               9. Hanneke, D., Fogwell, S. & Gabrielse, G. New measurement of the
+author on reasonable request.                                                           electron magnetic moment and the fine structure constant. Phys.
+                                                                                        Rev. Lett. 100, 120801 (2008).
+
+Code availability statement The experimental data were analysed                     10. Dyck, R. V., Schwinberg, P. & Dehmelt, H. New high-precision com-
+using a self-written analysis script, which is available from the corre-                parison of electron and positron g factors. Physical Review Letters
+sponding author on reasonable request                                                   59, 26 (1987).
+
+
+                                                                                4
+    a                                                                                     20. Cadoret, M. et al. Combination of bloch oscillations with a ramsey-
+                                                                                              bordé interferometer: New determination of the fine structure con-
+                                                                                              stant. Physical Review Letters 101, 230801 (2008).
+
+                                                                                          21. Lan, S.-Y., Kuan, P.-C., Estey, B., Haslinger, P. & Müller, H. Influence
+                                                                                              of the Coriolis Force in Atom Interferometry. Phys. Rev. Lett. 108,
+                                                                                              090402 (2012).
+
+                                                                                          22. Jannin, R., Cladé, P. & Guellati-Khélifa, S. Phase shift due to atom-
+                                                                                              atom interactions in a light-pulse atom interferometer. Phys. Rev. A
+                                                                                              92, 013616 (2015).
+
+                                                                                          23. Bade, S., Djadaojee, L., Andia, M., Cladé, P. & Guellati-Khelifa,
+                                                                                              S. Observation of Extra Photon Recoil in a Distorted Optical Field.
+b                                                                                             Phys. Rev. Lett. 121, 073603 (2018).
+
+                                                                                          24. Gillot, P., Cheng, B., Merlet, S. & Pereira Dos Santos, F. Limits to the
+                                                                                              symmetry of a Mach-Zehnder-Type atom interferometer. Physical
+                                                                                              Review A 93 (2016).
+
+                                                                                          25. Morel, L., Yao, Z., Cladé, P. & Guellati-Khélifa, S. Velocity-dependent
+                                                                                              phase shift in a light-pulse atom interferometer (2020). arxiv:
+                                                                                              2006.14354.
+
+                                                                                          26. Yu, C. et al. Atom-interferometry measurement of the fine structure
+                                                                                              constant. Annalen der Physik 531, 1800346 (2019).
+
+                                                                                          27. Brodsky, S. J. & Drell, S. D. Anomalous magnetic moment and limits
+                                                                                              on fermion substructure. Phys. Rev. D 22, 2236–2243 (1980).
+
+        Figure 4: Impact on the test of the Standard Model prediction of ae               28. Bourilkov, D. Hint for axial-vector contact interactions in the data on
+        and limits on hypothetical X boson. a Summary of contributions to the                 e+ e− →e+ e− (γ) at center-of-mass energies 192–208 GeV. Phys.
+        relative uncertainty on δae . The horizontal green line corresponds to the            Rev. D 64, 071701 (2001).
+        δae obtained taking into account the muon discrepancy and using the
+        naive scaling model. References: Harvard 20089 , LKB 201112 , Berkely             29. Aoyama, T., Kinoshita, T. & Nio, M. Revised and improved value of
+        20183 , AME 201616 , MPIK 201417 , RIKEN2 . b Exclusion area in (, mX )              the QED tenth-order electron anomalous magnetic moment. Phys.
+        space, for the X boson.                                                               Rev. D 97, 036001 (2018).
+
+                                                                                          30. Davoudiasl, H., Lee, H.-S. & Marciano, W. J. Muon g - 2 , rare kaon
+                                                                                              decays, and parity violation from dark bosons. Phys. Rev. D 89,
+        11. Wicht, A., Hensley, J. M., Sarajlic, E. & Chu, S. A Preliminary Mea-              095006 (2014).
+            surement of the Fine Structure Constant Based on Atom Interferom-
+            etry. Physica Scripta T102, 82 (2002).                                        31. Gabrielse, G., Fayer, S. E., Myers, T. G. & Fan, X. Towards an im-
+                                                                                              proved test of the standard Model’s most precise prediction. Atoms
+        12. Bouchendira, R., Cladé, P., Guellati-Khélifa, S., Nez, F. & Biraben,            7 (2019).
+            F. New determination of the fine structure constant and test of the
+            quantum electrodynamics. Phys. Rev. Lett. 106, 080801 (2011).                 32. Feng, J. L. et al. Protophobic fifth-force interpretation of the ob-
+                                                                                              served anomaly in 8 Be nuclear transitions. Phys. Rev. Lett. 117,
+        13. Battesti, R. et al. Bloch Oscillations of Ultracold Atoms: A Tool for a           071803 (2016).
+            Metrological Determination of h / m Rb. Phys. Rev. Lett. 92, 253001
+            (2004).                                                                       33. Banerjee, D. et al. Improved limits on a hypothetical X(16.7) boson
+                                                                                              and a dark photon decaying into e+ e− pairs. Phys. Rev. D 101,
+        14. CODATA recommended values of the fundamental physical con-                        071101 (2020).
+            stants: 2018. https://pml.nist.gov/cuu/Constants/.
+
+        15. Mount, B. J., Redshaw, M. & Myers, E. G. Atomic masses of Li 6 ,
+            Na 23 , K 39 , 41, Rb 85 , 87 and Cs 133. Phys. Rev. A 82, 042513
+            (2010).
+
+        16. Huang, W. et al. The AME2016 atomic mass evaluation (I). Evalua-
+            tion of input data; and adjustment procedures. Chinese Phys. C 41,
+            030002 (2017).
+
+        17. Sturm, S. et al. High-precision measurement of the atomic mass of
+            the electron. Nature 506, 467–470 (2014).
+
+        18. Cladé, P., Guellati-Khélifa, S., Nez, F. & Biraben, F. Large Momen-
+            tum Beam Splitter Using Bloch Oscillations. Phys. Rev. Lett. 102,
+            240402 (2009).
+
+        19. Müller, H., Chiow, S.-w., Long, Q., Herrmann, S. & Chu, S. Atom In-
+            terferometry with up to 24-Photon-Momentum-Transfer Beam Split-
+            ters. Phys. Rev. Lett. 100, 180405 (2008).
+
+
+                                                                                      5
+Methods
+
+Experimental setup The design of the science chamber is shown on Fig. 2a. A 3D-magneto optical trap (3D-MOT) is loaded by a slow atomic beam
+generated in a 2D-MOT. An optical molasses is used to further cool down atoms to a temperature of 4 µK. The temperature of the atomic cloud was
+measured using Doppler sensitive Raman transitions.
+
+  After being released from the optical molasses (t = 0), atoms are transported to a separate chamber, where the vacuum is controlled at the level
+of few 10−11 mbar. It consists of a long tube placed 50 cm above the center of the MOT. One main difference with the previous setup is that the
+atom interferometer is realized in this separate and long tube where the magnetic field is precisely controlled thanks to a uniformly wound solenoid
+shielded by two layers of µ-metal.
+
+  Lasers for the Raman transitions are produced using second harmonic generation (SHG) from 1.56 µm lasers. These two lasers are phase-locked
+and the scheme used to control the frequency difference between the two laser during the interferometer sequence is depicted on Extended Data
+Figure 3a. The power used to drive Raman transitions is at maximum 70 mW per beam. Lasers are detuned with respect to the one photon transition
+(Rb D2-line) by about 60 GHz.
+
+  Laser beams for the Bloch oscillations (BOs) are produced from a 1.56 µm fiber laser that is split in two. Each beam seeds an optical system made
+by µQuans company where the beam passes through an acousto-optic modulator (AOM) to control their frequency, is then amplified and passes
+through a PPLN cristal for SHG (about 800 mW at 780 nm). The two Bloch beams are filtered through a Rb vapour cell to reduce the resonant
+component of the amplified spontaneous emission (ASE) of the amplifiers34 . The total power is 400 mW for a peak intensity of 530 mW cm−2 . The
+laser is blue-detuned by 40 GHz from Rb D2-line.
+
+  The two Raman beams have a linear and orthogonal polarizations. The two Raman and one of the Bloch beams are transported with the same
+single mode polarization maintaining (PM) fiber at the top of the cell and point downward (Extended Data Figure1a). A Polarizing Beam Splitter
+(PBS) is placed at the bottom of the vacuum cell. It transmits one of the Raman beams which is then retro-reflected on a horizontal mirror placed on
+a vibration isolation table to achieve the counter-propagating configuration. The second Raman beam and the Bloch beam are rejected by the PBS.
+The inversion of the Raman effective wave vector is performed by rotating the polarization of the Raman beams by 90◦ before the fiber. The second
+Bloch beam is transported by an independent single mode PM fiber at the bottom of the cell and is upward. The waist of the beams at the output of
+the collimators is 4.9 mm. An apodizing filter is placed after each collimator3 .
+
+Experimental sequence To transport atoms in the interferometry area, we use an atomic elevator based on two Bloch oscillations pulses
+(acceleration/deceleration)20 . Adjusting the parameters of the elevator (number of Bloch oscillations and delays), we can precisely choose the
+initial position z0 and velocity v0 of the cloud at the start of the interferometer tinterf. . In between the two Bloch oscillations pulses of the elevator,
+we apply two Raman π-pulses with a blow-away pulse in between. With this sequence atoms are prepared in the magnetically insensitive state
+and by controlling the parameters of the first Raman π-pulse (intensity and duration) one can set the width of the vertical velocity distribution of the
+atomic cloud. With a pulse duration of 189 µs, we obtain a velocity distribution whose full width at half maximum is 1.7 mm s−1 . After the preparation
+sequence, 500 000 atoms form the cloud.
+
+  The interferometer consists of four π/2 Raman pulses of same duration arranged in two identical Ramsey sequences (delay TR ) separated by a
+duration T . The BOs pulse is applied between the second and third Raman pulse (see Fig. 2c or Extended Data Figure 1c where the notations
+for the timings of the pulses have been defined). To perform Bloch oscillations, we load the atoms at time tacc. in an optical lattice by adiabatically
+ramping up the laser intensity for τadiab. = 500 µs. Then, we implement NB oscillations by accelerating the lattice during a time τB . The time τB is
+proportional to NB and it corresponds in our experiment to τosc = 12 µs per oscillation unless otherwise specified. Finally, the lattice is adiabatically
+ramped down for an other 500 µs.
+
+   The detection scheme (Extended Data Figure 1b) is composed of three horizontal retro-reflected light-sheets that the atoms fall through succes-
+sively. The first light-sheet is resonant with atoms in |F = 2i that emit fluorescence photons collected on a large-area photo-diode. A cache placed
+at the bottom of the light-sheet blocks the retro-reflection which leads to pushing the detected atoms away from the detection system. The remaining
+atoms in |F = 1i pass through a light-sheet that repumps them in |F = 2i and they are subsequently detected in a third light-sheet similar to the
+first one. The relative population of atoms in each state is then obtained from the collected fluorescence signals.
+
+Theoretical phase shit at the output of the interferometer To maintain the resonance condition of the Raman transitions, the frequency difference
+ωR between the lasers that drive them is carefully adjusted. In addition to the frequency difference shift δωR between the first and third π/2 pulses,
+we apply during the Ramsey sequences a ramp at rate β to compensate for gravity. Thus, the effective wave vector of Raman transitions varies
+during the interferometer which can induce a bias35 .
+
+  Treating this effect as a perturbation in the Lagrangian formalism36 we obtain a modified version of equation (2):
+                                                                    
+                                                  2NB h̄kB
+                               Φ = TR R 2kR B            − gT − δωR + φLS
+                                                     m
+                                                                                                         
+                                   TR           T                   2NB h̄kB                    τB
+                                 +      β gT      + TR − v0 T + B             tacc. + τadiab. +    − TR − T                                             (4)
+                                    c           2                      m                          2
+                                                                                               
+                                                2NB h̄kB               TR g       2NB h̄kB
+                                        + 2kR            − gT    2v0 −      + B            − gT     ,
+                                                   m                     2            m
+
+where kR is defined as the effective wave vector when the lasers frequency difference is set to address atoms at zero-velocity. This formula should be
+used in order to compute h/m from the central frequency determinations of the four spectra. However, because the additional term (second and third
+
+
+                                                                             6
+lines) is independent of the direction of Raman beams, the determination of h/m from equation (3) remains valid provided that the value of Raman
+wave vector corresponds to the one resulting from addressing atoms at zero-velocity. Since we use this value, there is no correction associated to
+this effect.
+
+Evaluation of uncertainty budgets Thanks to the high sensitivity of our atom interferometer, a wide range of systematic effects has been investi-
+gated and evaluated experimentally. Furthermore, we perform the measurements of h/m with various experimental parameters (NB , TR , τB , Raman
+lasers intensity). Parameters are listed on Extended Data Table 1.
+
+  As many systematic effects depend on the position or velocity of atoms, we implemented a Monte Carlo simulation of the experiment, in order
+to calculate those effects precisely. Notice that trajectories of the atoms during the measurement sequence are precisely controlled by mean of
+the atomic elevator. The Monte Carlo simulation is based on the calculation of atomic trajectories using the real-time sequence of the experiment.
+Quantities depending on the trajectory of the atoms (such as contrast of Rabi oscillation or efficiency of Bloch oscillations) were calculated and
+compared with experimental results to confirm the validity of the model.
+
+Calculation of the final uncertainty The final value of h/m is obtain from hundreds of individual measurement of h/m. For each measurement,
+an uncertainty was calculated. This uncertainty has several origins that may be unique to this measurement (for example the uncertainty of the fit
+or the laser frequency measurement) or depend on the parameters of the measurement (for example light shift, gravity gradient) or common to all
+measurement (for example beam parameters). The uncertainty package of Python37 is used to compute the weighted average value of h/m. The
+final uncertainty is a weighted quadratic sum of all the elementary source of uncertainties. The error budget is obtain by gathering those contributions
+depending on their origin.
+
+Monte Carlo simulation In this simulation, each atom is described by an atomic wave packet with a mean momentum p        ~(t), a phase φ(t) at its mean
+position ~
+         r(t) and a real amplitude a(t). The momentum p
+                                                      ~(t) and the position of the wave packet ~  r(t) evolve using classical forces acting on the atom
+and the phase is calculated along this path. The sequence is split in different stages where the accumulated phase, the evolution of the trajectory
+and the amplitude are computed. Three kind of stages are considered: free fall in the gravity field, Raman transitions and Bloch oscillations.
+
+  During free fall, the amplitude remains constants, the trajectory is given by classical physics and the phase is computed using the action along the
+classical trajectory.
+
+   For Raman transitions, evolution is calculated in an accelerated frame where the Raman frequency is constant. Analytical solutions for a finite
+pulse duration in the momentum representation are used38 . This allows to compute the amplitude and the phase. The displacement is calculated
+from the derivative of the phase with respect to the momentum.
+
+   For Bloch oscillations, the evolution is calculated in the frame of the lattice. In this frame the evolution is periodic and no displacement of the
+wave packet occurs. The phase evolution depends on three terms: i/ the phase due to the absorption and stimulated emission of NB photons:
+φph = NB (φup (x, t) − φdown (x, t)), where φup and φdown are the phase of the two lasers of the lattice; ii/ the phase due to acceleration: φacc =
+m(g − a)τB /h̄, where a is the acceleration of the lattice and τB the total duration of the acceleration; and iii/ the phase due to the lattice φlatt , which
+is calculated from the average energy of the atom in the first band in the tight binding limit:
+                                                         q                   p                  2  τ
+                                                                                                         B
+                                                                                          p
+                                               φlatt = 2 4 Er2 Vup Vdown +        Vup − Vdown                                                             (5)
+                                                                                                         h̄
+
+where Er is the recoil energy and Vup/down is the potential (light shift) of each individual laser of the lattice. From this energy, a classical force that
+acts on the atom is also calculated. The amplitude is calculated independently: the efficiency of Bloch oscillation, which depends on both the depth
+of the lattice and the magnitude of the acceleration, was taken from tables computed using an independent numerical simulation39, 40 .
+
+  The analytical formula for Raman and Bloch evolution are obtained assuming that the laser beam used are plane waves. Generalisation to other
+beam was obtained by using formula with a plane wave that locally fits the phase of the laser (amplitude, phase and phase gradient). Those local
+parameters are obtained analytically when the simulation was performed with Gaussian beams. In the case of an arbitrary beam, numerical values
+were obtained using plane wave decomposition of the solution of the Helmholtz equation. Basically, we compute the Fourier transform Ã(kx , ky , z0 )
+of the wavefront at position z0 . At any position, the complex amplitude is calculated using:
+                                                             Z               q
+                                                                 i(kx x+ky y+ k2 −kx
+                                                                                   2 −k2 z)
+                                             A(x, y, z) =        e                     y
+                                                                                              Ã(kx , ky , z0 )dkx , dky                                  (6)
+
+and the recoil using                                                                  q
+                                                     Z q
+                                                                          i(kx x+ky y+ k2 −kx
+                                                                                            2 −k2 z)
+                                    kz (x, y, z) =         k2 − kx2 − ky2 e                     y
+                                                                                                       Ã(kx , ky , z0 )dkx , dky                         (7)
+
+
+  The Monte Carlo simulation occurs as follows: an initial set of N wave packets (index i) is randomly calculated with a Gaussian distribution for both
+                                                                                                                                        A/B
+the position and velocity. For each wave packet, and for the two paths (labelled A and B) of the interferometer, the final amplitude ai      , position
+ A/B                   A/B               A/B
+~
+ri     , momentum p
+                  ~i         and phase φi      are calculated. The phase of the interferometer is then obtained from:
+
+                                                            N
+                                                                                                                  !
+                                                      1 X A B                         pB
+                                                                                     (~   ~A
+                                                                                       i +p        riB − ~
+                                                                                            i ) · (~     riA )
+                                                Φ=         a a           φA    B
+                                                                          i − φi +                                                                        (8)
+                                                      N i=1 i i                               2h̄
+
+The simulation is run for each of the four spectra. The value of h/m is deduced using equation (3)
+
+
+                                                                                7
+Frequency measurement The Bloch laser and of one of the Raman lasers are locked to a Fabry-Perot cavity. The cavity is itself locked to the
+5S1 /2(F = 3) − 5D5 /2(F = 5) two-photon transition in 85 Rb41 . The frequencies of those two lasers are measured using a commercial frequency
+comb made by MenloSystems, which is referenced by a 100 MHz signal, referenced to the French National References of Time delivered by the
+LNE-SYRTE via a 3 km-long optical fiber link.
+
+  The Extended Data Figure 2e represents the Allan deviation of the measurement. In the short term, we observe variations in frequency up to 4
+kHz related to temperature fluctuations caused by air conditioning (timescale of about 200 seconds). The record of the interferometer fringes for a
+single h/m determination lasts approximately 300 seconds. For the h/m computation, we take the average of the measurements and assign to each
+value an uncertainty of ±4 kHz. Note that the contribution of this uncertainty on the error budget is negligible as the laser frequencies determination
+for two consecutive h/m determination are independent variables, the systematic error of the frequency comb being insignificant.
+
+  The measurement is continuously performed as long as the frequency comb laser remains locked. When the measurement of the frequency was
+not performed, but h/m measurements were taken, we estimated the frequency of the lasers using a linear interpolation and increase the uncertainty
+of the determination to ±8 kHz. This uncertainty is common to a period over which the laser frequencies were not measured, i.e they do not average
+out. Because most of the time the frequency measurement was performed, these uncertainties contribute to a negligible amount to the error budget.
+The weighted mean uncertainty of the lasers frequencies during this period is about 1.2 kHz per laser, leading to a contribution to the error budget of
+(0 ± 6.0) · 10−12 .
+
+Gravity gradient The phase shift induced by a linear gravity gradient γ writes:
+
+                                                              Φgrav. grad = 2R kR TR T γzm ,                                                            (9)
+
+where zm is:
+                                                                                                      !
+                                                                                                    2
+                                                   v0             T R h̄kR       T2     T TR     TR
+                                         zm = z0 +    (T + TR ) −            −g       +        +
+                                                    2                m             6       4       6
+                                                                                                        !                                             (10)
+                                              NB h̄kB TR 2    τB2
+                                                                                                    τB 2
+                                                                    
+                                                                            TR
+                                            +              +      + T+         − tacc. − τadiab. −
+                                                Tm      12    12             2                       2
+
+
+   We use the atomic elevator to position the atoms in the interferometer zone. The nice feature of this method is that we can choose v0 and z0 so
+that the average position for the four spectra (R , B ) is the same, thus mitigating the effect of the gravity gradient. We estimate that we can achieve a
+precision below 100 µm, leading to uncertainty on h/m below 10−12 . We discovered after the measurement campaign that a mistake was present on
+the calculation of the trajectories for the spectra with 500 BOs, leading to a distance of 2.31 mm between the upwards and downwards acceleration
+trajectories. Using a standard gravimeter configuration of our experiment, we have measured a gravity gradient of (2.25 ± 0.3) × 10−6 s−2 . This
+leads to an overall correction on h/m of −1.27 ± 0.17 × 10−11 .
+
+Earth rotation Coriolis acceleration, resulting from Earth rotation, induces a phase shift which depends on the individual velocity ~v of the atoms. It
+is given by:
+                                                                                          
+                                                          ΦCoriolis = 2TR T ~kR · Ω~ E × ~v ,                                                     (11)
+
+where Ω~ E is the vector describing the Earth rotation. Its effect is expected to cancel because of the symmetry of the atomic velocity distribution.
+However, a residual phase shift can occur because of imperfection of the detection system42 . Thus, we compensate for effect of Earth rotation by
+using piezo-electric transducers on the retro-reflection mirror21, 43 . We perform the calibration of the Coriolis compensation parameters by maximizing
+the contrast of a 700 ms long interferometer (see Extended Data Figure2b).
+
+  We have measured h/m with compensation of the Earth rotation and without. The result of this survey is displayed on Extended Data Figure2c,
+and shows that the Earth rotation induces a (2.6 ± 2.1) × 10−10 shift of h/m. We estimate the accuracy on the rate of the compensation ramps to
+±7%, which yields an uncertainty on h/m of 0 ± 2.3 · 10−11 (uncertainty obtained from the standard deviation calculated to the second order). This
+experimental value sets a limit on all effect related to Earth rotation (Coriolis force and Sagnac effect).
+
+Beams alignment The beams are aligned by an automatic procedure every 10 records of the four spectra (about 45 minutes). The alignment of the
+Bloch beams is done by maximizing the coupling of the beam down into the lower fiber. The Raman beams alignment is done by optimizing the retro-
+reflection in the upper fiber. Assuming that alignments are independent and that drifts are negligible during the 45 minutes between
+                                                                                                                              q      two alignments,
+one can calculate the standard angular deviation from the shot to shot alignment. We found between the two Raman beams      θR2 ≃ 3.7 µrad and
+                               q
+between the two Bloch beams        2 ≃ 2.6 µrad. The correction on h/m given by (θ 2 + θ 2 )/2 is equal to 1.0 × 10−11 . We took a conservative
+                                  θB                                                  B     R
+uncertainty of 1.0 × 10−11 .
+
+Wave front corrections Using the paraxial approximation, for any scalar field E(x, y, z0 ) = A(x, y, z0 )eiφ(x,y,z0 ) at the position z0 , one can
+calculate the local wave vector:                                                         
+                                                                                  2
+                                                                      1   ~ ⊥φ
+                                                                          ∇                1 ∆⊥ A 
+                                                       k z = k 1 −                   +                                                                (12)
+                                                                      2     k             2k2 A
+
+where the gradient and Laplacian are taken along the x et y directions. This formula is a generalisation of analytical formula obtained for Gaussian
+beams.
+
+
+                                                                             8
+  Using a shearing interferometer, we have measured the wave curvature of the beam and estimate it to (0.9 ± 0.3) × 10−3 m−1 for both beams.
+The term in Laplacian (associated with the Gouy phase) has been calculated from pictures taken with a CCD.
+
+  Equation (12) is used in the Monte Carlo simulation in order to compute the local wave vector at the position of atoms. The correction depends
+on the size of the cloud and therefore on the parameters used. We obtain an average value for the curvature leading to an additional correction of
+(1.3 ± 0.6) × 10−11 .
+
+   In order to compute precisely the Gouy phase correction, we took several pictures of each beam at different distance from the collimator corre-
+sponding to the position of the clouds in the interferometer. In the experiment, the precision on the overlap of the laser beams is less than 10% of
+the waist. This is not as precise as the beam alignment (less than 10−5 ). We have not implemented an automatic procedure for this less sensitive
+alignment.
+
+   The adjustments of the overlap between the upward and downward beams and the overlap between the atomic cloud and the laser beams were
+carefully made at the beginning of the measurement and re-checked if we observe a drop in the contrast of atomic fringes or in the number of atoms.
+Our method for controlling beam overlap consists in using, during the alignment procedure described above, a razor blade mounted on a micrometric
+translation. This technique usually used to estimate the waist of laser beam allows us to superpose the centers of laser beams at better than 10%,
+so we took an uncertainty of ±500 µm for this overlap.
+
+  To align the laser beam overlap with the atomic cloud, we use Rabi oscillations with the two co-propagating Raman beams (downward Raman
+beams). The procedure consists in minimizing the pulse duration that satisfies the π condition by laterally displacing the laser beams (the fiber is
+placed on a micro-metric translation). Of course, at each lateral position, the injection of the beams into the fibers is re-optimized.
+
+  Independently, simulations were performed with different sets of parameters of the overlap of the beams between themselves and with the atomic
+cloud. We took the standard deviation of those simulations to estimate the uncertainty of the generalized Gouy correction. We obtained an uncertainty
+of 2.9 × 10−11 .
+
+  In the experiment, the survival probability P (I) of an atom in the Bloch acceleration process depends on the local intensity I of the laser. The
+effective wave vector is equal to:
+                                                                 hP (I(x, y, z0 ))kz (x, y, z0 )i
+                                                         kzeff =                                  ,                                             (13)
+                                                                       hP (I(x, y, z0 ))i
+where the average is taken over the spread of the cloud. Correlation between the atomic distribution and laser intensity lead to a systematic effect
+identified in 23 . In order to precisely characterize this effect, we ran the experiment using a reduced value of I so that there is a stronger correlation
+between survival probability and intensity. The Extended Data Figure 4b displays the result of this experiment and the curve obtained with the
+Monte Carlo simulation. The parameter of the simulation were adjusted so that both the variation of the number of atoms and the variation of relative
+recoil match the experimental data. Furthermore, we had to add a small noise (2% at a scale of 50µm to the pictures recorded with a CCD camera).
+We observed that for a reduction of 50% of the intensity of the laser, there is a reduction of 40% of the number of atoms and a systematic effect of
+about 1 ppb. Under the standard condition (90% of the intensity of the maximum intensity), the calculated correction is (7.8 ± 3.8) × 10−11 .
+
+Quadratic Zeeman effect We have measured the magnetic field B(z) along the vertical axis in the interferometry area using the
+|F = 1, mF = 1i → |F = 2, mF = −1i transition and observe peak-to-peak variation smaller than 50 nT. This measurement is displayed on
+Extended Data Figure 2d.
+
+  The phase shift φB induced by the magnetic field can be calculated by integrating along the trajectory the variation of the Lagrangian due to the
+presence of the magnetic field,
+                                                   φB     K interf.+T +TR
+                                                             Z
+                                                       =                     s(t)B(z(t))2 dt,                                                  (14)
+                                                    2π    2 tinterf.
+
+where K = 575.15 Hz G−2 and s(t) = 1 if the atom is in |F = 1, mF = 0i or s(t) = −1 if it is in |F = 2, mF = 0i. Using the precise computation of
+the atomic trajectories for each interferometer and the measured magnetic field along the interferometer area, we obtain relative corrections on h/m
+that are below 10−12 . Thus, we apply a conservative uncertainty of 10−12 and no correction.
+
+One photon light-shift The one photon differential light shift is negative and proportional to the intensity I seen by atoms:
+
+                                                                             I Γ2 νHFS
+                                                                  δL.S = −                                                                             (15)
+                                                                             Is 8∆2
+
+where Γ is the natural linewidth of the rubidium D2 line, Is its saturation intensity and ∆ the detuning of the Raman laser with respect to the D2 line.
+
+  During the interferometer, the intensity of each Raman pulse is increased linearly with respect to time in order to compensate for the expansion
+of the cloud and keep a constant average intensity. Typically, we increase by 10% the intensity between the first and last pulse. This number
+corresponds to the laser intensity ramp that reduces the velocity-dependent phase shift during Raman transitions, induced by the unbalance of the
+average internal intensity between Raman pulses 25 . Calibration of the slope of the intensity ramp was performed under the same experimental
+conditions as those of the measurement of the ratio h/m in order to ensure the same detection efficiency.
+
+   Effect of light shift are similar for each spectrum and therefore should cancel between both the inversion of the direction of the Raman beams
+and of the Bloch acceleration. This compensation is not perfect for two reasons: i/ the temporal sequence being different, the size of the cloud is
+slightly different when the Bloch acceleration is inverted and ii/ the retro reflected beam, which contributes twice, is different when the direction of the
+
+
+                                                                             9
+Raman beams is inverted. The Monte Carlo simulation is used to compute precisely the effect of the light shift and results are shown on Extended
+Data Figure 4c. Those results are plotted as a function of the velocity of the cloud (detuning δD with respect to the resonance): indeed, there a
+velocity-dependent phase shift induced by the Raman transitions 38 which has a dispersive shape. This effect has been studied in 25 . It depends on
+the intensity and is part of the simulation.
+
+   Using the results of the Monte Carlo simulation at zero Doppler detuning, we compute the dependency of the systematic error with respect to the
+light shift imbalance ξ. The error then writes:
+                                                            ∆ (h/m)
+                                                                      ≃ (κ1 + κ2 hδD i) ξ,                                                    (16)
+                                                              h/m
+
+where hδD i is the average Doppler shift of the atomic distribution. The value of κ1 and κ2 are extracted from the Monte Carlo simulation for each of
+the eight configurations used (see Extended Data Table 1a). We estimate the light shift imbalance ξ to 0.1 ± 0.1. We estimate that we compensate
+the light shift at the velocity selection stage at ±10% of 2 kHz. As a consequence we set δD at 0 ± 200Hz. Value for each configuration is displayed
+on Extended Data Table2.
+
+Two-photon light shift In our experiment, the two Raman lasers are transported to the vacuum cell using the same fiber (the counterpropagating
+configuration is then achieved by retro-reflecting one of the two lasers). Thus, co-propagating Raman transitions induce a two-photon light shift
+between the two hyperfine levels that writes:
+                                                                            Ω2
+                                                                 δ2γ = −           ,                                                        (17)
+                                                                          2δcopro.
+
+where Ω is the Rabi frequency of the Raman transitions, and δcopro. the detuning of the co-propagating transitions mainly due to Doppler effect.
+Because δcopro. changes sign with the direction of Raman beams, this effect does not cancel with this inversion. In our configuration this light shift
+evaluates at a maximum of 5 Hz. The precise estimation of this effect is performed using the Monte Carlo simulation. The uncertainty associated to
+this correction comes from the knowledge of the Rabi frequency of the pulses that we estimate to 10%. Corrections for each configuration are given
+in Extended Data Table2. The correction on h/m is (−11.5 ± 4.7) × 10−11 .
+
+Phase shift in Raman Phase Lock Loop The setup used to control the frequency difference ωR (t) = ωHFS + δωRF (t) between the two Raman
+lasers is presented on Extended Data Figure 3a. It is based on a phase-lock loop (PLL) that control precisely the phase of the beat note signal
+                                                                                                 δω    (t)
+between the two lasers. The PLL is controlled with a radio-frequency generator at frequency ωC + RF  8
+                                                                                                           . Before the PLL, the beat note signal is
+mixed with a microwave generator at the frequency ωHFS − 8ωC . There is a ratio 8:1 between the radio-frequency generator and the beat note.
+
+  To compensate for the Doppler shift induced by gravity, we implement a frequency ramp of rate β ≈ ±25 MHz/s during the Ramsey sequences of
+the interferometer where the sign of the ramp is dictated by the direction of Raman beams R . Any delay δt in the PLL system, induces a shift βδt
+in the frequency seen by atoms. A constant delay cancels over the interferometer sequence — however because of the frequency shift between the
+two Ramsey sequences, this delay varies and a phase error appears.
+
+  To mitigate the bias induced by this effect, we have implemented a symmetric configuration (Extended Data Figure 3b) by changing the frequency
+                                                                               δω    (t   )+δωRF (tinterf. +T )+R βTR
+offset ωC with the direction of Raman beams. Precisely, we impose that 8ωC + RF interf.          2
+                                                                                                                       is the same when the direction
+of Raman is inverted, so that the optical phase lock loop works in similar conditions.
+
+  However an independent measurement of the phase of the beat note signal revealed an imperfect cancellation at the mrad level. We suspect that
+this residual phase comes from a non-linear response of the phase comparator of the PPL. We perform this measurement by demodulating the beat
+note signal and recording it on a 100 MHz bandwidth oscilloscope (Tektronix DPO 3014). The beat note signal is lowered in frequency by mixing it
+with the signal of an additional microwave generator. The pulsation of this generator is set at the average hωR i of the interferometry sequence so
+that the signal on the oscilloscope is symmetric. The time base of the oscilloscope is calibrated by analysing the signal of a 10 MHz reference.
+
+  The beat note signal is demodulated for each pulse by computing its two quadrature with a numerically computed signal. We obtain for a single
+interferometric sequence the contribution of the phase of the Raman lasers using the usual formula φ4 − φ3 − φ2 + φ1 where the subscripts refer to
+the pulse order. An alternative analysis based on curve fitting of the beat note signals yields identical results.
+
+  For a single determination of h/m (see Fig. 3a), we obtain for each spectrum a collection of phase shift estimation. We compute the applied phase
+correction by taking the average of this collection and an uncertainty deduced from its standard deviation. The correction is accounted for in the
+interferometric phase (equation 2) and propagated to the value of h/m.
+
+  We have checked that the oscilloscope does not induce a bias by reducing its bandwidth to 20 MHz and did not detect shifts at the level of 0.01
+ppb on h/m. Moreover, we have studied the relationship between the phase of the beat note and the interferometric measurement in the following
+way: using 600 determinations of h/m performed continuously over ≈ 60 hours, we divided the set into six quantiles sorted by the beat note phase.
+For each quantile, we averaged this phase and the interferometric phase. Extended Data Figure 3c displays the relationship between these two
+quantities and shows that their fluctuations are identical (slope of 1).
+
+  Experimentally, we have also checked that this method can compensate the phase shift observed when filters with different cutoff frequencies are
+inserted in the PLL.
+
+  We evaluated the related correction to h/m, which depends on the interferometer parameters NB and TR . Note that the effect of a phase shift
+δΦ scales as δΦ/TR on h/m. For NB = 500, we find a correction on h/m of ≈ −9 · 10−10 for TR = 10 ms or 20 ms which shows that the phase
+shift induced by frequency ramps depends on their duration. Moreover, we find a reduced effect for NB = 250 at ≈ −6 · 10−10 which is expected
+
+
+                                                                         10
+because the frequency difference between the first and third pulse is ∼ 7.5 MHz compared to 15 MHz for NB = 500. We then find a correction to
+h/m of (−82.1 ± 1.2) · 10−11 . The uncertainty includes a conservative uncertainty of 0.01 ppb on the phase measurement with the oscilloscope.
+
+
+
+
+  Methods references
+
+
+
+
+34. Andia, M., Wodey, É., Biraben, F., Cladé, P. & Guellati-Khélifa, S. Bloch oscillations in an optical lattice generated by a laser source based on a
+    fiber amplifier: Decoherence effects due to amplified spontaneous emission. J. Opt. Soc. Am. B 32, 1038–1042 (2015).
+
+35. Wolf, P. & Tourrenc, P. Gravimetry using atom interferometers: Some systematic effects. Physics Letters A 251, 241–246 (1999).
+
+36. Pippa Storey & Claude Cohen-Tannoudji. The Feynman path integral approach to atomic interferometry. A tutorial. J. Phys. II France 4, 1999–
+    2027 (1994).
+
+37. Lebigot, E. O. Uncertainties: A Python package for calculations with uncertainties.
+
+38. Weiss, D. S., Young, B. C. & Chu, S. Precision measurement of h/m Cs based on photon recoil using laser-cooled atoms and atomic interferom-
+    etry. Appl. Phys. B 59, 217–256 (1994).
+
+39. Glück, M., Kolovsky, A. R. & Korsch, H. J. Wannier–Stark resonances in optical and semiconductor superlattices. Physics Reports 366, 103–182
+    (2002).
+
+40. Cladé, P., Andia, M. & Guellati-Khélifa, S. Improving efficiency of Bloch oscillations in the tight-binding limit. Phys. Rev. A 95, 063604 (2017).
+
+41. Touahri, D. et al. Frequency measurement of the two-photon transition in rubidium. Optics Communications 133, 471–478 (1997).
+
+42. Louchet-Chauvet, A. et al. The influence of transverse motion within an atomic gravimeter. New Journal of Physics 13, 065025 (2011).
+
+43. Hogan, J. M., Johnson, D. M. S. & Kasevich, M. A. Light-pulse atom interferometry. In Arimondo, E., Ertmer, W., Schleich, W. & Rasel, E. (eds.)
+    Procedding of the International School of Physics Enrico Fermi Course CLXVIII on Atom Optics and Space Physics, 411 (IOS Press Oxford,
+    2008).
+
+
+
+
+                                                                            11
+                                       a
+                                           z                                           Bloch D
+                                                                      1
+                                                                     M
+
+
+
+
+                                                                                       Raman
+                                                                                       Raman
+                                                                           Apodizing
+                                                                             filter
+
+
+                                        Magnetic shield                                                b
+
+                                        Detection cell                                                                                         Cache
+
+                                        Vacuum chamber
+                                                                                                         z
+                                                                                                             σ
+                                                         Apodizing
+                                                           filter
+                                       Bloch U                                                               σ
+                                                                                                                            Probe beams Repump beam
+                                                                      M2
+
+
+
+
+                                         Vibration isolation
+                                        platform (Minus-K)
+
+
+                                                  c
+
+
+
+
+Extended Data Figure 1: Laser beam setup and detection. a Schematics of the vacuum cell and of the laser beams used for Raman transition and Bloch oscillation. b Schematics of the detection
+setup. c Light-pulse sequence implemented for the measurement protocol.
+
+
+
+
+                                                                                                 12
+                                                                                                                                                                                                                                       Contrasts
+                                                                                                                                                                           b
+
+
+
+
+                                                                                                                                                                                   Angular sweep rate ( rad s 1)
+                                                                                                                                                                                                                   200                                                   0.14
+
+
+                                              a             Transmission (M1)                                       Reﬂection (M2)                                                                                 100
+                                                                                                                                                                                                                                                                         0.12
+
+                                                                                                                                                                                                                                                                         0.10
+                                                                                                                                                                                                                     0
+
+                                                                 √ ⟨θ 2 ⟩ =2.35 μrad                                     √ ⟨θ 2 ⟩ =3.56 μrad                                                                                                                             0.08
+                                                                                                                                                                                                                   100
+                                                                                                                                                                                                                                                                         0.06
+                                                                                                                                                                                                                   200
+                                                                                                                                                                                                                                                                         0.04
+
+                                                                                                                                                                                                                   300
+                                                                                                                                                                                                                                                                         0.02
+
+                                                                                                                                                                                                                           200   100   0        100     200    300
+                                                                                                                                                                                                                              Angular sweep rate ( rad s 1)
+                                                                                                                                                                               c
+                                                                                                                                                                                                                                                With compensation
+                                              0         2        4           6        8         10        0    2         4          6   8    10
+                                                                 θ (μrad)                                                θ (μrad)
+                                                                                                                                                                                                                                  Without
+
+                                                                                                                                                                                                        3                 2        1        0             1          2
+                                                                                                                                                                                                                         Relative h/m (×10 10)        arbitrary origin
+
+
+
+
+                                              d                                                                                                                           e
+                                                                     32.0
+                                              37
+                                                                     31.9
+                                                                                                                                                  Allan deviation (MHz)
+
+
+
+
+                                              36
+                        Magnetic field (mG)
+
+
+
+
+                                                                     31.8
+                                              35                     31.7
+
+                                              34                     31.6
+
+                                                                     31.5
+                                                                                                                                                                          10 3
+                                              33                            50            60         70        80            90
+
+                                              32
+                                                                                                                                                                                                                   Raman
+                                                             interpolation
+                                              31             data
+                                                                                                                                                                                                                   Bloch
+
+                                                   40           50               60            70         80        90            100                                                                                         101               102
+                                                                                 Altitude w.r.t. MOT (cm)                                                                                                                      Integration time (s)
+
+
+
+
+Extended Data Figure 2: Data on the control of the laser beams alignment and the magnetic field. a Distributions of the shot to shot variations of the auto-alignment procedures for mirrors
+M1 and M2 (see extended data figure 1a).b Scatter of the the contrast with respect to the sweep rates of the piezoelectric transducer of the mirror mounts (M2) for a 700 ms-long interferometer. c
+Integrated h/m raw determinations with and without Earth rotation compensation. Each point correspond to 400 sets of 4 spectra. The total interrogation duration is 60 hours. d Blue: measurement
+of the magnetic field obtained by measuring the resonance of the magnetically sensitive |F = 1, mF = 1i → |F = 2, mF = −1i transition. Orange: interpolation used for the modelling of the
+systematic effect. e Allan deviation of the frequency measurement.
+
+
+
+
+                                                                                                                                            13
+                                a
+                                           NKT                                SHG
+                                                               EDFA           PPLN
+                                          1560 nm
+
+
+
+
+                                                                                                             AOM
+                                            RIO                               SHG
+                                                               EDFA           PPLN
+                                          1560 nm
+
+                                                                             Laser system
+
+
+                                      Phase Comparator                                         Coupler        +30dB
+
+
+
+                                                               1/4 Divider
+                                     Doubler
+
+                                                                Phase Lock Loop                                                                       Phase record system
+
+
+
+
+          b
+                                                                                                                              c
+
+                                                                                                                                                  4
+                                                                                                                      δΦ(h/m) − δΦ(h/m) (mrad)
+
+
+
+
+                                                                                                                                                                                                         1
+                                                                                                                                                                                                    of
+                                                                                                                                                                                               pe
+                                                                                                                                                                                            Slo
+                                                                                                                                                  2
+
+
+
+                                                                                                                                                  0
+
+
+
+                                                                                                                                                 −2
+
+
+
+                                                                                                                                                 −4
+
+                                                                                                                                                      3       4        5        6       7                8
+                                                                                                                                                                  Measured phase shift (mrad)
+
+
+
+
+Extended Data Figure 3: Frequency control of Raman lasers. a Scheme of the Raman phase lock system. Top left: laser arrangement to extract a beat note between the two lasers. Bottom left:
+RF chain for the phase lock. Right: Setup for the measurement of the phase between the two lasers. b Frequency of the RF generator of the PLL for each Raman direction (red and blue lines) ωC
+is changed with the Raman direction (right) in order to obtain symmetrized ramps. c Averaged interferometric phase with respect to the averaged correction deduced from the phase of the beat note.
+
+
+
+
+                                                                                               14
+        a                                                                     b
+                                                                                                                                                                   c
+                                                                                               0.0
+
+                                                                         Relative h/m
+                                                                           (in ppb)
+                                                                                               0.5
+                                                                                                                                                                  Raman
+                                                                                                                                                                             Conf.         ppb
+                                                                                               1.0
+                                                                                                                                                                  power
+                                                                                                                                          Monte-Carlo               Low          A   -2.174(9)
+                                                                                                                                          Experiment
+                                                                                               1.5                                                                  Low          B   -2.186(6)
+                                                                                                     0.5    0.6       0.7        0.8    0.9        1.0              Low          C   -2.199(6)
+                                                                                                                                                                    Low          D   -2.123(7)
+                                                                                               1.0
+                                                                                                                                                                   High          A    -2.14(1)
+                                                                             Relative number
+
+
+
+
+                                                                                                                                                                   High          B   -2.155(8)
+                                                                                 of atoms
+
+
+
+
+                                                                                               0.8
+                                                                                                                                                                   High          C   -2.181(7)
+                                                                                                                                                                   High          D   -2.092(6)
+                                                                                               0.6
+
+
+                                                                                                     0.5    0.6       0.7         0.8   0.9        1.0
+                                                                                                                  Relative intensity
+
+
+
+
+               d
+
+
+
+
+Extended Data Figure 4: Analysis of the effect of local fluctuations in laser intensity. a Typical intensity profile of the laser beam. b Characterisation of the short scale noise on the beam
+intensity. The intensity of the laser used for Bloch oscillation is reduced, leading to losses of atoms in the experiment (bottom graph). This induces a systematic effects on the recoil measurement
+(upper graph). In order to match the experimental data with the Monte Carlo simulation, we had to add a small noise (2% at a scale of 50µm to the pictures recorded with a CCD camera). c
+Correction from the intensity profile calculated for each configuration. Uncertainty displayed are only the independent ones obtained from the Monte Carlo simulation. d Results of the Monte Carlo
+simulation for the estimation of the effect of the one photon light shift, for different initial velocity and Raman inversion compensation (orange points: perfect compensation, blue and green points: one
+photon light shift are greater by 20% for one or the other Raman direction). The simulation was performed for all interferometer configuration (top: Raman high power, bottom: Raman low power) and
+different (TR , NB , τB ) from left to right.
+
+
+
+
+                                                                                                           15
+Extended Data Table 1: Time sequence data. Parameters used for the data collection for the different configuration and spectra. The times are indicated with respect to the release of the atomic
+cloud from the optical molasses. Legend of configurations : A TR = 20ms, NB = 500, τB = 6ms; B TR = 10ms, NB = 500, τB = 6ms; C TR = 20ms, NB = 250, τB = 3ms;
+ D TR = 20ms, NB = 250, τB = 6ms. Legend of spectra : Spectrum 1: R = +1, B = +1; Spectrum 2: R = −1, B = +1; Spectrum 3: R = +1, B = −1; Spectrum 4:
+R = −1, B = −1
+
+
+
+                                                      Configuration                        A            B         C          D
+                                                      TR                                   20           10        20         20      ms
+                                                      NB                                  500          500       250        250      BOs
+                                                      τosc                                12           12        12         24        µs
+                                                      T                                                      32.9                    ms
+                                                      telev,1                                                  9                     ms
+                                                      Nelev,1                                               +650                     BOs
+                                                      tprep,1                                                110                     ms
+                                                      τprep,1                                                189                      µs
+                                                      tprep,2                                                120                     ms
+                                                      τprep,2                                                 63                      µs
+                                                                 Spectra 1, 2                             154.910
+                                                      telev,2                                                                     ms
+                                                                 Spectra 3, 4           131.528      131.946 137.492      136.984
+                                                                 Spectra 1, 2            -1185        -1010       -1185    -1185
+                                                      Nelev,2                                                                     BOs
+                                                                 Spectra 3, 4             -635         -515        -735     -735
+                                                      tinterf.                                               175                  ms
+                                                                 Raman power: Low                             80
+                                                      τinterf.                                                                        µs
+                                                                 Raman power: High                            35
+                                                      tacc.                                                 197.9                     ms
+
+
+
+
+                                                                                                1
+
+
+
+
+                                                                                                16
+Extended Data Table 2: Light shifts - Data computed with the Monte Carlo simulation for the different configurations: correction parameters of the light shift imbalance over the Raman direction
+(κ1 ) and atomic mean velocity (κ2 ); relative corrections to h/m due to the one photon light shift; correction on h/m induced by two-photon light shifts during Raman pulses. Configurations are
+described on extended data Table 1
+
+
+
+
+                                         Power Conf. κ1 (×10−10 )          κ2 (×10−13 Hz−1 ) One-ph. corr. (×10−11 ) Two-ph. corr. (×10−11 )
+                                         Low     A         −2.1                        0.52                2.1 ± 2.1           −12.2 ± 3.7
+                                         Low     B         −4.1                         1.3                4.1 ± 4.1           −27.2 ± 5.9
+                                         Low     C         −6.1                         1.6                6.1 ± 6.1            −7.0 ± 3.0
+                                         Low     D          −17                         4.2                 17 ± 17             −3.6 ± 2.7
+                                         High    A         −2.9                        0.48                2.9 ± 2.9           −39.3 ± 8.1
+                                         High    B         −6.3                        0.79                6.3 ± 6.3          −88.2 ± 17.8
+                                         High    C         −8.1                         1.3                8.1 ± 8.1           −27.4 ± 5.8
+                                         High    D          −23                         2.6                 23 ± 23            −18.0 ± 4.3
+
+
+
+
+                                                                                               1
+
+
+
+
+                                                                                              17
+

@@ -1,0 +1,2 @@
+founders=random T=inf: PRu: medpct=5.0e-01 >=SGC=0.0003 | PRw: medpct=5.0e-01 >=SGC=0.0000 | KDu: medpct=4.9e-01 >=SGC=0.0080 | KDw: medpct=4.9e-01 >=SGC=0.0000
+founders=SGC    T=inf: PRu: medpct=3.6e-01 >=SGC=0.0000 | PRw: medpct=4.4e-01 >=SGC=0.0000 | KDu: medpct=5.1e-01 >=SGC=0.0037 | KDw: medpct=4.5e-01 >=SGC=0.0010

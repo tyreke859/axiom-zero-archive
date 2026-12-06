@@ -1,0 +1,4 @@
+tree0: common slope 0.7253; LR=8.7 df=7 p=0.273 | Roden 0.698(λ0.89); Chiro 0.746(λ0.45); Carni 0.788(λ0.89); Eulip 0.682(λ0.98); Prima 0.750(λ0.58); Dipro 0.707(λ1.00); Dasyu 0.736(λ0.00); Cetar 0.759(λ0.68)
+  same blocks, lambda=0 (own sigma2): common 0.6961 LR=52.6 p=4.45e-09
+tree1: common slope 0.7288; LR=7.6 df=7 p=0.369 | Roden 0.703(λ0.90); Chiro 0.746(λ0.45); Carni 0.787(λ0.90); Eulip 0.663(λ0.99); Prima 0.750(λ0.57); Dipro 0.719(λ1.00); Dasyu 0.736(λ0.00); Cetar 0.758(λ0.63)
+tree2: common slope 0.7243; LR=9.3 df=7 p=0.229 | Roden 0.699(λ0.92); Chiro 0.747(λ0.49); Carni 0.786(λ0.89); Eulip 0.657(λ0.98); Prima 0.750(λ0.56); Dipro 0.705(λ1.00); Dasyu 0.736(λ0.00); Cetar 0.760(λ0.68)

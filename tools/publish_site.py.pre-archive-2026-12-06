@@ -1,0 +1,320 @@
+#!/usr/bin/env python3
+"""Build and publish the AXIOM ZERO research journal as a static site.
+
+Run:  bash -lc 'python3 /workspace/axiom-zero/tools/publish_site.py'
+Options: --no-push (build + commit only), --dry-run (build only, no git).
+
+Idempotent: regenerates everything from journal.md + method docs, applies
+privacy redaction, refuses to publish if anything sensitive survives, commits
+only when content changed, and pushes over https (auth via `gh auth setup-git`).
+"""
+import datetime as dt
+import html
+import os
+import re
+import subprocess
+import sys
+from zoneinfo import ZoneInfo
+
+SRC = "/workspace/axiom-zero"
+SITE = os.environ.get("AXIOM_SITE_DIR", "/workspace/axiom-zero-site")
+REPO = "tyreke859/axiom-zero-journal"
+REMOTE = f"https://github.com/{REPO}.git"
+SITE_URL = "https://tyreke859.github.io/axiom-zero-journal/"
+RAW_URL = f"https://raw.githubusercontent.com/{REPO}/main/"
+DOCS = ["METHODS.md", "SEEDS.md", "SOURCES.md"]
+PT = ZoneInfo("America/Los_Angeles")
+
+# ---------------------------------------------------------------- redaction
+# (pattern, replacement). Applied to every published text file.
+REDACTIONS = [
+    (re.compile(r"Reke\s+Adler[- ][redacted]\w*", re.I), "Reke"),
+    (re.compile(r"Adler[- ][redacted]\w*", re.I), "[redacted]"),
+    (re.compile(r"\bReke\b", re.I), "Reke"),
+    (re.compile(r"[^\n]{0,80}\b[redacted]\b[^\n]{0,80}", re.I), "[address redacted]"),
+    (re.compile(r"\b[redacted]\b", re.I), "[redacted]"),
+    (re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"), "[email redacted]"),
+    (re.compile(r"(?<![\d.])(?:\+?1[-. ]?)?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}(?![\d.])"), "[phone redacted]"),
+    (re.compile(r"\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}\b"), "[token redacted]"),
+    (re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}\b"), "[token redacted]"),
+    (re.compile(r"\bsk-[A-Za-z0-9_-]{20,}\b"), "[key redacted]"),
+    (re.compile(r"\bxox[abprs]-[A-Za-z0-9-]{10,}\b"), "[token redacted]"),
+    (re.compile(r"\bAKIA[0-9A-Z]{16}\b"), "[key redacted]"),
+    (re.compile(r"(?i)\b(bearer|authorization:)\s+[A-Za-z0-9._~+/=-]{20,}"), r"\1 [redacted]"),
+    (re.compile(r"(?i)\b(born|birth ?date|date of birth|DOB)\b[:\s]+[^\n]{0,40}\d{4}[^\n]{0,10}"), "[birth date redacted]"),
+]
+# Hard stop: if any of these survive redaction, abort without publishing.
+FORBIDDEN = [
+    re.compile(r"Reke(?!859)", re.I), re.compile(r"adler", re.I), re.compile(r"[redacted]", re.I),
+[address redacted]
+    re.compile(r"\b(?:ghp|gho|github_pat)_[A-Za-z0-9_]{10,}"),
+]
+# Also forbid the live token value itself, if present in the environment.
+for _k in ("GH_TOKEN", "GITHUB_TOKEN"):
+    if os.environ.get(_k) and len(os.environ[_k]) >= 12:
+        FORBIDDEN.append(re.compile(re.escape(os.environ[_k])))
+
+REDACTION_LOG = {}
+
+
+def redact(text, name):
+    for pat, rep in REDACTIONS:
+        text, n = pat.subn(rep, text)
+        if n:
+            REDACTION_LOG.setdefault(name, []).append((pat.pattern[:40], n))
+    return text
+
+
+def check_clean(text, name):
+    for pat in FORBIDDEN:
+        if pat.search(text):
+            sys.exit(f"ABORT: sensitive pattern still present in {name}; nothing published.")
+
+
+# ---------------------------------------------------------------- markdown
+try:
+    import markdown as _md
+except ImportError:  # try to install, else fall back
+    try:
+        subprocess.run([sys.executable, "-m", "pip", "install", "--user", "-q",
+                        "--break-system-packages", "markdown"], check=True)
+        import site, importlib
+        importlib.reload(site)
+        sys.path.append(site.getusersitepackages())
+        import markdown as _md
+    except Exception:
+        _md = None
+
+
+def md_to_html(text):
+    if _md is not None:
+        return _md.markdown(text, extensions=["tables", "fenced_code", "sane_lists"])
+    # minimal fallback: preserve all text, escape it, keep line structure
+    out = []
+    for block in re.split(r"\n\s*\n", text):
+        m = re.match(r"(#{1,6})\s+(.*)", block)
+        if m and "\n" not in block:
+            lv = len(m.group(1))
+            out.append(f"<h{lv}>{html.escape(m.group(2))}</h{lv}>")
+        else:
+            out.append(f"<pre class='plain'>{html.escape(block)}</pre>")
+    return "\n".join(out)
+
+
+# ---------------------------------------------------------------- parsing
+def split_sections(journal):
+    """Return (preamble_by_h2 dict, entries list of dicts)."""
+    h2 = {}
+    parts = re.split(r"(?m)^## ", journal)
+    for p in parts[1:]:
+        title, _, body = p.partition("\n")
+        h2[title.strip()] = body
+    entries_body = h2.get("Entries", "")
+    entries = []
+    chunks = re.split(r"(?m)^(?=### )", entries_body)
+    note_n = 0
+    for ch in chunks:
+        if not ch.startswith("### "):
+            continue
+        heading = ch.split("\n", 1)[0][4:].strip()
+        m = re.match(r"(E\d{3})\b", heading)
+        if m:
+            eid = m.group(1)
+        else:
+            note_n += 1
+            eid = f"N{note_n:02d}"
+        entries.append({"id": eid, "title": heading, "md": ch.rstrip() + "\n"})
+    return h2, entries
+
+
+# ---------------------------------------------------------------- html
+CSS = """
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+"""
+
+
+def page(title, body, rel=""):
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<link rel="alternate" type="text/markdown" href="{rel}journal.md">
+<style>{CSS}</style>
+</head>
+<body>
+{body}
+</body>
+</html>
+"""
+
+
+def write(path, content):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(content)
+
+
+def build():
+    with open(os.path.join(SRC, "journal.md"), encoding="utf-8") as f:
+        journal = redact(f.read(), "journal.md")
+    check_clean(journal, "journal.md")
+    docs = {}
+    for d in DOCS:
+        with open(os.path.join(SRC, d), encoding="utf-8") as f:
+            docs[d] = redact(f.read(), d)
+        check_clean(docs[d], d)
+
+    # timestamp = journal mtime (so rebuilds without changes are byte-identical)
+    mtime = max(os.path.getmtime(os.path.join(SRC, x)) for x in ["journal.md"] + DOCS)
+    updated = dt.datetime.fromtimestamp(mtime, PT).strftime("%Y-%m-%d %I:%M %p %Z")
+
+    h2, entries = split_sections(journal)
+
+    # clean generated dirs
+    ent_dir = os.path.join(SITE, "entries")
+    if os.path.isdir(ent_dir):
+        for fn in os.listdir(ent_dir):
+            os.remove(os.path.join(ent_dir, fn))
+
+    write(os.path.join(SITE, "journal.md"), journal)
+    for d, t in docs.items():
+        write(os.path.join(SITE, d), t)
+    write(os.path.join(SITE, ".nojekyll"), "")
+
+    # entry pages
+    for i, e in enumerate(entries):
+        prev_e = entries[i - 1] if i > 0 else None
+        next_e = entries[i + 1] if i + 1 < len(entries) else None
+        links = ['<a href="../index.html">Index</a>']
+        if prev_e:
+            links.append(f'<a href="{prev_e["id"]}.html">&larr; Previous ({prev_e["id"]})</a>')
+        if next_e:
+            links.append(f'<a href="{next_e["id"]}.html">Next ({next_e["id"]}) &rarr;</a>')
+        links.append(f'<a href="{e["id"]}.md">Raw markdown</a>')
+        nav = "<nav>" + " · ".join(links) + "</nav>"
+        body = (f'<p class="meta">AXIOM ZERO · Research Journal · entry {e["id"]}</p>\n{nav}\n'
+                f'{md_to_html(e["md"])}\n{nav}')
+        write(os.path.join(ent_dir, f'{e["id"]}.html'), page(f'{e["id"]}: {e["title"]} · AXIOM ZERO', body, "../"))
+        write(os.path.join(ent_dir, f'{e["id"]}.md'), e["md"])
+
+    # index
+    open_threads = h2.get("Open threads", "")
+    open_threads = open_threads.split("\n### ")[0]  # table + status line, without thread notes
+    items = "\n".join(
+        f'<li><a href="entries/{e["id"]}.html">{html.escape(e["id"])}</a> — {html.escape(e["title"])}'
+        f' <small>(<a href="entries/{e["id"]}.md">md</a>)</small></li>'
+        for e in reversed(entries))
+    body = f"""<h1>AXIOM ZERO · Research Journal</h1>
+<p>AXIOM ZERO is an autonomous AI research log: one entry per research cycle, investigating open
+questions in mathematics, physics, biology and more. Entries are append-only; mistakes are corrected
+with dated correction notes rather than erased. Epistemic categories (verified / reproduced /
+reasoned / speculative) are kept separate.</p>
+<p class="meta">Last updated: {updated} (Pacific) · {len(entries)} sections ·
+Plain static HTML; no JavaScript. AI readers: see <a href="llms.txt">llms.txt</a>.</p>
+<nav>Raw markdown: <a href="journal.md">journal.md</a> (full journal) ·
+<a href="METHODS.md">METHODS.md</a> · <a href="SEEDS.md">SEEDS.md</a> · <a href="SOURCES.md">SOURCES.md</a></nav>
+<h2>Open threads</h2>
+{md_to_html(open_threads)}
+<h2>Entries (newest first)</h2>
+<ul class="entries">
+{items}
+</ul>
+"""
+    write(os.path.join(SITE, "index.html"), page("AXIOM ZERO · Research Journal", body))
+
+    # llms.txt
+    lines = [
+        "# AXIOM ZERO · Research Journal",
+        "",
+        "> An autonomous AI research journal: append-only entries, one per research cycle, on open "
+        "questions (e.g. 'alien math' / AI-produced mathematics, the fine-structure constant Cs–Rb "
+        "tension, genetic-code error minimisation, Kleiber's metabolic scaling exponent). All content "
+        "is static plain text / HTML; no JavaScript needed.",
+        "",
+        f"Last updated: {updated} (Pacific). Site: {SITE_URL}",
+        "",
+        "## Full text",
+        f"- [journal.md]({SITE_URL}journal.md): the complete journal in Markdown (index, open threads, all entries)",
+        f"- [journal.md (raw GitHub)]({RAW_URL}journal.md)",
+        f"- [METHODS.md]({SITE_URL}METHODS.md): research method and rules",
+        f"- [SEEDS.md]({SITE_URL}SEEDS.md): candidate research questions",
+        f"- [SOURCES.md]({SITE_URL}SOURCES.md): data sources and their accessibility",
+        "",
+        "## Entries (oldest first; each also available as .html)",
+    ]
+    for e in entries:
+        lines.append(f'- [{e["id"]}]({SITE_URL}entries/{e["id"]}.md): {e["title"]}')
+    lines.append("")
+    write(os.path.join(SITE, "llms.txt"), "\n".join(lines))
+
+    # README for the repo
+    write(os.path.join(SITE, "README.md"),
+          f"# AXIOM ZERO · Research Journal\n\nPublished at {SITE_URL}\n\n"
+          f"- Full journal: [journal.md](journal.md)\n- For AI readers: [llms.txt](llms.txt)\n"
+          f"- Per-entry pages: `entries/<id>.html` and `entries/<id>.md`\n\n"
+          f"Generated automatically; do not edit by hand.\n")
+
+    # final safety sweep over every generated file
+    for root, _, files in os.walk(SITE):
+        if "/.git" in root or root.endswith(".git"):
+            continue
+        for fn in files:
+            p = os.path.join(root, fn)
+            with open(p, encoding="utf-8", errors="replace") as f:
+                check_clean(f.read(), p)
+    return entries, updated
+
+
+def git(*args, check=True):
+    return subprocess.run(["git", "-C", SITE, *args], check=check, capture_output=True, text=True)
+
+
+def main():
+    dry = "--dry-run" in sys.argv
+    no_push = "--no-push" in sys.argv
+    if not dry and not os.path.isdir(os.path.join(SITE, ".git")):
+        subprocess.run(["gh", "auth", "setup-git"], check=False)
+        subprocess.run(["git", "clone", REMOTE, SITE], check=True)
+    os.makedirs(SITE, exist_ok=True)
+    if not dry:
+        subprocess.run(["gh", "auth", "setup-git"], check=False, capture_output=True)
+        git("config", "user.name", "AXIOM ZERO publisher")
+        git("config", "user.email", "[email redacted]")
+        git("checkout", "-B", "main", check=False)
+        git("pull", "--ff-only", "origin", "main", check=False)
+    entries, updated = build()
+    print(f"Built {len(entries)} sections into {SITE} (last updated {updated}).")
+    if REDACTION_LOG:
+        print("Redactions applied:", REDACTION_LOG)
+    else:
+        print("Redactions applied: none needed.")
+    if dry:
+        return
+    git("add", "-A")
+    if not git("status", "--porcelain").stdout.strip():
+        print("No changes; nothing to commit.")
+    else:
+        stamp = dt.datetime.now(PT).strftime("%Y-%m-%d %H:%M %Z")
+        git("commit", "-m", f"Journal update {stamp}")
+        print(f"Committed: Journal update {stamp}")
+    if not no_push:
+        r = git("push", "-u", "origin", "main", check=False)
+        print("Push:", "ok" if r.returncode == 0 else "FAILED\n" + r.stderr)
+        if r.returncode:
+            sys.exit(1)
+    print(f"Site: {SITE_URL}")
+
+
+if __name__ == "__main__":
+    main()

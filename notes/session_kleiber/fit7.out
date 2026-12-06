@@ -1,0 +1,9 @@
+AnimalTraits order col present: True
+n new species 32
+orders: {'Rodentia': 25, 'Chiroptera': 2, 'Carnivora': 2, 'Primates': 1, 'Eulipotyphla': 1, 'Monotremata': 1}
+observed slope (new) 0.643 ± 0.040
+pred, BAS quadratic only: 0.705
+new species whose order is in BAS: 31
+  observed slope on these 0.642 ± 0.040
+  pred quadratic only 0.705; pred order intercepts+quadratic 0.683
+  RMSE residual (obs-pred) quad-only 0.199, with orders 0.167

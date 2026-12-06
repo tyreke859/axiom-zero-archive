@@ -1,0 +1,16 @@
+sim=PR founders(U,C,A,G)=VADG <- SGC : PRu>=SGC=0.109 | PRw>=SGC=0.054 | KDu>=SGC=0.217 | KDw>=SGC=0.047
+sim=PR founders(U,C,A,G)=VGDA        : PRu>=SGC=0.137 | PRw>=SGC=0.033 | KDu>=SGC=0.229 | KDw>=SGC=0.029
+sim=PR founders(U,C,A,G)=DAVG        : PRu>=SGC=0.079 | PRw>=SGC=0.106 | KDu>=SGC=0.583 | KDw>=SGC=0.103
+sim=PR founders(U,C,A,G)=DGVA        : PRu>=SGC=0.112 | PRw>=SGC=0.335 | KDu>=SGC=0.636 | KDw>=SGC=0.216
+sim=PR founders(U,C,A,G)=AVGD        : PRu>=SGC=0.002 | PRw>=SGC=0.000 | KDu>=SGC=0.007 | KDw>=SGC=0.004
+sim=PR founders(U,C,A,G)=GVAD        : PRu>=SGC=0.007 | PRw>=SGC=0.000 | KDu>=SGC=0.024 | KDw>=SGC=0.000
+sim=PR founders(U,C,A,G)=ADGV        : PRu>=SGC=0.000 | PRw>=SGC=0.000 | KDu>=SGC=0.043 | KDw>=SGC=0.000
+sim=PR founders(U,C,A,G)=GDAV        : PRu>=SGC=0.000 | PRw>=SGC=0.000 | KDu>=SGC=0.086 | KDw>=SGC=0.003
+sim=KD founders(U,C,A,G)=VADG <- SGC : PRu>=SGC=0.263 | PRw>=SGC=0.235 | KDu>=SGC=0.919 | KDw>=SGC=0.735
+sim=KD founders(U,C,A,G)=VGDA        : PRu>=SGC=0.345 | PRw>=SGC=0.101 | KDu>=SGC=0.927 | KDw>=SGC=0.500
+sim=KD founders(U,C,A,G)=DAVG        : PRu>=SGC=0.011 | PRw>=SGC=0.001 | KDu>=SGC=0.661 | KDw>=SGC=0.063
+sim=KD founders(U,C,A,G)=DGVA        : PRu>=SGC=0.014 | PRw>=SGC=0.005 | KDu>=SGC=0.756 | KDw>=SGC=0.125
+sim=KD founders(U,C,A,G)=AVGD        : PRu>=SGC=0.004 | PRw>=SGC=0.000 | KDu>=SGC=0.000 | KDw>=SGC=0.007
+sim=KD founders(U,C,A,G)=GVAD        : PRu>=SGC=0.005 | PRw>=SGC=0.000 | KDu>=SGC=0.009 | KDw>=SGC=0.000
+sim=KD founders(U,C,A,G)=ADGV        : PRu>=SGC=0.000 | PRw>=SGC=0.000 | KDu>=SGC=0.058 | KDw>=SGC=0.001
+sim=KD founders(U,C,A,G)=GDAV        : PRu>=SGC=0.000 | PRw>=SGC=0.000 | KDu>=SGC=0.109 | KDw>=SGC=0.002

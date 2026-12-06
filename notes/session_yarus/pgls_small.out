@@ -1,0 +1,8 @@
+exact 552  resolved incl. synonyms 590  of 636
+tips hit by >1 BAS species (averaged): 4
+with sequence data (Bases>0): 557
+{'Rodentia': 250, 'Chiroptera': 77, 'Carnivora': 53, 'Eulipotyphla': 38, 'Primates': 26, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Cetartiodactyla': 20, 'Lagomorpha': 11, 'Didelphimorphia': 11, 'Afrosoricida': 10, 'Peramelemorphia': 8}
+big 8 510  small 10 72  singletons/2 6
+tree0: common slope (all orders) 0.7151±0.0110 lam=0.843 | big-order slope 0.7221±0.0116, small diff -0.0650±0.0359, LR=3.12 p=0.077 | among-small slopes LR=11.3 df=9 p=0.255
+tree1: common slope (all orders) 0.7152±0.0110 lam=0.842 | big-order slope 0.7220±0.0116, small diff -0.0645±0.0361, LR=3.00 p=0.083 | among-small slopes LR=11.2 df=9 p=0.263
+tree2: common slope (all orders) 0.7150±0.0111 lam=0.860 | big-order slope 0.7224±0.0117, small diff -0.0681±0.0358, LR=3.37 p=0.067 | among-small slopes LR=11.6 df=9 p=0.239

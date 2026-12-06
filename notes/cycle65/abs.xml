@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/HyksYjxuJ3BriGPMAek1AOtMIME</id>
+  <title>arXiv Query: search_query=&amp;id_list=2409.05560,2412.19519,2406.10378,1802.01804,2209.15049&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:56:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2409.05560,2412.19519,2406.10378,1802.01804,2209.15049" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2406.10378v1</id>
+    <title>An experimental search for an explanation of the difference between beam and bottle neutron lifetime measurements</title>
+    <updated>2024-06-14T19:15:50Z</updated>
+    <link href="https://arxiv.org/abs/2406.10378v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.10378v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The past two decades have yielded several new measurements and reanalysis of older measurements of the neutron lifetime. These have led to a 4.4 standard deviation discrepancy between the most precise measurements of the neutron decay rate producing protons in cold neutron beams and the most precise lifetime measured in neutron storage experiments. Here we publish an analysis of the recently published UCN aimed a searching for an explanation of this difference using the model proposed by Koch and Hummel.</summary>
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-14T19:15:50Z</published>
+    <arxiv:primary_category term="nucl-ex"/>
+    <author>
+      <name>M. F. Blatnik</name>
+    </author>
+    <author>
+      <name>L. S. Blokland</name>
+    </author>
+    <author>
+      <name>N. Callahan</name>
+    </author>
+    <author>
+      <name>J. H. Choi</name>
+    </author>
+    <author>
+      <name>S. Clayton</name>
+    </author>
+    <author>
+      <name>C. B Cude-Woods</name>
+    </author>
+    <author>
+      <name>B. W. Filippone</name>
+    </author>
+    <author>
+      <name>W. R. Fox</name>
+    </author>
+    <author>
+      <name>E. Fries</name>
+    </author>
+    <author>
+      <name>P. Geltenbort</name>
+    </author>
+    <author>
+      <name>F. M. Gonzalez</name>
+    </author>
+    <author>
+      <name>L. Hayen</name>
+    </author>
+    <author>
+      <name>K. P. Hickerson</name>
+    </author>
+    <author>
+      <name>A. T. Holley</name>
+    </author>
+    <author>
+      <name>T. M. Ito</name>
+    </author>
+    <author>
+      <name>A. Komives</name>
+    </author>
+    <author>
+      <name>S Lin</name>
+    </author>
+    <author>
+      <name>Chen-Yu Liu</name>
+    </author>
+    <author>
+      <name>M. F. Makela</name>
+    </author>
+    <author>
+      <name>C. L. Morris</name>
+    </author>
+    <author>
+      <name>R. Musedinovic</name>
+    </author>
+    <author>
+      <name>C. M. O'Shaughnessy</name>
+    </author>
+    <author>
+      <name>R. W. Pattie</name>
+    </author>
+    <author>
+      <name>J. C. Ramsey</name>
+    </author>
+    <author>
+      <name>D. J. Salvat</name>
+    </author>
+    <author>
+      <name>A. Saunders</name>
+    </author>
+    <author>
+      <name>S. J. Seestrom</name>
+    </author>
+    <author>
+      <name>E. I. Sharapov</name>
+    </author>
+    <author>
+      <name>M. Singh</name>
+    </author>
+    <author>
+      <name>Z. Tang</name>
+    </author>
+    <author>
+      <name>W. F. Uhrich</name>
+    </author>
+    <author>
+      <name>J. Vanderwerp</name>
+    </author>
+    <author>
+      <name>P. Walstrom</name>
+    </author>
+    <author>
+      <name>Z. Wang</name>
+    </author>
+    <author>
+      <name>A. R. Young</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.19519v1</id>
+    <title>Improved measurements of neutron lifetime with cold neutron beam at J-PARC</title>
+    <updated>2024-12-27T08:19:54Z</updated>
+    <link href="https://arxiv.org/abs/2412.19519v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.19519v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The ``neutron lifetime puzzle'' arises from the discrepancy between neutron lifetime measurements obtained using the beam method, which measures decay products, and the bottle method, which measures the disappearance of neutrons. To resolve this puzzle, we conducted an experiment using a pulsed cold neutron beam at J-PARC. In this experiment, the neutron lifetime is determined from the ratio of neutron decay counts to $^3$He(n,p)$^3$H reactions in a gas detector. This experiment belongs to the beam method but differs from previous experiments that measured protons, as it instead detects electrons, enabling measurements with distinct systematic uncertainties. By enlarging the beam transport system and reducing systematic uncertainties, we achieved a fivefold improvement in precision. Analysis of all acquired data yielded a neutron lifetime of $τ_{\rm n}=877.2~\pm~1.7_{\rm(stat.)}~^{+4.0}_{-3.6}{}_{\rm (sys.)}$ s. This result is consistent with bottle method measurements but exhibits a 2.3$σ$ tension with the average value obtained from the proton-detection-based beam method.</summary>
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-27T08:19:54Z</published>
+    <arxiv:comment>7 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="nucl-ex"/>
+    <author>
+      <name>Y. Fuwa</name>
+    </author>
+    <author>
+      <name>T. Hasegawa</name>
+    </author>
+    <author>
+      <name>K. Hirota</name>
+    </author>
+    <author>
+      <name>T. Hoshino</name>
+    </author>
+    <author>
+      <name>R. Hosokawa</name>
+    </author>
+    <author>
+      <name>G. Ichikawa</name>
+    </author>
+    <author>
+      <name>S. Ieki</name>
+    </author>
+    <author>
+      <name>T. Ino</name>
+    </author>
+    <author>
+      <name>Y. Iwashita</name>
+    </author>
+    <author>
+      <name>M. Kitaguchi</name>
+    </author>
+    <author>
+      <name>R. Kitahara</name>
+    </author>
+    <author>
+      <name>S. Makise</name>
+    </author>
+    <author>
+      <name>K. Mishima</name>
+    </author>
+    <author>
+      <name>T. Mogi</name>
+    </author>
+    <author>
+      <name>N. Nagakura</name>
+    </author>
+    <author>
+      <name>H. Oide</name>
+    </author>
+    <author>
+      <name>H. Okabe</name>
+    </author>
+    <author>
+      <name>H. Otono</name>
+    </author>
+    <author>
+      <name>Y. Seki</name>
+    </author>
+    <author>
+      <name>D. Sekiba</name>
+    </author>
+    <author>
+      <name>T. Shima</name>
+    </author>
+    <author>
+      <name>H. E. Shimizu</name>
+    </author>
+    <author>
+      <name>H. M. Shimizu</name>
+    </author>
+    <author>
+      <name>N. Sumi</name>
+    </author>
+    <author>
+      <name>H. Sumino</name>
+    </author>
+    <author>
+      <name>M. Tanida</name>
+    </author>
+    <author>
+      <name>H. Uehara</name>
+    </author>
+    <author>
+      <name>T. Yamada</name>
+    </author>
+    <author>
+      <name>S. Yamashita</name>
+    </author>
+    <author>
+      <name>K. Yano</name>
+    </author>
+    <author>
+      <name>T. Yoshioka</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.01804v3</id>
+    <title>Neutron Lifetime and Axial Coupling Connection</title>
+    <updated>2018-05-09T09:58:59Z</updated>
+    <link href="https://arxiv.org/abs/1802.01804v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.01804v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Experimental studies of neutron decay, $n\to pe\barν$, exhibit two anomalies. The first is a 8.6(2.1)s, roughly $4σ$ difference between the average beam measured neutron lifetime, $τ_n^\text{beam}=888.0(2.0)$s, and the more precise average trapped ultra cold neutron determination, $τ_n^\text{trap}=879.4(6)$s. The second is a $5σ$ difference between the pre2002 average axial coupling, $g_A$, as measured in neutron decay asymmetries $g_A^\text{pre2002}=1.2637(21)$, and the more recent, post2002, average $g_A^\text{post2002}=1.2755(11)$, where, following the UCNA collaboration division, experiments are classified by the date of their most recent result. In this study, we correlate those $τ_n$ and $g_A$ values using a (slightly) updated relation $τ_n(1+3g_A^2)=5172.0(1.1)$s. Consistency with that relation and better precision suggest $τ_n^\text{favored}=879.4(6)$s and $g_A^\text{favored}=1.2755(11)$ as preferred values for those parameters. Comparisons of $g_A^\text{favored}$ with recent lattice QCD and muonic hydrogen capture results are made. A general constraint on exotic neutron decay branching ratios, $&lt;0.27\%$, is discussed and applied to a recently proposed solution to the neutron lifetime puzzle.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-06T05:30:04Z</published>
+    <arxiv:primary_category term="hep-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Lett. 120, 202002 (2018)</arxiv:journal_ref>
+    <author>
+      <name>Andrzej Czarnecki</name>
+    </author>
+    <author>
+      <name>William J. Marciano</name>
+    </author>
+    <author>
+      <name>Alberto Sirlin</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevLett.120.202002</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevLett.120.202002" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.15049v1</id>
+    <title>Comments on Systematic Effects in the NIST Beam Neutron Lifetime Experiment</title>
+    <updated>2022-09-29T18:50:30Z</updated>
+    <link href="https://arxiv.org/abs/2209.15049v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.15049v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We discuss issues raised by Serebrov, et al. in a recent paper regarding systematic effects in the beam neutron lifetime experiment performed at NIST. We show that these effects were considered in the original analyses and that our corrections and systematic uncertainties were appropriate. We point out some misconceptions and erroneous assumptions in the analysis of Serebrov, et al. None of the issues raised in Serebrov, et al lead us to alter the value of the neutron lifetime reported previously.</summary>
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.ins-det" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-29T18:50:30Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:nucl-ex/0411041, arXiv:2004.01165</arxiv:comment>
+    <arxiv:primary_category term="nucl-ex"/>
+    <author>
+      <name>F. E. Wietfeldt</name>
+    </author>
+    <author>
+      <name>R. Biswas</name>
+    </author>
+    <author>
+      <name>J. Caylor</name>
+    </author>
+    <author>
+      <name>B. Crawford</name>
+    </author>
+    <author>
+      <name>M. S. Dewey</name>
+    </author>
+    <author>
+      <name>N. Fomin</name>
+    </author>
+    <author>
+      <name>G. L. Greene</name>
+    </author>
+    <author>
+      <name>C. C. Haddock</name>
+    </author>
+    <author>
+      <name>S. F. Hoogerheide</name>
+    </author>
+    <author>
+      <name>H. P. Mumm</name>
+    </author>
+    <author>
+      <name>J. S. Nico</name>
+    </author>
+    <author>
+      <name>W. M. Snow</name>
+    </author>
+    <author>
+      <name>J. Zuchegno</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.05560v1</id>
+    <title>Measurement of the Free Neutron Lifetime in a Magneto-Gravitational Trap with In Situ Detection</title>
+    <updated>2024-09-09T12:37:30Z</updated>
+    <link href="https://arxiv.org/abs/2409.05560v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.05560v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Here we publish three years of data for the UCNtau experiment performed at the Los Alamos Ultra Cold Neutron Facility at the Los Alamos Neutron Science Center. These data are in addition to our previously published data. Our goals in this paper are to better understand and quantify systematic uncertainties and to improve the lifetime statistical precision. We report a measured value for these runs from 2020-2022 for the neutron lifetime of 877.94+/-0.37 s; when all the data from UCNtau are averaged we report an updated value for the lifetime of 877.82+/-0.22 (statistical)+0.20-0.17 (systematic) s. We utilized improved monitor detectors, reduced our correction due to UCN upscattering on ambient gas, and employed four different main UCN detector geometries both to reduce the correction required for rate dependence and explore potential contributions due to phase space evolution.</summary>
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-09T12:37:30Z</published>
+    <arxiv:primary_category term="nucl-ex"/>
+    <author>
+      <name>R. Musedinovic</name>
+      <arxiv:affiliation>North Carolina State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>L. S. Blokland</name>
+      <arxiv:affiliation>Indiana University, Bloomington</arxiv:affiliation>
+    </author>
+    <author>
+      <name>C. B. Cude-Woods</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. Singh</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. A. Blatnik</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+      <arxiv:affiliation>Kellogg Radiation Laboratory, California Institute of Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>N. Callahan</name>
+      <arxiv:affiliation>Argonne National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. H. Choi</name>
+      <arxiv:affiliation>North Carolina State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>S. Clayton</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>B. W. Filippone</name>
+      <arxiv:affiliation>Kellogg Radiation Laboratory, California Institute of Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>W. R. Fox</name>
+      <arxiv:affiliation>Indiana University, Bloomington</arxiv:affiliation>
+    </author>
+    <author>
+      <name>E. Fries</name>
+      <arxiv:affiliation>Kellogg Radiation Laboratory, California Institute of Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>P. Geltenbort</name>
+      <arxiv:affiliation>Institut Laue-Langevin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>F. M. Gonzalez</name>
+      <arxiv:affiliation>Oak Ridge National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>L. Hayen</name>
+      <arxiv:affiliation>North Carolina State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>K. P. Hickerson</name>
+      <arxiv:affiliation>Kellogg Radiation Laboratory, California Institute of Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. T. Holley</name>
+      <arxiv:affiliation>Tennessee Technological University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>T. M. Ito</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Komives</name>
+      <arxiv:affiliation>DePauw University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>S Lin</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Chen-Yu Liu</name>
+      <arxiv:affiliation>University of Illinois</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. F. Makela</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>C. M. O'Shaughnessy</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>R. W. Pattie</name>
+      <arxiv:affiliation>East Tennessee State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. C. Ramsey</name>
+      <arxiv:affiliation>Oak Ridge National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>D. J. Salvat</name>
+      <arxiv:affiliation>Indiana University, Bloomington</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Saunders</name>
+      <arxiv:affiliation>Oak Ridge National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>S. J. Seestrom</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>E. I. Sharapov</name>
+      <arxiv:affiliation>Joint Institute for Nuclear Research</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Z. Tang</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>F. W. Uhrich</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. Vanderwerp</name>
+      <arxiv:affiliation>Indiana University, Bloomington</arxiv:affiliation>
+    </author>
+    <author>
+      <name>P. Walstrom</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Z. Wang</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. R. Young</name>
+      <arxiv:affiliation>North Carolina State University</arxiv:affiliation>
+      <arxiv:affiliation>Triangle Universities Nuclear Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>C. L. Morris</name>
+      <arxiv:affiliation>Los Alamos National Laboratory</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

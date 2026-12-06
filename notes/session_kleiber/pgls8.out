@@ -1,0 +1,3 @@
+tree0: drop Eulipotyphla: LR=12.9 df=6 p=0.0443 | drop Carnivora: LR=13.9 df=6 p=0.0306
+tree1: drop Eulipotyphla: LR=12.5 df=6 p=0.0513 | drop Carnivora: LR=15.7 df=6 p=0.0156
+tree2: drop Eulipotyphla: LR=12.6 df=6 p=0.0492 | drop Carnivora: LR=14.9 df=6 p=0.0209

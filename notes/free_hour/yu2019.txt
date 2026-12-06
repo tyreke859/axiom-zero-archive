@@ -1,0 +1,990 @@
+June 4, 2019
+
+
+
+
+Atom-interferometry measurement of the fine structure
+constant
+Chenghui Yu 1 ∗ , Weicheng Zhong 1 , Brian Estey 1 , Joyce Kwan 1 ∗∗ , Richard H. Parker 1 ,
+and Holger Müller 1,2 ◦
+
+
+
+                                                              consistency of theory and experiment across physics [4–8].
+We have recorded the most accurate measurement of             Among these methods, measurements of electron anoma-
+the fine structure constant α = 1/137.035999046(27)           lous magnetic moments as well as photon recoil in atom
+at an accuracy of 0.20 parts per billion (ppb), using an      interferometry have been prevailed in their accuracy in
+atom interferometer to measure the the quotient of the        the past two decades, thanks to the rapid advancement
+reduced Planck constant and the mass of a cesium-133          of atomic, molecular and optical physics. The former
+atom ħ/m Cs . Using multi-photon interactions (Bragg          method is based on measurement of the electron gyro-
+diffraction and Bloch oscillations), we have demon-
+                                                              magnetic anomaly a e = (g e −2)/2, where g e is the electron
+                                                              dimensionless g-factor relating the electron magnetic mo-
+strated the largest phase (12 million radians) of any
+                                                              ment to the product of its angular momentum quantum
+Ramsey-Bordé interferometer and controlled systematic
+                                                              number and the Bohr magneton. The latter one is based
+effects at a level of 0.12 ppb. Comparing the Penning         on the measurement of the quotient of the reduced Planck
+trap measurements with the Standard Model predic-             constant and the atomic mass ħ/m At .
+tion of the electron gyromagnetic anomaly a e based              We have recently demonstrated the most accurate
+on our α measurement, a 2.5 σ tension has been ob-            measurement of the fine structure constant
+served, which rejects dark photons as the reason for          1
+                                                                = 137.035999046(27)                                        (1)
+the unexplained part of the muon’s gyromagnetic mo-           α
+ment discrepancy at a 99% confidence level accord-
+                                                              with an accuracy of 0.20 parts per billion (ppb) through
+ing to frequentist statistics. Implications for dark-sector   measuring ħ/m Cs using an atom interferometer, where
+candidates (e.g., scalar and pseudoscalar bosons, vec-        m Cs is the mass of a cesium-133 atom [7]. In this paper, we
+tor bosons and axial-vector bosons) may be a sign of          will review our α measurement, including its motivation,
+physics beyond the Standard Model. A future upgrade           experiment, data analysis, and systematic effects as well
+of our cesium fountain atom interferometer has also           as its implications. In particular, we focus on systematic
+been proposed to increase the accuracy of ħ/mC s by 1         effects such as the Gouy phase for non-Gaussian beams
+                                                              and the splitting phase that were not thoroughly discussed
+to 2 orders of magnitude, which would help us resolve
+                                                              in [7]. We also discuss the implications of the 2.5 σ tension
+the tension.
+                                                              between measurements of g e − 2 [4] and the Standard
+
+
+
+1 Introduction
+                                                              ∗
+                                                                Now at Department of Physics, University of California San
+The fine structure constant α characterizes the strength        Diego, 9500 Gilman Drive, La Jolla, CA 92093, USA.
+                                                              ∗∗
+of the electromagnetic interaction between elementary           Now at Physics Department, Harvard University, 17 Oxford
+charged particles and is ubiquitous in physics. It has been     Street, Cambridge, MA 02138, USA
+                                                              ◦
+measured by various methods from different branches             Corresponding author E-mail: [email redacted]
+                                                              1 Department of Physics, 366 LeConte Hall, University of Califor-
+of physics, such as the AC Josephson effect [1], the quan-
+tum Hall effect [2], electron anomalous magnetic moment         nia, Berkeley, CA 94720, USA
+effect [3, 4], as well as photon recoil in atom interferom-   2 Molecular Biophysics and Integrated Bioimaging, Lawrence
+etry [5–7] and so on, see Fig. 1. The overall agreement           Berkeley National Laboratory, One Cyclotron Road, Berkeley,
+of these measurements is a powerful confirmation of the           CA 94720, USA
+
+
+
+
+Copyright line will be provided by the publisher                                                                             1
+                                                                                                 C. Yu et al.: Atom-interferometry measurement of the fine structure constant
+
+
+
+
+                      Electron g-2 (UWash-87)
+                                                                                                   atoms, we have reached an overall accuracy of 0.20 ppb in
+                                                           AC Josephson effect (NIST-89)
+                                                                                                   α [7].
+               Quantum Hall effect (NIST-97)
+                                                                                                       In the proposed new international system of units (SI),
+                        Neutron h/Mn (PTB-99)                                                      this type of measurements will also help define micro-
+                                Muonium hyperfine (LAMPF-99)                                       scopic as well as macroscopic mass units [11].
+                   Cs h/MCs (StanfU-02)         HarvU-08
+
+                   Electron g-2 (HarvU-08)
+                   Rb h/MRb (LKB-11)             LKB-11
+                                                                                                   1.2 Measuring α using a e
+                   h/MCs (Berkeley-18)
+                                             Berkeley-18
+                                                                 0.0      0.5    1.0       1.5     In the Standard Model of particle physics, a e can be ex-
+                                                                        δα/α (ppb)
+    −50        0               50           100                 150             200
+                                                                                                   pressed as a function of α. Its contribtions come from
+                                    δα/α (ppb)                                                     three types of interactions, electromagnetic, electroweak
+                                                                                                   and hadronic [12]:
+
+Figure 1 Results of selected α measurements, plotted as                                            a e (α) = a e (QED) + a e (weak) + a e (hadron).                             (4)
+δα/α on a relative scale in parts per billion (ppb) [1–9]. A
+                                                                                                   The dominant contribution a e (QED) can be expanded as
+few data points are expanded as an inset.
+                                                                                                   a power series of α,
+
+                                                                                                                  ∞              ³ α ´n       ∞              ³m m e ´(2n) ³ α ´n
+Model prediction of a e using various statistical methods.                                                                                                        e
+                                                                                                                        A (2n)                      A (2n)
+                                                                                                                  X                           X
+                                                                                                   a e (QED) =            e               +           µ,τ             ,          .
+Future upgrades for this experiment are proposed in the                                                           n=1             π           n=1            mµ mτ          π
+end of the paper to potentially increase the accuracy of α                                                                                                                      (5)
+by 1 to 2 orders of magnitude.
+                                                                                                   The first series on the RHS of the above equation is the
+                                                                                                   mass-independent contribution of the electron sector of
+1.1 Measuring α using ħ/m At                                                                       the Standard Model. Each n th order term is essentially the
+                                                                                                   sum of all n th order Feynman diagrams. The coefficients
+Atom interferometers measure α based on measuring the                                              A (2n)
+                                                                                                     e    have been analytically calculated up to the 4th order,
+recoil kinetic energy transferred from or to an atom of                                            and a numerical calculation of the 5th order with certain
+mass m At after scattering a photon that carries momen-                                            theoretical uncertainty is also available. The second series
+tum ħk [5–7], where k is the photon wavenumber. This                                               is the contribution of the muon and tauon. It is a func-
+recoil kinetic energy is given by ħωr , where                                                      tion of lepton mass ratios. Its terms have been calculated
+                                                                                                   up to the 4th order and contribute only a negligible un-
+        ħk 2                                                                                       certainty [12–14]. All these contributions to the electron’s
+ωr =                                                                                       (2)
+       2m At                                                                                       gyromagnetic anomaly are shown in Figure 2.
+is the recoil frequency. The atom interferometer with                                                  Based on this theory, a measured a e,meas can be used
+Ramsey-Bordé geometry would record a phase shift pro-                                              to derive α under the framework of the Standard Model.
+portional to ωr . With an accurate monitor of the laser                                            An accuracy of 0.24 ppb in α has been achieved at Harvard
+wavenumber k by an optical frequency comb, it thus mea-                                            by a e measurements [4]. Alternatively, if a measurement
+sures ħ/m At [5–7]. α is then determined via the relation                                          of α using other methods, e.g., measurements of ħ/m At ,
+                                                                                                   is available, one can calculate a e (α) and compare it to
+                                                                                                   experimental measurements to test relevant theories in
+       2R ∞ m At h                                                                                 the Standard Model and beyond.
+α2 =                                                                                       (3)
+        c m e m At
+Here c is the speed of light in vacuum. h = 2πħ is the
+Planck constant. The Rydberg constant R ∞ is known to                                              2 Experiment
+0.006 ppb accuracy [8], and the atom-to-electron mass
+      m
+ratio mAte is known to better than 0.1 ppb for many species                                        Our experiment is based on a cesium fountain atom inter-
+[8, 10].                                                                                           ferometer. Similar to an optical interferometer, an atom
+    An accuracy of 0.62 ppb has been reached at Labo-                                              interferometer splits matter waves into different paths
+ratoire Kastler Brossel (LKB) by rubidium-ħ/m Rb mea-                                              and recombines them in a coherent manner [15]. The
+surements [6]. In our recent measurement using cesium                                              splitting is effected by the photon recoil of light pulses
+
+
+
+
+2                                                                                                                                 Copyright line will be provided by the publisher
+June 4, 2019
+
+
+
+
+                                                                                                                                                                                                  A
+                                          10−1                                                             Normalized Magnitude
+                                                                                                           Relative Uncertainty                2               2        2
+                                                                                                                                                                           ± m            ± m
+                                                                                                                                                                                          2
+                                                                                                                                                                                                  B
+   Normalized Magnitude of Contribution
+
+
+
+                                          10−3
+
+                                          10−5
+                                                                              h/mRb: 0.62ppb (LKB-11)
+
+                                          10−7                                         g-2: 0.24ppb (Harvard-08)
+                                                                                                  h/mCs: 0.20ppb (Berkeley-18)                                                  |n+N
+                                               −9
+                                          10
+
+                                          10−11
+
+                                          10−13                                                                                                                                   |2n+N
+                                               −15
+                                          10
+                                                     α      α2        α3        α4       α5      µ, τ   Weak Hadron                                  |n
+                                                         Terms contributing to Electron Magnetic-Moment Anomaly
+
+
+
+
+                                                                                                                                   Position
+                                                                                                                                                                                  |–n–N
+                                                                                                                                                     |0
+Figure 2 Magnitude of contributions to the electron’s magnetic-                                                                                                                  |–N
+moment anomaly (a e, term /a e, total ), normalized relative to the                                                                                  T         T1'   T2'           T
+first order QED loop correction. Terms labeled from α to α5                                                                                                                                       C
+are contributions from mass-independent QED terms. Mass-                                                                                       1               1   BO       1                 1   D
+dependent QED contributions are all lumped together in the                                                                                           Time
+bar labeled µ, τ. Contributions from weak interaction as
+well as hadronic physics are also labeled accordingly. Blue
+                                                                                                                                  Figure 3 Simultaneous conjugate Ramsey-Bordé atom inter-
+bars show the magnitude and orange ones the uncertainty
+                                                                                                                                  ferometers with Bloch oscillations in the free falling frame. This
+(δa e, term /a e, total ). Dashed lines indicate the relative uncer-
+                                                                                                                                  figure is directly taken from reference [7].
+tainty of the three most accurate α-measurements to date.
+
+
+                                                                                                                                  launched via moving optical molasses [20]. The atoms
+that change the atomic state with 50% probability (“π/2-                                                                          are then further cooled to a few hundred nanokelvin with
+pulses"). Through measuring the interference fringes, we                                                                          Raman sideband cooling [21]. With 3 subsequent Raman
+can measure quantities entering the phase difference be-                                                                          transitions, we prepare cesium atoms into the |m F = 0〉
+tween the different paths. The Ramsey-Bordé atom inter-                                                                           Zeeman state of the cesium ground hyperfine state |F = 3〉
+ferometer is typically used to measure the recoil energy of                                                                       with a velocity spread σv < 0.1ħk/m Cs [22].
+an atom, and hence ħ/m At . It consists of four π/2 pulses                                                                            After two Bragg diffraction beam splitters, a Bloch os-
+that split and close interference paths [5–7].                                                                                    cillation sequence, and two final Bragg beam splitters, the
+                                                                                                                                  matter waves arrive at four output ports A-D (Fig. 3). The
+    The atom interferometer geometry used in our experi-
+                                                                                                                                  phase difference between the upper and the lower inter-
+ment is shown in Figure 3. It has included several methods
+                                                                                                                                  ferometer, measured through ellipse fitting techniques
+to increase the sensitivity and reduce systematic effects in
+                                                                                                                                  [23, 24], can be written as [25]
+addition to the standard Ramsey-Bordé atom interferom-
+eter. We use multi-photon Bragg diffraction as the beam                                                                           Φd = ∆φ1 − ∆φ2 = − 2nT ωm + 16n(n + N )ωr T
+splitter. This increase the total phase by a factor of 25
+                                                                                                                                                       + Φγ + Φsplitting + Φ0 + Φsys ,                (6)
+compared to the standard two-photon Raman transition
+[16, 17]. We also implement simultaneous conjugate in-                                                                            where n is the Bragg diffraction order (in our experi-
+terferometers (SCIs) to cancel common-mode noises, e.g.,                                                                          ment, n = 5); N is the Bloch oscillation order (typically,
+vibration, as well as the gravitational signal to the lead-                                                                       N = 125 − 200); T is the pulse separation time (shown
+ing order [18]. By accelerating the upper interferometer                                                                          in Figure 3, typically T = 5 ms - 80 ms). The frequency
+further upwards by up to 200 ħk, and vice versa for the                                                                           2ωm enters through the second pair of Bragg diffraction
+lower interferometer, using Bloch oscillations, we obtain                                                                         beam splitters. Beam splitters addressing the upper and
+another ∼ 60-fold gain in sensitivity [19]. Taken together,                                                                       the lower interferometers need to satisfy different reso-
+these methods allow us to demonstrate more than 12 mil-                                                                           nance conditions because of the Doppler effect from the
+lion radian measured phase and set a record for Ramsey-                                                                           relative motion of the atoms. They are generated with one
+Bordé interferometers.                                                                                                            common up-propagating laser at a frequency ω1 and two
+    The experiment is repeated every 2.4 seconds. At the                                                                          downward-propagating lasers at frequencies ω2 ± ωm . In
+beginning, cesium atoms are cooled inside a Magneto-                                                                              the experiment, we adjust ωm to the value that yields zero
+Optical Trap (MOT) and the cold atomic sample is                                                                                  phase difference Φd .
+
+
+
+
+Copyright line will be provided by the publisher                                                                                                                                                       3
+                                                                 C. Yu et al.: Atom-interferometry measurement of the fine structure constant
+
+
+
+
+   We also include small systematic phase shifts, to be dis-                         A                                                                                              B
+                                                                                                     3.5                                                                                0.3                           0.3
+                                                                                                                                                                   N=0
+cussed later in this paper: Φγ is the phase caused by accel-
+
+
+
+
+                                                                     Detected Fluorescence (arb. unit)
+                                                                                                                                                                                    0.15                            0.15
+                                                                                                                                                                                         0                             0
+                                                                                                         3
+
+eration gradients, such as the gravity gradient; Φsplitting is                                                                                                     N=25
+                                                                                                                                                                                    -0.15
+                                                                                                                                                                                     -0.3
+                                                                                                                                                                                                                    -0.15
+                                                                                                                                                                                                                     -0.3
+
+                                                                                                     2.5                                                                            -0.45                           -0.45
+the splitting phase due to the non-closure nature of our ge-                                                                                                       N=50              -0.6                            -0.6
+                                                                                                                                                                                       -0.22 -0.07 0.08 0.23 0.38      -0.22 -0.07 0.08 0.23 0.38
+
+ometry; Φ0 is the diffraction phase caused by Bragg diffrac-                                             2                                                                              0.3                           0.3
+
+                                                                                                                                                                   N=125            0.15                            0.15
+
+tion beam splitters; Φsys is the correction from other sys-                                          1.5
+                                                                                                                                                                                         0                             0
+                                                                                                                                                                                    -0.15                           -0.15
+                                                                                                                                                                   N=200
+tematic effects.                                                                                         1
+                                                                                                                                                                                     -0.3                            -0.3
+                                                                                                                                                                                    -0.45                           -0.45
+                                                                                                                  50   100   150       200     250   300    350   400    450
+    Additional techniques have been applied to further                                                                                       Time (ms)
+                                                                                                                                                                                     -0.6
+                                                                                                                                                                                       -0.22 -0.07 0.08 0.23 0.38
+                                                                                                                                                                                                                     -0.6
+                                                                                                                                                                                                                       -0.22 -0.07 0.08 0.23 0.38
+                                                                                     C
+improve the performance of the system. We steer the                                                      4
+
+
+                                                                                                         3
+Bragg beam directions to undo Earth’s rotation, thus zero
+                                                                                                         2
+
+the Coriolis effect on the atoms [26]. A laser beam with                                                 1
+
+
+opposite detuning is applied simultaneously with Bloch                                                   0
+
+
+oscillations to compensate the AC Stark shifts [27, 28].                                                 -1
+
+
+                                                                                                         -2
+Beams from a step-index optical fiber have substantial
+                                                                                                         -3
+
+non-Gaussian intensity tails [29], which will be reflected                                               -4
+                                                                                                              0                    5                       10                  15                    20                      25
+from the vacuum chamber wall, interact with the atoms                                                                                                                   Dataset #
+
+and cause decoherence and systematic shifts. To suppress
+this effect, beams for Bragg diffraction as well as Bloch
+oscillations first pass through an apodizing filter before         Figure 4 Data to characterize the system and to measure the
+they enter the vacuum chamber [7].                                 fine structure constant. (A) Detected fluorescence with various
+                                                                   Bloch oscillations orders. For visibility, an arbitrary offset is
+                                                                   applied for each trace. Data were taken at T = 5 ms. (B) A
+3 Data and data analysis                                           sample of interference ellipses used for the measurement. Data
+                                                                   were taken at n = 5, N = 125, T = 5, 20, 40, 80 ms. (C) Actual
+                                                                   α measurement data. Each point represents a measured value
+We collected data over a span of 7 months as shown in Fig-
+                                                                   of α from each dataset.The pink band represents the overall
+ure 4 (C). Each data point represents a dataset of roughly
+                                                                   ±1σ statistical error. These three figures are reproduced from
+one day of data. For each dataset, we alternate among
+                                                                   reference [7].
+several different pulse separation times T in order to can-
+cel the leading order Bragg diffraction phase Φ0 . (Higher-
+order influences arise from the atoms’ thermal motion rel-
+ative to the laser beam. They are estimated by our Monte-          for approximately one day yields such a “measurement"
+Carlo model and minimized by choosing the Bragg pulse              shown as one of the data points in Fig. 4 (C).
+intensity.) Most datasets have 6 different T s; 9 datasets             The final result is obtained by weighted averaging all
+have 3T s; and 4 datasets have 4 T s.                              28 measurements shown in Figure 4 (C). The overall sta-
+    Each cycle of experiment would produce a data trace            tistical uncertainty is 0.16 ppb. The reduced χ2 for the
+like those shown in Figure 4 (A). It provides interference         combined data is 1.2, with a p-value of 0.2, indicating that
+"fringes" as coordinates of a point on the ellipse shown           the data follows a normal distribution.
+in Figure 4 (B). The x axis is the normalized output of                To avoid bias, we followed a blind measurement pro-
+the lower interferometer and the y axis is the normalized          tocol, by which a random number was added to the laser
+output of the upper interferometer. The y contrast decays          wave number k. The random number was generated by a
+from 33% to 21% when T goes from 5 ms to 80 ms. This               colleague at a different institution, who was otherwise not
+loss of contrast mainly comes from thermal expansion of            involved in the experiment, and given to us as part of a
+the atom cloud [28].                                               compiled, obfuscated Matlab code. The random number
+   Repeating the experiment 60 times forms a “bin",                was revealed to us only at the end.
+through which a phase can be obtained by ellipse fitting
+techniques [23,24]. The measured phase of each bin is fed
+into a Levenberg-Marquardt algorithm to determine the              3.1 Systematic uncertainties
+mean value as well as the statistical uncertainty of ħ/m At .
+This allows for variations of the diffraction phase between        Table 1 gives an overview of the systematic effects that we
+the bins, but only one fit parameter is used for ħ/m At            have considered. The total systematic uncertainty is con-
+throughout the entire dataset. Repeating the experiment            trolled at 0.12 ppb level. Many systematic effects like the
+
+
+
+
+4                                                                                                                                                        Copyright line will be provided by the publisher
+June 4, 2019
+
+
+
+
+laser frequency, acceleration gradients caused by gravity         tern that led to random phase changes as the pulse sepa-
+and magnetic fields, beam alignment, density shifts, in-          ration time was varied. While hard to calculate quantita-
+dex of refraction from hot and cold atoms, and the Sagnac         tively, this effect can be reduced by adding an apodizing
+effect are commonly known in atom interferometers [30].           filter which gradually attenuates intensity far off the beam
+    The stated Gouy phase uncertainty includes any shifts         axis. The random phase variations caused by speckle is
+due to the fact that the laser beam is not a plane wave, in-      thus suppressed below 3 mrad. Experimentally we have
+cluding on-axis phase shifts (i.e., what is usually called the    observed residual phase as a function of pulse separa-
+Gouy phase) and off-axis shifts (sometimes called “wave-          tion time T (Supplementary Material of [7]). Based on the
+front curvature” phase). At the sub-ppb level, the model          residual phase statistical distribution, we estimated how
+needs to take into account that the spatial profile of the        much it may skew our fit in determination of α. Statistics
+beam is not an ideal Gaussian [7, 31]. Deviations from            shows it adds a 0.04 ppb systematic uncertainty.
+Gaussian shape include small-scale intensity variations                Because the effective wave number k of the last two
+arising from imperfection of optics. We use the gener-            beam splitters are different from the first two by δk =
+alized formula to estimate Gouy phase for an arbitrary            ± ω2cm , the interferometer is not exactly closed at the last
+beam                                                              pulse and a splitting phase will be introduced. This phase
+            Ã 2 !                                                 has been calculated to be [25]
+       1     ∇ E
+δk =     Re T                                               (7)                          v 0 g nT (3T + 2T10 + 2T20 )ωm
+      2k       E                                                  Φsplitting = − 2nT ωm      +
+                                                                                         c               c
+                                         ∂      ∂  2   2                                 ω  m
+where E is the electric field and ∇2T = ∂x 2 + ∂y 2 the trans-               − 4n 2 ωr T      ,                            (9)
+                                                                                         ωL
+verse Laplace operator for a beam propagating along the
+z−axis. So Gouy phase can be obtained by summing all              where g is the gravitational acceleration; v 0 is the initial
+shifts in the effective wave number k for each individual         velocity of the atom fountain at the first beam splitter; ωL
+pulse i                                                           is the angular frequency of laser; and all the other parame-
+                                    Ã 2 !                         ters are defined following Figure 3. This effect amounts to
+                          X 1        ∇ Ei                         a few ppb (e.g., -2.40 ppb for T = 80 ms and N = 125) and
+ΦGouy = 32n(n + N )ωr T           Re T                     (8)
+                                2      Ei                         is dynamically corrected by our data analysis algorithm.
+                           i 2k i
+                                                                  Since all parameters in the splitting phase could be deter-
+We have performed Monte Carlo simulation specifically             mined precisely, the overall systematic uncertainty of this
+for estimating this Gouy phase, based on intensity mea-           term is negligible.
+surements with a CCD beam profiler at the location where              Due to the multi-port nature, Bragg diffraction will
+beam splitting happens. The generalized Gouy phase can            lead to a diffraction phase Φ0 . Because Φ0 is mostly in-
+thus be determined to be (−2.60 ± 0.03) ppb in α.                 dependent of the pulse separation time T , this effect is
+    Bloch oscillations light shifts arise from the potential      eliminated at the leading order by alternating between dif-
+energy that the atoms have in the optical lattice while           ferent T s [19]. A dependence on T arises at higher order as
+undergoing Bloch oscillations. They are highly suppressed         the atoms move thermally relative to the laser beam [28].
+because of the symmetry of our SCIs and because the               This high-order effect is characterized by Monte Carlo sim-
+lattices are all driven by overlapped frequencies in the          ulation and causes a systematic uncertainty of 0.08 ppb
+same laser beam. The intensities are equalized to within          on α.
+2% as the frequencies are generated from the same laser               The error budget also includes an estimate for the ef-
+by driving an acousto-optical modulator with two radio            fects of a non-Gaussian temporal shape of the laser beams,
+frequencies of equal amplitude. The intensity balance is          and of parasitic interferometers [28].
+verified by observing the resulting interference pattern.
+    The speckle phase is an estimate for any residual un-
+certainties that arise from stray reflection of the laser         3.2 Small-scale intensity fluctuations
+beam by the walls of the vacuum chamber. A single-mode,
+step-index optical fiber delivers a Gaussian beam only            Stochastic intensity fluctuations over the cross-section of
+near the beam axis. Beyond a certain radius (typically at         the laser beam lead to local fluctuation of the photon mo-
+10% of peak intensity), the beam intensity drops more             mentum p z that are proportional to the two-dimensional
+slowly [29]. Thus, substantial intensity can be reflected off     Laplacian of the laser beam amplitude E , see Eq. (7). If the
+the vacuum chamber walls and interfere with the main              electric field E has a Gaussian profile, this equation repro-
+beam, causing an irregular spatial dependent speckle pat-         duces the usual Gouy phase of a Gaussian beam. It was
+
+
+
+
+Copyright line will be provided by the publisher                                                                             5
+                                                                                             C. Yu et al.: Atom-interferometry measurement of the fine structure constant
+
+
+
+
+                                                                                                                                                                      1.0
+                  Effect                              Remarks                δα/α(ppb)
+
+             Laser frequency                  real time monitoring           −0.24 ± 0.03
+          Acceleration gradient                 γ = (2256 ± 14) E            −1.79 ± 0.02                   2
+               Gouy phase                              N/A                   −2.60 ± 0.03
+                                                                                                                                                                      0.8
+            Beam alignment                    real time monitoring            0.05 ± 0.03
+       Bloch oscillations light shift                  N/A                   0.000 ± 0.002
+              Density shift                            N/A                   0.000 ± 0.003                  1
+           Index of refraction                         N/A                    0.00 ± 0.03
+           Speckle phase shift                         N/A                    0.00 ± 0.04                                                                             0.6
+
+
+
+
+                                                                                                   Y /mm
+              Sagnac effect                            N/A                   0.000 ± 0.001
+    Modulation frequency wavenumber                    N/A                   0.000 ± 0.001                  0
+        Thermal motion of atoms                        N/A                    0.00 ± 0.08
+        Non-Gaussian waveform                          N/A                    0.00 ± 0.03
+        Parasitic interferometers                      N/A                    0.00 ± 0.03                                                                             0.4
+
+
+       Total systematic uncertainty                     N/A                  −4.58 ± 0.12                  −1
+          Statistical uncentainty       h/mC s = 3.0023694721 × 10−9 m2 /s      ±0.16
+           Electron mass [8, 32]            m e = 5.4857990907 × 10−4 u        ±0.020
+             cesium mass [10]                mC s = 132.9054519615 u           ±0.030                                                                                 0.2
+           Rydberg constant [8]          R ∞ = 1.0973731568508 × 107 m−1       ±0.003
+                                                                                                           −2
+          Total uncertainty in α              α −1
+                                                     = 137.035999046           ±0.020
+
+
+                                                                                                                  −2      −1       0         1         2
+                                                                                                                                X /mm
+Table 1 Error budget of the fine-structure-constant measure-
+ment. Related measurements are listed in the second column.
+And relative systematic corrections and uncertainties in α are                                 Figure 5 A raw beam profile image taken by the CCD beam
+listed in the third column. 1 E= 10−9 s−2 . u is atomic mass unit.                             profiler
+
+
+
+                                                                                                 This effect can also be estimated by an analytical
+                                                                                               model, which we will present in the appendix.
+recently pointed out [33] that these fluctuations do not
+average out completely, since the probability P (I ) of an
+atom to take part in the atom interferometer is a function
+of the local beam intensity I . In particular, the efficiency
+                                                                                               4 Discussion
+of Bloch oscillations rises sharply with intensity near a
+                                                                                               Using our measurement, the Standard Model predicts the
+threshold intensity I c .
+                                                                                               electron’s gyromagnetic anomaly [12–14] as
+    To characterize this systematic shift, we construct a
+3D Monte Carlo simulation which uses actual beam pro-                                                           ge − 2
+                                                                                               a e (α) =               = 0.00115965218161(23).                       (10)
+files as inputs. The beam profiles are measured with a                                                            2
+CCD camera; for each atom position (corresponding to
+                                                                                               Comparing with the directly measured value [4] yields
+a specific Bragg or Bloch pulse), two images are taken
+(one for the up-going beam and one for the down-going                                          δa e = a e,meas − a e (α) = −0.88(0.36) × 10−12 .                     (11)
+beam). At each position 10 images are recorded and av-
+eraged, and there are 10 positions total. Fig. 5 shows a                                       This comparison has an error bar below the contribution
+typical raw image that we recorded. The 3D Monte Carlo                                         of 5th order QED to a e (0.45 × 10−12 ) for the first time.
+is similar to the one described in [28], and evaluates the                                     It also shows a 2.5 σ tension with the experiment mea-
+motion of a single atom as it interacts with each pulse,                                       sured anomaly. Based on frequentist statistics, our mea-
+calculating not only the complex amplitude for each rel-                                       surement indicates that the Standard Model by itself is
+evant momentum state, but also the local Gouy phase                                            not consistent with existing measurements at 99% confi-
+experienced by the atom at each pulse. The CCD images                                          dence level (C.L.). While this statistical tension is not large
+provide the 2D intensity profile of the beam for each pulse                                    enough to claim any discovery of new physics, it warrants
+in the simulation. The Monte Carlo can provide the es-                                         further investigation. It has been used to constrain scalar
+timated interferometer contrast; the images are filtered                                       and pseudoscalar particles [34].
+using a 5x5 pixel average to suppress the effect of pixel                                           In particular, this difference is opposite in sign to the
+noise (this filter is chosen to match the experimentally ob-                                   well-known ∼ 3σ difference between the prediction for
+served contrast). Thus the analysis yields the overall Gouy                                    the muon’s a µ and its measurement [35–37], for which
+phase experience by the atomic ensemble, including the                                         new theoretical models are appearing [38]. Nevertheless,
+on-axis contribution, off-axis contribution, and the effect                                    it is also possible to build models that can explain both
+of local variations.                                                                           anomalies [39, 40].
+
+
+
+
+6                                                                                                                          Copyright line will be provided by the publisher
+June 4, 2019
+
+
+
+
+4.1 Test dark-sector particles                                                                   Specifically, since in our experiment δa e is less than
+                                                                                            zero while dark photons lead to a positive δa e , the combi-
+A hypothetical dark photon with mass m A 0 would couple                                     nation of the Standard Model and dark photon theories
+to the Standard Model leptons through a Lagrangian [41,                                     alone is not compatible with the data at 99% C.L.. This
+42]                                                                                         means that if the experiment was repeated many times,
+                                                                                            we would expect less than 1 in 100 repetitions to result in
+L coupling = A 0µ f¯(cV γµ + c A γµ γ5 ) f ,
+                 X    f        f
+                                                   (12)
+                    f
+                                                                                            a positive δa e .
+                                                                                                 While this statement is easy to understand, it is not a
+where A 0µ and f are fields of the dark photon and leptons,                                 direct answer to the plain-language question: how likely is
+                                                   f         f
+respectively; γµ are Dirac matrices; cV and c A are vector                                  it that dark photons exist? It is still possible that such a sig-
+and axial vector coupling constants to lepton f . The cou-                                  nal is caused by fluctuation of the background. That’s the
+                 f
+pling constant cV is sometimes written as −e², where -e is                                  driving motivation for many new statistical methods like
+electron’s charge and ² the commonly used kinetic mixing                                    CLs or PCL to be developed and applied in high-energy
+parameter.                                                                                  physics community.
+    Based on QED, such couplings would lead to a nonzero
+shift in electron’s gyromagnetic anomaly δa e . We note
+that dark photons cause a δa e > 0, opposite to the sign                                    4.2.1 The CLs method
+measured in both our experiment and the rubidium mea-
+surement [6, 7]. Thus, a model consisting of the Standard                                   The CLs approach [43] defines a probability ratio CLs
+Model and dark photons of any mass mV or coupling cV
+                                                                                                                                                   δa   −δa
+is incompatible with the data at as high as 99% C.L. ac-                                            CLs+b P (µ̂ < δa e, obs |µ = δa e, th ) Φ(
+                                                                                                                                                e, obs   e, th
+                                                                                                                                                               )
+                                                                                                                                                     σ
+cording to frequentist statistics.                                                          CLs =        =                                 =      δa
+                                                                                                     CLb     P (µ̂ < δa e, obs |µ = 0)         Φ( e, obs )
+                                                                                                                                                        σ
+                                                                                                                                                            (14)
+4.2 Statistical methods for testing new particles
+                                                                                            where µ = 0 is the Standard Model prediction ("back-
+In order to compare our results with previous bounds                                        ground"). Φ(x) here is the cumulative distribution func-
+from other experiments, it is important to understand var-                                  tion of the standard normal distribution, i.e.
+                                                                                                          Z x
+ious statistical methods involved. In frequentist statistics,                                         1                 02
+
+which has been commonly used in low-energy experimen-                                       Φ(x) = p          d x 0 e −x /2 .                   (15)
+                                                                                                      2π −∞
+tal tests of fundamental physics, an event’s probability is
+defined by the frequency of its occurrence in a large num-                                  If this ratio CLs < β, we claim to rule out theory µ = δa e, th
+ber of trials. The high-energy physics community, how-                                      at the confidence level C.L.= 1 − β based on the CLs
+ever, has largely moved away from frequentist statistics                                    method. This statistics in our specific case is equivalent
+when deriving upper limits and uses methods known as                                        to Bayesian statistics with a flat prior.
+CLs or Power Constraint Limit (PCL) [43, 44] instead.                                           For Bayesian statistics, probability is interpreted based
+    In the context of our measurement, suppose there is a                                   on a prior knowledge of probability distribution. Accord-
+dark photon theory predicting one value for the electron’s                                  ing to Bayes’ theorem, the probability of theories giving µ
+magnetic-moment anomaly µ = δa e, th , while we observe                                     above a specified value δa e, th based on the prior knowl-
+another value µ̂ = δa e, obs , where δa e, obs < δa e, th . Under                           edge of our experiment observation is
+the frequentist paradigm, we can calculate a p-value p µ
+                                                                                              P (µ > δa e, th |µ̂ = δa e, obs )
+for the theory to be compatible with the experiment (as-
+suming a normal distribution of the data)                                                     P (µ̂ = δa e, obs |µ > δa e, th )P (µ > δa e, th )
+                                                                                            =P
+                                                                                              any δa≥0 P (µ̂ = δa e, obs |µ = δa)P (µ = δa)
+                                                       Z δae, obs                (µ̂−µ)2
+                                            1                                −
+p µ = P (µ̂ < δa e, obs |µ = δa e, th ) = p                         d µ̂ e         2σ2     . Φ( δae, obs −δae, th )
+                                           2πσ2         −∞                                             σ
+                                                                                            =       δa e, obs
+                                                                                                                    .                                       (16)
+                                                                             (13)               Φ( σ )
+
+where P (x|y) denotes the probability of x under the con-                                   where the prior knowledge that dark photon theories only
+dition of y. If p µ is less than a given boundary β, then we                                produce δa e > 0 has been used. (Namely, P (µ = δa) is a
+call the theory not consistent with the observation at a                                    uniform distribution for all δa > 0.) In the same way we
+confidence level C.L. = 1 − β.                                                              can define the confidence level of Bayesian’s statistics.
+
+
+
+
+Copyright line will be provided by the publisher                                                                                                              7
+                                                                                                                       C. Yu et al.: Atom-interferometry measurement of the fine structure constant
+
+
+
+
+                                         Frequentist C.L.=90%                                                            i.e., the probability that the alternative hypothesis is com-
+                                6        PCL (C.L.=90%, Mmin=16%)
+                                         PCL (C.L.=90%, Mmin=50%)
+                                                                                                                         patible with the experimental outcome. Here, the alterna-
+                                                                                                                         tive hypothesis is the Standard Model where µ0 = δa = 0.
+    Exclusion limit µlimit/σ
+
+
+                                         CLs/Bayesian (C.L.=95%)
+                                4
+                                         CLs/Bayesian (C.L.=90%)
+                                                                                                                         If a very unlikely signal is observed under the alternative
+                                2
+                                                                                                                         hypothesis, then the test indicates that we do not have
+                                0                                                                                        enough power to test the null hypothesis against the alter-
+                                                                                                                         native hypothesis.
+                               −2                                                                                             We now set a threshold M min by convention such that
+                               −4
+                                                                                                                         if the power is larger than this threshold, we apply frequen-
+                                           −4                −2               0           2                4             tist statistics as above. If the power is less than the thresh-
+                                                                   Observed signal µ̂/σ
+                                                                                                                         old, however, the null hypothesis cannot be excluded and
+                                                                                                                         we only use the minimum value of δa e, obs that satisfies
+                                                                                                                         M 0 (µ) = P (µ̂ < δa e, obs |µ = 0) > M min to set exclusion limit
+ Figure 6 Exclusion limits under various statistical methods
+                                                                                                                         for the null hypothesis. In this way, the exclusion limit
+                                                                                                                         µlimit is
+
+    10−2
+                                                                                                                                  
+                                                                     K → πνν                                                      σ(Φ−1 (M ) + Φ−1 (1 − β)), if µ̂ < σΦ−1 (M )
+                                                                                                                                             min                             min
+                                                                                                                         µlimit =
+                                                                                                                                   µ̂ + σΦ−1 (1 − β),        otherwise.
+                                      gµ − 2
+                                    2σ favored                                                BaBar 2017
+    10−3
+                                                          NA64                                                                                                                                (18)
+                                                          2017
+                                    ge − 2(LKB)
+
+
+
+
+
+                                                                        NA64 2018                                        where the null hypothesis with µ > µlimit would be ex-
+    10              −4                                             ge − 2                                                cluded at a confidence level of 1 − β. We have plotted
+                                                                  Berkeley
+                                                   ge − 2
+                                                             Frequentist 99% CL                                          exclusion limit as a function of observed signal shown in
+                                                  Berkeley
+                                                    PCL                                                                  Figure 6 based on frequentist statistics, CLs statistics and
+    10−5
+                                                                                                                         PCL statistics for comparison.
+                                                   10−2                      10−1                100             101
+                                                                          mV(GeV)
+
+
+                                                                                                                         4.2.3 Limits on dark photons under different statistical
+Figure 7 Excluded parameter space for dark photons as a                                                                        paradigms
+function of the dark-photon mass mV and kinetic mixing pa-
+rameter ². The green band is a 95% C.L. in which the muon                                                                Figure 7 shows limits on dark photons obtained from
+g − 2 is explained by a dark photon based on frequentist statis-                                                         our measurement based on PCL statistics compared with
+tics [8]. Constraints from BaBar were based on Bayesian limit/                                                           the frequentist statistics at 99% confidence level (C.L.).
+frequentist profile likelihood statistics at 90% C.L. [45]. The                                                          For PCL, we use 90% C.L. and M min = 16%. The figure
+profile likelihood method [46] is similar to CLs . Constraints from                                                      also shows limits obtained from accelerator experiments.
+rare kaon decay were obtained from BNL E787+E949 experi-                                                                 BaBar is searching for invisible decay of a dark photon pro-
+ments at 95% C.L. [47, 48]. Constraints from NA64 2017 and                                                               duced in e + e − collision at SLAC [45]; NA64 is searching
+NA64 2018 were based on CLs statistics at 90% C.L. [49, 50].                                                             dark photons that decay into e + e − pairs at the European
+Both electron g e − 2 for LKB and Berkeley were analyzed un-                                                             Organization for Nuclear Research (CERN) [49, 50]; E787
+der frequentist statistics at 99% C.L. [4, 6–8]. We have also                                                            and E949 are searching rare kaon decays at Brookhaven
+included the excluded region of the Berkeley result analyzed                                                             National Laboratory (BNL) [47, 48]. Finally, the figure also
+under PCL(M min = 16%) with 90% C.L.                                                                                     shows the excluded region based on previous α measure-
+                                                                                                                         ment at LKB [6] and 2σ preferred region of muon g µ − 2
+                                                                                                                         measurement [8, 42]. Note that an updated NA64 result
+                                                                                                                         coming out after our α measurement has also been in-
+4.2.2 Power-constrained limits (PCL)                                                                                     cluded for comparison [50].
+                                                                                                                             When comparing limits on dark photons, it should be
+In PCL [44], we define the “power" of the test with respect                                                              noted that limits obtained from α and the gyromagnetic
+to an alternative hypothesis µ0 as the function                                                                          anomaly do not depend on assumptions on branching ra-
+                                                                                                                         tios for the decay of dark photons. Tabletop experiments
+M µ0 (µ) = P (p µ < β|µ0 ),                                                                                    (17)      like ours are as competitive as major accelerator exper-
+
+
+
+
+8                                                                                                                                                   Copyright line will be provided by the publisher
+June 4, 2019
+
+
+
+
+iments in searching new physics beyond the Standard               an optical parametric amplifier (OPA) for 852 nm. This
+Model.                                                            laser has been partially demonstrated by the group of
+                                                                  Dave DeMille (Yale).
+
+
+5 Outlook
+
+Measuring α and a e is a particularly broad search for new        5.2 Offset Simultaneous Conjugate Interferometers
+physics; unlike in experiments looking for electric dipole            (OSCIs)
+moments (EDMs) [51, 52], for example, a new effect does
+not need to violate any Standard Model symmetries in
+order to show up in comparisons of α versus g e − 2. For          Another main systematic source is the gravity gradient.
+example, the existence of scalar and pseudoscalar bosons,         The fundamental tools of our experiment are the simulta-
+vector bosons ("dark photons, hidden-sector photons")             neous conjugate interferometers, which cancel the signal
+and axial-vector bosons would all be discoverable.                from gravity and vibrations (Figure 3). Since the two in-
+     The 2.5σ tension suggests that improved measure-             terferometers have a vertical offset relative to each other,
+ments of α and a e are in need. If both accuracies can            however, the cancellation of gravity is not perfect. A resid-
+be improved by an order of magnitude, we may not only             ual that is proportional the the gravity gradient γ = ∂g /∂z,
+resolve the 2.5σ tension, but also resolve the contribu-          where g is the acceleration of free fall and z the vertical
+tion from the weak interaction or even QED for tauon for          coordinate, remains.
+the first time. Furthermore, it also helps unveil the mys-
+tery behind the ∼ 3σ discrepancy found in the muon’s                 OSCI configuration will cancel signals from gravity
+gyromagnetic moment anomaly a µ [8]. If it is a real ef-          gradients. We can split the initial atom cloud into two with
+fect caused by new physics beyond the Standard Model,             Bragg diffraction, control the offset between them using
+it is expected to show up in the electron’s gyromagnetic          Bloch oscillations, and then construct two interferometers
+anomaly, scaled by the squared particle mass ratio at ∼ 50        based on these two clouds. The two interferometers will
+ppt.                                                              be separated by a vertical distance δz. Based on the phase
+                                                                  caused by gravity gradient [25], if we set it to δz = 2(n +
+                                                                  N )v r T /(3n), where v r = ħk/m At is the recoil velocity, the
+5.1 Pinpointing α with a large-radius beam                        sensitivity to the gravity gradient γ will vanish.
+
+As shown in Tab. 1, the non-Gaussian wavefront of the
+laser beam is one of the dominant error sources in this
+experiment. The relative systematic effects scale with            5.3 Independent Laser for Bloch Oscillations
+(λ/w 0 )2 (the squared ratio of the wavelength and the
+beam radius, which determines the flatness of the wave
+fronts) or (r c /w 0 )2 (the squared ratio of the atomic sample   For simplicity, we have so far used the same laser source
+radius and the beam radius, which determines intensity            for both Bragg diffraction and Bloch oscillations [7]. In
+variations across the sample) [7, 28].                            order to suppress decoherence due to single-photon scat-
+    A new experiment will take the control over the laser         tering, Bloch oscillations have to be operated at high sin-
+wavefronts to the extreme by performing atom interfer-            gle photon detuning (typically blue detuned by 14 GHz
+ometry with a large-radius beam, w 0 ≈ 25 mm waist, com-          or more). But Bragg diffraction doesn’t require such a
+pared with our current waist of 3 mm. This will suppress          large detuning. In order to unleash potential for both
+the leading systematic effects by almost two orders of mag-       Bragg diffraction and Bloch oscillations, we have recently
+nitude. An oversized beam tube having a radius of 10w 0 ,         demonstrated using an independent tapered amplifier
+having baffles to catch stray reflections, and an apodizing       to generate the Bloch-oscillation light. With this scheme,
+filter (to cut off the non-Gaussian tails of the beam) will       we could increase the single photon detuning for Bloch
+reduce stray light and speckle.                                   oscillations even further to suppress single photon scat-
+    To generate sufficient intensity, we must increase the        tering. And given the power capacity limited by the laser,
+laser power in proportion to the beam area. This has be-          running at a smaller detuning will enable us to expand
+come possible thanks to diode-pumped, pulsed Nd:YAG               Bragg beam size further or increase momentum transfer
+lasers that can be frequency-doubled and used to pump             for each individual Bragg beam splitter.
+
+
+
+
+Copyright line will be provided by the publisher                                                                               9
+                                                                C. Yu et al.: Atom-interferometry measurement of the fine structure constant
+
+
+
+
+5.4 Expected performance                                          Appendix: Analytical model of the effect of
+                                                                  small-scale intensity variations
+Key improvements will be reached in suppressing the ac-           To calculate the systematic effect, we average
+celeration gradient (by OSCIs), the effect of the laser beam
+                                                                                                                                            2
+(such as Gouy phase, wavefront curvature), effects of the             δk    1 〈κP (J )〉                      I                       1 ∇⊥ E
+                                                                  〈      〉= 2           ,                  J≡ ,            κ≡               ,                          (19)
+atom density such as the mean field shift and the index                k   k 〈P (J )〉                        I¯                      2 Ē
+of refraction of the cloud (as operation with a thick beam
+                                                                  where I = |E |2 is the intensity and P (J ) the intensity-
+allows operation with a dilute sample) and the thermal
+                                                                  dependent probability that an atom takes part in the in-
+motion of the atoms (as the thermal motion has to be
+                                                                  terferometer. We assume that J and κ are drawn from a
+compared with the beam diameter).
+                                                                  bivariate normal distribution
+                                                                                                                                     "                            #
+    We will increase the sensitivity by increasing the pulse                                                         −      1            (J −1)2    2
+                                                                                                                                                 + κ2 − σ σ J κ
+                                                                                                                                                         2ρ
+                                                                                                   1                     2(1−ρ 2 )          σ2     σκ    J κ
+separation time T to 500 ms. We also expect a 5-fold in-           f (J , κ) =                                  e                            J                        , (20)
+                                                                                   2πσ J σκ            1 − ρ2
+                                                                                                   p
+crease in atom number, as the thick beam will allow us
+to use the entire sample. Scaling the current statistical         whose covariance matrix is given by
+sensitivity of 0.2 ppb in a day by 80 ms/500 ms for the in-
+                                                                                Ã              !
+creased pulse separation  p time, by 1/2 for the increased                         σ2J ρσ J σκ
+diffraction order, by  1/   5 for the increased atom num-         cov (J , κ) =                  .                                                                     (21)
+                    p                                                             ρσ J σκ σ2κ
+ber, and down by 3/2 for the increased cycle time, we
+anticipate a statistical error of 0.008 ppb (α) in a day.         The parameters of the model can be determined by mea-
+                                                                  suring the autocorrelation function,
+   With such a setup, we expect to be able to measure
+                                                                                   1
+ħ/m Cs at a target accuracy of 0.02 ppb (ħ/m Cs ). Currently,     r E (d) =              〈[E (x) − Ē ][E ∗ (x + d) − Ē ]〉,                                           (22)
+the relative atomic masses are known to 0.068 ppb accu-                        Ē 2
+racy for cesium-133 and 0.03 ppb for the electron [10, 32].       where Ē = 〈E (x)〉. We define the spatial derivatives
+Thus, a 0.020-ppb measurement of ħ/m Cs would lead to
+about 0.039 ppb in α, limited by the cesium mass mea-             r E(2n) ≡ ∇2n
+                                                                             ⊥ r E (0),                                                                                (23)
+surement.
+                                                                  where ∇⊥ is the two-dimensional Laplacian on a beam
+                                                                  cross-section. The following results are obtained by inte-
+                                                                  gration by parts:
+                                                                              Ē 2 r E(0) = 〈E E ∗ 〉 − Ē 2 ≡ σ2E ,
+6 Acknowledgments
+                                                                  〈(E − Ē )∇2⊥ E 〉 = 〈E ∇2⊥ E 〉 = Ē 2 ∇2⊥ r E (0) ≡ Ē 2 r E(2) ,
+
+We thank R. Adhikari for keeping the random num-                         〈(∇2⊥ E )2 〉 = 〈E ∇2⊥ ∇2⊥ E ∗ 〉 = Ē 2 ∇4⊥ r E (0) ≡ E 02 r E(4) .                            (24)
+ber used in the blind analysis. We acknowledge help-              The elements of the covariance matrix Eq. (21) are thus
+ful discussions with S. Chu, P. Cladé, E. Copenhaver,
+S. Guellati-Khélifa, P. Hamilton, P.-C. Kuan, S.-Y. Lan,                     σ2J                      p                      r2
+                                                                  r E(0) =         ,          σκ = σ J r 4 /4,            ρ= p .                                       (25)
+M. Pospelov, O. Schwartz, T. Tait, and B. Taylor. This                        4                                               r4
+work was supported by the Alfred P. Sloan Foundation
+(grant BR-5044), the David and Lucile Packard Foun-               This allows us to determine σ J and σκ from the autocor-
+dation (grant 2009-34712), Jet Propulsion Laboratory              relation function: Since σ J = 2σE /Ē ,
+(grants 1458850, 1483242, 1531033, and 1553641), Na-                          (I − I 0 )2                 (E − E 0 )2
+                                                                  σ2J = 〈                        〉 = 4〈                     〉 = 4r E(0) ,
+tional Institute of Standards and Technology (award                                    I 02                   Ē 2
+60NANB9D9169), NSF (CAREER award PHY-1056620 and
+                                                                              1 £                      ¤ 1
+MRI award PHY-0923445), and the University of California          σ2κ =        〈(∇2⊥ E )2 〉 − 〈∇2⊥ E 〉2 = r E(4) ,                                                     (26)
+Office of the President (award 040219). We thank Philip                      4Ē 2                       4
+Schuster, Natalia Toro, Rouven Essig, Michael Williams,           where we have used that
+and Yotam Soreq for discussions about statistical meth-
+                                                                             Ï                         I
+ods.                                                              〈∇2⊥ E 〉 =    ∇⊥ · (∇⊥ E ) d 2 x = n̂ · ∇⊥ E d x = 0,                                                (27)
+                                                                                                                             s
+
+
+
+
+10                                                                                                        Copyright line will be provided by the publisher
+June 4, 2019
+
+
+
+
+which holds because ∇⊥ E goes to zero quickly enough.                                          To average 〈κP (J )〉 over all radii, we calculate
+                                                                                                           p           Z ∞
+Furthermore,
+                                                                                               〈κP (J )〉r = 2πρ 0 σκ ρ       r e g (r ) d r,
+                                                                                                                                     0
+                      E − Ē 1 ∇2 E     1
+ρσ J σκ = 〈2                        〉=      〈(E − Ē )∇2 E 〉 = r E(2) .                 (28)                     (e   −2r 2 /w 02
+                                                                                                                                    − J c )2       r2
+                        Ē 2 Ē        Ē 2                                                         g (r ) = −                                 −          .   (37)
+                                                                                                                           2σ2J                    2σ2c
+Therefore,
+                                                                                               We now study the argument g (r ) of the exponential func-
+                                                                                               tion. If σ J ¿ 1− J c , then e g (r ) will be sharply peaked at the
+                  Ã                         !
+                       4r E(0) r E(2)
+cov (J , κ) =                                   ,                                       (29)   maximum of g (r ) at r = r 0 . It is then sufficient to evaluate
+                        r E(2) r E(4) /4
+                                                                                               the integrand in this neighborhood. After a lengthy calcu-
+                                                                                               lation, which involves a Taylor expansion of the exponent
+where r 2 = r E(2) /r E(0) and r 4 = r E(4) /r E(0) .
+                                                                                               around r 0 , we find
+    From this model, the results in Ref. [33] can be repro-
+                                                                                                                           w2
+duced. They have assumed a flat-top beam intensity dis-                                        δk    σ J r E(2) w 02 4σ02c −1               1
+tribution and that P (J ) is Heaviside-shaped                                                     =                  Jc                   ³ ´−w 2 /4σ2c .     (38)
+                                                                                                k   16r (0) σ2c k 2                        1         0
+                                                                                                          E                          1−    Ic
+P (J ) = θ(J − J c ),                                                                   (30)
+                                                                                                   We determine the autocorrelation function from CCD
+where J c is a critical intensity. In this case, 〈δk/k〉 =                                      images. A ’spike’ at the origin (due to camera pixel noise) is
+A/(Bk 2 ) where                                                                                smoothed out using a 5-pixel-wide mean filter (the pixel
+                                                                                               pitch is 6.25 µm). The autocorrelation function is then
+                                σκ ρ
+    Z
+                                              2  2
+A = κP (J ) f (J , κ)d J d κ = p e −(J c −1) /(2σ J ) , (31)                                   fit to a 2D 4th-order polynomial using a least-squares
+                                 2π                                                            algorithm. The rms amplitude of the noise is about 0.65%
+                                                                                               of the beam intensity, and r I(2) = 2.44 × 10−9 /µm2 . With
+                                    Ã        !
+                              1       Jc − 1
+    Z
+B = P (J ) f (J , κ)d J d κ = erfc p           .        (32)                                   w 0 = 3.5 mm, I c = (0.85 ± 0.05)I 0 , and σc = 0.58 mm, we
+                              2         2σ J
+                                                                                               find the magnitude of this systematic effect to be −0.030±
+If we assume a Gaussian autocorrelation function,                                              0.019 ppb.
+
+                       − d2
+                            2                   −2r E(0)                  8r E(0)              Key words. Keywords.
+r E (d) = r E(0) e      2`      ,   r E(2) =               ,   r E(4) =             ,   (33)
+                                                    `2                     `4
+
+we obtain
+                                                                                               References
+ δk            σJ                     2    2
+〈 〉=−                    ´ e −(J c −1) /(2σ J ) .                                       (34)
+                                                                                                  [1] E. R. Williams, G. R. Jones, S. Ye, R. Liu, H. Sasaki, P. T.
+                  ³
+  k   k 2 `2 erfc pcJ −1
+                                     2σ J                                                             Olsen, W. D. Phillips, and H. P. Layer IEEE Transac-
+                                                                                                      tions on Instrumentation and Measurement 38(2),
+If we insert, e.g., ` = 180 µm, σ J = 0.01, and J c = 0.8, we                                         233–237 (1989).
+obtain 〈δk/k〉 = −1.5 × 10−96 . The model of a constant                                            [2] A. M. Jeffery, R. E. Elmquist, L. H. Lee, J. Q. Shields,
+beam intensity is too optimistic, as the influence of in-                                             and R. F. Dziuba IEEE Transactions on Instrumenta-
+tensity noise will rise sharply when the beam intensity                                               tion and Measurement 46(2), 264–268 (1997).
+                                                                                                  [3] R. S. Van Dyck, P. B. Schwinberg, and H. G. Dehmelt
+I 0 approaches the critical intensity I c at a certain radius
+                                                                                                      Phys. Rev. Lett. 59, 26–29 (1987).
+from the center of the beam.                                                                      [4] D. Hanneke, S. Fogwell, and G. Gabrielse Phys. Rev.
+     For a more realistic model, consider a laser beam with                                           Lett. 100, 120801 (2008).
+a Gaussian envelope,                                                                              [5] A. Wicht, J. M. Hensley, E. Sarajlic, and S. Chu Phys-
+                                                                                                      ica Scripta 2002, 82 (2002).
+                  2     2
+J (r ) = e −2r /w 0 ,                                                                   (35)      [6] R. Bouchendira, P. Cladé, S. Guellati-Khélifa, F. m. c.
+                                                                                                      Nez, and F. m. c. Biraben Phys. Rev. Lett. 106, 080801
+                                                                                                      (2011).
+where J is normalized to the peak intensity in the middle
+                                                                                                  [7] R. H. Parker, C. Yu, W. Zhong, B. Estey, and H. Müller
+of the beam. We assume that the fractional amplitude
+                                                                                                      Science 360(6385), 191–195 (2018).
+noise in the laser beam is constant over the beam. We also                                        [8] P. J. Mohr, D. B. Newell, and B. N. Taylor Rev. Mod.
+assume Gaussian distribution of atoms,                                                                Phys. 88, 035009 (2016).
+              2         2
+                                                                                                  [9] E. Krüger, W. Nistler, and W. Weirauch Metrologia
+ρ = ρ 0 e −r /2σc .                                                                     (36)          35(3), 203 (1998).
+
+
+
+
+Copyright line will be provided by the publisher                                                                                                               11
+                                                                  C. Yu et al.: Atom-interferometry measurement of the fine structure constant
+
+
+
+
+ [10] G. Audi, F. Kondev, M. Wang, B. Pfeiffer, X. Sun,               [35] G. W. Bennett and et al. Phys. Rev. D 73, 072003
+      J. Blachot, and M. MacCormick Chinese Physics                        (2006).
+      C 36(12), 1157 (2012).                                          [36] G. W. Bennett and et al. Phys. Rev. D 73(Apr), 072003
+ [11] S. Y. Lan, P. C. Kuan, B. Estey, D. English, J. M. Brown,            (2006).
+      M. A. Hohensee, and H. Müller Science 339(6119),                [37] C. Patrignani and P. D. Group Chinese Physics C
+      554–557 (2013).                                                      40(10), 100001 (2016).
+ [12] T. Aoyama, M. Hayakawa, T. Kinoshita, and M. Nio                [38] H. B. Meyer and H. Wittig ArXiv e-prints 1807.09370
+      Phys. Rev. Lett. 109, 111807 (2012).                                 (2018).
+ [13] T. Aoyama, M. Hayakawa, T. Kinoshita, and M. Nio                [39] H. Davoudiasl and W. J. Marciano ArXiv e-prints
+      Phys. Rev. D 91, 033006 (2015).                                      1806.10252 (2018).
+ [14] T. Aoyama, M. Hayakawa, T. Kinoshita, and M. Nio                [40] A. Crivellin, M. Hoferichter, and P. Schmidt-
+      Phys. Rev. D 96, 019901 (2017).                                      Wellenburg ArXiv e-prints 1807.11484 (2018).
+ [15] M. Kasevich and S. Chu Phys. Rev. Lett. 67, 181–184             [41] Y. Kahn, G. Krnjaic, S. Mishra-Sharma, and T. M. P.
+      (1991).                                                              Tait Journal of High Energy Physics 2017(5), 2
+ [16] H. Müller, S. w. Chiow, S. Herrmann, and S. Chu                      (2017).
+      Phys. Rev. Lett. 102, 240403 (2009).                            [42] H. Davoudiasl, H. S. Lee, and W. J. Marciano Phys.
+ [17] H. Müller, S. w. Chiow, Q. Long, S. Herrmann, and                    Rev. D 89, 095006 (2014).
+      S. Chu Phys. Rev. Lett. 100, 180405 (2008).                     [43] A. L. Read Journal of Physics G: Nuclear and Particle
+ [18] S. w. Chiow, S. Herrmann, S. Chu, and H. Müller                      Physics 28(10), 2693 (2002).
+      Phys. Rev. Lett. 103, 050402 (2009).                            [44] G. Cowan, K. Cranmer, E. Gross, and O. Vitells ArXiv
+ [19] B. Estey, C. Yu, H. Müller, P. C. Kuan, and S. Y. Lan                e-prints 1105.3166 (2011).
+      Phys. Rev. Lett. 115, 083002 (2015).                            [45] J. P. Lees and et al. Phys. Rev. Lett. 119, 131804
+ [20] E. L. Raab, M. Prentiss, A. Cable, S. Chu, and D. E.                 (2017).
+      Pritchard Phys. Rev. Lett. 59, 2631–2634 (1987).                [46] W. A. Rolke, A. M. López, and J. Conrad Nuclear In-
+ [21] V. Vuletić, C. Chin, A. J. Kerman, and S. Chu Phys.                 struments and Methods in Physics Research Section
+      Rev. Lett. 81, 5768–5771 (1998).                                     A: Accelerators, Spectrometers, Detectors and Asso-
+ [22] M. Kasevich, D. S. Weiss, E. Riis, K. Moler, S. Kasapi,              ciated Equipment 551(2), 493 – 503 (2005).
+      and S. Chu Phys. Rev. Lett. 66(May), 2297–2300                  [47] S. Adler and et al. Phys. Rev. Lett. 88, 041803 (2002).
+      (1991).                                                         [48] A. V. Artamonov and et al. Phys. Rev. D 79, 092004
+ [23] G. T. Foster, J. B. Fixler, J. M. McGuirk, and M. A.                 (2009).
+      Kasevich Opt. Lett. 27(11), 951–953 (2002).                     [49] D. Banerjee and et al. Phys. Rev. Lett. 118, 011802
+ [24] A. Fitzgibbon, M. Pilu, and R. B. Fisher IEEE Trans.                 (2017).
+      Pattern Anal. Mach. Intell. 21(5), 476–480 (1999).              [50] D. Banerjee and et al. Phys. Rev. D 97, 072002
+ [25] C. Yu, Measuring the fine structure constant with                    (2018).
+      a state-of-the-art atom interferometer, phdthesis,              [51] T. A. Collaboration, J. Baron, W. C. Campbell, D. De-
+      University of California, Berkeley, 2018.                            Mille, J. M. Doyle, G. Gabrielse, Y. V. Gurevich, P. W.
+ [26] S. Y. Lan, P. C. Kuan, B. Estey, P. Haslinger, and                   Hess, N. R. Hutzler, E. Kirilov, I. Kozyryev, B. R.
+      H. Müller Phys. Rev. Lett. 108, 090402 (2012).                       O’Leary, C. D. Panda, M. F. Parsons, E. S. Petrik,
+ [27] T. Kovachy, P. Asenbaum, C. Overstreet, C. A. Don-                   B. Spaun, A. C. Vutha, and A. D. West Science
+      nelly, S. M. Dickerson, A. Sugarbaker, J. M. Hogan,                  343(6168), 269–272 (2014).
+      and M. A. Kasevich Nature 528(12), 530 EP – (2015).             [52] W. B. Cairncross, D. N. Gresh, M. Grau, K. C. Cossel,
+ [28] R. H. Parker, C. Yu, B. Estey, W. Zhong, E. Huang,                   T. S. Roussy, Y. Ni, Y. Zhou, J. Ye, and E. A. Cornell
+      and H. Müller Phys. Rev. A 94, 053618 (2016).                        Phys. Rev. Lett. 119(Oct), 153001 (2017).
+ [29] V. Trudel and Y. St-Amant Appl. Opt. 48(26), 4851–
+      4857 (2009).
+ [30] P. Cladé, E. de Mirandes, M. Cadoret, S. Guellati-
+      Khélifa, C. Schwob, F. m. c. Nez, L. Julien, and F. m. c.
+      Biraben Phys. Rev. A 74, 052109 (2006).
+ [31] S. Bade, L. Djadaojee, M. Andia, P. Cladé, and
+      S. Guellati-Khélifa ArXiv e-prints 1712.04023 (2017).
+ [32] S. Sturm, F. Köhler, J. Zatorski, A. Wagner, Z. Har-
+      man, G. Werth, W. Quint, C. H. Keitel, and K. Blaum
+      Nature 506, 467 (2014).
+ [33] S. Bade, L. Djadaojee, M. Andia, P. Cladé, and
+      S. Guellati-Khelifa Phys. Rev. Lett. 121(Aug), 073603
+      (2018).
+ [34] A. Berlin, N. Blinov, G. Krnjaic, P. Schuster, and
+      N. Toro ArXiv e-prints 1807.01730 (2018).
+
+
+
+
+12                                                                                             Copyright line will be provided by the publisher
+

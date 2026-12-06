@@ -1,0 +1,17 @@
+windows: 22  Lmax range 2.03 2.77
+s^2@100      first 0.0307 | windows Lmax>2.6: mean 0.0491 sd 0.0031 (n=13) | spearman vs Lmax +0.82 p 0.000 | slope/unit Lmax +0.0269
+s^2@1000     first 0.0065 | windows Lmax>2.6: mean 0.0122 sd 0.0017 (n=13) | spearman vs Lmax +0.89 p 0.000 | slope/unit Lmax +0.0111
+1[s<0.5]@100 first 0.5487 | windows Lmax>2.6: mean 0.6776 sd 0.0306 (n=13) | spearman vs Lmax +0.48 p 0.022 | slope/unit Lmax +0.1534
+1[s<0.5]@1000 first 0.3349 | windows Lmax>2.6: mean 0.5133 sd 0.0472 (n=13) | spearman vs Lmax +0.71 p 0.000 | slope/unit Lmax +0.2772
+1[s>1.5]@100 first 0.3766 | windows Lmax>2.6: mean 0.4688 sd 0.0154 (n=13) | spearman vs Lmax +0.86 p 0.000 | slope/unit Lmax +0.1369
+1[s>1.5]@1000 first 0.2602 | windows Lmax>2.6: mean 0.3084 sd 0.0347 (n=13) | spearman vs Lmax +0.45 p 0.034 | slope/unit Lmax +0.0801
+s@100        first 0.0125 | windows Lmax>2.6: mean 0.0124 sd 0.0016 (n=13) | spearman vs Lmax +0.12 p 0.587 | slope/unit Lmax +0.0001
+s@1000       first 0.0012 | windows Lmax>2.6: mean 0.0014 sd 0.0002 (n=13) | spearman vs Lmax +0.37 p 0.093 | slope/unit Lmax +0.0002
+-- small windows (9000 spacings), B=100 only
+  start #1000: t~5910 Lmax 1.57 {'s^2': np.float64(0.019), '1[s<0.5]': np.float64(0.594), '1[s>1.5]': np.float64(0.323), 's': np.float64(0.011)}
+  start #10000: t~13633 Lmax 1.76 {'s^2': np.float64(0.022), '1[s<0.5]': np.float64(0.516), '1[s>1.5]': np.float64(0.365), 's': np.float64(0.01)}
+  start #100000: t~77927 Lmax 2.16 {'s^2': np.float64(0.04), '1[s<0.5]': np.float64(0.628), '1[s>1.5]': np.float64(0.468), 's': np.float64(0.015)}
+  start #1000000: t~602735 Lmax 2.63 {'s^2': np.float64(0.047), '1[s<0.5]': np.float64(0.802), '1[s>1.5]': np.float64(0.488), 's': np.float64(0.01)}
+  start #1990000: t~1129089 Lmax 2.78 {'s^2': np.float64(0.052), '1[s<0.5]': np.float64(0.725), '1[s>1.5]': np.float64(0.438), 's': np.float64(0.012)}
+CUE N=50: nn spacing corr -0.3091 (var s 0.1805, n spacings 40000)
+CUE N=200: nn spacing corr -0.3087 (var s 0.1811, n spacings 40000)

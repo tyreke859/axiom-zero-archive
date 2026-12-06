@@ -1,0 +1,83 @@
+bioRxiv preprint doi: https://doi.org/10.1101/2023.06.23.546249; this version posted June 30, 2023. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
+                                       made available under a CC-BY-NC-ND 4.0 International license.
+
+
+
+
+          An adversarial collaboration to critically evaluate theories of
+                                 consciousness
+     Cogitate Consortium, Oscar Ferrante1§, Urszula Gorska-Klimowska2§, Simon Henin3§,
+             Rony Hirschhorn4§, Aya Khalaf5§, Alex Lepauvre6,7§, Ling Liu8,9§, David
+       Richter7,10,11§, Yamil Vidal7§, Niccolò Bonacchi12,13, Tanya Brown6, Praveen Sripad6,
+       Marcelo Armendariz14,15, Katarina Bendtz14,15, Tara Ghafari1, Dorottya Hetenyi1,16, Jay
+      Jeschke3, Csaba Kozma2,17, David R. Mazumder14, Stephanie Montenegro3, Alia Seedat3,
+    Abdelrahman Sharafeldin18, Shujun Yang19, Sylvain Baillet20, David J. Chalmers21, Radoslaw
+    M. Cichy22,23,24, Francis Fallon25, Theofanis I. Panagiotaropoulos26, Hal Blumenfeld5, Floris P
+     de Lange7, Sasha Devore3, Ole Jensen1, Gabriel Kreiman14,15, Huan Luo8, Melanie Boly2,27,
+     Stanislas Dehaene26,28, Christof Koch29, Giulio Tononi2, Michael Pitts*30, Liad Mudrik*4,31,
+                                            Lucia Melloni*3,6
+
+
+    1Centre for Human Brain Health, School of Psychology, University of Birmingham, Birmingham,
+    B15 2TT, UK
+    2Department of Psychiatry, University of Wisconsin-Madison, Madison, WI, 53719, USA
+    3Department of Neurology, New York University Grossman School of Medicine, New York, NY,
+    10016, USA
+    4Sagol School of Neuroscience, Tel Aviv University, Tel Aviv, 6997801, Israel
+    5Department of Neurology, Yale School of Medicine, New Haven, CT, 06510, USA
+    6Neural Circuits, Consciousness and Cognition Research Group, Max Planck Institute for Empirical
+    Aesthetics, Frankfurt am Main, 60322, Germany
+    7Donders Institute for Brain, Cognition and Behaviour, Radboud University Nijmegen, Nijmegen,
+    6500 HB, the Netherlands
+    8School of Psychological and Cognitive Sciences, Peking University, Beijing, 100871, China
+    9School of Communication Science, Beijing Language and Culture University, Beijing, 100083,
+    China
+    10Department of Experimental and Applied Psychology, Vrije Universiteit Amsterdam,
+    Amsterdam, 1081 BT, the Netherlands
+    11Institute for Brain and Behavior Amsterdam (iBBA), Amsterdam, 1081 BT, the Netherlands
+    12Champalimaud Research, Lisbon, 1400-038, Portugal
+    13William James Center for Research, ISPA - Instituto Universitário, Lisbon, 1149-041, Portugal
+    14Boston Children's Hospital, Harvard Medical School, Boston, MA, 02115, USA
+    15Center for Brains, Minds and Machines, Cambridge, MA, 02139, USA
+    16Wellcome Centre for Human Neuroimaging, University College London (UCL), London WC1N
+    3AR, UK
+    17Newcastle University, Newcastle upon Tyne, NE4 5TG, UK
+    18Georgia Institute of Technology, Atlanta, GA, 30318, USA
+    19Department of Psychology, University of Amsterdam, Amsterdam, 1018 WT, the Netherlands
+    20Montreal Neurological Institute, McGill University, Montreal, QC, H3A 2B4, Canada
+    21Department of Philosophy, New York University, New York, NY, 10003, USA
+    22Department of Education and Psychology, Freie Universität Berlin, Berlin, 14195, Germany
+    23Berlin School of Mind and Brain, Faculty of Philosophy, Humboldt-Universität zu Berlin, Berlin,
+    10117, Germany
+    24Bernstein Center for Computational Neuroscience Berlin, Berlin, 10115, Germany
+    25Philosophy Department, St. John’s University, Queens, NY, 11439, USA
+    26Cognitive Neuroimaging Unit, Commissariat à l’Energie Atomique (CEA), Institut National de la
+    Santé et de la Recherche Médicale (INSERM), Gif-sur-Yvette, 91191, France
+    27Department of Neurology, University of Wisconsin-Madison, Madison, WI, 53726, USA
+    28Collège de France, Université Paris-Sciences-Lettres (PSL), Paris, 75005, France
+    29MindScope Program, Allen Institute, Seattle, WA, 98109, USA
+
+
+
+
+                                                                                                                                       1
+bioRxiv preprint doi: https://doi.org/10.1101/2023.06.23.546249; this version posted June 30, 2023. The copyright holder for this preprint
+(which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
+                                       made available under a CC-BY-NC-ND 4.0 International license.
+
+
+
+
+    30Psychology Department, Reed College, Portland, OR, 97202, USA
+    31School of Psychological Sciences, Tel Aviv University, Tel Aviv, 69978, Israel
+
+
+    §Equally contributing co-first authors
+    *Equally contributing co-senior authors
+
+
+
+
+                                                                                                                                       2
+

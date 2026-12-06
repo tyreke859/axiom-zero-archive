@@ -1,0 +1,592 @@
+{
+  "decision_rule": "PASS iff MAD<=0.012; MARGINAL if MAD<=0.015; else FAIL. \u03c7\u00b2 \u03b1=0.05 df=8 secondary.",
+  "energy_formula": "E_joules = 10**(4.8 + 1.5*M)  [USGS/Gutenberg\u2013Richter conventional]",
+  "n_quakes": 37195,
+  "n_countries": 217,
+  "n_codata": 322,
+  "mag_decimal_place_counts": {
+    "0": 2337,
+    "1": 34737,
+    "2": 120,
+    "13": 1
+  },
+  "n_distinct_log10E_frac_1e-6": 81,
+  "results": [
+    {
+      "name": "USGS earthquake energies (M\u22654.5, 2020\u20132024, E=10^(4.8+1.5M) J)",
+      "N": 37195,
+      "counts": [
+        10048,
+        1983,
+        11162,
+        215,
+        8500,
+        140,
+        5004,
+        141,
+        2
+      ],
+      "obs_props": [
+        0.270144,
+        0.053314,
+        0.300094,
+        0.00578,
+        0.228525,
+        0.003764,
+        0.134534,
+        0.003791,
+        5.4e-05
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 35404.47815076669,
+      "df": 8,
+      "p_chi2": 0.0,
+      "chi2_reject_005": true,
+      "MAD": 0.08912038223344129,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "n_events=37195; mag[4.50,8.20]; log10E[11.55,17.10]; reported-mag decimal-place counts={0: 2337, 1: 34737, 2: 120, 13: 1}; n_unique_M_rounded_3dp=97"
+    },
+    {
+      "name": "Synthetic continuous GR energies (b=1, M\u2208[4.5,8.5], same n; contrast)",
+      "N": 37195,
+      "counts": [
+        8736,
+        3577,
+        4806,
+        6104,
+        4376,
+        3175,
+        2561,
+        2092,
+        1768
+      ],
+      "obs_props": [
+        0.23487,
+        0.096169,
+        0.129211,
+        0.164108,
+        0.11765,
+        0.085361,
+        0.068853,
+        0.056244,
+        0.047533
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 4609.23800297357,
+      "df": 8,
+      "p_chi2": 0.0,
+      "chi2_reject_005": true,
+      "MAD": 0.03246269701302651,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "same energy map; continuous M removes catalog 0.1-mag quantization"
+    },
+    {
+      "name": "USGS magnitudes themselves (contrast; narrow range)",
+      "N": 37195,
+      "counts": [
+        0,
+        0,
+        0,
+        28518,
+        8026,
+        583,
+        65,
+        3,
+        0
+      ],
+      "obs_props": [
+        0.0,
+        0.0,
+        0.0,
+        0.766716,
+        0.215782,
+        0.015674,
+        0.001748,
+        8.1e-05,
+        0.0
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 210439.40996455995,
+      "df": 8,
+      "p_chi2": 0.0,
+      "chi2_reject_005": true,
+      "MAD": 0.17920141966168654,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "values live in ~[4.5,9]; first digit almost always 4\u20138"
+    },
+    {
+      "name": "World Bank country populations 2023 (non-aggregate countries)",
+      "N": 217,
+      "counts": [
+        68,
+        36,
+        30,
+        16,
+        25,
+        16,
+        8,
+        10,
+        8
+      ],
+      "obs_props": [
+        0.313364,
+        0.165899,
+        0.138249,
+        0.073733,
+        0.115207,
+        0.073733,
+        0.036866,
+        0.046083,
+        0.036866
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 7.608318578890408,
+      "df": 8,
+      "p_chi2": 0.47263427482162834,
+      "chi2_reject_005": false,
+      "MAD": 0.015212494986930197,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "n=217; range[9816,1438069596]; API lastupdated=2026-10-08; MAD sits at Nigrini marginal/nonconformity border"
+    },
+    {
+      "name": "CODATA 2022 fundamental constants (allascii.txt published values)",
+      "N": 355,
+      "counts": [
+        126,
+        65,
+        32,
+        29,
+        30,
+        25,
+        11,
+        18,
+        19
+      ],
+      "obs_props": [
+        0.35493,
+        0.183099,
+        0.090141,
+        0.08169,
+        0.084507,
+        0.070423,
+        0.030986,
+        0.050704,
+        0.053521
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 12.939031551550798,
+      "df": 8,
+      "p_chi2": 0.1139646306824692,
+      "chi2_reject_005": false,
+      "MAD": 0.017216020506858002,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "n=355 incl 33 negatives (first digit of |value|); MAD=0.017216"
+    },
+    {
+      "name": "Control A: Uniform(1, 1e6) iid (null; should FAIL)",
+      "N": 20000,
+      "counts": [
+        2238,
+        2228,
+        2127,
+        2264,
+        2207,
+        2222,
+        2202,
+        2233,
+        2279
+      ],
+      "obs_props": [
+        0.1119,
+        0.1114,
+        0.10635,
+        0.1132,
+        0.11035,
+        0.1111,
+        0.1101,
+        0.11165,
+        0.11395
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 8189.667466121122,
+      "df": 8,
+      "p_chi2": 0.0,
+      "chi2_reject_005": true,
+      "MAD": 0.06053555362843609,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "generative: X~Unif(1,1e6)"
+    },
+    {
+      "name": "Control B: Log-uniform 10^U, U~Unif(0,6) (should PASS by construction)",
+      "N": 20000,
+      "counts": [
+        5955,
+        3515,
+        2525,
+        1963,
+        1602,
+        1365,
+        1135,
+        980,
+        960
+      ],
+      "obs_props": [
+        0.29775,
+        0.17575,
+        0.12625,
+        0.09815,
+        0.0801,
+        0.06825,
+        0.05675,
+        0.049,
+        0.048
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 6.5827159594041635,
+      "df": 8,
+      "p_chi2": 0.5822480647172432,
+      "chi2_reject_005": false,
+      "MAD": 0.0015590498099401033,
+      "mad_verdict": "close conformity",
+      "decision_MAD_le_0.012": "PASS",
+      "notes": "generative: exact Benford mantissas in continuum limit"
+    },
+    {
+      "name": "Control C: Product of 12 iid Unif(1,2) (predicted PASS; span check)",
+      "N": 20000,
+      "counts": [
+        7128,
+        2737,
+        1741,
+        1495,
+        1466,
+        1465,
+        1415,
+        1326,
+        1227
+      ],
+      "obs_props": [
+        0.3564,
+        0.13685,
+        0.08705,
+        0.07475,
+        0.0733,
+        0.07325,
+        0.07075,
+        0.0663,
+        0.06135
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 982.4500295615001,
+      "df": 8,
+      "p_chi2": 0.0,
+      "chi2_reject_005": true,
+      "MAD": 0.023371389937702755,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "log10(X) span=2.21 decades [0.87,3.08]"
+    },
+    {
+      "name": "Control C2: Product of 40 iid Unif(0.5,2) (multiplicative, wide span)",
+      "N": 20000,
+      "counts": [
+        6003,
+        3569,
+        2501,
+        1946,
+        1558,
+        1364,
+        1151,
+        1032,
+        876
+      ],
+      "obs_props": [
+        0.30015,
+        0.17845,
+        0.12505,
+        0.0973,
+        0.0779,
+        0.0682,
+        0.05755,
+        0.0516,
+        0.0438
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 3.421022376296008,
+      "df": 8,
+      "p_chi2": 0.9052319192351761,
+      "chi2_reject_005": false,
+      "MAD": 0.0010134842777706457,
+      "mad_verdict": "close conformity",
+      "decision_MAD_le_0.012": "PASS",
+      "notes": "log10(X) span=8.15 decades [-1.80,6.35]"
+    },
+    {
+      "name": "Control D: Uniform(150,200) narrow (should FAIL; preferred scale)",
+      "N": 20000,
+      "counts": [
+        20000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "obs_props": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "benford": [
+        0.30103,
+        0.176091,
+        0.124939,
+        0.09691,
+        0.079181,
+        0.066947,
+        0.057992,
+        0.051153,
+        0.045757
+      ],
+      "chi2": 46438.56189774724,
+      "df": 8,
+      "p_chi2": 0.0,
+      "chi2_reject_005": true,
+      "MAD": 0.1553266676302264,
+      "mad_verdict": "nonconformity",
+      "decision_MAD_le_0.012": "FAIL",
+      "notes": "analogue of bounded anthropometric data"
+    }
+  ],
+  "codata_sanity_first_value": 7294.29954171,
+  "codata_labels_sample": [
+    "alpha particle-electron mass ratio",
+    "alpha particle mass",
+    "alpha particle mass energy equivalent",
+    "alpha particle mass energy equivalent in MeV",
+    "alpha particle mass in u"
+  ],
+  "extras": {
+    "codata_total": 355,
+    "codata_parsed": 322,
+    "codata_skipped": 33,
+    "skip_reasons_sample": [
+      [
+        "nomatch",
+        "deuteron-electron mag. mom. ratio                           -4.664 345 550 e-4  "
+      ],
+      [
+        "nomatch",
+        "deuteron-neutron mag. mom. ratio                            -0.448 206 52       "
+      ],
+      [
+        "nomatch",
+        "electron charge to mass quotient                            -1.758 820 008 38 e1"
+      ],
+      [
+        "nomatch",
+        "electron-deuteron mag. mom. ratio                           -2143.923 4921      "
+      ],
+      [
+        "nomatch",
+        "electron g factor                                           -2.002 319 304 360 9"
+      ],
+      [
+        "nomatch",
+        "electron mag. mom.                                          -9.284 764 6917 e-24"
+      ],
+      [
+        "nomatch",
+        "electron mag. mom. to Bohr magneton ratio                   -1.001 159 652 180 4"
+      ],
+      [
+        "nomatch",
+        "electron mag. mom. to nuclear magneton ratio                -1838.281 971 877   "
+      ],
+      [
+        "nomatch",
+        "electron-proton mag. mom. ratio                             -658.210 687 89     "
+      ],
+      [
+        "nomatch",
+        "electron to shielded proton mag. mom. ratio                 -[phone redacted]       "
+      ],
+      [
+        "nomatch",
+        "helion g factor                                             -4.255 250 6995     "
+      ],
+      [
+        "nomatch",
+        "helion mag. mom.                                            -1.074 617 551 98 e-"
+      ],
+      [
+        "nomatch",
+        "helion mag. mom. to Bohr magneton ratio                     -1.158 740 980 83 e-"
+      ],
+      [
+        "nomatch",
+        "helion mag. mom. to nuclear magneton ratio                  -2.127 625 3498     "
+      ],
+      [
+        "nomatch",
+        "muon g factor                                               -2.002 331 841 23   "
+      ]
+    ],
+    "pop_bootstrap_N217": {
+      "mean_mad": 0.015946468407482494,
+      "median": 0.0156501355181758,
+      "p95": 0.023629671374223414,
+      "p99": 0.027318696446390504,
+      "obs_mad": 0.015212,
+      "frac_null_ge_obs": 0.5414
+    },
+    "gr_energy_alpha": 1.6666666666666665,
+    "gr_theory_digit_probs": [
+      0.23638712254278105,
+      0.09531815625439397,
+      0.13040162185381463,
+      0.16265193235286413,
+      0.11606004730872936,
+      0.08770101213596636,
+      0.06901581086272524,
+      0.05598022546054878,
+      0.046484071228176375
+    ],
+    "gr_theory_MAD": 0.0323146613161083,
+    "alpha1_same_window_MAD": 8.480870326997724e-18
+  },
+  "codata_abs": {
+    "N": 355,
+    "MAD": 0.017216020506858002,
+    "chi2": 12.939031551550798,
+    "p": 0.1139646306824692,
+    "counts": [
+      126,
+      65,
+      32,
+      29,
+      30,
+      25,
+      11,
+      18,
+      19
+    ],
+    "obs": [
+      0.35492957746478876,
+      0.18309859154929578,
+      0.09014084507042254,
+      0.08169014084507042,
+      0.08450704225352113,
+      0.07042253521126761,
+      0.030985915492957747,
+      0.05070422535211268,
+      0.05352112676056338
+    ],
+    "n_negative": 33
+  }
+}

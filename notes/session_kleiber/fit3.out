@@ -1,0 +1,8 @@
+AnimalTraits Mammalia BMR only (species means): n=105 range 0.71-4.68 log10 g | OLS 0.639±0.019 RMA 0.666 | quad coef -0.0161±0.0184
+AnimalTraits Mammalia all methods (species means): n=132 range 0.71-5.06 log10 g | OLS 0.690±0.016 RMA 0.714 | quad coef 0.0151±0.0146
+AnimalTraits Aves BMR only (species means): n=128 range 0.43-3.68 log10 g | OLS 0.541±0.024 RMA 0.606 | quad coef 0.1685±0.0245
+AnimalTraits Aves all methods (species means): n=216 range 0.43-4.98 log10 g | OLS 0.569±0.016 RMA 0.614 | quad coef 0.0764±0.0136
+BAS Aves: n=83 range 0.74-3.59 log10 g | OLS 0.644±0.018 RMA 0.665 | quad coef 0.0633±0.0257
+shared species 73 of 105
+ median |dlog10 M| 0.0  median |dlog10 W| 0.002
+ AnimalTraits mammal BMR species NOT in BAS: n=32 range 1.13-4.42 log10 g | OLS 0.643±0.040 RMA 0.679 | quad coef 0.0327±0.0412

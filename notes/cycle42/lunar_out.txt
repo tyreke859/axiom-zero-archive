@@ -1,0 +1,23 @@
+baseline resid sd 0.0245 (log units)
+resid lag1 autocorr 0.329
+bin 0 n 905 mean resid +0.0053%
+bin 1 n 912 mean resid +0.0358%
+bin 2 n 909 mean resid +0.1141%
+bin 3 n 914 mean resid -0.0349%
+bin 4 n 909 mean resid +0.0665%
+bin 5 n 913 mean resid -0.0990%
+bin 6 n 905 mean resid -0.1726%
+bin 7 n 907 mean resid +0.0848%
+full-moon day mean resid +0.1304% (n 249), others -0.0046%
+lunar 1st harmonic amp 0.086% (peak at phase 0.18)
+lunar 2nd harmonic amp 0.054%
+1st placebo: median 0.047% 95th 0.146% max 0.612%; frac>=lunar 0.165
+2nd placebo: median 0.039% 95th 0.121% max 0.359%; frac>=lunar 0.269
+mean-synodic sinusoid amp 0.084%
+full-moon-day effect +0.132%; shifted-indicator placebo sd 0.143%, range -0.351..+0.286%, frac |shift|>=|eff| 0.38
+1994 2000 fullday diff +0.026%
+2001 2007 fullday diff +0.146%
+2008 2014 fullday diff +0.230%
+top placebo periods [(np.float64(36.48), np.float64(0.509)), (np.float64(36.58), np.float64(0.569)), (np.float64(36.5), np.float64(0.578)), (np.float64(36.55), np.float64(0.609)), (np.float64(36.53), np.float64(0.612))]
+excl 30-31.6: n 739 95th 0.142% frac>=lunar 0.156
+inject +1.000% -> est +1.132%

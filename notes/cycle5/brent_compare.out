@@ -1,0 +1,4 @@
+gap 20: Brent actual 1821641 mine 1821642 (diff 1); Brent pred 1823424.2 mine(TOS consts) 1823424.2 (diff +0.0)
+rows differing: actual 1  predicted 0 of 40
+my count of gaps >80 in (1e6,1e9] (upper-prime convention): 473186  Brent actual 473186, predicted 473076.4
+gap 62 vs 64: 115542 118927

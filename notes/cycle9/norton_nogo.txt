@@ -1,0 +1,573 @@
+The End of the Thermodynamics of Computation: A No-Go Result
+Author(s): John D. Norton
+Source: Philosophy of Science, Vol. 80, No. 5 (December 2013), pp. 1182-1192
+Published by: The University of Chicago Press on behalf of the Philosophy of Science Association
+Stable URL: http://www.jstor.org/stable/10.1086/673714 .
+Accessed: 09/01/2014 10:25
+
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at .
+http://www.jstor.org/page/info/about/policies/terms.jsp
+
+.
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide range of
+content in a trusted digital archive. We use information technology and tools to increase productivity and facilitate new forms
+of scholarship. For more information about JSTOR, please contact [email redacted].
+
+.
+
+
+
+
+                The University of Chicago Press and Philosophy of Science Association are collaborating with JSTOR to
+                digitize, preserve and extend access to Philosophy of Science.
+
+
+
+
+http://www.jstor.org
+
+
+
+
+                             This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                                             All use subject to JSTOR Terms and Conditions
+       The End of the Thermodynamics of
+         Computation: A No-Go Result
+
+
+                                     John D. Norton*
+
+The thermodynamics of computation assumes that computational processes at the mo-
+lecular level can be brought arbitrarily close to thermodynamic reversibility and that ther-
+modynamic entropy creation is unavoidable only in data erasure or the merging of computa-
+tional paths, in accord with Landauer’s principle. The no-go result shows that ﬂuctuations
+preclude completion of thermodynamically reversible processes. Completion can be achieved
+only by irreversible processes that create thermodynamic entropy in excess of the Lan-
+dauer limit.
+
+
+1. Introduction. Electronic computers degrade work to heat, and the need
+for its removal sets a practical limit to their performance. The study of the
+thermodynamics of computation, surveyed in Bennett ð1982Þ, seeks the lim-
+its in principle to reduction of this dissipation. Since dissipation reduces with
+size, the most thermodynamically efﬁcient computers are sought among those
+that use individual molecules, charges, or magnetic dipoles as memory stor-
+age devices.
+   These molecular-scale processes are treated like macroscopic ones in
+one aspect: they can be brought arbitrarily close to the most efﬁcient, non-
+dissipative processes, those that are thermodynamically reversible. Their de-
+ﬁning characteristic is that they are at equilibrium at every stage. They are
+brought slowly from start to ﬁnish by the successive nudges of miniscule
+disequilibria. It is assumed that the dissipative effects of these nudges can
+be made arbitrarily small by indeﬁnitely extending the time allowed for the
+process to reach completion.
+   Some form of dissipation, however, is judged unavoidable. The control-
+ling idea of the thermodynamics of computation is that the creation of ther-
+modynamic entropy or its passage to the environment and the associated
+*To contact the author, please write to: Department of History and Philosophy of Science,
+Center for Philosophy of Science, University of Pittsburgh, Pittsburgh, PA 15260; e-mail:
+[email redacted].
+Philosophy of Science, 80 (December 2013) pp. 1182–1192. 0031-8248/2013/8005-0009$10.00
+Copyright 2013 by the Philosophy of Science Association. All rights reserved.
+
+
+                                                 1182
+
+
+
+
+           This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                           All use subject to JSTOR Terms and Conditions
+                END OF THERMODYNAMICS OF COMPUTATION                                           1183
+
+need to pass heat to the environment must arise with logically irreversible
+operations. These include the erasure of data and the merging of computa-
+tional paths. The amount of thermodynamic entropy created is quantiﬁed
+by Landauer’s principle. It asserts that at least kln2 of thermodynamic en-
+tropy is created when one bit of data is erased. The result is an elegant ac-
+count of the bounds to the thermodynamic efﬁciency of computation. They
+are independent of the physical implementation but are set by the logical
+operations comprising the computation.
+   Alas, this image of a well-developed science is an illusion. The thermo-
+dynamics of computation is an underdeveloped muddle of vague plausibil-
+ity arguments and misapplications of statistical physics. Earman and Norton
+ð1998, 1999Þ track the science’s history through the Maxwell demon prob-
+lem and ﬁnd it rife with circular reasoning and question begging. Norton
+ð2005, 2011Þ urges that the arguments used to support Landauer’s principle
+are fallacious and have never successfully advanced beyond ﬂawed plausi-
+bility arguments. Erasure may reduce the range of possible values for data in
+a memory. But this reduction is not a compression of the accessible phase
+space of thermodynamic components that can be associated with a change
+of thermodynamic entropy. The volume of accessible phase space remains
+unchanged in erasure. Before erasure, we may also be unsure as to the data
+stored and assign probabilities to the possibilities. That sort of probability,
+however, is not associated with a thermodynamic entropy.
+   Finally, Norton ð2011Þ describes a “no-go” result—that thermodynami-
+cally reversible processes at molecular scales are precluded from proceed-
+ing to completion by ﬂuctuations. Individual computational steps can only
+be completed if they are sufﬁciently far from equilibrium to overcome ﬂuc-
+tuations. As a result they create quantities of thermodynamic entropy in ex-
+cess of those tracked by Landauer’s principle. It follows that the lower limit
+to thermodynamic entropy creation is not set by the logical speciﬁcation of
+the computation but by the details of the particular physical implementation
+and the number of discrete steps it employs, whatever their function.
+   This article will develop the no-go result. It is motivated and stated in the
+next section and then illustrated in section 3.
+
+2. The No-Go Result.
+  2.1. A Preliminary Form. In a thermodynamically reversible process, all
+component systems are in perfect equilibrium with one another at all stages.1
+
+1. Typical erasure processes begin with a thermodynamically irreversible process in
+which the memory device is thermalized. For example, the wall dividing a two-chamber
+memory cell is raised so the molecule can access both chambers. The resulting uncon-
+trolled, thermodynamically irreversible expansion creates the kln2 of thermodynamic
+entropy tracked by Landauer’s principle. As Norton ð2005, sec. 3.2Þ argues, a mistaken
+
+
+
+
+                 This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                                 All use subject to JSTOR Terms and Conditions
+1184                                    JOHN D. NORTON
+
+
+As result, they are impossible processes.2 Nothing changes. Heat will not
+spontaneously pass from one body to another if they are at the same tem-
+perature. In ordinary thermodynamics, this awkwardness is overcome by in-
+troducing a slight disequilibrium. We minutely raise the temperature of the
+ﬁrst body and let that minute temperature gradient drive the heat transfer,
+slowly. Because heat is now passing spontaneously from hot to cold, this
+is a dissipative process. The thermodynamic entropy created measures the
+amount of dissipation. For theoretical analyses, this entropy creation can
+be neglected since it can be made as small as we like by making the driv-
+ing temperature difference appropriately small. The process will still go for-
+ward, but more slowly.
+   Matters are different when we allow for the molecular constitution of
+matter. For now the equilibrium of a thermodynamically reversible process
+is dynamic. If two bodies at the same temperature are in thermal contact,
+energy will spontaneously pass to and fro between them as energy ﬂuctua-
+tions due to random, molecular-scale events. If we are to assure that heat
+passes from the one to the other, we must arrange for a disequilibrium that
+is sufﬁciently great to overcome the ﬂuctuations.
+   Boltzmann’s Principle, “S 5 klnW,” that is, “entropy 5 klnðprobabilityÞ,”
+measures the dissipation needed. An isolated system is to pass from state 1
+with total thermodynamic entropy S1 to state 2 with total entropy S2. The
+inverted principle tells us that, if the system can spontaneously move be-
+tween the two states, then the probabilities P1 and P2 of the two states are
+related by
+
+                                     P2      S 2S 
+                                               2   1
+                                        5 exp        :                                   ð1Þ
+                                     P1          k
+
+In macroscopic terms, negligible thermodynamic entropy creation is sufﬁ-
+cient to drive processes to completion. If S2 2 S1 5 10k, a macroscopic-
+ally negligible amount, we ﬁnd P2 =P1 5 22; 026, so that the ﬁnal state 2
+is strongly favored.
+   At the molecular level, these amounts of thermodynamic entropy are
+large. They exceed the entropy change of kln2 5 0:69k tracked by Lan-
+dauer’s principle. They must exceed it, for creation of merely k ln2 of en-
+tropy is insufﬁcient to assure completion of a process. Then P2 =P1 5
+exp ðk ln2=kÞ 5 2. The process is only twice as likely to be in its ﬁnal
+state 2 as in its initial state 1. This is a fatal result for the thermodynamics
+
+tradition misidentiﬁes this thermalization as thermodynamically reversible since the re-
+placing of the partition supposedly returns the original state of “random data.”
+2. For an analysis of thermodynamically reversible processes, see Norton ð2014,
+sec. 3Þ.
+
+
+
+
+           This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                           All use subject to JSTOR Terms and Conditions
+              END OF THERMODYNAMICS OF COMPUTATION                                           1185
+
+of computation. If we have any computing process with multiple steps op-
+erating at molecular scales, we must create thermodynamic entropy in each
+step if the process is to go forward, quite aside from any issues of logical
+irreversibility.
+
+   2.2. The Main Result. Boltzmann’s Principle in the form ð1Þ applies to
+isolated systems. In the thermodynamics of computation, the computing
+systems are treated as open systems, in equilibrium with a heat bath at the
+ambient temperature T. The main result arises when we adapt these con-
+siderations to such systems.
+   A computer is a system consisting of many interacting components, in-
+cluding memory cells, systems that read and write to the memory cells, and
+other control components to implement the computer’s program. At any
+moment, the combined system is in thermal equilibrium with the environ-
+ment at temperature T. Hence, the system is canonically distributed over
+its phase space, according to the probability density
+
+                                          expð2Eðx; pÞ=kT Þ
+                          pðx; pÞ 5                         ;
+                                                 Z
+
+where Z is the normalizing partition function and x and p are multicom-
+ponent generalized conﬁguration and momentum coordinates.
+   Each computational step is carried out by a thermodynamically revers-
+ible process, whose stages are parameterized by l. Fluctuations will carry
+the system spontaneously from one stage to another. As a result, the system
+is probabilistically distributed over the different stages. The probabilities
+are computed by Einstein’s method, as adapted by Tolman ð1938, 637–38Þ,
+and conform to the probability density
+
+                               pðlÞ 5 constant  ZðlÞ;                                        ð2Þ
+
+where ZðlÞ is given by
+
+                       ZðlÞ 5      E l
+                                         exp
+                                                2Eðx; pÞ 
+                                                   kT
+                                                               dx dp:
+
+
+This last integral extends over the volume of phase space accessible to the
+system when the process is at stage l.
+   In the Einstein-Tolman analysis, each of these stages is given a thermo-
+dynamic description as if it were an equilibrium state, even though it may
+have arisen through a ﬂuctuation. The canonically distributed system at
+stage l is assigned a canonical free energy
+
+
+
+
+               This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                               All use subject to JSTOR Terms and Conditions
+1186                                    JOHN D. NORTON
+
+
+                                     FðlÞ 5 2kT lnZðlÞ;                                  ð3Þ
+
+treating ZðlÞ as a partition function, where the free energy is deﬁned as
+
+                                    FðlÞ 5 EðlÞ 2 TSðlÞ:
+
+Here EðlÞ and SðlÞ are the mean energy and the thermodynamic entropy
+assigned to the system in stage l. It now follows from ð2Þ and ð3Þ that
+                                                  2FðlÞ 
+                              pðlÞ 5 constant exp
+                                                    kT
+and that the probability densities for the system ﬂuctuating between stages
+l1 and l2 satisfy
+                                                      
+                      pðl2 Þ           Fðl2 Þ 2 Fðl1 Þ
+                             5 exp 2                     :              ð4Þ
+                      pðl1 Þ                 kT
+
+The process is thermodynamically reversible. Hence, it is in equilibrium
+at every stage. Equilibrium requires the vanishing of the generalized ther-
+modynamic force XðlÞ acting on the system:3
+                                                  y
+                                    XðlÞ 5            FðlÞ 5 0:
+                                                 yl T
+
+Integrating over l, we ﬁnd that the free energy FðlÞ is constant over the
+stages of the process:
+
+                            FðlÞ 5 constant Fðl1 Þ 5 Fðl2 Þ:                             ð5Þ
+
+From ð4Þ, we have that
+
+                             pðlÞ 5 constant pðl1 Þ 5 pðl2 Þ:                            ð6Þ
+
+This last result ð6Þ is the no-go result. It precludes thermodynamically re-
+versible processes proceeding as we expect.
+   Our default expectation is that these processes are in a quiescent equi-
+librium at every stage l, perhaps with a slight disturbance due to ﬂuctua-
+3. At equilibrium, the total entropy Stot of the system Ssys and the environment Senv is sta-
+tionary. Writing d 5 y=yljT , that amounts to 0 5 dStot 5 dSsys 1 dSenv . By supposition,
+the computer system exchanges no work with the environment but only heat in a ther-
+modynamically reversible process. Hence, dSenv 5 dEenv =T 5 2dEsys =T , where the last
+equality follows from conservation of energy: dEenv 1 dEsys 5 0. Combining, we have
+0 5 dSsys 2dEsys =T. Hence, the condition for equilibrium is 0 5 dðEsys 2 TSsys Þ 5 2Xsys .
+
+
+
+
+           This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                           All use subject to JSTOR Terms and Conditions
+                 END OF THERMODYNAMICS OF COMPUTATION                                           1187
+
+tions. We expect to bring the process from its initial to its ﬁnal stage by
+minute disequilibrium nudges that advance the process arbitrarily slowly
+in the tiniest of steps. What ð6Þ tells us is that ﬂuctuations obliterate the
+quiescent equilibrium. If the system is in one stage l at some moment, it is
+equally likely to be found at the next moment in any other stage. If we set
+up the process in its initial stage, it is as likely to leap by a ﬂuctuation to the
+ﬁnal stage as it is to stay where it is. If the process has arrived at the ﬁnal
+stage, it is as likely to be ﬂung by a ﬂuctuation back to its initial stage as
+it is to stay where it is. In a slogan, ﬂuctuations obliterate thermodynami-
+cally reversible processes.
+   Fluctuations are temperature sensitive. Hence, we might expect the con-
+founding effects of ﬂuctuations to be calmed and controlled by cooling the
+processes, perhaps even close to absolute zero. A review of the calculation
+above shows that the no-go result ð6Þ obtains no matter what the tempera-
+ture, even if it close to absolute zero.4
+
+   2.2. What It Takes to Beat Fluctuations. If ﬂuctuations obliterate ther-
+modynamically reversible processes, how is it possible for these processes
+to ﬁgure in thermodynamic analysis at all? The answer is that the disequi-
+librium required to overcome ﬂuctuations is negligible macroscopically. While
+the no-go result applies to macroscopic systems, it is overcome by disequi-
+libria too small to trouble us. However, at the molecular scale explored
+by the thermodynamics of computation, the situation is reversed. There, the
+disequilibria needed to overcome ﬂuctuations dominate. Most important,
+it requires thermodynamic entropy creation in amounts that well exceed
+those tracked by Landauer’s principle.
+   A few computations illustrate this answer. Relation ð4Þ tells us that
+we can probabilistically favor the end stage l2 over the initial stage l1 if
+the end stage free energy Fðl2 Þ is smaller than the initial stage free energy
+Fðl1 Þ. A decrease of 3kT is sufﬁcient for a modest favoring in the ratio
+of 20:1, for then
+                   pðl2 Þ       23kT 
+                          5 exp 2           5 expð3Þ 5 20:
+                   pðl1 Þ            kT
+
+The dissipation associated with the reduction in free energy Fðl2 Þ 2 Fðl1 Þ
+5 23kT is a minimum increase in the thermodynamic entropy of 5
+
+4. Temperature does affect the free energy needed to override the ﬂuctuations. We see
+below that a probabilistic favoring of 20:1 is achieved by a free energy reduction of 3kT .
+This reduction diminishes as T decreases. However, the thermodynamic entropy created
+remains at least 3k, independent of the temperature.
+5. To see this, use F 5 E 2 TS to rewrite Fðl2 Þ 2 Fðl1 Þ 5 23kT as Sðl2 Þ 2 Sðl1 Þ 2
+ðEðl2 Þ 2 Eðl1 ÞÞ=T 5 3k. We have DSsys 5 Sðl2 Þ 2 Sðl1 Þ. By conservation of energy,
+
+
+
+
+                  This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                                  All use subject to JSTOR Terms and Conditions
+1188                                    JOHN D. NORTON
+
+
+                                 DStot 5 DSsys 1 DSenv 5 3k;
+
+where the change D is applied to the entropy of the universe as a whole
+Stot, which is the sum of the system entropy Ssys and the environment entropy
+Senv. Even though this modest probabilistic favoring by no means assures
+completion of the process, the entropy creation of at least 3k is many times
+greater than the kln2 5 0:69k of entropy tracked by Landauer’s principle
+in a single bit erasure.
+   Since the ratio of probability densities grows exponentially with free en-
+ergy differences in ð4Þ, further creation of thermodynamic entropy can bring
+probability density ratios that strongly favor completion of the process. For
+example, if we increase the free energy difference to 25kT , then the end stage
+is strongly favored, for
+
+                pðl2 Þ       225kT 
+                       5 exp 2        5 expð25Þ 5 7:2  1010 :
+                pðl1 Þ         kT
+
+In macroscopic terms, however, 25kT of free energy is negligible. This quan-
+tity, 25kT, is the mean thermal energy of 10 diatomic molecules, such as
+10 oxygen molecules. Hence, there is no obstacle to introducing a slight dis-
+equilibrium in a macroscopic system in order to nudge a thermodynami-
+cally reversible process to completion.
+
+3. Illustrations of the No-Go Result for a One-Molecule Gas. This no-go
+result applies to all thermodynamically reversible processes in systems in
+thermal equilibrium with their environment. However, its derivation and its
+statement as ð6Þ is remote from its implementation in speciﬁc systems. It
+is helpful to illustrate how ﬂuctuations obliterate a simple process described
+in the thermodynamics of computation, the thermodynamically reversible,
+isothermal expansion and compression of a one-molecule gas. The analy-
+sis of the last section provides the precise computation. Here I give simpler
+estimates of the disturbing effects of ﬂuctuations.
+
+   3.1. Reversible, Isothermal Expansion and Compression. A monatomic
+one-molecule gas is conﬁned to a vertically oriented cylinder, and the gas
+pressure is contained by the weight of the piston. The process intended is
+a thermodynamically reversible, isothermal expansion or compression of
+the gas. Our expectation is that this process will proceed indeﬁnitely slowly,
+
+
+2ðEðl2 Þ 2 Eðl1 ÞÞ is the energy gained by the environment. By supposition, this energy
+is passed by heat transfer only. In the least dissipative case of a thermodynamically revers-
+ible heat transfer that corresponds to the minimum increase of entropy, DSenv 5 2ðEðl2 Þ
+2 Eðl1 ÞÞ=T .
+
+
+
+
+           This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                           All use subject to JSTOR Terms and Conditions
+                 END OF THERMODYNAMICS OF COMPUTATION                                          1189
+
+with the weight of the piston maintained just minutely away from the equi-
+librium weight so that the expansion or compression is only just favored.
+As the piston is raised in an expansion, it draws work energy from the one-
+molecule gas, and this energy is restored to the one-molecule gas as heat
+from the environment. The gas exerts a pressure P 5 kT =V , for V, the vol-
+ume of the gas. Thus, the work extracted in a doubling
+                                                  2V
+                                                           of the volume and
+                                                         0     0
+thus also the heat passed to the gas is given by ∫V kT =V dV 5 kT ln2. The
+thermodynamic entropy change in the gas is the familiar kln2.
+   That is our expectation. It is confounded by ﬂuctuations. Consider the
+piston ﬁrst. It is a thermal system that is Boltzmann distributed over its
+height h ≥ 0 above the piston ﬂoor, according to
+                                        Mg             2Mgh 
+                            pðhÞ 5                exp                 ;
+                                          kT                kT
+
+where M is the piston mass. The mean of this distribution is kT =Mg, and
+its standard deviation is also kT =Mg.
+   This latter number measures the extent of thermal ﬂuctuations in the
+height of the piston. For a macroscopic piston, M will be very much larger
+than kT =g, and the extent of ﬂuctuations in height will be negligible. How-
+ever, in this case of a one-molecule gas, the piston must be very light if it
+is to be suspended at equilibrium by the pressure of the one-molecule gas.
+Hence, its M is small, and the ﬂuctuations in height will be great. They can
+be estimated quantitatively as follows. The weight of the piston is Mg. The
+mean force exerted by the gas pressure is ðkT =V ÞA 5 kT =h, where A is the
+area of the piston and h its height above the base of the cylinder, so that
+V 5 Ah. Setting these two forces equal as the condition for equilibrium,
+we recover the equilibrium height as6
+                                                   kT
+                                          heq 5       :
+                                                   Mg
+
+Remarkably, this quantity heq is just the same as the mean height and stan-
+dard deviation of the above distribution, both of which are also given by
+kT=Mg.
+  This extraordinary result can be expressed more picturesquely as fol-
+lows. If we set up the piston so that its weight perfectly balances the mean
+pressure force of the one-molecule gas, it will not remain at the equilibrium
+height but will ﬂuctuate immediately through the entire volume of the gas. It
+
+6. Hence, the mean energy of height is Mgheq 5 kT. While this energy is associated with
+a single degree of freedom of the moving piston, it differs from the familiar equiparti-
+tion mean energy per degree of freedom ð1=2ÞkT because the relevant term of the piston’s
+Hamiltonian, Mgh, is linear in h and not quadratic, as the equipartition theorem assumes.
+
+
+
+
+                 This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                                 All use subject to JSTOR Terms and Conditions
+1190                                    JOHN D. NORTON
+
+
+will perhaps be suddenly ﬂung skyward by a collision with molecule, and
+it may then fall precipitously between collisions. The intended process of a
+gentle, indeﬁnitely slow expansion or contraction is lost completely behind
+the wild gyrations of the piston over the full volume of the one-molecule
+gas.
+   Similar results hold for heat transfer between the one-molecule gas and
+its environment. Since it is monatomic, the Boltzmann distribution of the
+gas energy E is
+                                   1=2                  
+                                   E                    2E
+                          pðEÞ 5 2       ðkT Þ23=2 exp       :
+                                   p                    kT
+
+The mean of this distribution is the familiar equipartition energy ð3=2ÞkT,
+and the standard deviation is ð3=2Þ1=2 kT 5 1:225kT .7 Hence, simply by vir-
+tue of its contact with the environment at temperature T, the one-molecule
+gas energy will be swinging wildly through a range comparable in size to the
+total mean energy of the gas.
+   We had expected that we would track a quantity of heat kT ln2 5 0:69kT
+while the piston slowly and gently moves to halve or double the volume of
+the gas. What we ﬁnd is that the piston is wildly and randomly ﬂung to and
+fro through the entire volume of the gas, while the gas energy ﬂuctuates sim-
+ilarly wildly over a range greater than the 0:69kT of heat transfer we track.
+We had expected a process that proceeds calmly at arbitrarily slow speed
+from start to ﬁnish. Instead we ﬁnd a chaos of wild gyrations with no dis-
+cernible start or ﬁnish.
+   This is a rough analysis. To maintain the equilibrium of a thermodynam-
+ically reversible process would require that the weight Mg be adjusted
+as the volume V changes since the gas pressure will vary inversely with vol-
+ume. Norton ð2011, sec. 7.5Þ replaces the uniform force ﬁeld of gravity with
+another force ﬁeld that varies with height in precisely the way needed to main-
+tain mean quantities at equilibrium.
+
+   3.2. Generality. A one-molecule gas conﬁned in a cylinder by a piston
+is fanciful and cannot be realized practically. It is, however, one of the most
+discussed examples in the thermodynamics of computation because it is
+easy to visualize. Its statistical and thermodynamic properties mimic those
+
+7. This and the earlier energy standard deviation can be computed most rapidly from
+Einstein’s energy ﬂuctuation theorem, which identiﬁes the variance of the energy with
+kT 2 dhEi=dT, where hEi is the mean energy. For the piston, hEi 5 kT , so the variance is
+ðkTÞ2 5 ðMgheq Þ2. For the monatomic gas, hEi 5 ð3=2ÞkT , so the variance is ð3=2ÞðkT Þ2.
+The standard deviation is the square root of the variance.
+
+
+
+
+           This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                           All use subject to JSTOR Terms and Conditions
+                  END OF THERMODYNAMICS OF COMPUTATION                                          1191
+
+of more realistic systems with few degrees of freedom. We may model a
+memory device as a two-chambered cell with a single molecule trapped in
+one part. A more realistic implementation of the memory device is a sin-
+gle electric charge trapped by a potential well in a solid-state medium or
+a magnetic dipole aligned into a speciﬁc orientation by a magnetic ﬁeld.
+   The thermodynamic operations carried out on the one-molecule gas have
+analogs in the more realistic implementations. Mechanical variables such
+as volume and pressure are replaced by electric and magnetic correlates.
+The general results remain the same. If we halve the range of possible states
+of a memory device, we reduce its thermodynamic entropy by kln2, just as
+we do when we halve the volume of a one-molecule gas. The large ﬂuctua-
+tions exhibited by the one-molecule gas derive from its small number of de-
+grees of freedom. Correspondingly, the more realistic implementations will
+exhibit similarly large ﬂuctuations.
+   The two processes investigated were heating/cooling and expansion/
+contraction of the gas. These are instances of the two processes that appear
+in all thermodynamically reversible processes: heat transfer and exchange
+of generalized work energy. As a result, the analysis here has a quite broad
+scope. Consider thermodynamically reversible measurement in which one
+device reads the state of another. For example, a magnetic dipole reads the
+state of a second dipole when the two slowly approach and align in a pro-
+cess that maintains equilibrium throughout. This detection or measurement
+process is a reversible compression of the phase space of the reader dipole
+and is thermodynamically analogous to compression of a one-molecule gas.
+As a result, this measurement process will be fatally disrupted by ﬂuctua-
+tions. While a standard claim of the thermodynamics literature is that these
+measurements can be performed without dissipation, the no-go result shows
+that dissipation is required if the ﬂuctuations are to be overcome and the
+process driven to a correct reading.
+
+
+                                          REFERENCES
+Bennett, Charles. 1982. “The Thermodynamics of Computation: A Review.” International Jour-
+    nal of Theoretical Physics 21:905– 40. Repr. in Maxwell’s Demon 2: Entropy, Classical and
+    Quantum Information, Computing, ed. Harvey S. Leff and Andrew Rex ðBristol: Institute of
+    Physics, 2003Þ, chap. 7.1.
+Earman, John, and John D. Norton. 1998. “Exorcist XIV: The Wrath of Maxwell’s Demon.” Pt. 1,
+    “From Maxwell to Szilard.” Studies in History and Philosophy of Modern Physics 29 ð1998Þ:
+    435–71.
+———. 1999. “Exorcist XIV: The Wrath of Maxwell’s Demon.” Pt. 2, “From Szilard to Landauer
+    and Beyond,” Studies in History and Philosophy of Modern Physics 30 ð1999Þ: 1– 40.
+Norton, John D. 2005. “Eaters of the Lotus: Landauer’s Principle and the Return of Maxwell’s
+    Demon.” Studies in History and Philosophy of Modern Physics 36:375– 411.
+———. 2011. “Waiting for Landauer.” Studies in History and Philosophy of Modern Physics, 42,
+    184 –98.
+
+
+
+
+                  This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                                  All use subject to JSTOR Terms and Conditions
+1192                                    JOHN D. NORTON
+
+———. 2014. “Inﬁnite Idealizations.” In European Philosophy of Science: Philosophy of Sci-
+    ence in Europe and the Viennese Heritage, ed. Maria Carla Galavotti, Elisabeth Nemeth, and
+    Friedrich Stadler, 197–210. Vienna Circle Institute Yearbook 17. Dordrecht: Springer.
+Tolman, Richard C. 1938. The Principles of Statistical Mechanics. London: Oxford University
+    Press.
+
+
+
+
+           This content downloaded from 136.142.187.197 on Thu, 9 Jan 2014 10:25:10 AM
+                           All use subject to JSTOR Terms and Conditions
+

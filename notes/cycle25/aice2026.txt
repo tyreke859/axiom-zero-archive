@@ -1,0 +1,549 @@
+Precision measurements of the fine-structure constant
+
+
+                      Pierre Cladé
+
+
+
+
+                                      ÉCOLE NORMALE
+                                      S U P É R I E U R E
+
+
+
+
+ AICE Workshop                                              02/09/2026   1 / 19
+                        Fine structure constant and Atom interferometry
+
+                   e2        1                        Détermination of mhX (or mX in the new
+          α=             ≃
+                 4πϵ0 ℏc   137.0                      SI)
+                                                      Recoil velocity
+ Hydrogen spectroscopy: hcR∞ = 12 me c 2 α2
+
+             2R∞ h   2R∞ Ar (X) h
+      α2 =         =
+              c me    c Ar (e) mX
+                                                          1
+    Rydberg constant          R∞       2 × 10−12
+    Relative mass of e       Ar (e)    2 × 10−11
+                                                    Rubidium atoms : vr = 6 mm s−1
+  Relative mass of atoms     Ar (X)   ≃ 6 × 10−11
+
+The fine-structure constant is one of the most important constants in physics
+  strength of the electromagnetic interaction
+   central role in the adjustment of fundamental constants
+   essential element of the revised International System of Units
+   central role in tests of the Standard Model
+        AICE Workshop                                              02/09/2026             2 / 19
+                           Anomalous magnetic moment of the electron
+
+ae = ge 2−2 , with ge = cyclotron
+                         Larmor freq.
+                                  freq.
+
+   Measurement: ae (exp) = 0.00115965218059(13) (group
+   of G. Gabrielse, Phys. Rev. Lett. 130, 071801, 2023),
+   improved by a factor of 2.
+   QED calculation (Laporta PRB 772 232 (2017); Aoyama et.
+   al. Atoms 7 28 (2019); ...)
+
+                  ∞              α n       ∞                        
+                  X                          X                 me me        α n
+     ae (QED) =         A(2n)            +          (2n)
+                                                   Aµ,τ          ,
+                  n=1
+                                 2π          n=1
+                                                               mµ mτ        2π
+
+   Calculation of the A10 term : 12672 Feynman diagrams.
+   Other contributions
+
+           ae (theo) = ae (QED) + ae (Hadron) + ae (Weak)
+
+
+
+
+          AICE Workshop                                                            02/09/2026   3 / 19
+                                                                                                  Test of ae
+
+                                         100
+                                        10 1
+                                                             g 2 (Harvard - 08) 10
+                                                                                      9
+                                        10 2
+                                                             h/mCs (Berkely - 18)
+Normalized magnitude of contribution
+
+
+
+
+                                        10 3                 g 2 (NW - 22)
+                                                             h/mRb (LKB - 20) 10
+                                                                                   10
+                                        10 4
+                                        10 5
+                                        10 6                                      10 11
+                                        10 7                                                 5    (, )    Weak Hadron
+                                        10 8
+                                        10 9
+                                       10 10
+                                       10 11                                                         Harvard 2008                                ae
+                                       10 12                                                          RIKEN 2019
+                                                                                                                                                 133
+                                                                                                     Berkeley 2018                        h/m(         Cs)
+                                       10 13
+                                                                                                                        h/m(87 Rb)
+                                       10 14                                                             LKB 2020
+
+                                       10 15                                                              NW2022                     ae
+                                                       2       3     4    5    ( , ) WeakHadron                           5             10           15
+                                                           Terms contributing to g 2                                       (ae − 0.00115965218) × 1013
+
+
+
+
+                                               AICE Workshop                                                                02/09/2026                       4 / 19
+                                          Muon aµ discrepancy
+                                                     One loop contribution of dark photon :
+                                                                                  α 2
+                                                                             al =    ϵ FV (mZd /ml )
+                                                                                  2π
+                                                                                  Z 1
+                                                                                           2z(1 − z)2
+                                                                         FV (x) =     dz
+                                                                                   0     (1 − z)2 + x 2 z
+
+
+
+
+                                                                                                             0 22
+                                                                                                          W2
+                                                                                                       +N
+                                                                  10 2
+
+
+
+
+                                                                                                     20
+                                                                                                   20
+                                                                                                                    C L)
+
+
+
+
+                                                                                                LKB
+                                                                                                              95%
+
+
+
+
+                                                     (coupling)
+                                                                                                       ed (
+
+
+
+
+                                                                                             ae
+                                                                                                   lain
+                                                                                            a   exp
+    δaµ = aµ (exp) − aµ (theo)
+                                                                  10 3
+           = 2.51(0.59) · 10−9 (4.2σ)
+T. Aoyama et al, Physics Report 887, p1-66, (2020)
+B. Abi et al. (Muon g-2 Collaboration) Phys. Rev.                            101                  102                         103
+Lett. 126, 141801 (2021)                                                           mZd [Mev] (dark photon)
+                                                                                                              2
+                                                                                     δae               me
+                                                     Naive scaling                   δaµ     =         mµ                  ∼ 2.3 · 10−5
+        AICE Workshop                                                                  02/09/2026                                         5 / 19
+                Differential velocity sensor
+
+                Beam spli�er
+                               Bloch
+                                δv
+
+
+
+
+AICE Workshop                            02/09/2026   6 / 19
+                                      Differential velocity sensor
+
+                                      Beam spli�er
+
+
+
+
+Phase difference between the two arms Φ
+In the middle of the interferometer: ∆z = 2vR TRamsey
+
+
+
+
+          AICE Workshop                                        02/09/2026   7 / 19
+                                      Differential velocity sensor
+
+                                      Beam spli�er
+                                                        δv
+
+
+
+                                                                        velocity
+
+
+
+Phase difference between the two arms Φ
+In the middle of the interferometer: ∆z = 2vR TRamsey
+Atomic phase :
+                                                                ∆zδp
+                                       Φat. = TRamsey kR δv =
+                                                                 ℏ
+Laser phase = Doppler effect :
+                                           ϕlas. = 2πδfR TRamsey
+
+
+
+
+          AICE Workshop                                                02/09/2026   7 / 19
+                                         Differential velocity sensor
+
+                                         Beam spli�er
+                                                         Bloch
+                                                          δv
+
+
+
+
+Phase difference between the two arms Φ
+In the middle of the interferometer: ∆z = 2vR TRamsey
+Atomic phase :
+                                                                   ∆zδp
+                                          Φat. = TRamsey kR δv =
+                                                                    ℏ
+Laser phase = Doppler effect :
+                                              ϕlas. = 2πδfR TRamsey
+
+
+Probability to observe an atom in |2⟩:
+                                                  1 + cos(Φat. − ϕlas. )
+                                           P2 =
+                                                           2
+          AICE Workshop                                                    02/09/2026   7 / 19
+                                   Beam splitter
+
+
+
+
+                          2
+                   1
+
+                              Two photon transition
+
+
+
+
+                                                 Two different internal
+         Same internal state                            states
+
+
+
+AICE Workshop                                           02/09/2026        8 / 19
+                              Coherent acceleration of atoms
+
+Succession of stimulated Raman transitions in the same hyperfine level.
+
+
+
+
+                                      Energy
+     δ = ν1 − ν2 ∝ t
+
+The atoms are placed in an accelerated optical lattice: in its frame, they are submitted to
+an inertial force
+→ Bloch oscillations in a periodic potential
+1000 oscillations → 6 m/s
+        AICE Workshop                                          02/09/2026                9 / 19
+                                                      Experimental setup
+
+
+    a                                             b                         c
+                 Interferometer area
+
+
+
+
+ Detec�on zone
+
+
+
+
+                                        Op�cal
+                                       molasses
+
+
+
+
+Magneto-optical trap : 108 atoms at 2 µK
+
+             AICE Workshop                                                 02/09/2026   10 / 19
+                                        Result
+
+
+
+
+                                                                                                               Relative
+                                         Source                                   Correction [10−11 ]
+                                                                                                          uncertainty [10−11 ]
+                                         Gravity gradient                                   -0.6                  0.1
+                                         Alignment of the beams                             0.5                   0.5
+                                         Coriolis acceleration                                                    1.2
+                                         Frequencies of the lasers                                                0.3
+                                         Wave front curvature                               0.6                   0.3
+                                         Wave front distortion                              3.9                   1.9
+Why the 5σ ?                             Gouy phase                                       108.2                   5.4
+                                         Residual Raman phase shift                         2.3                   2.3
+                                         Index of refraction                                 0                  < 0.1
+   Unlikely to be fundamental physics    Internal interaction                                0                  < 0.1
+                                         Light shift (two-photon transition)               -11.0                  2.3
+   Similar principle. Bragg vs Raman     Second order Zeeman effect                                               0.1
+                                         Phase shifts in Raman phase lock loop             -39.8                  0.6
+                                         Global systematic effects                         64.2                   6.8
+                                         Statistical uncertainty                                                  2.4
+                                         Relative mass of 87 Rb 16 : 86.909 180 531 0(60)                         3.5
+                                         Relative mass of the electron 14 : 5.485 799 090 65(16) · 10−4           1.5
+                                         Rydberg constant 14 : 10 973 731.568 160(21)m−1                          0.1
+                                         Total: α−1 = 137.035 999 206(11)                                         8.1
+
+         AICE Workshop                                                 02/09/2026                                      11 / 19
+                          What is the momentum of a photon ?
+
+Photon (plane wave) : p = ℏk = hν/c
+ Poynting vector (density of momentum) / density of photons
+⃗keff = ∇ϕ
+        ⃗ (phase of the electric field E (⃗r , t) = A(⃗r , t)e iϕ(⃗r ) )
+Correction to the plane wave model: keff,z = k+δk
+
+
+
+
+      AICE Workshop                                                   02/09/2026   12 / 19
+                                 What is the momentum of a photon ?
+
+     Photon (plane wave) : p = ℏk = hν/c
+      Poynting vector (density of momentum) / density of photons
+     ⃗keff = ∇ϕ
+             ⃗ (phase of the electric field E (⃗r , t) = A(⃗r , t)e iϕ(⃗r ) )
+     Correction to the plane wave model: keff,z = k+δk
+
+
+                     Gaussian beam:                                    Arbitrary beam:
+                                                                            →
+                                                                            −
+                                                                 δk      1 ∇ ⊥ϕ 2       1 ∆⊥ A
+                                                         δkrel =     =−              + 2
+                                                                  k      2     k       2k A
+                                                        (Paraxial approximation)
+
+
+
+                                
+δk          2             ⟨r 2 ⟩     ⟨r 2 ⟩
+ k = − k 2 w 2 (z)    1 − w 2 (z) − 2R 2 (z)
+
+             AICE Workshop                                                 02/09/2026        12 / 19
+                                                   Creation of a doughnut beam
+
+Modification of the intensity profile using a 4 mm aperture
+
+                                     4
+                                     2
+                            r [mm]   0
+                                     2
+                                     4
+                                         0         2       4           6                      8                     10
+                                                               z [m]
+
+         4
+                 Intensity profile                                         Longitudinal recoil ∆A⊥ A
+                                             1.2                                                  Relative recoil
+                                                                                      4                              1e 7 1.0
+         2                                   1.0
+                                             0.8
+y [mm]
+
+
+
+
+         0                                                                            2                                   0.5
+                                             0.6
+                                             0.4
+
+
+
+
+                                                                             y [mm]
+         2                                                                            0                                   0.0
+                                             0.2
+         4                                   0.0
+             4    2      0   2       4                                                2                                    0.5
+                      x [mm]
+                                                                                      4                                    1.0
+                                                                                          4        2      0   2      4
+This is not a Laguerre-Gauss beam                                                                      x [mm]
+                 AICE Workshop                                                            02/09/2026                             13 / 19
+                                          Setup using a BEC
+                        Raman 1
+  (a)                   Raman 2                  (b)                                          (c)
+                        Bloch 1                                        Camera
+
+
+
+
+                   {
+                        Bloch 2
+                        Raman 2
+
+
+
+
+                                                                          le
+                                                                        mp
+Interferometry
+
+
+
+
+                                                                      Di
+                                                                              Cold atoms        z
+     area
+                                                                               chamber
+
+
+
+
+                                                                       Re
+                                                                         se
+                                                                          rv
+                                                                            oir
+                         Detection zone
+                                                                                    12 W
+                                                 y
+                                                                3W
+                            Cold atoms
+                             chamber             z     x
+                           Polarizing                                             25 W
+      2
+Bloch                     beam-splitter
+                                                           AOM
+        1                                                                         AOM
+ Blochn 1                Retro-reﬂexion mirror             Dimple
+ Rama                   Iris                                                      Reservoir
+
+        AICE Workshop                                                02/09/2026                14 / 19
+                                 Observation of recoil above hν/c
+
+   Displacement of the BEC using the dipole trap
+   Size of the probe ≃ 300 µm
+
+
+
+
+Superoscillation : phenomenon in which a signal which is globally band-limited can contain local segments
+that oscillate faster than its fastest Fourier components.
+
+
+
+          AICE Workshop                                                  02/09/2026                  15 / 19
+                             On going activities un Paris
+
+Atom interferometer using Bragg diffraction
+
+
+
+
+Construction of a Yb setup
+
+
+
+
+Construction of a new Rb setup with a >3m tall tower.
+
+
+     AICE Workshop                                      02/09/2026   16 / 19
+                     Quantum interferometry without beamsplitter
+
+Simulation performed in the frame work of the GBAR project (free fall acceleration of
+anti-hydrogen)
+Quantum resource : single atoms with a define state
+
+                                                           D
+
+
+
+
+                                                                    Detection plate
+                                    GQS                 Free fall
+
+
+
+
+                                      d
+                           Trap v
+                             z0 0         Mirror
+                                    GQS            Free fall
+
+
+
+     AICE Workshop                                                            02/09/2026   17 / 19
+                                                                  Single-bounce experiment
+
+            0
+                                                                                               2
+
+         −50
+                    3.0
+                                                                                               0
+         −100       2.5
+                                                                                                   25.0   27.5   30.0   32.5   35.0   37.5   40.0
+                    2.0
+         −150       1.5
+z [mm]
+
+
+
+
+                                                                −365
+                    1.0
+         −200                                                   −366
+                    0.5
+                                                                −367
+                    0.0
+         −250
+                −0.5                                            −368
+                          0      5    10   15        20
+         −300                                                   −369
+
+                                                                −370
+         −350
+                                                                −371
+                                                                   299.0 299.2 299.4 299.6 299.8 300.0
+         −400
+                0                    50                   100                   150                 200                  250                  300
+                                                                              d [mm]                       Vx = 1 m s−1 ,
+                              Vz = −0.09 m s    −1
+                                                     , z0 = 1 mm, σz = 0.4 µm, decomposition over 12 000 GQS
+
+Interference between ”trajectories” that bounce at different time
+N = 100detectedatoms ⇒ σ(ĝ )/g0 ≃ 3.8 × 10−6
+
+
+                AICE Workshop                                                                                           02/09/2026                  18 / 19
+                           Thank you
+
+Atom interferometry team
+
+
+
+
+        AICE Workshop                  02/09/2026   19 / 19
+

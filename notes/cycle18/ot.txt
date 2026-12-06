@@ -1,0 +1,1949 @@
+                                                     Experimentally achieving minimal dissipation
+                                                     via thermodynamically optimal transport
+                                                     Shingo Oikawa1 , Yohei Nakayama1 , Sosuke Ito2, 3 , Takahiro Sagawa4, 5 , and Shoichi
+                                                     Toyabe1,*
+
+                                                     1
+                                                       Department of Applied Physics, Graduate School of Engineering, Tohoku University, Sendai 980-8579, Japan
+arXiv:2503.01200v1 [cond-mat.stat-mech] 3 Mar 2025
+
+
+
+
+                                                     2
+                                                       Department of Physics, Graduate School of Science, The University of Tokyo, Tokyo 113-0031, Japan
+                                                     3
+                                                       Universal Biology Institute, Graduate School of Science, The University of Tokyo, Tokyo 113-0031, Japan
+                                                     4
+                                                       Department of Applied Physics, Graduate School of Engineering, The University of Tokyo, Tokyo 113-8656, Japan
+                                                     5
+                                                       Quantum-Phase Electronics Center (QPEC), The University of Tokyo, Tokyo 113-8656, Japan
+
+
+
+
+                                                     Optimal transport theory, originally developed in the 18th century for civil engineering 1,2 , has since
+                                                     become a powerful optimization framework across disciplines, from generative AI 3,4 to cell biology 5 . In
+                                                     physics, it has recently been shown to set fundamental bounds on thermodynamic dissipation in finite-time
+                                                     processes 6,7 . This extends beyond the conventional second law, which guarantees zero dissipation only
+                                                     in the quasi-static limit and cannot characterize the inevitable dissipation in finite-time processes. Here,
+                                                     we experimentally realize thermodynamically optimal transport using optically trapped microparticles,
+                                                     achieving minimal dissipation within a finite time. As an application to information processing, we imple-
+                                                     ment the optimal finite-time protocol for information erasure 6,8,9 , confirming that the excess dissipation
+                                                     beyond the Landauer bound 10,11 is exactly determined by the Wasserstein distance — a fundamental
+                                                     geometric quantity in optimal transport theory. Furthermore, our experiment achieves the bound governing
+                                                     the trade-off between speed, dissipation, and accuracy in information erasure. To enable precise control
+                                                     of microparticles, we develop scanning optical tweezers capable of generating arbitrary potential profiles.
+                                                     Our work establishes an experimental approach for optimizing stochastic thermodynamic processes.
+                                                     Since minimizing dissipation directly reduces energy consumption, these results provide guiding principles
+                                                     for designing high-speed, low-energy information processing.
+
+                                                        Consider the problem of transporting a pile of sand to another location (Fig. 1a). In 1781, Gaspard
+                                                     Monge posed a deceptively simple yet fundamental question 1 : Given the initial and final shapes of the
+                                                     sand piles and the cost of transporting each grain between any two positions, what is the most efficient
+                                                     way to minimize the total cost? This question in engineering laid the foundation for optimal transport
+                                                     theory, which was later formalized in applied mathematics through the incorporation of probability theory.
+                                                     A central concept in this framework is the Wasserstein distance, which quantifies the difference between
+                                                     two probability distributions in terms of the minimal transportation cost required to transform one into
+                                                     the other 2,12 . In recent years, optimal transport theory has found applications across various disciplines,
+                                                     including thermodynamics. Notably, it has been shown to establish fundamental bounds on finite-time
+                                                     dissipation (Fig. 1b, c), where the Wasserstein distance exactly characterizes the minimal dissipation in
+                                                     such processes 6,7,13–15 .
+                                                        Let us start with a simple scenario in which a microparticle is immersed in a thermal environment (heat
+                                                     bath) at temperature T . Due to thermal fluctuations, the particle undergoes stochastic motion, with its
+                                                     state described by a time-dependent probability distribution, denoted as pt (x). Here, t represents time,
+                                                     and x is the particle’s position. Optimal transport theory provides a natural framework for optimizing the
+                                                     evolution of these probability distributions. Such stochastic thermodynamic systems form the foundation
+
+
+                                                                                                           1
+      (a)        Optimal transport theory                                        (b)     Stochastic thermodynamics
+                                                           rightmost
+                                                                                                                  Translation & compression
+                                                             to rightmost                          heat
+                                    leftmost                                             W
+                                       to leftmost
+
+                                                                                                                     Information erasure
+             Sand pile                                    Castle                                                           0     1
+
+
+                                                                                                   (Second law)
+
+
+      (c)        Optimal transport in thermal systems
+
+                                                                                                 Optimal           Non-optimal
+                      Space of                                                                        1/4
+                                                                    Thermodynamically          1/4 1/4 1/4
+                probability distributions                            optimal transport
+                                                                                               linear
+                                                                                          translation
+
+
+
+
+                                   Non-optimal transport
+
+
+
+
+      (d)       Experimental implementation
+                                                        Scanning optical tweezers            Thermodynamically optimal transport
+                    PC
+             Target potential               Particle (0.5 µm)
+                                                                                                                          Potential
+
+
+
+
+            Gaussian deconv.
+                               x               Objective lens
+
+
+                                                          16 kHz
+                Scan pattern       LASER
+            x                                     EOD
+
+                               t
+
+
+
+
+Figure 1. Optimal transport theory applied to thermal microparticles. (a) Transport of a sand pile in one dimension.
+The protocol with minimizes the cost, defined based on the transport distance, is achieved when the positional order is
+maintained so that the sand grains at the leftmost location are transported to the leftmost location, and so on. Optimal
+transport is a transport protocol that minimizes the cost. When the cost is defined based on the transport distance, the
+optimal transport of moving a sand pile in one dimension is achieved when the positional order is maintained so that the sand
+grains at the leftmost location are transported to the leftmost location, and so on. (b) Stochastic thermodynamics describes
+the thermodynamics in thermal fluctuating systems 16–18 . We think of transporting a probability distribution p0 (x) at t = 0
+to pτ (x) at t = τ . Exemplified transport processes are shown on the right, which are the targets of this paper. (c) Geometric
+space with the Wasserstein distance (left). With the optimal transport in one-dimensional systems, each segment in the
+distribution is linearly transported without changing the positional order (right). (d) We experimentally implement the
+optimal transport by using a microscopic particle with a diameter of 0.5 µm trapped by a potential with a dynamically
+changing profile. We developed scanning optical tweezers that generate an arbitrary potential profile under the constraints
+determined by the device (SI Section S1). Right: examples of transport. Distribution of the particle positions (color) and
+potentials reconstructed from the experiments (solid curves).
+
+
+
+
+                                                                                                                                           2/33
+of modern thermodynamics — often referred to as stochastic thermodynamics — which applies not only to
+a microparticle but also to a wide range of experimental systems, including electric circuits and molecular
+motors 16–18 .
+   The second law of thermodynamics states that the thermodynamic work W must always be greater than
+or equal to the nonequilibrium free-energy change ∆F 11 , which implies that the dissipated work, defined
+as wd ≡ W − ∆F , satisfies wd ≥ 0. This thermodynamic dissipation, which is equivalent to the entropy
+production multiplied by T , vanishes only in the quasi-static limit requiring an infinitely long operation
+time. In finite-time processes, however, wd remains strictly positive due to unavoidable dissipation 19 .
+Optimal transport theory refines the second law by providing a universal bound on finite-time dissipation:
+               D(p0 , pτ )2
+      wd ≥ γ                ≡ wdmin ,                                                                          (1)
+                   τ
+where the equality is achievable for any given duration τ 6,7 . Here, D(p0 , pτ ) ≥ 0 represents the Wasserstein
+distance, which is determined solely by the initial and final probability distributions at times t = 0 and
+τ , denoted as p0 (x) and pτ (x). γ is the particle’s friction coefficient. A key feature of wdmin is its inverse
+proportionality to τ : the greater the speed ∝ 1/τ is (i.e., the shorter the operation time τ is), the greater the
+additional dissipation is. In terms of geometry, the thermodynamically optimal transport that minimizes
+dissipation is realized by transport along a geodesic connecting p0 and pτ with a uniform velocity, as
+illustrated in Fig. 1c (left) 2,12 .
+   A particularly important application of the second law of thermodynamics is in determining the
+fundamental energy cost of information processing 11 . For example, the Landauer bound 6,8–10,20,21 states
+that erasing one bit of information from a binary symmetric memory requires a minimum work of
+W = kB T ln 2, where kB is the Boltzmann constant. Since the Landauer bound is achieved only in the
+quasi-static limit, it is desirable to establish an achievable bound for finite time processes. This can be
+addressed using optimal transport theory: applying Eq. (1) to information erasure yields
+                           D(p0 , pτ )2
+      W ≥ kB T ln 2 + γ                 ,                                                                      (2)
+                               τ
+where the additional term on the right-hand side vanishes in the limit τ → ∞. Finite-time bounds for
+information erasure and the corresponding optimal protocols have been theoretically obtained 6,8,9 .
+   Despite extensive theoretical studies on thermodynamic optimal transport, experimental validation has
+remained unaddressed due to the necessity of precisely controlling probability distributions. Achieving
+the fundamental bound in finite time requires implementing the optimal time evolution of the potential
+with high accuracy. For instance, in non-Gaussian transport processes such as information erasure,
+nonharmonic potentials must be precisely controlled. While the Landauer bound itself, in the limit τ → ∞,
+was experimentally demonstrated in 2012 using optically trapped microparticles 22 , and various other
+experiments on the thermodynamics of information 23–27 , including implementations of Maxwell’s demons
+have been conducted 28,29 , the thermodynamic optimization of information processing in finite time has
+been experimentally challenging.
+   In this study, we experimentally realize optimal transport by implementing the optimal protocols that
+minimize thermodynamic dissipation, providing the first proof-of-concept for thermodynamically optimal
+transport. Our experimental platform consists of a Brownian microparticle confined in a dynamically
+controlled potential, serving as a prototypical thermodynamic system (Fig. 1d; see also Extended Data
+Fig. 1). To achieve the precise control required for optimizing distribution dynamics, we built a custom
+optical tweezer system capable of generating arbitrary potential profiles (within the constraints of the
+device) through precisely engineered laser scanning patterns (see Methods). This method is general and
+can be applied to a wide range of systems, including feedback control and simultaneous manipulation of
+multiple Brownian particles.
+
+                                                                                                             3/33
+    We first investigate a simple transport problem: the translation and compression of a Gaussian
+distribution. This scenario, due to its simplicity and experimental feasibility, provides a clear demonstration
+of optimal transport by allowing direct comparisons between optimal and non-optimal protocols. In
+particular, our experiment reveals the geometric structure of transport, showing that the optimal transport
+corresponds to uniform-speed motion along a geodesic in the space of probability distributions. Furthermore,
+we demonstrate that optimal transport theory provides a method to evaluate dissipated work based solely
+on the distribution dynamics, without requiring information of individual trajectories and potential profiles.
+This approach is applicable even to non-optimal protocols, and potentially to complex biological systems
+like molecular motors 30 and cells 31 .
+   Then, we perform the experiment on information erasure, which is the primary focus of this manuscript.
+To implement optimal information erasure, we dynamically vary the potential profile from an initial
+double-well configuration to a final single-well state, achieving the finite-time bound equivalent to Eq. (2).
+Our experiment directly confirms that the finite-time correction to the conventional Landauer bound is
+given by the Wasserstein distance.
+   Another crucial aspect of information processing is accuracy. Typically, increasing speed increases
+dissipation (and thus energetic cost) and reduces accuracy 15,32–39 . Such trade-offs between energy cost,
+speed (i.e., 1/τ ), and accuracy are commonly observed in biological systems, including sensory adaptation 34
+and information replication 32,33 . In our study, using the model experimental platform, we achieve
+the fundamental bound of this trade-off by implementing optimal information-erasure protocols with
+several different values of accuracy. This demonstration reinforces the universality of such trade-off in
+thermodynamic information processing.
+
+Results
+We begin by implementing a translation and compression protocol — a simple yet highly controllable process
+— to experimentally demonstrate and characterize optimal transport. Next, we realize the optimal transport
+for information erasure, marking the first experimental demonstration of finite-time thermodynamically
+optimal information processing. To accurately measure probability distributions and quantify physical
+quantities such as work, we perform extensive repetitions of each protocol, typically exceeding 12,000
+repetitions, involving at least three different particles per condition (see Methods).
+
+Optimal translation-compression transport in finite time
+
+Let p0 and pτ be Gaussian distributions with different means µ and standard deviations d. The Gaussian
+dynamics enable a detailed quantitative analysis of the transport process. To characterize optimal transport,
+we implement three distinct protocols: optimal, naive, and gearshift.
+   We first constructed the optimal protocol for given p0 and pτ (Fig. 2a-d). If p0 and pτ are both Gaussian,
+the intermediate distributions under the optimal transport protocol are always Gaussian, with linearly
+varying µ and d 7 for a distance of µτ − µ0 = 300 nm and a compression ratio of d0 /dτ = 2. p0 and pτ
+are chosen to be the same as the following naive protocol. The dynamics of potential Vt (x) realizing the
+transport are obtained by numerically solving the Fokker-Planck equation (see SI Section S2.2), which is
+directly implemented in our experiment. Vt (x) is always harmonic and has a discrete forward jump of the
+parameters at t = 0 and a backward jump at t = τ (Fig. 2a-c). The first jump compensates for the delay
+due to viscous relaxation, and the last jump quenches the dynamics to the final target distribution.
+    Transport can be geometrically characterized in the distribution space. We observed that the designed
+optimal protocol realizes the linear translation of the distribution in both µ and d (Fig. 2a – c). Accordingly,
+we obtained a linear uniform-velocity trajectory in the (µ, d) space (Fig. 2d), where the Euclidean distance
+is equal to the Wasserstein distance for Gaussian distributions 2 . The uniform-velocity transport on a
+
+
+                                                                                                           4/33
+             D                                                                        2 S W L P D O  S U R W R F R O                 1 D L Y H  S U R W R F R O                        * H D U V K L I W  S U R W R F R O
+                                                                                  
+                                                                                                                                                                                                                                                                G 
+                                                                                                                                                                                                                                                                                                                                                                           2 S W L P D O 
+                                                                                                                                                                                                                                                                                                 , Q L W L D O (t = 0)
+                   7 L P H   P V 
+                                                                                                                                                                                                                                                                                                                                                                       1 D L Y H
+                                                                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                                                                                                           * H D U V K L I W
+                                                                                                                                                                                                                                                                                                                                                                       * H R G H V L F
+                                                                                                                                                                                                                                                                                                                                   /2
+                                                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                                                                                                                    /2
+
+
+
+
+                                                                                                                                                                                                                                                          : L G W K d   Q P 
+                                                                                                                                                x   Q P 
+         E                                                                              3 U R W R F R O
+                             : L G W K d   Q P   0 H D Q     Q P 
+
+
+
+
+                                                                                                                                                                                                                                                                                   
+                                                                                                        7 U D Q V S R U W                                                                                                                                                                                                                 /2
+                                                                                   
+         F                                                                     
+                                                                                                                                                                                                                                                                                                                                                                    ) L Q D O (t = )
+                                                                                  
+                                                                                                                                                                                                                                                                                                                                                                           
+                                                                                                                                                                                                                                                                                                                          0 H D Q     Q P 
+                                                                                                                                              7 L P H   P V 
+    H                                                                                                                                                                                                                                                                                                                                                   , G H Q W L W \
+                                                                                                                                                       * H D U V K L I W                  I                                                                                                                       J    
+                                                                                                                                                                                                                                                        wd = W                              F                                                              7 U D Q V   	  & R P S 
+                                                                                                                                                       1 D L Y H                                                       
+                                                                                                                                                                            ' L V V L S D W H G  Z R U N wd (kBT)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                           , Q I R U P D W L R Q  H U 
+                                                                                                                                                      2 S W L P D O                                                                                                                                                                       
+
+
+
+
+                                                                                                                                                                                                                                                                                                                   wd  I U R P  (kBT)
+      : R U N W (kBT)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                    N=3                                     N=9
+                                                                                                                                                                                                                                  , Q L W L D O
+                                                                                                                    % R X Q G  E \                                                                                                                                                                                                       
+                                                                                                                    R S W L P D O  W U D Q V S R U W  W K H R U \                                                    
+                                                                                                                                                                                                                                     d                     
+                                                                                                                                                                                                                                                                                                                                          
+                                   F                                                                                                                                                                                                                                        ) L Q D O
+                                                                                                             % R X Q G  E \  V H F R Q G  O D Z                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                                                                                                                                       
+                                                                                                                                                                                                                         1 X P E H U  R I  V H J P H Q W V N                                                                              wd = W               F (kBT)
+                                                                                        3 U R W R F R O  V S H H G 1/      V 
+
+Figure 2. Optimal transport in finite time with translation and compression protocol. (a – c) Time evolution of
+probability distributions and potentials (a), mean µ (b), and width d (c). The optimal protocol varies the potential profile so
+that µt and dt linearly vary. The naive protocol linearly varies the position and stiffness of the potential. The gearshift
+protocol combines two optimal protocols with different durations (fractions are 2/3 and 1/2) and speeds (ratio of 1 to 2). (a)
+Experimentally obtained distributions with Gaussian fittings and potentials for τ = 50 ms. Open and closed circles indicate
+the centers of distribution and potential, respectively. The dotted curves in optimal and gearshift protocols are the potentials
+before the jumps of the potential position. (d) Trajectories in the (µ, d) space, which implements the Wasserstein distance for
+Gaussian dynamics, for the same data in (a – c). The optimal protocol is characterized by a uniform-speed transport on a
+geodesic (gray straight line) connecting the initial and final distributions. (e) The work W vs the protocol speed 1/τ . W was
+calculated based on Eq. (M2). Gray closed symbol corresponds to an experimental run consisting of more than 3,000
+repetitions for τ ≤ 200 ms and 1,500 repetitions for τ = 500 ms for a particle. We performed four runs with four independent
+particles under each condition to measure the mean values (colored open symbols). Error bars indicate the standard error of
+the mean (s.e.m., four samples). The black open circle indicates the mean values of ∆F calculated from the initial and final
+distributions. The blue solid line indicates the theoretical minimum evaluated using the mean ∆F (0.680 ± 0.007, mean ±
+s.e.m. of all data of all protocols, 48 samples) as the intercept and the mean of τ wdmin with wdmin calculated by Eq. (1) as the
+slope. Some runs show W values lower than this average theoretical minimum (also in Figs. 3d and 4), since the minimum
+∆F + wdmin differs from particle to particle even in the same condition due to the particle-dependent variation in γ (Extended
+Data Fig. 5). We confirmed that each run satisfies the bound except for a few outliers due to statistical errors (Extended
+Data Fig. 6). The colored thin solid lines connect experimental data of naive and gearshift protocols, which are extrapolated
+to the circle by dotted lines. (f) Evaluation of wd from distributions without knowing individual trajectories (Eq. (M5)). A
+typical example of gearshift protocol is shown. Inset: schematic of the segmentation. (g) Comparison of evaluation of wd
+from recovered potentials (Eq. (M2)) and from distributions (Eq. (M5)).
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               5/33
+geodesic in the distribution space indicates the optimal transport 7,12 .
+    The naive protocol was implemented as a reference, where the position and stiffness of a harmonic
+potential are linearly varied. The particle followed the potential with a time delay owing to viscous
+relaxation. Therefore, the final position and width of the distribution at t = τ do not reach the equilibrium
+values for the potential at t = τ . The trajectory in the (µ, d) space significantly deviated from that of the
+optimal protocol (Fig. 2d).
+   As a further reference, we also attempted a gearshift protocol, which connects two optimal protocols
+with different durations and speeds. This protocol realized a transport on the geodesic similarly to the
+optimal protocol but with a non-uniform speed (Fig. 2d). In this sense, the protocol is not optimal as a
+whole.
+Work
+
+The work W and free energy change ∆F for transport are evaluated by using the potential Vt , recovered
+from the experimental trajectories (see Methods), and the distribution pt (Fig. 2e). The optimal protocol
+achieves the theoretical minimum for finite time processes given by Eq. (1) within error bars. Accordingly,
+the energy-speed tradeoff wd ∝ 1/τ was observed. ∆F was 0.680 ± 0.007 kB T (mean ± s.e.m. of all data,
+48 samples). This corresponds to the compression ratio of exp(∆F/kB T ) = 1.97, which is close to the
+designed value of 2. On the other hand, the naive protocol has larger wd and has a slightly nonlinear
+dependence on 1/τ ; this implies that the transport is in the nonlinear-response regime. For a systematic
+comparison, we also constructed intermediate protocols by linearly interpolating optimal and naive protocols
+(Extended Data Fig. 4).
+    The 1/τ dependence is also observed with the gearshift protocol. This is because the trajectories in the
+(µ, d) space are similar for different τ . However, W did not reach the theoretical minimum, indicating that
+wd ∝ 1/τ alone does not necessarily indicate optimal transport.
+Evaluation of dissipated work without knowing the potential
+
+The work corresponds to the energy change resulting from the change in the shape of Vt (x) 18 . Therefore, it
+is straightforward to use Vt (x) to calculate dissipated work wd based on Eq. (M2) in Methods as practiced
+above. However, recovering Vt (x) requires a large set of trajectories and thus is not always feasible in
+experiments, especially if treating complex systems such as biological systems. In contrast, the optimal
+transport theory allows the calculation of wd only from the distribution dynamics pt (x) during the process
+(in the absence of nonconservative force), without using information about the potential profile Vt (x) 7 .
+This method does not require individual trajectories, and furthermore, is applicable regardless of whether
+the process is optimal or not (see Methods).
+   Consider dividing the time interval [0, τ ] into N short segments. In the (µ, d) space, the transport in
+each segment is approximated by linear transport with uniform speed, that is, the optimal transport if the
+segment is sufficiently short (Fig. 2f). Thus, wd of the whole process is estimated as the sum of wdmin in
+each segment. This method assumes the absence of the non-conservative force, which is always the case in
+one dimension 7 .
+    We found that wd computed by this method converges to the value computed using Vt (x) at large N ,
+validating the methodology (Fig. 2f, g). The number of segments N needed for convergence is determined
+by the curvature and uniformity of the velocity of the whole transport trajectory in the (µ, d) space.
+
+Optimal information erasure in finite time
+
+We now turn to the experiment on optimizing information erasure in finite time. Specifically, we consider a
+situation where one bit of information is encoded in a symmetric double-peak distribution, with logical
+
+                                                                                                         6/33
+state 0 assigned to x < 0 and 1 assigned to x ≥ 0 (Fig. 3). The information erasure process transforms the
+double-peak distribution into a single-peak distribution corresponding to a fixed logical state. Without loss
+of generality, we focus on resetting to logical state 0, as the symmetric double-peak ensures the symmetry
+between 0 and 1.
+
+          D                                                                                          P V                                          E      P V                                    P V                              P V
+                                                                                                                                          <0                                                                                              
+                                 
+                                                                                                                                t = 0.2
+                                                                                                                                      0.4
+         7 L P H   P V 
+
+
+
+
+                                
+                                                                                                                                    0.6
+                                                                                                                                    0.8
+                                                                                                                                            >
+                                
+                                                                                                                                                                                                                
+                                                                                                 x   Q P                                                        x   Q P                 x   Q P                                     x   Q P 
+
+          F                                                                                                                                                                        G 
+                                                                                                                                                                                                                  2 S W L P D O  W U D Q V S R U W  E R X Q G
+                                                                                                                                                                                                                        6 H F R Q G  O D Z  E R X Q G
+                                                                                                                                                                                                                      / D Q G D X H U  E R X Q G                     
+                                                                                                                                                                                                       
+                                                                                                                                       
+                                                                                                                                                                                    : R U N W (kBT)
+                                                                                                                                                                                                       
+         $ F F X U D F \ 
+
+
+
+
+                                                                                                                                                                 t=0
+                                                                                                                                                                                                                                                                          
+                                             % L W  H U D V X U H   E L W 
+
+
+
+
+                                                                                                                                                                                                      
+
+                                                                                                                                                                                                                                                                          
+                                                                                                                                                      1
+                                                                                                                                                              t=                                                                                                          
+                                                                                                                                                                                                       
+                                                                                                                                                                                                                                                     
+                                                                                               1/      V                                                                                                                    1/      V 
+
+Figure 3. Optimal information erasure in finite time. (a) Kymograph of the probability distributions constructed from
+5,585 repetitions of information erasure with exemplified trajectories (solid). The cyan dashed curves indicate the tertile and
+mean of the distribution. (b) The distribution pt (x) and the recovered potential Vt (x) under the optimal protocol. The
+optimal potential dynamics changed instantaneously at t = 0 and t = τ , similarly to the translation-compression setup. Each
+distribution is calculated from 31 successive video frames and spatially smoothened by being convolved with a Gaussian-shape
+window. (c) Accuracy of information erasure ητ evaluated as the fraction of 0 at t = τ . The inset is the bit erasure calculated
+as ∆H × log2 e plotted against 1/τ . α is a parameter to control the accuracy and is the height ratio of the two peaks in the
+final target distribution. With α = 0.5, the potential is unchanged during the transport. (d) Work. Solid lines correspond to
+the theoretical minimum for work ∆F + wdmin , where we use the mean τ wdmin for each α as the slope and the mean ∆F for
+each α as the intercept. Number of samples (particles) is three for each point in (c) and (d). Gray closed symbols correspond
+to each run of more than 5,000 repetitions. Colored open symbols are the mean of each condition. Error bars indicate s.e.m.
+(three samples for each).
+
+
+    We experimentally implemented the optimal information erasure protocol that was obtained numerically
+(Fig. 3). The kymograph clarifies the distribution dynamics (Fig. 3a). The protocol translates the fraction
+of the distribution in the state 1 to the state 0. The fraction in 0 is slightly compressed leftward to save
+space for the incoming fraction from 1. As a result, we observed a linear variation of the tertiles and mean
+of the distribution (dashed curves in Fig. 3a). This is the characteristic of the optimal transport as shown
+in Fig. 1c (right). The optimal transport dynamics are similar for different τ when time is scaled by τ
+(Fig. 3b). This is also the characteristic of optimal transport and is realized by different potential dynamics
+depending on τ .
+
+
+                                                                                                                                                                                                                                                                                     7/33
+    The accuracy
+         R0      of the information erasure is measured by the fraction of the state 0 at t = τ , denoted
+as ητ = −∞ pτ (x)dx. An almost perfect erasure with ητ = 0.984 ± 0.005 (mean ± standard deviation
+(s.d.)) was achieved even within finite time (Fig. 3c, α = 1). Because the target final distribution
+has a tail extending beyond x = 0, perfect transport is not always expected. The corresponding bit
+erasure was 0.88 ± 0.03 bit (mean ± s.d., Fig. 3c, inset), which was quantified as ∆H × log2 e. Here,
+H(η) = −η ln η − (1 − η) ln(1R− η) is the Shanon information content defined in the natural logarithm, and
+                              0
+∆H = H(η0 ) − H(ητ ). η0 = −∞ p0 (x)dx was 0.495 ± 0.009 (mean ± s.d.).
+
+Work
+
+We measured the work W during the information erasure process (Fig. 3d, α = 1). W reached the finite-
+speed theoretical minimum given by ∆F + wdmin within error bars, validating the realization of optimal
+finite-speed information erasure. wdmin is given by Eq. (1). The free energy difference ∆F corresponds to
+the Landauer bound, which can be reached in the quasi-static limit (1/τ → 0). ∆F consists of the free
+energy change due to the bit erasure, kB T ∆H 10,22 , and the rearrangement of the particle distribution
+inside the 0 and 1 states 40 .
+   The values of wd evaluated solely from the distributions coincided with those from the recovered
+potential (Fig. 2g), again validating the effectiveness of the distribution-based evaluation of wd with this
+non-harmonic setup.
+Energy-speed-accuracy trade-off
+
+It is generally expected that more accurate control requires more work, and faster control reduces accuracy,
+implying the trade-off between energy cost wd , speed 1/τ , and accuracy ητ . To control the accuracy, we
+left a fraction of the distribution at t = τ so that the final distributions have double peaks; the height
+ratios of the two peaks are α to 1 − α (0.5 ≤ α ≤ 1, see the right panel of Fig. 3c and SI Section S2.5). The
+distributions are designed so that they are approximately local equilibrium distributions in each well of a
+double-well potential. The accuracy ητ increases with α. However, α does not solely determine ητ , since
+the peaks have tails extending beyond x = 0 as mentioned. We observed that the work become smaller
+with smaller α as well as smaller 1/τ (Fig. 3d), which implies the trade-off between energy cost, speed, and
+also accuracy. That is, a faster and more accurate process requires more work.
+   Figure 4 shows our experimental data in a way to clarify that they achieve the bound of the energy-
+speed-accurary trade-off. The values of τ wd for different τ collapsed into a single curve, which corresponds
+to the finite-time minimum γD(p0 , pτ ) predicted by the optimal transport theory (solid line, Eq. (1)). The
+fact that γD(p0 , pτ ) has a finite value independent of τ indicates that τ wd does not reach zero even in the
+quasi-static limit τ → ∞. The ordinary second law only claims the positivity of wd (dotted line). Since ητ
+depends on D(p0 , pτ ), the results demonstrate the trade-off between 1/τ , wd , and ητ .
+
+Discussion
+In this study, we experimentally demonstrated thermodynamically optimal transport by implementing
+protocols that minimize dissipated work wd . We built a custom optical tweezer system capable of generating
+arbitrary potential profiles to optimize the distribution dynamics of Brownian microparticles in a thermal
+environment. We first demonstrated a simple transport problem of translating and compressing a Gaussian
+distribution, revealing the geometric structure of transport (Fig. 2). We then experimentally applied the
+optimal transport protocol to information erasure, achieving the finite-time Landauer bound, equivalent to
+Eq. (2) (Fig. 3). Our experiment achieved the trade-off bound between energy cost, speed, and accuracy
+(Fig. 4).
+   An approach that appears similar but is fundamentally distinct from optimal transport is optimal
+
+
+                                                                                                         8/33
+                                                                 / R Z H U  E R X Q G
+                                                                          E \  R S W L P D O  W U D Q V S R U W  W K H R U \
+                                                                       E \  V H F R Q G  O D Z
+
+                                                    
+
+
+
+
+                                     wd (kBTs)
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+                                                                                                                               
+                                                                                               $ F F X U D F \ 
+
+Figure 4. Trade-off between energy cost, speed, and accuracy. The dissipated work wd was multiplied by τ to
+illustrate the trade-off, since wd scales with 1/τ for optimal transport (Eq. (1)). The solid curve indicates the bound by
+optimal transport theory (Eq. (1)). The symbols are the experimental data. The bound curve was constructed by
+interpolating the mean of τ wdmin for the data with the same α (indicated by the same colors) by a cubic spline curve. The
+dotted line corresponds to the bound by the second law. See also Extended Data Fig. 7. The colors and symbols are the same
+as those in Fig. 3d. Gray closed symbols correspond to each experimental run of more than 5,000 repetitions. Colored open
+symbols are the mean values in independent runs in each condition (three samples for each). The error bars indicate s.e.m..
+
+
+control 41–43 . While optimal transport directly optimizes the evolution of probability distributions, optimal
+control focuses on optimization through a certain set of potential parameters and thus does not necessarily
+produce the desired final distribution in finite time. This distinction becomes particularly relevant in the
+context of information erasure in finite time, where the erased information content is solely determined by
+the final compressed distribution but not by the specific profile of the final potential. In general, optimal
+control protocols differ from optimal transport protocols, as they are derived based on different optimization
+strategies (see also Extended Data Fig. 8 and SI Section S4).
+   We note that there is yet another approach to finite-time thermodynamic trade-offs, called thermo-
+dynamic uncertainty relations (TURs) 35,44 , which have been tested and used to estimate dissipation
+from experimental data 45,46 . However, the bounds provided by TURs are often unachievable through
+experiments. In contrast, the framework based on optimal transport theory provides an achievable bound
+(Eq. (1)) along with its optimal protocol, as experimentally demonstrated in this study.
+    Meanwhile, modern computers generate vast amounts of dissipation 47,48 . In the long term, their energetic
+efficiency will be fundamentally constrained by thermodynamic laws, such as the Landauer bound 10,11,18
+and its finite-time refinement (Eq. (2)). Our experiment highlights the crucial role of optimizing temporal
+dynamics in approaching such fundamental bounds. Given that CMOS technology underpins modern
+computing and operates far from the quasi-static limit, a fundamental challenge is whether its architecture
+can achieve such thermodynamic bounds 49,50 . While our study serves as a proof-of-concept, it is expected
+to provide guiding principles for the design of more energy-efficient computing devices.
+
+Acknowledgements
+We thank Takayuki Ariga and Kenji Nishizawa for their technical assistance. This work was supported
+by JST ERATO Grant Numbers JPMJER2204 and JPMJER2302, and JSPS KAKENHI Grant Numbers
+22H01141, 23H01136, 23H00467, and 24H00834.
+
+
+
+
+                                                                                                                                                    9/33
+Author Contributions
+SO, YN, SI, TS, and ST designed the research and wrote the paper. SO performed experiments. SO, YN,
+and ST developed the experimental systems, contributed analytic tools, and analyzed data.
+
+References
+ 1. Monge, G. Mémoire sur la théorie des déblais et des remblais (De l’Imprimerie Royale, 1781).
+ 2. Villani, C. Optimal transport: old and new (Springer, 2009).
+ 3. Arjovsky, M., Chintala, S. & Bottou, L. Wasserstein generative adversarial networks. In Precup, D.
+    & Teh, Y. W. (eds.) Proceedings of the 34th International Conference on Machine Learning (ICML
+    2017), vol. 70, 214–223 (PMLR, 2017).
+ 4. Lipman, Y., Chen, R. T. Q., Ben-Hamu, H., Nickel, M. & Le, M. Flow matching for generative
+    modeling. In The Eleventh International Conference on Learning Representations (2023).
+ 5. Schiebinger, G. et al. Optimal-transport analysis of single-cell gene expression identifies developmental
+    trajectories in reprogramming. Cell 176, 928–943.e22, DOI: 10.1016/j.cell.2019.01.006 (2019).
+ 6. Aurell, E., Gawȩdzki, K., Mejía-Monasterio, C., Mohayaee, R. & Muratore-Ginanneschi, P. Refined
+    second law of thermodynamics for fast random processes. J. Stat. Phys. 147, 487–505, DOI: 10.1007/
+    s10955-012-0478-x (2012).
+ 7. Nakazato, M. & Ito, S. Geometrical aspects of entropy production in stochastic thermodynamics based
+    on Wasserstein distance. Phys. Rev. Res. 3, 043093, DOI: 10.1103/physrevresearch.3.043093 (2021).
+ 8. Proesmans, K., Ehrich, J. & Bechhoefer, J. Finite-time Landauer principle. Phys. Rev. Lett. 125,
+    100602, DOI: 10.1103/physrevlett.125.100602 (2020).
+ 9. Proesmans, K., Ehrich, J. & Bechhoefer, J. Optimal finite-time bit erasure under full control. Phys.
+    Rev. E 102, 032105, DOI: 10.1103/physreve.102.032105 (2020).
+10. Landauer, R. Irreversibility and heat generation in the computing process. IBM J. Res. Dev. 5,
+    183–191, DOI: 10.1147/rd.53.0183 (1961).
+11. Parrondo, J. M. R., Horowitz, J. M. & Sagawa, T. Thermodynamics of information. Nat. Phys. 11,
+    131–139, DOI: 10.1038/nphys3230 (2015).
+12. Benamou, J.-D. & Brenier, Y. A computational fluid mechanics solution to the Monge–Kantorovich
+    mass transfer problem. Num. Math. 84, 375–393, DOI: 10.1007/s002110050002 (2000).
+13. Aurell, E., Mejía-Monasterio, C. & Muratore-Ginanneschi, P. Optimal protocols and optimal transport
+    in stochastic thermodynamics. Phys. Rev. Lett. 106, 250601, DOI: 10.1103/physrevlett.106.250601
+    (2011).
+14. Chen, Y., Georgiou, T. T. & Tannenbaum, A. Stochastic control and nonequilibrium thermodynamics:
+    Fundamental limits. IEEE Transactions on Autom. Control. 65, 2979–2991, DOI: 10.1109/TAC.2019.
+    2939625 (2019).
+15. Ito, S. Geometric thermodynamics for the Fokker–Planck equation: stochastic thermodynamic
+    links between information geometry and optimal transport. Inf. Geom. 7, 441–483, DOI: 10.1007/
+    s41884-023-00102-3 (2024).
+16. Seifert, U. Stochastic thermodynamics, fluctuation theorems and molecular machines. Rep. Prog. Phys.
+    75, 126001, DOI: 10.1088/0034-4885/75/12/126001 (2012).
+17. Ciliberto, S. Experiments in stochastic thermodynamics: Short history and perspectives. Phys. Rev.
+    X 7, 021051, DOI: 10.1103/physrevx.7.021051 (2017).
+
+                                                                                                       10/33
+18. Peliti, L. & Pigolotti, S. Stochastic Thermodynamics: An Introduction (Princeton University Press,
+    2021).
+19. Shiraishi, N., Saito, K. & Tasaki, H. Universal trade-off relation between power and efficiency for heat
+    engines. Phys. Rev. Lett. 117, 190601, DOI: 10.1103/physrevlett.117.190601 (2016).
+20. Sagawa, T. & Ueda, M. Minimal energy cost for thermodynamic information processing: Measurement
+    and information erasure. Phys. Rev. Lett. 102, 250602, DOI: 10.1103/physrevlett.102.250602 (2009).
+21. Lutz, E. & Ciliberto, S. Information: From Maxwell’s demon to Landauer’s eraser. Phys. Today 68,
+    30–35, DOI: 10.1063/pt.3.2912 (2015).
+22. Bérut, A. et al. Experimental verification of Landauer’s principle linking information and thermody-
+    namics. Nature 483, 187–189, DOI: 10.1038/nature10872 (2012).
+23. Jun, Y., Gavrilov, M. & Bechhoefer, J. High-precision test of Landauer’s principle in a feedback trap.
+    Phys. Rev. Lett. 113, 190601, DOI: 10.1103/physrevlett.113.190601 (2014).
+24. Gavrilov, M. & Bechhoefer, J. Erasure without work in an asymmetric double-well potential. Phys.
+    Rev. Lett. 117, 200601, DOI: 10.1103/physrevlett.117.200601 (2016).
+25. Ribezzi-Crivellari, M. & Ritort, F. Large work extraction and the Landauer limit in a continuous
+    Maxwell demon. Nat. Phys. 15, 660–664, DOI: 10.1038/s41567-019-0481-0 (2019).
+26. Dago, S., Pereda, J., Barros, N., Ciliberto, S. & Bellon, L. Information and thermodynamics: Fast
+    and precise approach to Landauer’s bound in an underdamped micromechanical oscillator. Phys. Rev.
+    Lett. 126, 170601, DOI: 10.1103/physrevlett.126.170601 (2021).
+27. Dago, S., Ciliberto, S. & Bellon, L. Adiabatic computing for optimal thermodynamic efficiency of
+    information processing. Proc. Nat. Acad. Sci. 120, e2301742120, DOI: 10.1073/pnas.2301742120
+    (2023).
+28. Toyabe, S., Sagawa, T., Ueda, M., Muneyuki, E. & Sano, M. Experimental demonstration of
+    information-to-energy conversion and validation of the generalized Jarzynski equality. Nat. Phys. 6,
+    988–992, DOI: 10.1038/nphys1821 (2010).
+29. Koski, J. V., Maisi, V. F., Pekola, J. P. & Averin, D. V. Experimental realization of a Szilard engine
+    with a single electron. Proc. Nat. Acad. Sci. 111, 13786–13789, DOI: 10.1073/pnas.1406966111 (2014).
+30. Toyabe, S. et al. Nonequilibrium energetics of a single F1 -ATPase molecule. Phys. Rev. Lett. 104,
+    198103, DOI: 10.1103/physrevlett.104.198103 (2010).
+31. Di Terlizzi, I. et al. Variance sum rule for entropy production. Science 383, 971–976, DOI: 10.1126/
+    science.adh1823 (2024).
+32. Hopfield, J. J. Kinetic proofreading: A new mechanism for reducing errors in biosynthetic processes
+    requiring high specificity. Proc. Nat. Acad. Sci. 71, 4135–4139, DOI: 10.1073/pnas.71.10.4135 (1974).
+33. Andrieux, D. & Gaspard, P. Nonequilibrium generation of information in copolymerization processes.
+    Proc. Nat. Acad. Sci. 105, 9516–9521, DOI: 10.1073/pnas.0802049105 (2008).
+34. Lan, G., Sartori, P., Neumann, S., Sourjik, V. & Tu, Y. The energy–speed–accuracy trade-off in
+    sensory adaptation. Nat. Phys. 8, 422–428, DOI: 10.1038/nphys2276 (2012).
+35. Barato, A. C. & Seifert, U. Thermodynamic uncertainty relation for biomolecular processes. Phys.
+    Rev. Lett. 114, DOI: 10.1103/physrevlett.114.158101 (2015).
+36. Dechant, A. Minimum entropy production, detailed balance and Wasserstein distance for continuous-
+    time markov processes. J. Phys. A: Math. Theor. 55, 094001, DOI: 10.1088/1751-8121/ac4ac0
+    (2022).
+
+
+                                                                                                      11/33
+37. Yoshimura, K., Kolchinsky, A., Dechant, A. & Ito, S. Housekeeping and excess entropy production
+    for general nonlinear dynamics. Phys. Rev. Res. 5, 013017, DOI: 10.1103/PhysRevResearch.5.013017
+    (2023).
+38. Vu, T. V. & Saito, K. Thermodynamic unification of optimal transport: Thermodynamic uncertainty
+    relation, minimum dissipation, and thermodynamic speed limits. Phys. Rev. X 13, 011013, DOI:
+    10.1103/physrevx.13.011013 (2023).
+39. Klinger, J. & Rotskoff, G. M. Universal energy-speed-accuracy trade-offs in driven nonequilibrium
+    systems. Phys. Rev. E 111, DOI: 10.1103/physreve.111.014114 (2025).
+40. Sagawa, T. Thermodynamic and logical reversibilities revisited. J. Stat. Mech. Theory Exp. 2014,
+    P03025, DOI: 10.1088/1742-5468/2014/03/p03025 (2014).
+41. Schmiedl, T. & Seifert, U. Optimal finite-time processes in stochastic thermodynamics. Phys. Rev.
+    Lett. 98, 108301, DOI: 10.1103/physrevlett.98.108301 (2007).
+42. Blaber, S. & Sivak, D. A. Optimal control in stochastic thermodynamics. J. Phys. Comm. 7, 033001,
+    DOI: 10.1088/2399-6528/acbf04 (2023).
+43. Loos, S. A., Monter, S., Ginot, F. & Bechinger, C. Universal symmetry of optimal control at the
+    microscale. Phys. Rev. X 14, 021032, DOI: 10.1103/physrevx.14.021032 (2024).
+44. Horowitz, J. M. & Gingrich, T. R. Thermodynamic uncertainty relations constrain non-equilibrium
+    fluctuations. Nat. Phys. 16, 15–20, DOI: 10.1038/s41567-019-0702-6 (2019).
+45. Song, Y. & Hyeon, C. Thermodynamic uncertainty relation to assess biological processes. J. Chem.
+    Phys. 154, 130901, DOI: 10.1063/5.0043671 (2021).
+46. Marsland, R., Cui, W. & Horowitz, J. M. The thermodynamic uncertainty relation in biochemical
+    oscillations. J. R. Soc. Interface 16, 20190098, DOI: 10.1098/rsif.2019.0098 (2019).
+47. Ball, P. Computer engineering: Feeling the heat. Nature 492, 174–176, DOI: 10.1038/492174a (2012).
+48. Markov, I. L. Limits on fundamental limits to computation. Nature 512, 147–154, DOI: 10.1038/
+    nature13570 (2014).
+49. Freitas, N., Delvenne, J.-C. & Esposito, M. Stochastic thermodynamics of nonlinear electronic circuits:
+    A realistic framework for computing around kT. Phys. Rev. X 11, DOI: 10.1103/physrevx.11.031064
+    (2021).
+50. Wolpert, D. H. et al. Is stochastic thermodynamics the key to understanding the energy costs of
+    computation? Proc. Nat. Acad. Sci. 121, DOI: 10.1073/pnas.2321112121 (2024).
+
+
+
+
+                                                                                                     12/33
+Methods
+
+Experimental setup
+
+An infrared laser with a wavelength of 1064 nm (Spectra-Physics (MKS Instruments), MA) was focused
+through a 100× objective lens (NA1.40, Evident, Japan), specialized for a near-infrared laser, equipped to
+an inverted microscope (Evident) to create an optical trap (Extended Data Fig. 1). The laser power was
+adjusted by an attenuator (ThorLabs, NJ). The typical laser power at the sample was 3 mW, which was
+measured by an optical power meter (ThorLabs).
+   We trapped a silica particle with a diameter of 500 nm (Micromod, Germany) diluted by distilled water
+in an observation chamber with a height of 20 µm. The trap position was approximately 6 µm from the
+bottom glass surface. The chamber was made by sticking two pieces of coverslips (Matsunami, Japan)
+together with double-sided tape (Teraoka, Japan). The inlet and outlet of the channel were sealed with nail
+polish (DAISO, Japan) to prevent evaporation. The particle images were taken by a high-speed camera
+(Basler, Germany) at 4 kHz with an exposure time of 60 µs under LED illumination (ThorLabs). The room
+temperature was 24 ± 1 ◦ C. The experiments were controlled by LabVIEW software (NI, TX).
+    The laser focal point was scanned by an electro-optical deflector (Conoptics, CT) at 16 kHz to create a
+trapping potential. The translation speed was controlled so that the mean light intensity at each position
+is proportional to the designed value of the potential at each position. We deconvolved target potential
+profiles by Gaussian intensity profile that approximates the laser spot to obtain the scan pattern under
+constraints that the total power is fixed, the spatial scanning range is limited, and the mean time duration
+residing at each position is positive (Extended Data Fig. 9, see SI Section S1 for details).
+    We repeated more than 3,000 repetitions for τ ≤ 200 ms and 1,500 repetitions for τ = 500 ms in each
+run of the translation-compression protocols for a single particle and 5,000 repetitions in each run of the
+information-erasure protocols for a single particle. We conducted at least three runs with three different
+particles under each condition (actual numbers are specified in the figure captions). Each cycle of the
+repetitions consists of the following steps (Extended Data Figs. 2 and 3); initial manipulation, pre-transport
+equilibration, transport, and post-transport equilibration. The initial manipulation step is only used in the
+information erasure, which is intended for fast relaxation to the equilibrium of the initial state between 0
+and 1.
+    The particle    position    was   evaluated   as the  centroid of  the particle image,
+                                                                                                        P
+                                                                                             (X, Y ) = [  i,j (si,j −
+sth )x(xi , yi )]/ i,j (si,j − sth ), where si,j is the pixel intensity at position (i, j). The threshold intensity
+                  P
+sth is determined as the top 20% of the intensity distribution of the whole image. This fraction-based
+thresholding is expected to reduce the noise due to the temporal illumination variation. The sum was
+taken for the pixels in the largest cluster of the pixels with intensities larger than sth , which was further
+processed by erosion and dilation, to reduce the effect of noise. The precision evaluated as the s.d. of the
+centroid of a particle fixed on a glass surface was 6.2 nm. This value is a composite value including other
+effects such as the oscillation of the camera, microscope body, and microscope stage.
+
+Wasserstein distance and transport protocols
+
+Think of transporting a one-dimensional    distribution p(x) to q(x). The transport map is expressed as
+Ap→q (x) such that q(x) = dx p(x )δ(x − Ap→q (x′ )). For given two one-dimensional distributions p(x)
+                           R ′     ′
+
+and q(x), 2-Wasserstein distance D(p, q) is defined as
+                     Z
+     D(p, q)2 = min     dx||x − Ap→q (x)||2 p(x),                                                  (M1)
+                  Ap→q
+
+
+
+
+                                                                                                               13/33
+                                    ∂A    (x)
+subject to the Jacobian equation     p→q
+                                      ∂x    q(Ap→q (x)) = p(x) M1 . Here, ||x − y|| denotes an Euclidean
+distance and is |x − y| in one-dimensional systems. We used a Python library “POT: Python Optimal
+Transport” M2 for calculating the Wasserstein distance.
+   For an overdamped Langevin dynamics, the minimum transport cost is given by Eq. (1). The optimal
+transport that achieves this minimum is numerically obtained M3 . In one-dimensional Euclidean space, the
+optimal transport is a linear transport without changing the positional order, such as leftmost to leftmost
+and center to center M1 (Fig. 1c, right). The potential dynamics that realize this optimal transport are
+obtained by numerically solving the Fokker-Planck equation. See SI Section S2 for details, including the
+naive, gearshift, and intermediate protocols.
+
+Evaluation of potential and work
+
+The potential √ profile was recovered based on a drift velocity.
+                                                               √     By discretizing the Langevin equation
+γ ẋ = f (x) + 2γkB T ξ, we obtain γ(xi+1 − xi ) = f (xi )∆t + 2γkB T (B(ti+1 ) − B(ti )). Here, f (x) = − ∂V
+                                                                                                           ∂x
+is the potential force, and ξ is the white Gaussian noise with zero mean and unit variance. B(t) is a Wiener
+process. We obtain f (xi )∆t/γ by splitting xi into spatial bins and calculating the average of xi+1 − xi in
+each bin, since the mean of B(ti+1 ) − B(ti ) is zero. γ was estimated as described below. Then, V (xi ) is
+recovered by integrating f (xi ) and then smoothed by a window averaging.
+   This method is applicable to trajectories that are not settled in equilibrium. We applied the method to
+the trajectories during transport, where the potential profile varies in time. For each video frame, we use
+multiple consecutive frames around that frame of all the repetitions in each run for better statistics to
+obtain the potential profile. We used 21 frames for τ = 50 ms and 100 ms and 41 frames for τ = 250 ms.
+Slower dynamics with longer τ allow us to use more frames. Extended Data Figure 10 shows examples of
+the recovered potentials, which are quantitatively similar to the target potentials. The potential dynamics
+realized by the optical tweezers are constrained by the diffraction limit. The fact that the minimum
+dissipated work can still be obtained suggests that the rough transport design determines the dissipated
+work, and the specific details do not significantly affect it. This tolerance implies the effectiveness of the
+optimal transport theory in broad practical systems.
+   The dissipated work wd = W − ∆F = W − Fτ + F0 is calculated using M4,M5
+           Z τ Z ∞                            Z ∞
+                        ∂Vt (x)
+     W =       dt    dx          pt (x), Ft =     dxVt (x)pt (x) − T St ,
+            0     −∞       ∂t                  −∞
+                Z ∞                                                                                     (M2)
+     St = −kB       dxpt (x) ln pt (x).
+                   −∞
+
+We calculated these values based on experimental trajectories as follows. Let xk and Vk (x) be the particle
+position and potential in the k-th frame, respectively. The transport step corresponds to 1 ≤ k ≤ L.
+k = 0 and k = L + 1 correspond to the last frame of the pre-transport step and the first frame of the
+post-transport step, respectively. W was calculated as
+           * L                              +
+             X
+      W =        [Vk+1 (xk+1 ) − Vk (xk+1 )] .                                                       (M3)
+             k=0
+
+V0 and VL+1 are the potentials before and after the transport process, respectively. ⟨·⟩ denotes the
+average between different repetitions. We obtained      wd = W − ∆F P   by calculating ∆F = ∆V − T ∆S,
+∆V = ⟨VL+1 (xL+1 ) − V0 (x0 )⟩, and ∆S = kB j pL+1,j ln pL+1,j − kB j p0,j ln p0,j . Here, j specifies the
+                                               P
+spatial bin, and pk,j is the probability of being in the j-th bin at k-th frame. For the evaluation of pk,j ,
+multiple frames (11 frames) around a target frame were used for better statistics.
+
+
+                                                                                                        14/33
+Evaluation of the dissipated work from distribution dynamics
+
+Consider dividing pt (x) into N short transport segments with time duration [ti , ti+1 ] (i = 1, 2, . . . , N )
+(Fig. 2f, inset). The dissipated work during i-th segment, denoted as wi , is bound as
+
+               D(pti , pti+1 )2
+      wi ≥ γ                    ≡ wimin .                                                                (M4)
+                ti+1 − ti
+
+By taking the summation over i, we obtain wd ≥ N          min . In the limit of t
+                                                                                 i+1 − ti → 0, we expect that
+                                                   P
+                                                     i=1 wi
+wi converges to wi since pti (x) ≃ pti+1 (x) if we consider the one-dimensional Euclidean space where the
+                 min
+
+nonconservative force does not exist M6 . Hence,
+                    N
+                    X
+      wd = lim            wimin .                                                                        (M5)
+            N →∞
+                    i=1
+
+
+   Equation (M5) enables us to evaluate wd only from the distribution dynamics without knowing the
+potential profiles or individual trajectories. Figure 2f, g demonstrates the validity of the method. Extended
+Data Figure 11 shows the dependence of wd evaluated from the distributions on the number of repetitions.
+The value of wd converges from above to a specific value. More than 3,000 repetitions are necessary for
+sufficient convergence in the present setup in the information erasure. We measured more than 5,000
+repetitions, which is sufficient for the convergence.
+
+Evaluation of friction coefficient
+
+The friction coefficient γ of each particle was measured before the transport experiments. The power
+spectrum of the particle position x(t) obeys a Lorentzian spectrum in a harmonic potential (Extended
+Data Fig. 5):
+              Z ∞
+                                         kB T    1
+      C(f ) =      ⟨x(t)x(0)⟩e2πif t dt = 2 · 2       ,                                         (M6)
+               −∞                        2π γ f + f02
+
+where f is a frequency, f0 = k/(2πγ) is a corner frequency, and k is the trap stiffness. γ is obtained by
+least-square fitting of f C(f ) with the fitting parameters f0 and γ. The multiplication by f biases the
+fitting weight to the frequency region around f0 , which is intended to improve the fitting accuracy. The
+value of γ was 1.01 ± 0.03 kB T s/µm2 (mean±s.d.). This value is similar to that estimated by Stokes law,
+γ = 6πηa = 1.05 kB T s/µm2 , where η = 0.911 mPa s at 24 ◦ C (average room temperature) is the viscosity of
+water, and a = 0.25 µm is the particle radius. Since the precise value of a is also not known, the estimation
+by the Stokes law was used only as a reference.
+
+
+
+
+                                                                                                         15/33
+Extended Data Figures
+
+                                                                                LED
+
+                                                 Inverted microscope
+                                                       (Evident IX73)                        Sample
+                                                                                            Objective lens
+                                                                                            100x, NA1.4
+                                                                 M×2        L
+                                                                                      DM
+
+
+
+                                    Laser head
+
+                                                                                CMOS
+                                                                 L              camera
+
+                        Beam trap            Attenuator
+
+                                                                  EOD2                             PC
+                                                                                               (LabVIEW)
+
+
+                                     L                            EOD1
+                                                                                Amplifier         Multi-fuction
+                                                                                                   IO board
+                                     L
+
+                                      M                                 M
+
+
+Extended Data Figure 1. Optical tweezers system. Laser: SpectraPhysics V-106C-4000 (4 W at maximum, 1064 nm).
+Electric optical deflector (EOD) and amplifier: ConOptics 412-2Axis system. Attenuator: ThorLabs VA5-1064/M. Beam trap:
+ThorLabs BT610/M. CMOS camera: Basler ace acA1300-200. Microscope: Evident IX73. Objective lens: Evident
+UPlanSApo (100×, NA1.40) customized for infrared. Multi-function IO board: NI PCIe-6374. L and M denote lens and
+mirror, respectively. M×2 means that there are two overlapping mirrors that reflect light in the direction perpendicular to the
+paper and in the direction towards the right of the paper.
+
+
+
+
+                                                                                                                        16/33
+                                                                                                                                    3 R V W  W U D Q V   H T X L O L E U D W L R Q                                                                3 R V W  W U D Q V   H T X L O L E U D W L R Q
+                        D                                 3 U H  W U D Q V   H T X L O L E U D W L R Q                 7 U D Q V S R U W                                         3 U H  W U D Q V   H T X L O L E U D W L R Q        7 U D Q V S R U W
+
+                                         
+              9 R O W D J H   9 
+
+
+
+                                         
+
+                                         
+
+                                                                                                                                                                                                                                                                          
+                                                                                                     E                                                                 7 L P H   P V 
+                                                                                                                 
+                                                                                      9 R O W D J H   9 
+
+
+
+                                                                                                                 
+
+                                                                                                                 
+
+                                                                                                                                                                 
+                                                                                                                                                        7 L P H   P V 
+
+Extended Data Figure 2. Exemplified scan pattern for the translation and compression protocol with τ = 50 ms.
+The vertical axis is the voltage input for the EOD device (the same magnitude of voltages are applied to the two EOD
+devices), which diagonally translates the laser in the x-y plane to extend the scan range. The duration between red lines
+corresponds to a cycle, which was repeated more than 3,000 times for τ ≤ 200 ms and more than 1,500 times for τ = 500 ms
+for each particle. (b) is the magnification of (a). In this protocol, we generated Gaussian-profile potentials with a width of
+approximately 500 nm. This width is sufficiently large so that the particle effectively feels a harmonic potential (see the first
+row in Extended Data Fig. 10).
+
+
+
+
+                                                                                            2 G G  F \ F O H  3 R V W  W U D Q V   H T X L O L E U D W L R Q                       ( Y H Q  F \ F O H  3 R V W  W U D Q V   H T X L O L E U D W L R Q
+                                  D           0 D Q L S X O D W L R Q  3 U H  W U D Q V   H T X L O L E U D W L R Q  7 U D Q V S R U W  0 D Q L S X O D W L R Q  3 U H  W U D Q V   H T X L O L E U D W L R Q  7 U D Q V S R U W
+
+                                         
+              9 R O W D J H   9 
+
+
+
+
+                                         
+
+                                         
+
+                                                                                                                                                                                                                                                                       
+                                                                                                     E                                                                7 L P H   P V 
+                                                                                                                 
+                                                                                      9 R O W D J H   9 
+
+
+
+
+                                                                                                                 
+
+                                                                                                                 
+
+                                                                                                                                                                 
+                                                                                                                                                        7 L P H   P V 
+
+Extended Data Figure 3. Exemplified scan pattern for the information erasure with τ = 50 ms. See the caption of
+External Data Fig. 2 for details. The manipulation step is intended to balance the initial condition between 0 and 1. The
+initial value of the equilibration step is forced to be 0 or 1 alternatively. We repeated this cycle more than 5,000 times for
+each particle.
+
+
+
+
+                                                                                                                                                                                                                                                                                                         17/33
+                                  (a)                                   1 (Naive)
+                                                                                                    (b)
+                                 130                                    0.75                       1.9
+                                        Initial                         0.5
+                                 120
+                                                                        0.25                       1.8
+                                 110                                    0 (Optimal)
+                                                                        Geodesic
+                                 100
+                  Width d (nm)
+
+
+
+                                                                                                   1.7
+
+
+
+
+                                                                                        wd (kBT)
+                                  90
+                                  80                                                               1.6
+                                  70
+                                                                                                   1.5
+                                  60                                   Final
+                                  50                                                               1.4
+                                          0       100   200              300                             0.0     0.2 0.4 0.6 0.8         1.0
+                                                  Mean (nm)                                                    Interpolation parameter
+
+Extended Data Figure 4. Transports with intermediate optimality. We linearly interpolated the transport between
+naive and optimal transports with the interpolation parameter λ. τ = 50 ms. See SI Section S2.4 for the details. (a)
+Trajectories in the (µ, d) space. (b) Dependence of wd on λ. The experimental data coincided with the theory (dashed curve)
+given by Eq. (S26), validating the theory within error bars. The gray symbol corresponds to an experimental run consisting
+of more than 3,000 repetitions for a particle. We performed three runs with three independent particles under each condition
+to measure the mean values (black symbols). The error bars correspond to s.e.m. (three samples each).
+
+
+
+
+                                                                10 4
+                                                                10 5
+                                                   PSD ( m2s)
+
+
+
+
+                                                                10 6
+                                                                10 7
+                                                                               PSD
+                                                                10 8           Lorentzian fitting
+                                                                        100       101 102 103
+                                                                               Frequency (Hz)
+
+Extended Data Figure 5. Power spectrum density (PSD) of the particle position. The PSD is measured for a particle
+trapped in a harmonic potential created by a scanning laser. The typical trajectory length is five minutes. The red curve is a
+fitting by a Lorentzian function Eq. (M6); C(f ) = 2π 2 γ · f 2 +f 2 , where f is the frequency, and f0 is the corner frequency. We
+                                                   kB T         1
+                                                                                    0
+use f C(f ) for the fitting so that the fitting weight is biased to the region close to the corner frequency f0 . See Methods for
+the details.
+
+
+
+
+                                                                                                                                               18/33
+                                               7 U D Q V O D W L R Q  D Q G  F R P S U H V V L R Q                                                 , Q I R U P D W L R Q  H U D V X U H
+                           D                                                                                 E 
+                                                     2 S W L P D O  W U D Q V S R U W  E R X Q G                                              2 S W L P D O  W U D Q V S R U W  E R X Q G
+                                                     =     P V                                                                                 =     P V
+                                                      =      P V                                                                               =      P V
+                                                      =      P V                                                                              =      P V
+                        wd (kBT)                      =      P V
+
+
+
+
+                                                                                                          wd (kBT)
+                                                                                                                      
+
+                                                                                                                       
+                                    
+                                                                                                                       
+
+                                                                                                                      
+                                                                                                                                                                                                    
+                                                               wdmin (kBT)                                                                                  wdmin (kBT)
+Extended Data Figure 6. Comparison between wd and wdmin for each run. Here, a run consists of thousands of
+repetitions for a choice of particle. We did four independent runs with four particles in the translation and compression and
+three independent runs with three particles in the information erasure under each condition to measure the mean values in
+Figs. 2e, 3d, and 4. (a) The translation and compression protocol. (b) The information erasure protocol. The solid line
+corresponds to the bound given by the optimal transport (Eq. (1)). A few points are slightly below this line due to statistical
+variations.
+
+
+
+
+                                                                                                                              E     
+                                                                                                                                                                                                          / R Z H U  E R X Q G
+                     & R Q W R X U V  R I  W U D Q V S R U W  H U U R U  = (p ,p*)
+                                                                               (p0, p * )                                                                                                                 I R U  O R F D O  H T X L O L E U L X P  W D U J H W
+        D                                                                                                                                                                                            I R U  J L Y H Q  H U U R U 
+                                                                      p (x)                                                                
+                                                                                                                                                                                                          E \  V H F R Q G  O D Z
+                                                                                                                            wd (kBTs)
+
+
+
+
+                                    (p0, p )                                 (p ,
+                                                    (p0, p * )                         p*)                                                 
+      p0(x)                                                                                    p * (x)
+                                                                 p0 (x)                                                                    
+               =1            0.75                  0.5                       0.25
+                                                                                                                                           
+
+                                                                                                                                                                                                                                
+                                                                                                                                                                                  7 U D Q V S R U W  H U U R U 
+
+Extended Data Figure 7. Trade-off between energy cost, speed, and accuracy in terms of the Wasserstein
+distance. (a) Schematic of the geometry in the distribution space. The black arrow indicates the optimal transport to a given
+final distribution pτ (x). The green distribution series illustrates the target distributions in the present experiments, which are
+designed so that they are approximately local equilibrium in each well of a double well potential. p∗ (x) is the distribution
+with perfect erasure. The transport error ε is defined based on the Wasserstein distance between pτ (x) and p∗ (x) (Eq. (S35)).
+The gray distribution series are on the geodesic between p0 (x) and p∗ (x). wd is minimized with the optimal transport to
+these distributions for given ε. p′τ (x) illustrates a distribution with the same ε as a given distribution pτ (x) but on the
+geodesic. (b) The dissipated work wd was scaled by multiplying τ since wd is scaled by 1/τ for optimal transport (Eq. (1)).
+The three curves correspond to the lower bounds for given p0 and pτ with local equilibrium target (solid, Eq. (S36)), for given
+ε (dashed, Eq. (S37)), and by second law (dotted, Eq. (S38)). The target distribution  R0     with perfect erasure p∗ (x) was
+constructed using the mean final distributions pτ (x) of α = 1 as p (x) = pτ (x)/[ −∞ dx′ pτ (x′ )] for x < 0 and p∗ (x) = 0 for
+                                                                       ∗
+
+x ≥ 0. We mixed p∗ (x) and p0 (x) to prepare a series of distributions to draw the solid curve. See Extended Data Fig. 12 for
+details. The colors and symbols are the same as those in Fig. 3d. The error bars indicate s.e.m. (three samples each).
+
+
+
+
+                                                                                                                                                                                                                                                            19/33
+             (a) Position of potential Xt (a.u.)                             (b) Center of distribtuion t (a.u.)
+                                                                                         Target of optimal transport
+               1                                                               1
+                           t Xt
+                                                 Target of optimal control
+
+
+
+                                      Optimal transport                                              Optimal transport
+               0                      Optimal control                          0                     Optimal control
+                    0                        1                                      0                        1
+                                  Time t/                                                       Time t/
+
+Extended Data Figure 8. Quantitative comparison between optimal transport and optimal control. The difference
+between those protocols is illustrated for a simple translation protocol without compression. We assumed a Brownian particle
+obeying the Langevin equation with the friction coefficient γ and a harmonic potential k(x − Xt )2 /2. k is a fixed spring
+constant, and Xt is the position of the potential. The ratio kτ /γ corresponds to the ratio of protocol time to relaxation time
+and is set to be 5, which solely determines the optimal dynamics. The variation in this ratio does not alter the qualitative
+behavior of the dynamics. In this situation with harmonic potentials with a fixed k, the probability distribution is always
+Gaussian with a constant width. Its center is denoted as µt . Theoretical values M6,M7 are plotted; time course of the position
+of the potential Xt for the two protocols (a), and time course of the center of the distribution µt (b). The task of the optimal
+transport is to reach a given final distribution, which is a Gaussian with the center at µτ = 1, at t = τ with the minimum
+dissipation (b, blue circle). The task of the optimal control is to change a set of control parameters of the potentials to the
+final target values Xτ = 1 at t = τ with the minimum dissipation (a, black circle). In the optimal control case, the
+distribution does not reach the desired final distribution (i.e., the equilibrium state of the final potential) in finite time, while
+relaxing to it in a sufficiently long time after τ (b, black solid curve). Thus, optimal control does not care about the final
+state at t = τ . See SI section S4 for details.
+
+
+
+
+                                                                                                                              20/33
+                    Step 1                                   Step 2
+                     (a)                                        (b)
+
+
+
+
+                     Step 3
+                                                      (d)                      (e)
+                     (c)
+
+                                            Interpolation              Inversion
+
+
+
+
+                                     (f)                Scan pattern
+
+
+
+
+Extended Data Figure 9. Schematic of the generation of the laser scan pattern. We fit the target potential V (x) by
+mixed Gaussian distributions (Step1), shift the baseline to adjust the integral of potential (Step 2), and generate a scan
+pattern (Step 3). See SI Section S1 for the details.
+
+
+
+
+                                                                                                                   21/33
+                                                                         7 D U J H W                                                                               6 L P X O D W H G                                                                            ( [ S H U L P H Q W
+                                                                                                                                                                                                                                    
+                                                                                                                                                                                                                                                                                                        S U H  W U D Q V S R U W
+                                                                                                                                                                                                                                                                                                   P V
+              3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                            3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                                                                                                                          3 R W H Q W L D O  kBT 
+                                                                                                                                                                                                                                                                                                              P V
+                                                                                                                                                                                                                                                                                                     P V
+                                                                                                                                                                                                                                                                                                              P V
+                                                                                                                                                                                                                                                                                                     P V
+                                                                                                                                                                                                                                                                                                              P V
+                                                                                                                                                                                                                                                                                                        S R V W B W U D Q V S R U W
+                                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                       
+                                                                    3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P 
+
+                                                                         7 D U J H W                                                                               6 L P X O D W H G                                                                            ( [ S H U L P H Q W
+                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                                                                                          S U H  W U D Q V S R U W
+                                                                                                                                                                                                                                                                                                     P V
+         3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                       3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                                                                                                                     3 R W H Q W L D O  kBT 
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                                P V
+                                                                                                                                                                                                                                                                                                       P V
+                                                                                                                                                                                                                                                                                                                P V
+                                                                                                                                                                                                                                                                                                       P V
+                                                                                                                                                                                                                                                                                                          S R V W B W U D Q V S R U W
+                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                         
+                                                                    3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P 
+
+                                                                         7 D U J H W                                                                               6 L P X O D W H G                                                                            ( [ S H U L P H Q W
+                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                                                                                          S U H  W U D Q V S R U W
+                                                                                                                                                                                                                                                                                                     P V
+         3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                       3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                                                                                                                     3 R W H Q W L D O  kBT 
+
+
+
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                      P V
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                      P V
+                                                                                                                                                                                                                                                                                                          S R V W B W U D Q V S R U W
+                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                         
+                                                                    3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P 
+
+                                                                         7 D U J H W                                                                               6 L P X O D W H G                                                                            ( [ S H U L P H Q W
+                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                                                                                          S U H  W U D Q V S R U W
+                                                                                                                                                                                                                                                                                                     P V
+         3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                       3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                                                                                                                     3 R W H Q W L D O  kBT 
+
+
+
+
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                      P V
+                                                                                                                                                                                                                                                                                                               P V
+                                                                                                                                                                                                                                                                                                       P V
+                                                                                                                                                                                                                                                                                                          S R V W B W U D Q V S R U W
+                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                         
+                                                                    3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P                                                                      3 R V L W L R Q   Q P 
+
+Extended Data Figure 10. Recovery of the potential profiles from the experimental trajectories. Typical examples
+of translation and compression (first row, optimal protocol with τ = 500 ms) and information erasure (α = 1 and τ = 250 ms,
+α = 0.9 and τ = 50 ms, and α = 0.75 and τ = 100 ms, respectively, from second to fourth rows). Target potentials are the
+optimal potential profiles (see Methods and SI Section S2 for the details). In the experiments, multiple factors, including the
+finite laser spot size and finite update rates of the scan patterns, smoothen the potential profiles, which are simulated in
+Simulated potentials. The potentials recovered from experimental trajectories are Experiment potentials. We used multiple
+frames during the transport. The method developed here (see Methods for the details) based on the drift velocity is
+applicable to nonequilibrium trajectories. Colors indicate different frames. Dotted and dashed curves are the potentials in the
+pre- and post-transport steps, respectively.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                        22/33
+                                                                                   
+
+
+                                                                                   
+
+
+
+
+                                                                      wd (kBT)
+                                                                                   
+
+
+                                                                                                                                                                                               ( [ S H U L P H Q W  
+                                                                                                                                                                                                ( [ S H U L P H Q W  
+                                                                                                                                                                                                ( [ S H U L P H Q W  
+                                                                                   
+                                                                                                                                 
+                                                                                                               1 X P E H U  R I  U H S H W L W L R Q V
+
+Extended Data Figure 11. Dependence of wd evaluated from the distributions on the number of repetitions. See
+Methods for the details. We randomly sampled repetitions with specified numbers and evaluated wd from the distributions.
+We repeated this 50 times and calculated the mean and s.d. Different colors correspond to different experimental runs
+(Experiments 1, 2, and 3 correspond to 50-, 100-, and 250-ms Landauer transport with α = 1, respectively). The dashed lines
+indicate the values of wd evaluated using the recovered potentials based on Eq. (M2). The plots show that more than 3,000
+repetitions are necessary for sufficient convergence in this setup (information erasure), but it should depend on the transport
+protocols.
+
+
+
+
+                    D                                                                                                                  E 
+                                                                                                                                                                                                                                     
+                                                                                                                             
+                                                                                                                               
+                                                                                                                                                                                                                                       
+                                                                                                                                                                                                                                         
+                                                                                                                                                                                                                                     
+                     3 U R E D E L O L W \   D  X  
+
+
+
+
+                                                                                                                                          3 U R E D E L O L W \   D  X  
+
+
+
+
+                                                                                                                                                                                                              
+                                                                                            x   Q P                                                                                                  x   Q P 
+
+Extended Data Figure 12. Exemplified probability density for generating the trade-off curves in Extended Data
+Fig. 7b. (a) Distributions constructed by mixing p0 (x) and p∗ (x) as βp0 (x) + (1 − β)p∗ (x) with a mixing parameter β.
+These are used for generating data to draw the solid curve in Extended Data Fig. 7b. (b) Distributions constructed by
+optimal transport between p0 (x) and p∗ (x), which are located on the geodesic in the distribution space between p0 and p∗ (x)
+(Extended Data Fig. 7a), for the dashed curve in Extended Data Fig. 7b. The mean distribution of nine distributions,
+including different τ values, with α = 1 at t = 0 is used as p0 (x). The region in x < 0 of the mean distribution at t = τ with
+α = 1 is trimmed and normalized to create p∗ (x). The distributions with ε = 1 and 0 correspond to p0 (x) and p∗ (x),
+respectively.
+
+
+
+
+                                                                                                                                                                                                                                                23/33
+References
+M1. Villani, C. Optimal transport: old and new (Springer, 2009).
+M2. Flamary, R. et al. POT: Python Optimal Transport. J. Mach. Learn. Res. 22, 1–8 (2021).
+M3. Benamou, J.-D. & Brenier, Y. A computational fluid mechanics solution to the Monge–Kantorovich
+    mass transfer problem. Num. Math. 84, 375–393, DOI: 10.1007/s002110050002 (2000).
+M4. Seifert, U. Stochastic thermodynamics, fluctuation theorems and molecular machines. Rep. Prog.
+    Phys. 75, 126001, DOI: 10.1088/0034-4885/75/12/126001 (2012).
+M5. Peliti, L. & Pigolotti, S. Stochastic Thermodynamics: An Introduction (Princeton University Press,
+    2021).
+M6. Nakazato, M. & Ito, S. Geometrical aspects of entropy production in stochastic thermodynamics
+    based on Wasserstein distance. Phys. Rev. Res. 3, 043093, DOI: 10.1103/physrevresearch.3.043093
+    (2021).
+M7. Schmiedl, T. & Seifert, U. Optimal finite-time processes in stochastic thermodynamics. Phys. Rev.
+    Lett. 98, 108301, DOI: 10.1103/physrevlett.98.108301 (2007).
+
+
+
+
+                                                                                                24/33
+Supplementary information for “Experimentally achieving minimal dissipa-
+tion via thermodynamically optimal transport”
+Shingo Oikawa, Yohei Nakayama, Sosuke Ito, Takahiro Sagawa, and Shoichi Toyabe
+
+S1 Generation of laser scan pattern
+The laser focal point was scanned by an electro-optical deflector at 16 kHz to create a trapping potential.
+The translation speed was adjusted so that the mean light intensity at each position is proportional to the
+target potential at each position. We deconvolved target potential profiles by Gaussian intensity profile
+that approximates the laser spot to obtain the scan pattern under constraints that the total power is fixed,
+the spatial scanning range is limited, and the mean time duration residing at each position is positive.
+   Let the intensity profile of a single laser spot be I0 (x), which could be approximated by a Gaussian
+profile. The particle feels a potential proportional to I0 (x) at each location x. Think that we scan the laser
+spot at a rate faster than the relaxation time of the particle, which is typically the ratio of the trapping
+spring constant and the friction coefficient of the particle (estimated to be in the order of 100 Hz in the
+present setup). Then, the particle feels only the mean light intensity at each position x given by
+              Z ∞
+       I(x) =      I0 (x − X)f (X)dX                                                                       (S1)
+               −∞
+
+for a fixed scanning protocol. Here, X is the laser position, and f (X) is the residential time fraction at
+X. We modulate only the scan speed
+                                 R ∞ at each position and do not temporally modulate I0 (x). Therefore,
+the total light intensity Itot = −∞ I(x)dx is constant. The particle feels a potential at each position
+proportional to I(x), V (x) = −aI(x).
+                                  R ∞ a is a proportional coefficient. Since Itot is a constant independent
+of the scanning protocol, Vtot = −∞ V (x)dx = −aItot is also a constant. We obtain a similar expression
+to Eq. (S1),
+               Z ∞
+      V (x) =       V0 (x − X)f (X)dX.                                                                 (S2)
+                −∞
+
+V0 (x) = −aI0 (x) is the potential profile of a single laser spot.
+    Vtot is inferred by experiments as follows. We generate a Gaussian
+                                                                      potential V (x) with a known value
+                                                                     2
+of the width σ. V (x) should has the form of V (x) = √2πσ exp − 2σ2 with an unknown parameter Vtot ,
+                                                        V tot       x
+
+which will be determined by experiments. Since the particle is strongly trapped, we approximate V (x)
+as a harmonic potential κx2 /2 with the effective spring constant κ. We measure κ from the width   √ of the
+equilibrium distribution p(x) using p(x) ∝ exp −κx2 /(2kB T ) . Finally, we obtain Vtot as Vtot = − 2πσ 3 κ.
+                                                              
+
+    The actual workflow of the deconvolution and the generation of the scan pattern proceeds in the
+following three steps (Extended Data Fig. 9).
+Step 1. The target potential V (x) is approximated by the superposition of M elementary potentials
+     located in the scan range between Lmin = −1.17 µm and Lmax = 1.17 µm (Extended Data Fig. 9a).
+                       M
+                       X Ak
+            Ṽ (x) =              V0 (x − µk ),   µk = Lmin + (k − 1)∆µ.                                  (S3)
+                             A0
+                       k=1
+
+     We used M = 40 in the experiments. We assume that the laser spots are located at µk separated
+                                                                                                      by
+                                                                                                        
+                                                                                                    x2
+     ∆µ = (Lmax − Lmin )/(M − 1), and each potential has a Gaussian profile V0 (x) = √A0
+                                                                                         2
+                                                                                           exp   − 2σ 2   .
+                                                                                             2πσ0          0
+      σ0 is the spot size of the laser. To evaluate σ0 , we generated a potential by scanning the laser at a
+      high frequency between two locations in a distance of s. The particle feels a double-well potential for
+
+                                                                                                         25/33
+      s > σ0 and a single-well potential for s ≤ σ0 . We measured σ0 to be 260 nm as the threshold distance
+      of s by controlling s and measuring the position distribution of the trapped particle.
+     We determine {Ak } by minimizing a cost function defined as
+
+                         Z Lmax                            "M −1              #b2
+                                                            X
+            S({Ak }) =                            2
+                                  [V (x) − Ṽ (x)] dx + b1      (Ak+1 − Ak )2
+                                                                                  .                       (S4)
+                          Lmin                               k=1
+
+     The second term on the right-hand side is introduced so that neighboring peaks do not have large
+     amplitude differences, which may cause distortions in the scan patterns in the experiments. b1 and b2
+     are constants and adjusted depending on the target potential profile. We used b1 = 0.01 and b2 = 0.7.
+     We find {Ak } that minimize S({Ak }) under the constraint of Ak < 0, ∀k by trust region reflective
+     algorithm of SciPy library S1 .
+Step 2. The total of the potential
+                         M                                   M
+                      Z ∞X
+                               Ak                 √     X
+            Ṽtot =               V0 (x − µk )dx = 2πσ0   Ak                                              (S5)
+                      −∞ k=1   A0
+                                                             k=1
+
+      should be a constant, Vtot , which is determined by an experiment, as explained. To satisfy this
+      constraint, we introduce an offset C such that
+
+                  Vtot − Ṽtot Ṽtot,in
+            C=                 ·        ,                                                                 (S6)
+                 Lmax − Lmin Ṽtot
+
+      and modify the cost function as
+                            Z Lmax                                    "M −1                   #b2
+                                                                       X
+            S({Ak }; C) =             [V (x) + C − Ṽ (x)]2 dx + b1           (Ak+1 − Ak )2         .     (S7)
+                               Lmin                                    k=1
+                     R Lmax
+     Here, Ṽtot,in = Lmin  Ṽ (x)dx is the total of potential within [Lmin , Lmax ]. We iterate the update of
+     C and minimum finding of S multiple times (21 times) to find the optimal values of {Ak } under the
+     constraint of Ak < 0, ∀k (Extended Data Fig. 9b).
+Step 3. We determine the laser scan pattern based on normalized peak intensities fk = Ak / M           k=1 Ak ,
+                                                                                                     P
+     which correspond to the residential time fraction of the laser    Pm spot  at   µ k during the scan cycle
+                                                                                    fm
+    (Extended Data Fig. 9c). The center of the duration is tm = k=1 fk − 2 for 1 ≤ m ≤ M , t0 = 0,
+     and tM +1 = 1. Accordingly, the spot locations are extended by adding µ0 = Lmin and µM +1 = Lmax
+     for the interpolation in the next step. {(tm , µm )} is interpolated to obtain a continuous function
+     t(µ) (Extended Data Fig. 9d). The inversed function µ(t) (Extended Data Fig. 9e) and µ(1 − t) are
+     alternatively repeated to generate the scan pattern (Extended Data Fig. 9f).
+   The scan pattern was controlled by a computer equipped with LabVIEW and a multifunction card (NI,
+TX). The voltage update rate for EOD was 3.3 MHz. A diagonal direction of the two-dimensional EOD
+control was used to obtain the maximum travel distance.
+   To calibrate the laser power variation with position, we measured the spring constants of a harmonic
+potential generated by laser spots at fixed positions by fitting the distributions with Gaussians. The spring
+constants are measured 10 times each at 21 different locations for 20 s at each location. The dependence of
+the spring constant on the position was fitted by an eighth-order polynomial function.
+
+
+
+
+                                                                                                         26/33
+S2 Optimal transport
+
+S2.1 Computation of optimal transport
+
+We used the optimal transport map to calculate the distribution dynamics under the optimal transport
+protocol popt
+           t . The optimal transport protocol in the one-dimensional Euclidean space translates each
+segment in the initial distribution p0 to the final distribution pτ linearly without changing the positional order
+of the segments S2 (Fig. 1c, right). The optimal transport map Tp0 →pτ (x) describes where a segment    R at x in
+p0 is translated. The optimal transport map is related with Ap→q (x) as Tp→q (x) = argminAp→q dx||x −
+Ap→q (x)||2 p(x). The preservation of the positional order of the segments means
+
+      Φτ (Tp0 →pτ (x)) = Φ0 (x),                                                                       (S8)
+                  Rx                           Rx
+where Φ0 (x) = −∞ dx′ p0 (x′ ) and Φτ (x) = −∞ dx′ pτ (x′ ) are the cumulative distribution function at
+t = 0 and t = τ , respectively.  Since the translation is linear, a segment at x in p0 is translated to the
+           opt
+position xt (x) = 1 − τ x + τt Tp0 →pτ (x) in pt . That is, the optimal cumulative distribution function
+                           t
+                             
+           Rx
+Φopt                ′ opt ′
+  t (x) = −∞ dx pt (x ) satisfies
+                  
+      Φopt
+       t     xopt
+              t (x) = Φ0 (x).                                                                                    (S9)
+
+Therefore, we first obtain Tp0 →pτ by numerically solving Eq. (S8) and then calculate popt
+                                                                                       t   by numerically
+differentiating Φopt
+                 t   obtained from  Eq. (S9).
+   The details of the calculation are as follows. To obtain Tp0 →pτ , we find pairs of positions (yi , zi ) satisfying
+
+      Φ0 (yi ) = ϕi ,                                               Φτ (zi ) = ϕi ,                             (S10)
+
+by the bisection method. Here, ϕi are chosen as
+           
+                       (i−Mlog −1) ∆ϕ           i = 0, · · · , Mlog − 1
+           ϕlower + 2
+           
+     ϕi = ϕlower + i − Mlog + 12 ∆ϕ                                                                             (S11)
+                                     
+                                                i = Mlog , · · · , Mlog + Mlinear − 1            ,
+           
+             ϕupper − 2−(i−Mlinear −Mlog +2) ∆ϕ i = Mlinear + Mlog , · · · , Mlinear + 2Mlog − 1
+           
+
+where ϕlower = 0, ϕupper = 1, Mlinear = 65536, ∆ϕ = (ϕupper − ϕlower ) /Mlinear , and Mlog = 32. Since
+Φτ (zi ) = Φτ (Tp0 →pτ (yi )) follows from Eq. (S8) and Eq. (S10), zi equal to Tp0 →pτ (yi ). Therefore,
+Φopt
+ t      1 − τt yi + τt zi is evalutaed as ϕi . We obtain popt
+                                                          t   at x = 1 − τt yi +y2 i+1 + τt zi +z2 i+1 by numerically
+differentiating Φopt
+                  t    as
+
+                                             ϕi+1 − ϕi
+      popt
+       t (x) =                                                        ,                                       (S12)
+                        1 − τt       yi+1 + τ zi+1 − 1 − τt yi + τt zi
+                                            t
+                                                        
+
+and interpolate it as necessary.
+
+S2.2 Computation of potential dynamics
+
+Once distribution dynamics pt is obtained, we can calculate the potential dynamics Vt that realizes pt by
+solving a Fokker-Planck equation,
+                                                       
+      ∂pt (x)     ∂     1 ∂Vt (x)          kB T ∂pt (x)
+              =−      −           pt (x) −                ,                                         (S13)
+        ∂t       ∂x     γ ∂x                γ    ∂x
+
+
+
+                                                                                                                27/33
+with boundary conditions Jt (x) = 0 at x → ±∞. Here,
+                     1 ∂Vt (x)          kB T ∂pt (x)
+      Jt (x) = −               pt (x) −                                                                           (S14)
+                     γ ∂x                γ    ∂x
+is the probability flux. We solve Eq. (S13) by splitting it into
+                                ∂pt (x)    ∂Jt (x)
+                                        =−         ,                                                              (S15)
+                                  ∂t      ∂x
+          1                    ∂pt (x)     ∂Vt (x)
+                γJt (x) + kB T          =−         .                                                              (S16)
+       pt (x)                   ∂x          ∂x
+Eq. (S16) is obtained from Eq. (S14). We first obtain Jt (x) by integrating Eq. (S15), and then calculate
+Vt (x) by integrating Eq. (S16). For Gaussian dynamics, as in translation and compression protocols, we
+can derive simplified equations (Eq. (S19)).
+    To numerically integrate Eqs. (S15) and (S16), we consider a sufficiently wide interval [xmin , xmax ]
+and impose boundary conditions       Jt (x) = 0 at xmin = −1.17 µm and xmax = 1.17 µm. We use pti (xj ) at
+ti = i∆t and xj = xmin + j + 2 ∆x to calculate Jt and Vt , where 0 ≤ i ≤ Nt and 0 ≤ j ≤ Nx are integers,
+                                  1
+
+∆t = τ /Nt , ∆x = (xmax − xmin )/(Nx + 1), Nt = 40, and Nx = 200. Jti +∆t/2 (xk ) is obtained by summing
+up the discretized version of the left hand side of Eq. (S15) multiplied by ∆x, pti+1 (xj ) − pti (xj ) ∆x           ∆t ,
+                                                                                                                  
+
+where 0 < k < Nx is a half-integer. To reduce the effect of numerical error, we calculate Jt→               i +∆t/2
+                                                                                                                    (xk)
+and Jti +∆t/2 (xk ) by summing up from xmin and xmax , respectively. And then, we adopt Jti +∆t/2 (xk ) for
+      ←                                                                                                →
+
+xk < x∗ , Jt←
+            i +∆t/2
+                    (xk ) for xk > x∗ , and [Jt→
+                                               i +∆t/2
+                                                       (xk ) + Jt←
+                                                                 i +∆t/2
+                                                                         (xk )]/2 for xk = x∗ as Jti +∆t/2 (xk ), where
+we choose
+                        Jt→
+                          i +∆t/2
+                                  (xk ) − Jt←
+                                            i +∆t/2
+                                                    (xk )
+      x∗ = argmin                                           .                                                     (S17)
+                xk      Jt→
+                          i +∆t/2
+                                  (xk ) + Jt←
+                                            i +∆t/2
+                                                    (xk )
+
+Finally, we discretize the left hand side of Eq. (S16) as
+                                       1
+                                                                                                 
+      γJti +∆t/2 (xj + ∆x/2) + kB T 2∆x     pti (xj+1 ) − pti (xj ) + pti+1 (xj+1 ) − pti+1 (xj )
+                       1
+                                                                                                  ,             (S18)
+                       4 pti (xj+1 ) + pti (xj ) + pti+1 (xj+1 ) + pti+1 (xj )
+
+and obtain Vti +∆t/2 (xj ) by summing up it.
+
+S2.3 Translation and compression protocols
+
+For Gaussian dynamics, the mean µt and width dt of the distribution obey
+                              dd2t
+                                                      
+     dµt      Kt                       2Kt        kB T
+         = − (µt − Xt ),           =−       d2t −        ,                                                        (S19)
+      dt      γ                dt       γ          Kt
+where Xt and Kt are the position and the stiffness of a harmonic potential, respectively. Equation (S19)
+are deduced from the Fokker-Planck equation (Eq. (S13)), and leads to
+                      γ dd2t
+                            
+           1                                   γ dµt
+      Kt = 2 kB T −            ,   X t = µt +         .                                            (S20)
+           dt         2 dt                     Kt dt
+These relations provide Kt and Xt for given µt and dt .
+   The optimal transport corresponds to a linear translation of µt and dt between the initial and final
+distributions:
+                       t                        t
+      µopt
+        t  = (µτ − µ0 ) + µ0 , dopt
+                                t   = (dτ − d0 ) + d0 .                                          (S21)
+                       τ                        τ
+
+                                                                                                                  28/33
+   The gearshift transport is a combination of two optimal transports with different translation speeds and
+time duration:
+           r         t                  r       t
+      µgs
+       t = (µτ − µ0 ) + µ0 ,     dgs
+                                  t = (dτ − d0 ) + d0 ,                                                          for t ≤ sτ,           (S22)
+           s         τ                  s       τ
+       gs  1−r            t − sτ           gs  1−r            t − sτ
+      µt =     (µτ − µ0 )            gs
+                                  + µsτ , dt =     (dτ − d0 )        + dgs
+                                                                        sτ ,                                     for t > sτ.           (S23)
+           1−s               τ                 1−s               τ
+r = 1/3 and s = 2/3 are the fractions of the distance and duration before the gearshift, respectively. We
+obtain Kt and Xt for the optimal and gearshift transports by using Eq. (S20).
+   The naive protocol linearly varies the position Xt and stiffness Kt of the potential as
+                         t                                                     t
+      Ktnaive =(Kτ − K0 ) + K0 ,                           Xtnaive = (Xτ − X0 ) + X0 .                                                 (S24)
+                         τ                                                     τ
+
+   In the experiment, we generated Gaussian-profile potentials with a width of approximately 500 nm.
+This width is sufficiently large so that the particle effectively feels a harmonic potential (Extended Data
+Fig. 10).
+
+S2.4 Transports with intermediate optimality
+
+The intermediate transports between the optimal and naive transports are obtained by simple interpolation:
+
+      µλt = λµnaive
+              t     + (1 − λ)µopt
+                              t ,                      dλt = λdnaive
+                                                               t     + (1 − λ)dopt
+                                                                               t .                                                     (S25)
+
+Here, λ is the interpolation parameter. λ = 0 and 1 correspond to the optimal and naive protocols,
+respectively. Given that the naive and optimal transports have the same initial and final distributions,
+µopt
+ 0 = µ0
+         naive , dopt = dnaive , µopt = µnaive , dopt = dnaive , the intermediate transport also has the same initial
+                  0      0        τ      τ        τ      τ
+and final distributions.
+   Then, we can show that the dissipated work of this intermediate transport wdλ depends quadratically on
+λ as
+                                                                  
+     wdλ = λ2 wdnaive + (1 − λ2 )wdopt = wdopt + λ2 wdnaive − wdopt .                               (S26)
+
+Equation (S26) is obtained as follows. In Gaussian processes, the dissipated work for (µt , dt ) is given by
+                Z τ               2
+                             dL
+      wd = γ                            dt.                                                                                            (S27)
+                    0        dt
+
+                                                      dt ) is defined as
+where the square of the speed in distribution space ( dL  2
+
+              2                 2                2
+          dL                 dµt                ddt
+                    =                   +                  .                                                                           (S28)
+          dt                  dt                dt
+                                                                                     R τ  dµλt 2
+To consider the dissipated work for (µλt , dλt ), we calculate                        0      dt      dt as
+
+                        2                                     2                                                                      !2
+                                                                                                   dµopt                       dµopt
+      Z τ                               Z τ                                        Z τ                                 Z τ
+               dµλt                               dµnaive
+                                                    t                                      dµnaive
+                                                                                             t
+                             dt = λ2                                dt + 2λ(1 − λ)                   t
+                                                                                                         dt + (1 − λ)2           t
+                                                                                                                                            dt.
+       0        dt                          0       dt                                0      dt     dt                    0     dt
+                                                                                                                                       (S29)
+
+
+
+                                                                                                                                       29/33
+        dµopt µτ −µ0
+Since    dt =
+          t
+                 τ   is independent of t,
+                                                                                                                  !2
+                      dµopt                                                                               dµopt
+        Z τ                                        Z τ                                         Z τ
+              dµnaive            µτ − µ0                  dµnaive      (µτ − µ0 )2
+                t       t
+                            dt =                            t
+                                                                  dt =             =                        t
+                                                                                                                       dt.              (S30)
+         0      dt     dt           τ                0      dt             τ                    0          dt
+
+Therefore,
+                      2                                 2                                    !2
+                                                                                       dµopt
+        Z τ                            Z τ                                   Z τ
+               dµλt                            dµnaive
+                           dt = λ   2            t
+                                                              dt + (1 − λ )2             t
+                                                                                                     dt.                                (S31)
+         0      dt                       0       dt                             0       dt
+
+                                                                    R τ  ddλt 2
+From the same calculation for dλt , we calculate                     0    dt        dt as
+
+                      2                                 2                                    !2
+                                                                                       ddopt
+        Z τ                            Z τ                                   Z τ
+               ddλt                            ddnaive
+                                2
+                           dt = λ                t
+                                                              dt + (1 − λ )2             t
+                                                                                                    dt,                                 (S32)
+         0      dt                      0        dt                             0       dt
+
+and thus we obtain Eq. (S26) by using the above equations and Eq. (S28) for (µλt , dλt ), (µnaive
+                                                                                            t     , dnaive
+                                                                                                     t     ) and
+  opt opt
+(µt , dt ).
+   We experimentally validated Eq. (S26) by linearly interpolating transports between naive and optimal
+transports (Extended Data Fig. 4), which shows the quadratic dependence of wd on λ.
+
+S2.5 Information erasure
+
+The initial and final distributions, p0 (x) and pτ (x), are designed by combining Gaussians with different
+widths:
+
+        p(x; α) = αg(x + m) + (1 − α)g(−x + m),                                                                                         (S33)
+
+where
+                    1            2   2                                                1            2   2
+        g(x) = p              e−x /2sL                   (x < 0),         g(x) = p              e−x /2sR                     (x ≥ 0).   (S34)
+                π/2(sL + sR )                                                     π/2(sL + sR )
+
+We used the peak position m = 600 nm, and the widths sL = 120 nm and sR = 240 nm. We used α = 0.5
+for the initial distribution. We varied α of the final distribution to control the accuracy (α = 0.5, 0.75, 0.9,
+and 1).
+
+S3 Energy-speed-accuracy trade-off
+
+S3.1 Energy-speed-accuracy trade-off in terms of Wasserstein distance
+
+In this paper, the accuracy of information erasure is quantified by ητ , which is the fraction of 0 at t = τ
+(Figs. 3c and 4). In Ref. S3 , the transport error is defined based on the Wasserstein distance. We apply this
+framework to the present experimental setup of the information erasure.
+   We define transport error ε by
+              D(pτ , p∗ )
+        ε=                ,                                                                                                             (S35)
+              D(p0 , p∗ )
+                                                                                    R0
+according to Ref. S3 . Here, p∗ is a target distribution. We chose p∗ (x) = pτ (x)/[ −∞ dx′ pτ (x′ )] for x < 0
+and p∗ (x) = 0 for x ≥ 0, which corresponds to a perfect information erasure.
+
+                                                                                                                                        30/33
+   We can derive hierarchical trade-off relations between energy cost, speed, and accuracy S3 . Let p′τ (x) be
+the distribution with the same ε as pτ (x) and on the geodesic between p0 (x) and p∗ (x) (Extended Data
+Fig. 7a). That is, p′τ (x) satisfies D(p0 , p∗ ) = D(p0 , p′τ ) + D(p′τ , p∗ ). On the one hand, a triangle inequality
+D(p0 , p∗ ) ≤ D(p0 , pτ ) + D(pτ , p∗ ) and D(pτ , p∗ ) = D(p′τ , p∗ ) lead to D(p0 , p′τ ) ≤ D(p0 , pτ ). On the other
+hand, 1 − ε = 1 − D(pτ , p∗ )/D(p0 , p∗ ) = 1 − D(p′τ , p∗ )/D(p0 , p∗ ) = [D(p0 , p∗ ) − D(p′τ , p∗ )]/D(p0 , p∗ ) =
+D(p0 , p′τ )/D(p0 , p∗ ). Using these relations, hierarchical trade-off relations are derived:
+
+      τ · wd · (1 − ε)−2 ≥ γD(p0 , pτ )2 · (1 − ε)−2                                                             (S36)
+                           ≥ γD(p0 , p∗ )2                                                                       (S37)
+                           ≥ 0.                                                                                  (S38)
+
+   The first inequality (Eq. (S36)) corresponds to a bound of wd for given p0 and pτ (solid line in Extended
+Data Fig. 7b), which is achieved in the experiments (symbols). The equality is satisfied by the optimal
+transport, which is also indicated as solid lines in Fig. 3d and 4.
+    On the other hand, we can find other distributions that achieve smaller wd with the same ε. Equa-
+tion (S37) gives the minimum of wd for given ε (dashed line in Extended Data Fig. 7b). Since γD(p0 , p∗ )2
+is a constant for given γ and p0 , the second inequality indicates the trade-off where smaller ε and τ require
+larger wd even if we change the choice of pτ . While this bound is achieved when pτ (x) lies on the geodesic
+between p0 (x) and p∗ (x), such a distribution has a rather complicated profile and would not be practical for
+information processing (gray distribution series in Extended Data Fig. 7a, see also Extended Data Fig. 12b).
+In fact, if we finalize the transport protocol by a double-well potential, it costs additional dissipation for
+the relaxation to local equilibrium in each well S4,S5 . As noted, the present transport targets approximately
+local-equilibrium distributions in each well of a double-well potential (illustrated as green distribution
+series in Extended Data Fig. 7a).
+    The fact that τ wd is bound by a finite value (Eq. (S37)) means that the equality in Eq. (S38), τ wd = 0,
+is not achievable even in the quasi-static limit τ → ∞, while the second-law bound, wd = 0, is achievable
+in τ → ∞. This is because wd vanishes with the order of 1/τ at τ → ∞, implying that τ wd remains at a
+finite value.
+
+S3.2 Relation between the transport error and accuracy
+
+The above results demonstrate that, while ητ is also a measure to quantify the accuracy of the transport,
+the Wasserstein distance provides a unified perspective on the trade-off by quantifying both the error and
+energy cost. We derive that ε is related to ητ as ε2 ∝ 1 − ητ under the assumption that pτ is written as
+pτ (x) = p∗ (x) + δψ(x) with a small parameter δ, and p∗ (x) > 0 holds for x < 0.
+   We evaluate the optimal transport map Tpτ →p∗ to the leading order in δ. Tpτ →p∗ satisfies
+
+      Φτ (x) = Φ∗ (Tpτ →p∗ (x)) ,                                                                                (S39)
+                                                                                       Rx
+where Φτ and Φ∗ are the cumulative distribution functions given as Φτ (x) =              −∞ dx pτ (x ) and Φ (x) =
+                                                                                              ′     ′       ∗
+Rx
+ −∞ dx p (x ), respectively. For x > 0, Φτ is evaluated as
+      ′ ∗ ′
+
+                     Z ∞                        Z ∞
+                              ′     ′
+      Φτ (x) = 1 −         dx pτ (x ) = 1 − δ         dx′ ψ(x′ ) = 1 + O(δ).                                     (S40)
+                      x                         x
+
+Combining Eqs. (S39) and (S40) with Φ∗ (0) = 1, we obtain Φ∗ (Tpτ →p∗ (x)) − Φ∗ (0) = O(δ), or equivalently
+  R0
+− T             dx′ p∗ (x′ ) = O(δ). Here, Tpτ →p∗ (x) < 0 since p∗ (x) = 0 for x ≥ 0. Because p∗ (x) is nonzero
+     pτ →p∗ (x)
+for x < 0 and independent of δ, Tpτ →p∗ (x) = O(δ) holds for x > 0. On the other hand, for x < 0, Φτ is
+
+
+                                                                                                                31/33
+evaluated as
+                 Z x
+      Φτ (x) =            dx′ pτ (x′ ) = Φ∗ (x) + δΨ(x),                                                          (S41)
+                     −∞
+                 Rx
+where Ψ(x) = −∞ dx′ ψ(x′ ). From Eq. (S39), we obtain Φ∗ (Tpτ →p∗ (x)) − Φ∗ (x) = O(δ) for x < 0. Thus,
+Rx
+ T    ∗ (x)
+            dx′ p∗ (x′ ) = O(δ) and Tpτ →p∗ (x) − x = O(δ) hold for x < 0.
+  pτ →p
+
+   From the above results, we obtain
+                  Z ∞
+             ∗ 2
+     D(pτ , p ) =     dx∥x − Tpτ →p∗ (x)∥2 pτ (x)
+                          −∞
+                         Z 0                       Z ∞                             Z ∞
+                     =                  2
+                               dx∥O(δ)∥ pτ (x) +                      2
+                                                         dx∥x − O(δ)∥ pτ (x) = δ         dx∥x∥2 ψ(x) + O(δ 2 ),   (S42)
+                          −∞                        0                              0
+
+where we used pτ (x) = δψ(x) for x > 0. As a result, ε2 is written as
+            Z ∞
+      2
+     ε = cδ       dxψ(x) + O(δ 2 ) = c(1 − ητ ) + O(δ 2 ),                                                        (S43)
+                 0
+
+where
+                          R∞        2
+             1             0 R dx∥x∥ ψ(x)
+      c=                       ∞                                                                                  (S44)
+         D(p0 , p∗ )2         0 dxψ(x)
+                                                          R∞
+is a coefficient independent of Rδ. Here, we used 1 − ητ = 0 dxpτ (x) = δ dxψτ (x), which is obtained from
+                                                                         R
+                                  ∞
+pτ (x) = δψ(x) for x > 0 and −∞ pτ (x) = 1. Therefore, ε2 is proportional to 1 − ητ up to the order O(δ).
+
+S4 Comparision between optimal transport and optimal control
+A similar but fundamentally distinct approach to minimization of dissipative work is the concept of optimal
+control, which seeks the optimal protocol for given initial and final control parameters instead of probability
+distributions.
+    A quantitative difference between optimal transport and optimal control is illustrated in Extended Data
+Fig. 8 for a simple translation protocol without compression, which translates a harmonic potential with a
+fixed spring constant. In such a situation, the distribution is always Gaussian with a constant width. Let
+Xt be the position of a harmonic potential, and µt be the mean particle position.
+   The task of the optimal transport is to reach a given final distribution of the particle position at t = τ ,
+which is a Gaussian with the center at µτ , with the minimum dissipation. The optimal dynamics of Xt has
+a forward jump at t = 0 and a backward jump at t = τ (Extended Data Fig. 8a, blue curve). This results
+in a linear translation of µt , which reaches the given final position at t = τ (Extended Data Fig. 8b, blue
+curve).
+   On the other hand, the task of optimal control is to change a set of control parameters of the potentials
+to the final target values at t = τ with the minimum dissipation. In this situation, Xt also has initial
+and final jumps, but both are in the forward direction, different from the optimal transport (Extended
+Data Fig. 8a, black dashed curve). This protocol translates the distribution linearly but does not reach
+the equilibrium distribution of the final target potential within finite time (Extended Data Fig. 8b, black
+dashed curve). The distribution relaxes to the equilibrium one in a sufficiently long time after τ . Thus,
+optimal control does not necessarily produce the desired final distribution in finite time.
+    Therefore, optimal transport and optimal control are based on fundamentally different strategies for
+different purposes. Optimal transport is more relevant for processes like information erasure, where one
+wants to produce the given final state 0 in finite time.
+
+                                                                                                                  32/33
+References
+S1. Virtanen, P. et al. SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python. Nat.
+    Methods 17, 261–272, DOI: 10.1038/s41592-019-0686-2 (2020).
+S2. Villani, C. Optimal transport: old and new (Springer, 2009).
+S3. Klinger, J. & Rotskoff, G. M. Universal energy-speed-accuracy trade-offs in driven nonequilibrium
+    systems. Phys. Rev. E 111, DOI: 10.1103/physreve.111.014114 (2025).
+S4. Proesmans, K., Ehrich, J. & Bechhoefer, J. Finite-time Landauer principle. Phys. Rev. Lett. 125,
+    100602, DOI: 10.1103/physrevlett.125.100602 (2020).
+S5. Proesmans, K., Ehrich, J. & Bechhoefer, J. Optimal finite-time bit erasure under full control. Phys.
+    Rev. E 102, 032105, DOI: 10.1103/physreve.102.032105 (2020).
+
+
+
+
+                                                                                                  33/33
+

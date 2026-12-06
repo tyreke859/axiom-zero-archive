@@ -1,0 +1,281 @@
+# arXiv: au:Freedman AND ti:"Hubble"  (4 shown)
+
+- Chicago-Carnegie Hubble Program (CCHP) A Multi-Wavelength Search for the Effects of Metallicity on the Cepheid Distance Scale. Part II: Theoretical Models and Synthetic Spectra
+  Barry F. Madore, Wendy L. Freedman, Kayla Owens | 2025-06-01 | astro-ph.GA | http://arxiv.org/abs/2506.01188v1
+  > This is the second of two papers exploring the effects of metallicity on the multi-wavelength
+  > properties of Cepheids in terms of their multi-wavelength period-luminosity (PL) relations,
+  > impacting their use as extragalactic distance indicators, underpinning one of the most popular paths
+  > to estimating of the expansion rate of the Universe, Ho. In Paper I (Madore & Freedman 2024) we
+  > presented five tests for the influence of metallicity on galactic and extragalactic Cepheid PL
+  > relations, spanning nearly 2 dex in metallicity, and inspecting PL relations from the optical (BVI),
+  > through the near-infrared (JHK) and into mid-infrared (at 3.4 and 4.5 microns). And,in no case were
+  > any statistically significant results forthcoming. Here we interrogate published spectral energy
+  > distributions constructed from theoretical (static) stellar atmospheres, covering the surface
+  > gravity and temperature ranges attributed to classical (supergiant, F and K spectral type) Cepheid
+  > variables, and explore the differential effects of changing the atmospheric metallicity, down by 2
+  > dex from solar (a factor of 100 below the average Milky Way value) and then up from solar by 0.5 dex
+  > (i.e., factor of 3x above the Milky Way value). The theoretical models clearly show that metallicity
+  > systematically impacts each of the bandpasses differentially: the level of this effect is largest in
+  > the ultraviolet (where line blanketing is most intense), reversing sign in the optical (due to flux
+  > redistribution from the UV), and then asymptotically falling back to zero from the red to the far
+  > infrared. The discovered effects of metallicity are systematic, but they are small; and as such they
+  > do not contradict the findings of Paper I, but they do explain why the problem has been so hard to
+  > resolve given the low level of precision of the photometry for all but the very nearest and
+  > apparently brightest Cepheids.
+
+- The Chicago Carnegie Hubble Program: Improving the Calibration of SNe Ia with JWST Measurements of the Tip of the Red Giant Branch
+  Taylor J. Hoyt, In Sung Jang, Wendy L. Freedman, Barry F. Madore et al. | 2025-03-14 | astro-ph.GA | http://arxiv.org/abs/2503.11769v1
+  > We present distances to ten supernova (SN) host galaxies determined via the red giant branch tip
+  > (TRGB) using JWST/NIRCAM and the F115W, F356W, and F444W bandpasses. Our analysis, including
+  > photometric catalog cleaning, adoption of disk light profiles, TRGB color slope estimation, and a
+  > novel technique for identifying the infrared TRGB, was conducted blinded. The new F115W TRGB
+  > distances agree well with our previously derived HST TRGB distances, differing by only 1 percent on
+  > average and 4 percent on a per-galaxy basis. The color-corrected F115W TRGB is therefore equally
+  > precise a method of distance measurement as, and offers unique advantages over, its color-
+  > insensitive, I-band counterpart. Using these distances, we update the absolute calibrations of
+  > eleven calibrator SNe, yielding 68.4 < H0 < 69.6 km/s/Mpc depending on which of four sets of SN
+  > magnitudes are used. We expand the sample of calibrator SNe to 24 by combining with HST TRGB
+  > distances. Doing so increases our H0 estimate based on the Carnegie Supernova Project II (CSP-II) by
+  > 0.8 km/s/Mpc (1.4 sigma) demonstrating that our JWST H0 based on 11 SNe is not significantly biased
+  > toward lower values. In contrast, the Pantheon+ calibration shifts higher by +2 km/s/Mpc (3.1
+  > sigma), a significantly larger increase than seen in both the CSP and the Pantheon team's own
+  > SuperCal analysis. More JWST observations of the TRGB as well as independent analyses of low-
+  > redshift SNe are needed to continue unraveling the true nature of the Hubble Tension.
+
+- Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes
+  Wendy L. Freedman, Barry F. Madore, In Sung Jang, Taylor J. Hoyt et al. | 2024-08-12 | astro-ph.CO | http://arxiv.org/abs/2408.06153v3
+  > We present the latest results from the Chicago-Carnegie Hubble Program (\cchp) to measure the Hubble
+  > constant, using data from the James Webb Space Telescope (JWST). The overall program aims to
+  > calibrate three independent methods: (1) Tip of the Red Giant Branch (TRGB) stars, (2) JAGB
+  > (J-Region Asymptotic Giant Branch) stars, and (3) Cepheids. To date, our program includes 10 nearby
+  > galaxies, hosting 11 Type Ia supernovae (SNe Ia) suitable for measuring the Hubble constant ($H_0$).
+  > It also includes the galaxy NGC 4258, whose geometric distance provides the zero-point calibration.
+  > In this paper we discuss our results from the TRGB and JAGB methods. Our current best (highest
+  > precision) estimate is $H_0$ = 70.39 $\pm$ 1.22 (stat) $\pm$ 1.33 (sys) $\pm$ 0.70 ($σ_{SN}$), based
+  > on the TRGB method alone, with a total of 24 SN Ia calibrators from both HST and JWST data. Based on
+  > our new JWST data only, and tying into SNe Ia, we find values of $H_0$ = 68.81 $\pm$ 1.79 (stat)
+  > $\pm$ 1.32 (sys) for the TRGB, and $H_0$ = 67.80 $\pm$ 2.17 (stat) $\pm$ 1.64 (sys) km/s/Mpc for the
+  > JAGB method. The distances measured using the TRGB and the JAGB method agree, on average, at a level
+  > better than 1%, and with the SH0ES Cepheid distances at just over the 1% level. Our results are
+  > consistent with the current standard LambdaCDM model, without the need for the inclusion of
+  > additional new physics. Future JWST data will be required to increase the precision and accuracy of
+  > the local distance scale.
+
+- The Chicago-Carnegie Hubble Program: The JWST J-region Asymptotic Giant Branch (JAGB) Extragalactic Distance Scale
+  Abigail J. Lee, Wendy L. Freedman, Barry F. Madore, In Sung Jang et al. | 2024-08-06 | astro-ph.GA | http://arxiv.org/abs/2408.03474v3
+  > The J-region asymptotic giant branch (JAGB) method is a new standard candle based on the constant
+  > luminosities of carbon-rich asymptotic giant branch stars in the J band. The JAGB method is
+  > independent of the Cepheid and TRGB distance indicators. Therefore, we can leverage it to both
+  > cross-check Cepheid and TRGB distances for systematic errors and use it to measure an independent
+  > local Hubble constant. The JAGB method also boasts a number of advantages in measuring distances
+  > relative to the TRGB and Cepheids, several of which are especially amplified when combined with
+  > JWST's revolutionary resolving power. First, JAGB stars are 1 mag brighter in the NIR than the TRGB,
+  > and can be discovered from single-epoch NIR photometry unlike Cepheids which require congruent
+  > optical imaging in at least 12 epochs. Thus, JAGB stars can be used to measure significantly farther
+  > distances than both the TRGB stars and Cepheids using the same amount of observing time. Further
+  > advantages include: JAGB stars are easily identified solely via their colors and magnitudes, dust
+  > extinction is reduced in near-infrared observations, and JAGB stars are ubiquitous in all galaxies
+  > with intermediate-age populations. In this paper, we present a novel algorithm that identifies the
+  > optimal location in a galaxy for applying the JAGB method, so as to minimize effects from crowding.
+  > We then deploy this algorithm in JWST NIRCam imaging of seven SN Ia host galaxies to measure their
+  > JAGB distances, undertaking a completely blind analysis. The zero-point of this JAGB distance scale
+  > is set in the water mega-maser galaxy NGC 4258. In our CCHP overview paper Freedman et al. (2025),
+  > we apply the JAGB distances measured in this paper to the Carnegie Supernova Program (CSP) SNe Ia
+  > sample, measuring a Hubble constant of H0 = 67.80 +/- 2.17 (stat) +/- 1.64 (sys) km/s/Mpc.
+
+# arXiv: au:Riess AND ti:"Hubble constant" AND ti:JWST  (4 shown)
+
+- The Perfect Host: JWST Cepheid Observations in a Background-Free SN Ia Host Confirm No Bias in Hubble-Constant Measurements
+  Adam G. Riess, Siyang Li, Gagandeep S. Anand, Wenlong Yuan et al. | 2025-09-01 | astro-ph.CO | http://arxiv.org/abs/2509.01667v1
+  > Cycle 1 JWST observations of Cepheids in SN Ia hosts resolved their red-giant-dominated NIR
+  > backgrounds, sharply reducing crowding and showing that photometric bias in lower-resolution HST
+  > data does not account for the Hubble tension. We present Cycle 2 JWST observations of >100 Cepheids
+  > in NGC 3447, a unique system that pushes this test to the limit by transitioning from low to no
+  > background contamination. NGC 3447, an SN Ia host at D~25 Mpc, is an interacting pair comprising (i)
+  > a spiral with mixed stellar populations, typical of H0 calibrators, and (ii) a young, star-forming
+  > companion (NGC 3447A) devoid of old stars and hence stellar crowdinga rare "perfect host" for
+  > testing photometric bias. We detect ~60 long-period Cepheids in each, enabling a "three-way
+  > comparison" across HST, JWST, and background-free conditions. We find no component-to-component
+  > offset (sigma<0.03 mag; a calibration independent test), and a 50% reduction in scatter to ~0.12 mag
+  > in the background-free case, the tightest seen for any SN Ia host. Across Cycles 1-2 we also measure
+  > Cepheids in all SH0ES hosts observed by JWST (19 hosts of 24 SNe Ia; >50% of the sample) and find no
+  > evidence of bias relative to HST photometry, including for the most crowded, distant hosts. These
+  > observations constitute the most rigorous test yet of Cepheid distances and provide strong evidence
+  > for their reliability. Combining JWST Cepheid measurements in 19 hosts (24 SNe Ia) with HST data (37
+  > hosts, 42 SNe Ia) yields H0 = 73.49 +/- 0.93 km/s/Mpc. Including 35 TRGB-based calibrations (from
+  > HST and JWST) totals 55 SNe Ia and gives H0 = 73.18 +/- 0.88 km/s/Mpc, ~6 sigma above the
+  > LambdaCDM+CMB expectation.
+
+- JAGB 2.0: Improved Constraints on the J-region Asymptotic Giant Branch-based Hubble Constant from an Expanded Sample of JWST Observations
+  Siyang Li, Adam G. Riess, Daniel Scolnic, Stefano Casertano et al. | 2025-02-07 | astro-ph.CO | http://arxiv.org/abs/2502.05259v2
+  > The J-region Asymptotic Giant Branch (JAGB) is an overdensity of stars in the near-infrared,
+  > attributed to carbon-rich asymptotic giant branch stars, and recently used as a standard candle for
+  > measuring extragalactic distances and the Hubble constant. Using JWST in Cycle 2, we extend JAGB
+  > measurements to 6 hosts of 9 Type Ia supernovae (SNe Ia) (NGC 2525, NGC 3147, NGC 3370, NGC 3447,
+  > NGC 5468, and NGC 5861), with two at $D \sim 40$ Mpc, all calibrated by the maser host NGC 4258. We
+  > investigate the effects of incompleteness and find that we are unable to recover a robust JAGB
+  > measurement in one of the two most distant hosts at $R \sim 40$ Mpc, NGC 3147. We compile all JWST
+  > JAGB observations in SNe Ia hosts, 15 galaxies hosting 18 SNe Ia, from the SH0ES and CCHP programs
+  > and employ all literature measures (mode, mean, median, model). We find no significant mean
+  > difference between these distances and those from HST Cepheids, $-0.03\pm0.02$ (stat) $\pm$ 0.05
+  > (sys) mag. We find a difference of 0.11 $\pm$ 0.02 mag between JAGB mode measurements in the CCHP
+  > analyses of two fields in NGC 4258, a feature also seen in two SH0ES fields (see field-to-field
+  > variations in Li et al. 2024a), indicating significant field-to-field variation of JAGB measurements
+  > in NGC 4258 which produce a large absolute calibration uncertainty. Variations are also seen in the
+  > shape of the JAGB LF across galaxies so that different measures produce different values of the
+  > Hubble constant. We look for but do not (yet) find a standardizing relation between JAGB LF skew or
+  > color dependence and the apparent variation. Using the middle result of all JAGB measures to
+  > calibrate SNe Ia yields a Hubble constant of $H_0$ = 73.3 $\pm$ 1.4 (stat) $\pm$ 2.0 (sys) km/s/Mpc
+  > with the systematic dominated by apparent differences across NGC 4258 calibrating fields or their
+  > measures.
+
+- Reconnaissance with JWST of the J-region Asymptotic Giant Branch in Distance Ladder Galaxies: From Irregular Luminosity Functions to Approximation of the Hubble Constant
+  Siyang Li, Adam G. Riess, Stefano Casertano, Gagandeep S. Anand et al. | 2024-01-09 | astro-ph.CO | http://arxiv.org/abs/2401.04777v2
+  > We study stars in the J-regions of the asymptotic giant branch (JAGB) of near-infrared color
+  > magnitude diagrams in the maser host NGC 4258 and 4 hosts of 6 Type Ia supernovae (SN Ia): NGC 1448,
+  > NGC 1559, NGC 5584, and NGC 5643. These clumps of stars are readily apparent near
+  > $1.0<F150W-F277W<1.5$ and $m_{F150W}$=22-25 mag with James Webb Space Telescope NIRCam photometry.
+  > Various methods have been proposed to assign an apparent reference magnitude for this recently
+  > proposed standard candle, including the mode, median, sigma-clipped mean or a modeled luminosity
+  > function parameter. We test the consistency of these by measuring intra-host variations, finding
+  > differences of up to $\sim$0.2 mag that significantly exceed statistical uncertainties. Brightness
+  > differences appear intrinsic, and are further amplified by the non-uniform shape of the JAGB
+  > luminosity function, also apparent in the LMC and SMC. We follow a 'many methods' approach to
+  > consistently measure JAGB magnitudes and distances to the SN Ia host sample calibrated by NGC 4258.
+  > We find broad agreement with distances measured from Cepheids, tip of the red giant branch (TRGB),
+  > and Miras. However, the SN host mean distance estimated via the JAGB method necessary to estimate
+  > $H_0$ differs by $\sim$0.19 mag amongst the above definitions, a result of different levels of
+  > luminosity function asymmetry. The methods yield a full range of $71-78$ km s$^{-1}$ Mpc$^{-1}$,
+  > i.e., a fiducial result of $H_0=74.7\pm2.1$ (stat) $\pm$2.3 (sys) ($\pm$3.1 if combined in
+  > quadrature) km s$^{-1}$ Mpc$^{-1}$, with systematic errors limited by the differences in methods.
+  > Future work may seek to further standardize and refine this promising tool, making it more
+  > competitive with established distance indicators.
+
+- Crowded No More: The Accuracy of the Hubble Constant Tested with High Resolution Observations of Cepheids by JWST
+  Adam G. Riess, Gagandeep S. Anand, Wenlong Yuan, Stefano Casertano et al. | 2023-07-28 | astro-ph.CO | http://arxiv.org/abs/2307.15806v1
+  > High-resolution JWST observations can test confusion-limited HST observations for a photometric bias
+  > that could affect extragalactic Cepheids and the determination of the Hubble constant. We present
+  > JWST NIRCAM observations in two epochs and three filters of >330 Cepheids in NGC4258 (which has a
+  > 1.5% maser-based geometric distance) and in NGC5584 (host of SNIa 2007af), near the median distance
+  > of the SH0ES HST SNIa host sample and with the best leverage among them to detect such a bias. JWST
+  > provides far superior source separation from line-of-sight companions than HST in the NIR to largely
+  > negate confusion or crowding noise at these wavelengths, where extinction is minimal. The result is
+  > a remarkable >2.5x reduction in the dispersion of the Cepheid P-L relations, from 0.45 to 0.17 mag,
+  > improving individual Cepheid precision from 20% to 7%. Two-epoch photometry confirmed
+  > identifications, tested JWST photometric stability, and constrained Cepheid phases. The P-L relation
+  > intercepts are in very good agreement, with differences (JWST-HST) of 0.00+/-0.03 and 0.02+/-0.03
+  > mag for NGC4258 and NGC5584, respectively. The difference in the determination of H_0 between HST
+  > and JWST from these intercepts is 0.02+/-0.04 mag, insensitive to JWST zeropoints or count-rate non-
+  > linearity thanks to error cancellation between rungs. We explore a broad range of analysis variants
+  > (including passband combinations, phase corrections, measured detector offsets, and crowding levels)
+  > indicating robust baseline results. These observations provide the strongest evidence yet that
+  > systematic errors in HST Cepheid photometry do not play a significant role in the present Hubble
+  > Tension. Upcoming JWST observations of >12 SNIa hosts should further refine the local measurement of
+  > the Hubble constant.
+
+# arXiv: ti:"DESI DR2" AND ti:BAO  (4 shown)
+
+- Does the inverse distance ladder rule out late-time solutions to the Hubble tension? A model-independent test using DES-Dovekie supernovae and DESI DR2 BAO
+  José Antonio Nájera, Indranil Banik, Harry Desmond | 2026-10-16 | astro-ph.CO | http://arxiv.org/abs/2610.23657v1
+  > It has been argued that the inverse distance ladder disfavours late-time solutions to the Hubble
+  > tension. We test this with a cosmographic expansion where $H$ is a fourth-order polynomial in $1 -
+  > a$. We combine the uncalibrated DES-Dovekie SNIa with DESI~DR2 BAO, assuming a standard sound
+  > horizon $r_{\rm d} = 147.05 \pm 0.30$~Mpc. Using only DES SNIa yields $H_0 = 76.25 \pm 2.87$
+  > km/s/Mpc, which is $3.1σ$ above the CMB-calibrated $Λ$CDM prediction but consistent with SH0ES
+  > ($1.0σ$). Adding the legacy SNIa decreases $H_0$ to $67.98 \pm 0.69$ km/s/Mpc, $4.7σ$ below SH0ES.
+  > The $8.27$ km/s/Mpc drop in $H_0$ upon including the legacy SNIa cannot be attributed to expected
+  > sample variance: under a fiducial $Λ\text{CDM}$ model, only $1.24\%$ of $10^4$ mock realisations
+  > exhibit such a large $H_0$ shift due to the changed redshift sampling. This points to a systematic
+  > tension between DES and legacy SNIa datasets. We next add local $H_0$ anchors (the bright siren,
+  > SNII, TRGB + SBF) and test a parametrisation where the $Λ$CDM $H(z)$ is enhanced by $ΔH(z) = A \exp
+  > (-z/z_1)$. We recover $H_0 = 70.00^{+4.78}_{-0.98}$ km/s/Mpc and $z_1 < 0.086$ at $1σ$ confidence
+  > using DES SNIa, but $H_0 = 67.66 \pm 1.01$ km/s/Mpc and $z_1$ is unconstrained using DES + legacy.
+  > Late-time solutions are thus viable with the homogeneous DES catalogue, but not with the legacy SNIa
+  > as published. Allowing them to be arbitrarily recalibrated relative to the main DES sample yields an
+  > inferred offset of $ΔM_\rm{legacy} = 0.0646 \pm 0.0391$~mag, raising the predicted $H_0$ to $71.03
+  > \pm 1.99$ km/s/Mpc. Ongoing SNIa surveys like DEBASS will provide a homogeneous sample of SNIa down
+  > to redshifts accessible via the distance ladder, assessing the validity of the current legacy
+  > samples and hence the feasibility of late-time solutions to the Hubble tension.
+
+- Sensitivity of calibration-free DESI DR2 BAO--supernova constraints to a distance-duality tilt
+  Mikel Artola, Stéphane Fay, Leandros Perivolaropoulos | 2026-10-12 | astro-ph.CO | http://arxiv.org/abs/2610.16496v2
+  > Recent measurements from DESI baryon acoustic oscillations (BAO) have reported a moderate preference
+  > for dynamical dark energy, challenging the $Λ$CDM paradigm. Nonetheless, such a trend could reflect
+  > a tension between the shape and the offset of the Hubble diagrams predicted by current BAO and Type
+  > Ia supernovae (SN) data, which may underpin a possible breakdown of the cosmic distance duality
+  > relation linking luminosity distances $D_{\rm L}$ and angular-diameter distances $D_{\rm A}$. We
+  > explore this possibility by parametrizing deviations from this relation as $η(z)\equiv D_{\rm
+  > L}/[{(1+z)}^2D_{\rm A}]=α{(1+z)}^\varepsilon$, and investigate how the preference for a Chevallier-
+  > Polarski-Linder (CPL) dynamical dark energy is modified once $\varepsilon\neq0$ is allowed. Using
+  > DESI DR2 and uncalibrated SN data (Pantheon$+$, DES-Dovekie, Union3, and Union3.1), we find that
+  > allowing $\varepsilon$ to vary freely in both $Λ$CDM and CPL reduces the CPL preference with respect
+  > to $Λ$CDM by a larger amount than the addition of spatial curvature $Ω_k$; only Union3.1 exhibits
+  > comparable reductions. We also find that the preference reduction is robust to alternative $η(z)$
+  > parametrizations, and that the $η(z)$ constraints remain stable under the removal of BAO tracers or
+  > low-redshift cutoffs for Pantheon$+$, whereas the DES-Dovekie preference largely disappears once
+  > $z<0.1$ SN are removed. In a separate calibrated analysis, illustrative Planck sound-horizon and
+  > SH0ES absolute-magnitude priors give $α\simeq0.942\pm0.014$, quantifying the normalization mismatch
+  > under those assumptions. We also discuss photon-loss and varying-$G$ interpretations: ordinary
+  > positive opacity cannot explain the negative central tilts $\varepsilon$ found for a $Λ$CDM
+  > background, while local gravity tests strongly constrain the illustrative unscreened varying-$G$
+  > scenario.
+
+- Do DESI-DR2 BAO data imply a coupling of dark matter and dark energy?
+  Weiqiang Yang, Sibo Zhang, Dinorah Barbosa, Marco Antonio Alvarez et al. | 2026-09-04 | astro-ph.CO | http://arxiv.org/abs/2609.05660v2
+  > We revisit an interacting dark matter (DM) -- dark energy (DE) model characterized by the
+  > interaction function $Q = Γρ_x$, where $Γ$ is a constant coupling parameter and $ρ_x$ is the energy
+  > density of DE. This type of interaction is independent of the Hubble rate or other external
+  > parameters, but depends only on the fundamental properties of DE, such as its equation of state
+  > (EoS), $w_x$. We pay special attention to $w_x$ and study three distinct interacting scenarios
+  > distinguished by the nature of $w_x$, i.e. $w_x =-1$ (when DE corresponds to the vacuum energy),
+  > $w_{x} < -1$ (when DE has a phantom behavior), and $w_x > -1$ (quintessential DE). We constrain all
+  > of them using the most recent cosmological datasets, including CMB from Planck 2018, BAO from DESI
+  > DR2, and three compilations of SNIa (PantheonPlus, Union3, and DES-Dovekie). Our analyses reveal
+  > that evidence of interaction is supported in scenarios with $w_x =-1$ and $w_x < -1$ when all three
+  > datasets are combined, but from the Bayesian evidence analysis, $Λ$CDM remains favored over these
+  > interacting scenarios. Regarding the $S_8$ parameter, when $w_x > -1$, this interacting scenario
+  > leads to mildly lower estimates across all datasets.
+
+- Study of dynamical dark energy using DESI DR2 BAO, CMB, and Type Ia Supernovae data
+  Pin Wang, Ping Wang, Jielei Zhang | 2026-09-01 | physics.gen-ph | http://arxiv.org/abs/2609.10567v1
+  > Dark Energy Spectroscopic Instrument (DESI) Collaboration reported an evidence for dynamical dark
+  > energy model using baryon acoustic oscillation (BAO) measurements from DESI Data Release 2 (DR2),
+  > cosmic microwave background (CMB), and three Type Ia Supernovae (SNe) data (Pantheon+, Union3, and
+  > DES-SN5YR) recently. The significances are from $2.8\sim4.2σ$ depending on which SNe sample is used,
+  > and the highest significance is obtained based on the DES-SN5YR data. But more recently, Dark Energy
+  > Survey (DES) Collaboration recalibrated the DES-SN5YR data, and a significance of only $3.2σ$ is
+  > obtained based on the calibrated data, which is called DES-Dovekie. In this work, we perform a
+  > comprehensive analysis of five representative dynamical dark energy parametrization models,
+  > including Chevallier-Polarski-Linder (CPL), Barboza-Alcaniz (BA), exponential (EXP), logarithmic
+  > (LOG), and Jassal-Bagla-Padmanabhan (JBP), using DESI DR2 BAO, Planck CMB, ACT DR6, and SNe data
+  > from Pantheon+, Union3, and DES-Dovekie. Similarly, a significance of around $3σ$ is obtained based
+  > on the DES-Dovekie data. And the significances are $2.1\sim3.7σ$ for different SNe samples and
+  > different parametrization models, indicating an evolutionary dark energy dynamics. Furthermore, a
+  > phantom-like behavior in the past and has transitioned into quintessence-like behavior today for the
+  > dynamical dark energy is preferred.
+
+# arXiv: ti:"Local Distance Network"  (1 shown)
+
+- The Local Distance Network: a community consensus report on the measurement of the Hubble constant at 1% precision
+   H0DN Collaboration, Stefano Casertano, Gagandeep Anand, Richard I. Anderson et al. | 2025-10-27 | astro-ph.CO | http://arxiv.org/abs/2510.23823v1
+  > The direct, empirical determination of the local value of the Hubble constant (H0) has markedly
+  > advanced thanks to improved instrumentation, measurement techniques, and distance estimators.
+  > However, combining determinations from different estimators is non-trivial, due to correlated
+  > calibrations and different analysis methodologies. Using covariance weighting and leveraging the
+  > broad and comprehensive community of experts, we constructed a rigorous and transparent Distance
+  > Network (DN) to find a consensus value and uncertainty for the local H0. All critically reviewed the
+  > available data sets, spanning parallaxes, detached eclipsing binaries, masers, Cepheids, the TRGB,
+  > Miras, JAGB stars, SN Ia, Surface Brightness Fluctuations, SN II, the Fundamental Plane, and Tully-
+  > Fisher relations and voted for indicators to define a `baseline' DN and others to assess robustness
+  > and sensitivity of the results. We provide open-source software and data products to support full
+  > transparency and future extensions of this effort. Our conclusions: 1) Local H0 is robustly
+  > determined, with first-rank indicators internally consistent within their uncertainties; 2) A
+  > covariance-weighted combination yields an uncertainty of 1.1% (baseline) or 0.9% (all estimators);
+  > 3) The contribution from SNe Ia is consistent across four current compilations of optical magnitudes
+  > or using NIR-only magnitudes; 4) Removing either Cepheids or TRGB has minimal effect; 5) Replacing
+  > SNe Ia with galaxy-based indicators changes H0 by less than 0.1 km/s/Mpc, while doubling its
+  > uncertainty; 6) The baseline result is H0=73.50+/-0.81 km/s/Mpc. Compared to early Universe results,
+  > our result differs by 7.1sigma from flat ΛCDM with Planck+SPT+ACT and 5.0 sigma with BBN+BAO
+  > (DESI2). A networked approach is invaluable for enabling further progress in accuracy and precision
+  > without overreliance on any single method, sample or group.
+

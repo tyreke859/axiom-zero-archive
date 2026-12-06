@@ -1,0 +1,514 @@
+                                                                        High-precision test of Landauer’s principle in a feedback trap
+
+                                                                                      Yonggun Jun,∗ Momčilo Gavrilov,† and John Bechhoefer‡
+
+                                                                        Department of Physics, Simon Fraser Universitway, Burnaby, B.C., V5A 1S6, Canada
+
+                                                                     We confirm Landauer’s 1961 hypothesis that reducing the number of possible macroscopic states
+                                                                   in a system by a factor of two requires work of at least kT ln 2. Our experiment uses a colloidal
+                                                                   particle in a time-dependent, virtual potential created by a feedback trap to implement Landauer’s
+                                                                   erasure operation. In a control experiment, similar manipulations that do not reduce the number of
+                                                                   system states can be done reversibly. Erasing information thus requires work. In individual cycles,
+arXiv:1408.5089v1 [cond-mat.stat-mech] 16 Aug 2014
+
+
+
+
+                                                                   the work to erase can be below the Landauer limit, consistent with the Jarzynski equality.
+
+
+                                                        In 1961, Rolf Landauer proposed a fundamental link              physicists, there has been persistent skepticism from a
+                                                     between information theory and physical systems [1]:               variety of authors, within and without the physics com-
+                                                     erasing information in a macroscopic or mesocopic sys-             munity [9–12]. The continuing controversy makes clear
+                                                     tem is an irreversible process that should require a mini-         experimental tests of Landauer’s principle particularly
+                                                     mum amount of work, kT ln 2 per bit erased, where T is             important.
+                                                     the system temperature and k is Boltzmann’s constant.                 Landauer’s principle remained untested for over fifty
+                                                     This work is dissipated into a surrounding heat bath. At           years. Tests have recently become possible because
+                                                     the time, the motivation was to understand the minimum             of two key recent developments: The first advance is
+                                                     power a computer requires to function. Surprisingly, log-          conceptual—a method for estimating the work done on
+                                                     ical operations—the computations themselves—can be                 a particle and the heat dissipated by that particle that is
+                                                     coded using logically reversible gates that in principle           based solely on the trajectory x(t) and a knowledge of the
+                                                     can be realized in a thermodynamically reversible oper-            potential U (x, t). In particular, it does not rely on mea-
+                                                     ation, with no dissipation [2]. But eventually, a com-             suring the minute amounts of heat (≈ 10−21 J) involved
+                                                     puter’s memory must be reset to its original state, and            in the erasure of a single bit of information. The method
+                                                     such an operation is, according to Landauer, inherently            was first proposed by Sekimoto [13, 14] and tested, for
+                                                     dissipative. As the only inherently dissipative operation,         example, by studying a colloidal particle in an aqueous
+                                                     it determines the theoretical minimum power required to            medium [15]. Extensions have led to a new field, the
+                                                     run a computer.                                                    stochastic thermodynamics of small systems [16, 17]. By
+                                                        Landauer’s principle acquired further significance some         focusing solely on the trajectory and the potential, one
+                                                     years later, when Charles Bennett (and, independently,             can isolate and measure the quantities of direct inter-
+                                                     Oliver Penrose) noted that it resolves the long-standing           est, removing the contributions of work and dissipation
+                                                     threat to the second law of thermodynamics posed by                from ancillary devices—computer, camera, illumination,
+                                                     Maxwell’s demon [3–6]. In modern language, a demon                 etc.—that are irrelevant to calculating the work done by
+                                                     acquires information about a system, lowering its entropy          the potential on the particle and the heat dissipated into
+                                                     and raising its free energy, and then uses this acquired           the surrounding bath.
+                                                     free energy to do work. Unless some aspect of the de-
+                                                                                                                           The second advance is technical—the development of
+                                                     mon’s operation is dissipative, it will use the energy of
+                                                                                                                        ways to impose user-defined potentials on a small par-
+                                                     the surrounding heat bath to do work, violating the sec-
+                                                                                                                        ticle undergoing Brownian motion. One way, for exam-
+                                                     ond law of thermodynamics. Szilard [7], Brillouin [8],
+                                                                                                                        ple, uses the localized potential forces created by opti-
+                                                     and others [5] proposed that the measurement step is in-
+                                                                                                                        cal tweezers formed from a highly focused laser beam.
+                                                     herently dissipative. However, as Bennett showed, mea-
+                                                                                                                        Then, either by shaping the beam by diffractive optical
+                                                     surements can, in principle, be done without work [4]. If
+                                                                                                                        elements or by rapidly moving the beam between two or
+                                                     measurements and calculations do not require work, the
+                                                                                                                        more locations, a more complicated potential, such as a
+                                                     only other possibility consistent with the second law is
+                                                                                                                        double well, can be created. Such an approach was re-
+                                                     that the erasure step, required to return the computer to
+                                                                                                                        cently used to make a first test of Landauer’s principle,
+                                                     its original state, is dissipative. Thus, Landauer’s princi-
+                                                                                                                        under partial-erasure conditions [18]. A related approach
+                                                     ple resolves the paradox created by Maxwell’s demon. Al-
+                                                                                                                        [19] had earlier been used to explore a Szilard engine [5]
+                                                     though these theoretical arguments have persuaded most
+                                                                                                                        that converts information to work, a process that may be
+                                                                                                                        regarded as an indirect test of Landauer’s principle.
+                                                     ∗ Present address: Department of Developmental and Cell Biology,      Here, we adopt a more flexible approach that uses feed-
+                                                       University of California, Irvine, CA 92697-2300, USA             back loops to create a virtual potential. We implement
+                                                     † The first two authors contributed equally to this work.
+                                                                                                                        a version of the Anti-Brownian Electrokinetic (ABEL)
+                                                     ‡ email: [email redacted]
+                                                                                                                        feedback trap to test Landauer’s principle. As illustrated
+                                                                                                                                2
+                                                                                            0   20   40   60   80
+
+in Fig. 1, the trap acquires an image of fluorescent parti-                           (a)
+
+
+
+
+                                                                                        20
+cle diffusing in an aqueous solution and uses image pro-
+cessing to estimate its position. Rather than using a
+
+
+
+
+                                                                                        40
+                                                                                            0   20   40   60   80
+physical potential, such as that produced by optical or                               (b)
+magnetic tweezers, in a feedback trap, voltages are ap-
+
+
+
+
+                                                                                        20
+plied across two sets of electrodes, creating an electrical
+
+
+
+
+                                                                                        40
+                                                                                            0   20   40   60   80
+force that moves the particle. In the present study, the                              (c)
+force is chosen to create a virtual potential U (x̄n ) that is
+
+
+
+
+                                                                                        20
+a discrete approximation to a corresponding continuous
+
+
+
+
+                                                                                        40
+                                                                                            0   20   40   60   80
+potential U (x) [20–23]. The potential is virtual because                            (d)
+it is imposed by the feedback loop and is based on the
+
+
+
+
+                                                                                        20
+                                                                                    V+ V+                           V−
+measured position at x̄n , rather than the corresponding
+
+
+
+
+                                                                                        40
+(unknown) actual position, xn . The feedback trap al-                                       0   20   40   60   80
+
+                                                                                      (e)
+lows the exploration of particle dynamics in a nearly arbi-
+
+
+
+
+                                                                                        20
+trary potential, where the only constraint is that the local
+
+
+
+
+                                                                                        40
+relaxation time of the potential be significantly greater
+than the update time of the feedback loop. The local
+relaxation time is the time for a particle to relax in a po-     FIG. 1.     (color online). Schematic of feedback trap oper-
+tential of curvature κ(x), where x is the local position of      ation. (a) Acquisition of an image of a fluorescent particle.
+the particle [24]. A virtual potential may also be time de-      (b) Determination of particle position from that image us-
+pendent U (x̄n , tn ); the time variations must also be slow     ing a centroid algorithm. (c) Evaluation of feedback force
+compared to the feedback update time ts . If the feedback        Fx = −∂x U (x, t) at the observed position x̄. (d) Application
+update time is short, the dynamics in virtual potentials         of electric force, with voltage set by electrodes (light blue),
+                                                                 held constant during the update time ts = 10 ms. (e) Ac-
+asymptotically approach those of the corresponding con-          quistion of another image, with particle at a new position.
+tinuous potential [22].                                          The position of the particle is shifted relative to the previous
+   In our experimental setup, described in detail in [23],       one because of the deterministic feedback displacement due to
+a camera takes images of 200-nm fluorescent particles in         the applied electric field, the stochastic effects due to thermal
+an inverted epifluorescence microscope. Particles diffuse        diffusion, and observational noise due to the finite number of
+in two dimensions, as the 800-nm thick cell limits ver-          photons collected. In the full trap, two sets of electrodes allow
+                                                                 for two-dimensional trapping. Using a thin sample cell (800
+tical motion. For inserting the electrodes, the cell has
+                                                                 nm) confines the particle in the third dimension.
+two pairs of holes that are roughly orthogonal. Fluores-
+cent particles are illuminated by a 5-mW, 532-nm laser.
+The computer estimates a particle’s position in a cam-
+era image using a modified centroid algorithm and then           are further used for imposing the “virtual” potential and
+generates a feedback force based on the inferred position.       measuring work with the high precision. See [26] for a
+The feedback force is applied as an electric force that is       full discussion.
+generated by applying voltage differences to two pairs of           The ability to measure work with the high precision
+electrodes. The feedback loop is updated every ts = 10           and the flexibility to choose the potential in a feedback
+ms, with force updates at the middle of a 5-ms camera            trap gives it a key advantage in testing Landauer’s prin-
+exposure. The delay between observing a position and             ciple. Previous tests, based on the rapid manipulation
+applying the calculated force is also 10 ms.                     of optical tweezers, did not have full control of poten-
+   Since the feedback forces are generated by applying           tial shape [18]. As a result, they were unable to achieve
+voltage differences to two pairs of electrodes, one must         complete erasure, and corrections were necessary to con-
+translate the voltages into forces properly. The two sets        nect to the kT ln 2 result predicted by Landauer for the
+of quantities are connected by a 2 × 2 mobility matrix µ         full erasure of one bit of information. Follow-up studies
+that relates the two nominally orthogonal potentials to          used the Jarzynski relation to infer the Landauer value
+x and y displacements [24]. In the feedback trap, dis-           from finite-time cycles [27] and explored the energetics
+placements are affected by slow drifts, most likely due          of symmetry breaking [28]. Here, a higher barrier pre-
+to voltage offsets created by electrochemical reactions at       vents spontaneous hops across the barrier, ensuring com-
+the electrodes and by the voltage amplifier. Removal             plete erasure and approach to the limiting value of work,
+of these drifts is essential for quantitative measurement        kT ln 2. Equally important, we are also able to perform
+of thermodynamic parameters such as work. Here, we               a control experiment where, using similar manipulations
+estimate and correct for them in real time, using a recur-       in the potential that are chosen so as not to compress the
+sive maximum likelihood (RML) method [25] for relating           phase space, the required work goes to zero at long cycle
+displacements to applied voltages. The RML method                times, consistent with a reversible operation. We thus
+gives an unbiased estimate of particle’s properties, which       directly show the link between phase-space compression
+                                                                                                                                                                            3
+
+                                                                     (a)                                      τ = 0.5                    τ=1                  τ = 2.5
+                                                                                                    10
+
+
+
+
+                                                                                        Work (kT)
+                                                                                                     0
+                                                                                                                                  below Landauer limit
+                                                                                                    -10
+                                                                                                          0             100        0             100     0           100
+                                                                                                                                        Cycles
+            time
+
+
+
+
+                        p=1     p = 0.5                              (b)                                                                                      τ = 2.5
+                                                                                                              below
+                                                                                                    0.3       Landauer                                        τ=1
+
+
+
+
+                                                                           Probability density
+                                                                                                              limit                                           τ = 0.5
+FIG. 2.     (color online). Erasure protocol and trajectories                                       0.2
+for full erasure (p = 1) and no erasure (p = 0.5). Full era-
+sure requires a strong tilt of the potential towards the desired                                    0.1
+well (A = 0.5). In the no-erasure protocol, the potential is
+symmetric at every time step (A = 0), implying that a par-
+                                                                                                    0.0
+ticle ends up in a random final state. The image intensity
+                                                                                                                              0                          10
+I(x, t) ∝ P (x, t) the occupation probability for a particle in
+a time-dependent, double-well potential and was generated                                                                              Work (kT)
+
+from 30 trajectories for each case using kernel density esti-
+mation. We used a Gaussian kernel with standard deviation
+equal to 0.1 in time and 0.15 µm in space, evaluated on a          FIG. 3.      (color online). (a) Experimental series of work
+500 × 160 grid. Scale bar at lower left measures 5 µm.             values for individual cycles of duration τ = 0.5, 1, and 2.5.
+                                                                   The gray shaded area shows those cycles where the measured
+                                                                   work is below the Landauer limit. (b) Histograms of work
+and loss of reversibility.                                         series in (a), with Gaussian fits shown as solid curves. The
+                                                                   gray shaded area shows the part of the probability distribution
+   Figure 2 illustrates the two protocols that we used. At         that is below the Landauer limit.
+left is the full-erasure protocol, denoted p = 1 to indicate
+that the probability that a particle ends up in the right
+well, regardless of its initial state (left well or right) is      scale for particles to diffuse between wells at ±xm . In
+unity. Our erasure protocol is a modified version of that          the experiment, xm = 2.5 µm, D ≈ 1.7 µm2 /s, implying
+presented by Dillenschneider and Lutz [29]. The cyclic             τ0 ≈ 15 s. The energy barrier Eb is set to 13 kT . Such a
+operation has four stages: lower the barrier, tilt, raise          barrier height insures that the time between spontaneous
+the barrier, untilt. To create the protocol, we impose             hops (dwell time) is two orders of magnitude longer than
+                                                                   the longest erasure cycle [24]. The update time ts = 10
+         U (x, t) = 4Eb − 21 g(t)x̃2 + 14 x̃4 − Af (t)x̃ ,
+                                                       
+                                                           (1)     ms is fast enough that the discrete dynamics and work
+                                                                   measurements are accurate estimates of the continuous
+where x̃ = x/xm and where the energy barrier Eb sep-               equivalents for our set of parameters [30].
+arates two wells located at ±xm . The functions g(t)                  To find the work in one erasure cycle, we evaluate the
+and f (t) control barrier height and tilt, respectively [24].      imposed potential U [x(t), t] at the position of Rthe particle
+                                                                                                                      τ
+The full potential is harmonic in the transverse direction:        and discretize Sekimoto’s formula [13], W = 0 dt (∂t U ),
+Utot (x, y, t) = U (x, t) + 21 κy y 2 .                            where τ is the erasure cycle time. We then have
+   The associated density plot, where red intensity is pro-
+                                                                                                                   Ns
+portional to the occupation probability P (x, t) of the par-                                                       X         1         2
+                                                                                                                                                                 
+                                                                       W (τ ) = −4Eb                                          2 (∆g)n x̃n + A(∆f )n x̃n              ,     (2)
+ticle, shows that all trajectories end up in in the right
+                                                                                                                   n=0
+well. Figure 2 shows at right the no-erasure protocol,
+which differs from the full-erasure protocol only in that          where ∆gn ≡ ġ(tn ) ts and ∆fn ≡ f˙(tn ) ts and Ns is the
+there is no tilt. From the symmetry, we expect (and                number of steps in the erasure cycle.
+experimentally we confirm) that there is an equal prob-               Figure 3 shows that, for fixed τ , the work in each cy-
+ability for particles to end up in the left or right well.         cle is stochastic, with W (τ ) empirically distributed as a
+In this case, no net erasure of information occurs: the            Gaussian random variable. We estimate the mean work
+particle has two possible states before and two possible           hW iτ for cycles of time τ by averaging over N measure-
+states after the cyclic operation, and a further measure-          ments. From Fig. 3, the standard error of the mean de-
+ment would be needed to know the state of the system.              pends only on the total time ttot taken by the N cycles.
+                                                                   To keep the standard error of the mean constant for dif-
+  The duration of each protocol (cycle period) is denoted          ferent cycle times, we thus choose N (τ ) = ttot /τ . With
+τ and is measured in units of τ0 = (2xm )2 /D, the time            ttot = 60 min., the statistical errors were about ±0.10 kT .
+                                                                                                                                                                   4
+
+(a)                                               (b)                                            iment. However, individual cycles may have values of the
+                                                                                    p=1
+           3                                                 3                                   stochastic work that are below the Landauer limit. In-
+                                                                                                 deed, they can even be negative, drawing energy from the
+〈W〉 / kT
+
+
+
+
+                                                  〈W〉 / kT
+                                                                                      p = 0.5
+           2                                                 2
+                                                                                                 bath, in an apparent violation of the second law [33]. As a
+           1 ln 2
+                                      p=1
+                                                             1                            ln 2   further check on our results, we note that when work dis-
+           0                          p = 0.5                0                                   tributions are Gaussian, the Jarzynski equality—in this
+                  1        10        100                         0            1              2   case, equivalent to linear response theory—implies a re-
+                                                                                                                                                  2
+                 Scaled cycle time τ                                 Inverse time 1 / τ          lation between the mean hW i and variance σW         of the
+                                                                                                 work distribution [see, for example, Ref. [34], Eq. 21]:
+                                                                                                                                    2
+FIG. 4.     (color online). Mean work measured in the full                                                                         σW = 2 (hW i − ∆F ) ,          (4)
+erasure (p = 1) and no-erasure (p = 0.5) protocols. (a) Mean
+                                                                                                 where hW i, ∆F , and σW are all measured in units of kT
+work approaches the Landauer limits for each protocol. Solid
+line shows fit to asymptotic τ −1 correction. (b) Mean work                                      and where ∆F is interpreted as a non-equilibrium free
+as a function of inverse time. The Landauer limit is given by                                    energy [35] , equal to ln 2 for the full-erasure protocol
+the y-axis offset. The dimensionless cycle times τ are in units                                  and 0 for the no-erasure protocol.
+of τ0 = (2xm )2 /D.                                                                                  Figure 5 shows these quantities for both protocols. The
+                                                                                                 solid lines are plots (not fits) from Eq. 4. There is good
+                                        Asymptotic Scale     χ2                                  agreement for longer cycle times that becomes poorer for
+                                       work (±0.03) time a ν = 14                                shorter cycles, which have larger mean work values. The
+               full erasure (p = 1)             0.71                 1.39     8.2                shorter cycle times are problematic, both because the
+               no erasure (p = 0.5)             0.05                 1.48     7.5
+                                                                                                 asymptotic result, Eq. 4, and the approximation of a vir-
+                                                                                                 tual to a real potential can break down. The Jarzynski
+                                                                                                 equality has been explored in more detail in the context
+TABLE I. Summary of results for full-erasure and no-erasure                                      of Landauer’s principle in Ref. [27]. In combination with
+protocols. Work hW i is divided by a factor of kT . The full-                                    the expected decrease in mean work as cycle times are
+erasure value is compatible with ln 2 ≈ 0.693. The dimen-                                        lengthened, it explains immediately why the work distri-
+sionless parameter a, defined in Eq. 3, gives the erasure scale
+                                                                                                 bution sharpens for long τ . Because the variance of the
+time, in units of τ0 = (2xm )2 /D.
+                                                                                                 mean estimate and the mean itself (see Eq. 4) both de-
+                                                                                                 crease as τ −1 , measuring for a time T leads to the same
+To find the asymptotic work, we extrapolate results from                                         error-bar estimates, independent of the chosen cycle time
+finite-τ cycles to infinite cycle times via the expected τ −1                                    τ , assuming that τ is long enough that the distributions
+finite-time correction [14, 31, 32]:                                                             are indeed Gaussian. For shorter cycle times, the distri-
+                                                                                                 butions are expected to be non-Gaussian [29].
+                           hW iτ   hW i∞                                                                                           6
+                                 =       + aτ −1 ,                                        (3)
+                                                                                                                Variance of work
+
+
+
+
+                            kT      kT
+where hW i∞ /kT is ln 2 for the full-erasure and 0 for the                                                                         4
+                                                                                                                                           p = 0.5
+no-erasure protocols.
+   Figure 4 presents the main results of this study: Part                                                                          2
+A shows the average work as a function of τ for both the                                                                                             p=1
+full-erasure and no-erasure protocols. The solid lines are                                                                         0
+fits to Eq. 3. To show the asymptotic form and its limit                                                                               0       1    2     3   4
+more clearly, we replot the data as a function of τ −1 in                                                                                      Mean of work
+Fig. 4B. The fit parameters are collected in Table I.
+   The asymptotic work values that we find are compat-                                           FIG. 5. (color online). Variance versus mean for the work
+ible with the expected values, ln 2 ≈ 0.69 and 0, respec-                                        distribution, in units of kT . Solid lines are plotted from the
+tively; the dimensionless scale times a are of order unity,                                      Jarzynski relation, Eq. 4, and have slope 2.
+also as expected; and the χ2 statistics indicate good fits.
+Thus, we have shown experimentally that the full-erasure                                           In conclusion, the results presented here give the first
+protocol, which involves the compression of phase space                                          direct test of Landauer’s principle to confirm the pre-
+from two macroscopic states to one, asymptotically re-                                           dicted erasure energy of ln 2 per bit, connecting the seem-
+quires kT ln 2 of work, while the very similar no-erasure                                        ingly disparate ideas of information and heat flow. The
+protocol, which has no such phase-space compression, is                                          tests also answer the threats to the second law of ther-
+reversible.                                                                                      modynamics posed by Maxwell’s demon.
+   The Gaussian work distributions seen in Fig. 3 have a                                           The high precision and great flexibility of feedback
+mean that exceeds Landauer’s limit in the erasure exper-                                         traps opens doors to many further tests of stochastic
+                                                                                                                             5
+
+thermodynamics and nonequilibrium statistical physics.               R. Dillenschneider, and E. Lutz, Nature 483, 187 (2012).
+For example, Aurell et al. [32] have studied the problem        [19] S. Toyabe, T. Sagawa, M. Ueda, E. Muneyuki, and
+of minimizing the work in finite-time operations and con-            M. Sano, Nature Phys. 6, 988 (2010).
+cluded that optimal protocols involve complex, discontin-       [20] A. E. Cohen and W. E. Moerner, App. Phys. Lett. 86,
+                                                                     093109 (2005).
+uous manipulations of potentials that would be hard to          [21] A. E. Cohen, Phys. Rev. Lett. 94, 118102 (2005).
+impose in any other way. The potential from a feed-             [22] Y. Jun and J. Bechhoefer, Phys. Rev. E 86, 061106
+back trap need not even come from a potential, making                (2012).
+possible the exploration of non-potential dynamics [21].        [23] M. Gavrilov, Y. Jun, and J. Bechhoefer, Proc. SPIE
+Feedback traps are, of course, also natural settings for ex-         8810 (2013).
+ploring non-equilibrium extensions of the Landauer the-         [24] See Supplemental Material.
+ory [36, 37], as well as connections between feedback and       [25] K. J. Åström and B. Wittenmark, Adaptive Control, 2nd
+                                                                     ed. (Dover, 2008).
+thermodynamics [16, 17].                                        [26] M. Gavrilov, Y. Jun, and J. Bechhoefer, arxiv:1406.1839
+   Landauer’s link between information theory and physi-             (2014).
+cal systems is critical for understanding performance lim-      [27] A. Bérut, A. Petrosyan, and S. Ciliberto, Euro. Phys.
+its in nanoscale machines and biological systems. At                 Lett. 103, 60002 (2013).
+present, the lowest energies involved in elementary op-         [28] É. Roldán, I. A. Martı́nez, J. M. R. Parrondo, and
+erations in computation such as switching are ≈ 1000 kT              D. Petrov, Nature Phys. 10, 457 (2014).
+[38], which are approaching the energy scales (10–100 kT )      [29] R. Dillenschneider and E. Lutz, Phys. Rev. Lett. 102,
+                                                                     210601 (2009).
+used by biological systems to sense the outside world and
+                                                                [30] M. Gavrilov, Y. Jun, and J. Bechhoefer, unpublished.
+make decisions [39]. At these energy scales, the funda-         [31] T. Schmiedl and U. Seifert, Euro. Phys. Lett. (2008).
+mental explorations of equilibrium and non-equilibrium          [32] E. Aurell, K. Gawȩdzki, C. Mejı́a-Monasterio, R. Mo-
+systems made possible by the new methods used here will              hayaee, and P. Muratore-Ginanneschi, J. Stat. Phys.
+become increasingly important.                                       147, 487 (2012).
+   We thank Massimiliano Esposito, Suckjoon Jun, and            [33] G. M. Wang, E. M. Sevick, E. Mittag, D. J. Searles, and
+David Sivak for helpful discussions. The sample cell was             D. J. Evans, Phys. Rev. Lett. 89, 050601 (2002).
+                                                                [34] C. Jarzynski, Annu. Rev. Condens. Matter Phys. 2, 329
+fabricated in the 4D Labs facility at Simon Fraser Uni-
+                                                                     (2011).
+versity. This work was supported by NSERC (Canada).             [35] The non-equilibrium free energy change ∆F = ∆E −
+                                                                     T ∆S,
+                                                                         P with the stochastic system entropy S =
+                                                                     −k i pi ln pi . We normalize S by k, making it dimen-
+                                                                     sionless. The sum is over all states in the system (here,
+                                                                     two states—particle in left well or in right well). In our
+ [1] R. Landauer, IBM J. Res. Develop. 5, 183 (1961).                case, ∆E = 0 because we consider cyclic operations, but
+ [2] C. H. Bennett, IBM J. Res. Develop. 17, 525 (1973).             ∆S = Sfinal − Sinitial = 0 for the no-erasure protocol
+ [3] O. Penrose, Foundations of Statistical Mechanics: A De-         (since, at the end of the cycle, p0 = p1 = 0.5 implies
+     ductive Treatment (Pergamon, 1970).                             Sfinal = Sinitial = ln 2) and ∆S = − ln 2 for the full-
+ [4] C. H. Bennett, Int. J. Theor. Phys. 21, 905 (1982).             erasure protocol (since, at cycle end, p0 = 0 and p1 = 1
+ [5] H. S. Leff and A. F. Rex, Maxwell’s Demon 2: Entropy,           implies Sfinal = 0).
+     Classical and Quantum Information, Computing (IOP,         [36] M. Esposito and C. Van den Broeck, Euro. Phys. Lett.
+     2003).                                                          95, 1 (2011).
+ [6] K. Maruyama, F. Nori, and V. Vedral, Rev. Mod. Phys.       [37] T. Sagawa, J. Stat. Mech. , P03025 (2014).
+     81, 1 (2009).                                              [38] E. Pop, Nano Res. 3, 147 (2010).
+ [7] L. Szilard, Z. Physik 53, 840 (1929).                      [39] G. Lan, P. Sartori, S. Neumann, V. Sourjik, and Y. Tu,
+ [8] L. Brillouin, J. Appl. Phys. 22, 334 (1951).                    Nature Phys. 8, 422 (2012).
+ [9] O. Maroney, Studies Hist. Phil. Mod. Phys. 36, 355         [40] P. Hänggi, P. Talkner, and M. Borkovec, Rev. Mod.
+     (2005).                                                         Phys. 62, 251 (1990).
+[10] L. B. Kish and C. G. Granqvist, Euro. Phys. Lett. 98, 1
+     (2012).
+[11] M. Hemmo and O. R. Shenker, The Road to Maxwell’s
+     Demon: Conceptual Foundations of Statistical Mechanics
+     (Cambridge Univ. Press, 2012).
+[12] J. D. Norton, Entropy 15, 4432 (2013).
+[13] K. Sekimoto, J. Phys. Soc. Jap. 66, 1234 (1997).
+[14] K. Sekimoto, Stochastic Energetics (Springer, 2010).
+[15] V. Blickle, T. Speck, L. Helden, U. Seifert,         and
+     C. Bechinger, Phys. Rev. Lett. 96, 070603 (2006).
+[16] U. Seifert, Rep. Prog. Phys. 75, 1 (2012).
+[17] R. Klages, W. Just, and C. Jarzynski, eds., Nonequilib-
+     rium Statistical Physics of Small Systems: Fluctuation
+     Relations and Beyond (Wiley-VCH, 2013).
+[18] A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto,
+                                                                                                                                         6
+
+                   SUPPLEMENTAL MATERIAL:                                 raising the barrier; and, finally, return the potential to
+                                                                          its initial form by untilting it.
+                         ERASURE PROTOCOL
+
+  Our erasure protocol is similar to that presented by                                   BARRIER HEIGHTS AND DWELL TIME
+Dillenschneider and Lutz [29] but separates explicitly the
+operations that change the barrier height and tilt the                      For the symmetric double-well potential, it is impor-
+potential. The function g(t) in Eq. 1 lowers and raises                   tant that the barrier be so high that the probability for a
+the barrier. A lowered barrier (g ≈ 0) allows a particle                  spontaneous “hop” across is vanishingly small on the time
+to explore both states on a time scale set by diffusion,                  scale of the longest cycle time explored. Such hops would
+τ0 ≡ (2xm )2 /D. The time scale τ0 sets the basic scale                   imply an incomplete erasure and thus a work that is less
+for trap dynamics: achieving full erasure requires a cycle                than the (kT ln 2) limit. In previous experiments[18, 27],
+time τ  τ0 . For this reason, we scale times by τ0 (rather               the barrier was low enough that spontaneous hops oc-
+than by ts , the time per update step).                                   curred. Erasure was thus incomplete and corrections for
+                                                                          the finite barrier height had to be made.
+              (a) 1                                       g(t)
+                         0                                •
+                                                          g(t)
+                        -1                                                                4
+                                                                                         10
+
+
+
+                                                                          τ dwell / τ0
+                                                                                          2       τ = 64
+                                                                                         10
+              (b) 1
+                         0                    •           f(t)                            0
+                                                                                         10                                    Eb / kT = 13
+                                              f(t)
+                        -1
+                              0         τ/2          τ
+                                                                                              0            5         10          15
+                                    Scaled time τ
+                                                                                                      Barrier height Eb / kT
+
+FIG. 6. Control functions. (a) Barrier control g(t) (solid red
+line) and its time derivative ġ(t) (dotted red line), used for           FIG. 7. Mean Kramers times for different barrier heights.
+the work calculation. (b) Potential tilt f (t) (solid red line)           Solid red markers indicate experimental data points. Black
+and its derivative f˙(t) (dotted red line).                               curve shows the Kramers theory, Eq. 5, for double-well poten-
+                                                                          tial with xm = 2.5 µm and Eb = 13 kT . The vertical dotted
+                                                                          line shows the barrier height for the erasure experiment. The
+  The linear term Af (t)x̃ in Eq. 1 tilts the potential,
+                                                                          horizontal dotted line shows the longest erasure cycle time.
+with A setting the tilt amplitude and favoring one state                  The circled short, vertical line with double arrows represents
+and f (t) the time-dependent protocol. The functions f (t)                the factor of ≈ 100 between the predicted dwell time and the
+and g(t) take values ∈ [0, 1] and are plotted in Fig. 6.                  longest experimental cycle time.
+
+ time               g(t)                  f (t)      action                  We thus explored the relation between barrier height,
+ t ∈ [0, 14 τ ]     1 − sin[ω(t)]         0          lower barrier        Eb /kT and dwell time, the mean time between sponta-
+                                                                          neous “hops” across the barrier. Figure 7 gives dwell
+ t ∈ [ 14 τ, 21 τ ] 0                     4t/τ − 1 tilt
+                                                                          time vs. barrier height, showing theory (solid line), and
+ t ∈ [ 12 τ, 43 τ ] 1 − sin[ω(t − τ /4)] 1           raise barrier        experiment (red solid markers). Although we are inter-
+ t ∈ [ 34 τ, τ ]    0                     4 − 4t/τ untilt                 ested in long dwell times in the erasure experiment, we
+                                                                          can directly measure the dwell time only for lower barri-
+ t∈
+  / [0, τ ]         1                     0          static double-well
+                                                                          ers, where the dwell times are accessible experimentally,
+                                                                          as in previous work [20]. The theoretical predictions for
+TABLE II. Protocols for lowering and raising the barrier (g)              dwell time are based on Eq. 5. The relevant experimental
+and for tilting the potential (f ). Time t and cycle time τ are           point is that at the chosen barrier height, Eb /kT = 13,
+both scaled by the diffusion time τ0 , and ω = 2π/τ .                     the expected dwell time is about two orders of magnitude
+                                                                          greater than the longest experimental cycle time (circled
+   Table II defines explicitly the four stages of the pro-                vertical line with double arrows). This separation of time
+tocol, each lasting a quarter cycle. The stages are as                    scales implies full erasure in a double-well potential.
+follows: First, lower the barrier; then tilt the potential                   The theoretical prediction for the dwell time is derived
+to favor one state; then lock the particle in that state by               from the overdamped limit of Kramers theory [40],
+                                                                                                                                7
+
+                                                                  and insert the curvatures of the potential at the bar-
+                                      !                       rier and the well: |κ0 | = |∂xx U (x = 0)| = 4Eb /x2m and
+          τdwell           2π       1        1                    |κm | = |∂xx U (x = xm )| = 8Eb /x2m , respectively. Note
+                       =        p                    e Eb
+            τ0             τ0     |κ0 κm |   D                    that the dwell time diverges for Eb /kT → 0. This sur-
+                            √    !  Eb                          prising conclusion, just noticeable as the upturn in the
+                              2π      e                           solid curve in Fig. 7, is an artifact of the calculation itself,
+                       =                   .                (5)
+                             16       Eb                          which assumes Eb /kT  1.
+
+In the second expression, we substitute τ0 = (2xm )2 /D
+

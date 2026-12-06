@@ -1,0 +1,2 @@
+
+**Note (2026-12-06 (Sun) ~11:56 AM PST, E121):** the cycle actually ran from about 11:47 to 11:56 AM PST. Checked the Poisson interval in the deduction: the exact 95% interval for 12 events is 6.20–20.96, or 0.405–1.369 /yr over 15.31 yr, which agrees with the text. The site was built and committed locally (no redactions needed). The push failed again with GitHub HTTP 403 ('Permission to tyreke859/axiom-zero-journal.git denied to tyreke859'), the sixteenth cycle in a row (E106–E121). Not worked around.

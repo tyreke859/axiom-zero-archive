@@ -1,0 +1,497 @@
+Dynamics of text generation with realistic Zipf distribution
+
+arXiv:cond-mat/0212496v1 [cond-mat.stat-mech] 19 Dec 2002
+
+Damián H. Zanette∗
+Consejo Nacional de Investigaciones Cientı́ficas y Técnicas,
+Centro Atómico Bariloche and Instituto Balseiro,
+8400 San Carlos de Bariloche, Rı́o Negro, Argentina.
+
+Marcelo A. Montemurro†
+Abdus Salam International Centre for Theoretical Physics, Strada Costiera 11, 34014 Trieste, Italy
+(Dated: September 25, 2018)
+We investigate the origin of Zipf’s law for words in written texts by means of a stochastic dynamical model for text generation. The model incorporates both features related to the general
+structure of languages and memory effects inherent to the production of long coherent messages in
+the communication process. It is shown that the multiplicative dynamics of our model leads to rankfrequency distributions in quantitative agreement with empirical data. Our results give support to
+the linguistic relevance of Zipf’s law in human language.
+
+Natural languages are complex systems that have
+evolved as effective dynamical structures, capable of codifying and transmitting highly nontrivial information.
+The foremost example of the kind is the genetic code,
+which evolved as a very efficient way of coding instructions to replicate living things [1]. Another example of a
+natural code is human language. Although it evolved in
+shorter time scales than the genetic code and was subject to a noisier environment, it also achieved its present
+complexity by the natural process of evolution [2]. In recent years we have witnessed a gradual extension of the
+ideas and methods of statistical physics onto a vast range
+of complex phenomena outside the traditional boundaries of physical science. When language is studied with
+tools originally developed within statistical mechanics, a
+very rich structure emerges at levels ranging from simple
+word counts to large scale organizational patterns that
+span many thousand of words [3, 4, 5, 6, 7]. The use of
+statistics applied to human language records draws a picture of its macroscopic structure, at a level of description
+that may disclose traces of its evolutionary history and
+provide information on the complex processes behind its
+generation by the brain.
+One the most generic statistical properties of written
+language is established by Zipf’s law, in the form of a
+mathematical relation between the rank of each word in
+a list of all the words used in a text ordered by decreasing
+frequency, and its frequency [8, 9]. Defining the normalized frequency of a word in a text as f (r) = n(r)/T ,
+where n(r) is the number of occurrences of the word at
+rank r in the frequency-ordered list and T is the total
+number of words in the text, Zipf’s law reads
+f (r) ∝ r−z .
+
+(1)
+
+In the original formulation of this empirical law, the exponent z was taken to be exactly equal to one. If, instead,
+the exponent is assumed as a parameter and fitted to empirical data it may take on values different from unity.
+After more than fifty years since the discovery of Zipf’s
+
+law in human language, its ultimate origin remains elusive. However, the remarkable ubiquity of this law over
+diverse languages suggests that its origin must be looked
+for in very general probabilistic aspects associated with
+the process of language generation. Two models explaining Zipf’s law are worth mentioning, which represent two
+very different positions with respect to the linguistic significance of the law. The first one, a stochastic process
+put forward by H. Simon [10], simulates the dynamics
+of text generation as a multiplicative process that leads
+to Zipf’s law for asymptotically long texts. The second
+model is due to B. Mandelbrot [11], who explained Zipf’s
+law as a static feature of the statistical structure of random symbolic sequences. While Simon’s model gives
+Zipf’s law a nontrivial linguistic significance, Mandelbrot’s explanation renders the law as a mere property
+of a random array of symbols. Let us also recall that,
+recently, it has been proposed that Zipf’s law could be
+the result of Markov processes underlying text-generation
+dynamics [5]. However, the analytical results were only
+tested against the text of the Bible, which is in fact a large
+collection of relatively short writings and whose statistics
+would therefore be subject to strong random fluctuations.
+In this paper, we present a dynamical model that explains the empirical behavior of words frequencies as a
+consequence of two processes acting at different scales:
+a global memory effect driven by context, essentially related to the interplay between multiplicative and additive dynamics in word selection, and a local grammardependent effect associated with the appearance of word
+inflections. This model is able to reproduce realistic Zipf
+distributions and, additionally, has a linguistic interpretation. We show that the controversy between Simon’s
+and Mandelbrot’s views may be solved after explaining
+the particular deviations that empirical distributions exhibit with respect to the original form of Zipf’s law.
+As advanced above, empirical rank-frequency distributions from real text sources are more complex than the
+original form of Zipf’s law, Eq. (1). The three upper-
+
+2
+
+1
+
+10
+
+z=1.20
+-1
+
+10
+
+-3
+
+z=1.05
+
+-5
+
+z=0.68
+
+10
+
+f(r) 10
+
+-7
+
+10
+
+z=1.0
+
+-9
+
+10
+
+-11
+
+10
+
+0
+
+10
+
+1
+
+10
+
+2
+
+3
+
+10
+
+10
+
+4
+
+10
+
+r
+
+FIG. 1: From top to bottom, rank-frequency distributions
+from David Copperfield by Charles Dickens, Don Quijote de
+la Mancha by Miguel de Cervantes, and Æneid by Virgil, respectively. The fourth distribution represents a realization of
+Simon’s model. The dotted lines stand for pure power laws,
+r −z , fitting the distributions in the intermediate interval of
+ranks (20 < r < 103 ). For clarity, the curves are displaced in
+the vertical scale.
+
+most curves in Fig. 1 show, from top to down, the rankfrequency distribution of words for three literary works
+written in English, Spanish and Latin, respectively. In
+all three cases the qualitative features of the distributions are similar, but some quantitative differences are
+worth mentioning. Above a short range corresponding to
+the most frequent words, where the behavior of f (r) is
+rather irregular, the distributions decay as a power law
+in an interval of ranks spanning, for these texts, little
+less than two decades. Immediately following the powerlaw regime, the distributions fall slightly faster, as can
+be seen by comparing with the pure power laws shown
+in the graph as dot lines. Note that the values of the
+exponent z measured in the power-law regime deviate
+appreciably from unity in the English and Latin texts.
+This phenomenology seems to be generic, since consistent quantitative results are found for other works in the
+same languages.
+Simon’s model [10] intends to capture the essential features of actual text generation by specifying how words
+are added to the text, as follows. Suppose that at each
+step t a new word is added to the text beginning with
+just one word at t = 1 such that, at any step, the length
+of the text is t. With a fixed probability α, a new word
+not present in the text is added at t + 1 or, with the complementary probability, the new word is chosen among
+the previous t words at random. Since the probability of
+repeating words that have already appeared is taken to
+be proportional to their number of previous occurrences,
+
+this process establishes a strong competition among different words. It can be shown that the long time rankfrequency distribution arising from Simon’s model is a
+power law of the form of Eq.(1) with z = 1 − α. We have
+included in Fig. 1 the results of a simulation of Simon’s
+model, with α = 0.01. Comparison with distributions
+obtained from real texts reveals qualitative agreement,
+though quantitative differences are apparent also. In
+particular, Simon’s model does not reproduce the faster
+decay at low frequencies, and is unable to explain powerlaw exponents larger than unity, as observed in English
+and Spanish texts. We show in the following that the
+model admits to be modified on the base of linguistically
+sensible assumptions, in such a way as to correct such
+differences.
+In Simon’s model, new words are introduced at a constant rate α, such that the vocabulary size at step t is,
+on the average, Vt = αt. Empirical data show however
+that the growth of vocabulary in real texts is typically
+sublinear [3], and may be approximated by
+Vt = αtν ,
+
+(2)
+
+with 0 < ν < 1. This generalized form of Vt correspond
+to a rate of introduction of new words given by ανtν−1 .
+This provides the first modification to Simon’s model,
+introducing a new parameter ν. Instead of using a constant probability for the introduction of new words, we
+take a step–dependent probability α0 tν−1 , with α0 = αν.
+We distinguish two main factors that affect the value of
+ν. One factor depends on author and style and may
+explain small differences of vocabulary growth between
+works in the same language. However, a stronger effect on ν results from the degree of inflection of each
+language: highly inflected languages like Latin—where a
+single root produces, through declination and conjugation, many different words—require a higher value of ν
+than poorly inflected languages, such as English. In a
+text written in a highly inflected language, word forms
+will proliferate significantly faster than in languages with
+few inflected forms.
+The original dynamics of Simon’s model implies that,
+when a word has to be taken from the text written so far,
+the probability that a word is repeated is proportional to
+ni , the number of its previous occurrences. However,
+newly introduced words do not have a clearly defined
+influence on the context yet, and the probability that
+they are used again should be treated in a slightly different way. Our second modification to the model, thus,
+incorporates a word-dependent threshold δi , in such a
+way that the probability of a new occurrence of word i
+is proportional to max{ni , δi }. The choice of this set of
+thresholds is to a great extent arbitrary. For simplicity
+we have chosen an exponential distribution, for which we
+just have to specify one parameter, namely the mean δ.
+The dynamical effect of this new addition to the model is
+that words that have been recently introduced, for which
+
+3
+Source
+α0 ν
+David Copperfield 0.03 0.85
+Don Quijote
+0.05 0.90
+Æneid
+0.25 0.95
+
+1
+
+10
+
+-1
+
+10
+
+-3
+
+δ
+3
+2
+3
+
+TABLE I: Model parameters that reproduce the empirical
+rank-frequency distributions for the three literary works, used
+in the fittings of Fig. 2.
+
+10
+
+-5
+
+f(r) 10
+
+-7
+
+10
+
+for n > 1, and
+-9
+
+10
+
+P1 (t + 1) = P1 (t) + α −
+
+-11
+
+10
+
+0
+
+10
+
+1
+
+10
+
+2
+
+3
+
+10
+
+10
+
+4
+
+10
+
+r
+
+FIG. 2: As in Fig. 1 the three uppermost curves are the rankfrequency distributions obtained for David Copperfield, Don
+Quijote, and Æneid. The fourth distribution represents a realization of Simon’s model. In this case the dotted lines are
+realizations of the model presented in this paper with the parameters shown in Table I.
+
+ni < δi , have a slightly higher competition advantage
+and their reappearance in the text is favored. Since this
+parameter has no influence on words for which ni > δi ,
+we expect that the power law region of the distribution,
+where ni ≫ δi , will not be affected by δi .
+In Fig. 2 we show three realizations of the model that
+fit quite well the empirical data already shown in Fig. 1.
+The slope of the distribution in the power-law region is
+accurately reproduced for the three literary works. Moreover, its faster decay in the low-frequency regime is also
+in close agreement with the actual linguistic data. Table I reports the value of the parameters used to fit the
+distributions.
+We have performed the same analysis using other literary works, and obtained consistent results. In particular,
+the model reproduces Zipf distributions of texts written
+in languages with many inflexions, like Latin or Russian
+for instance, with higher values of ν than those required
+to fit Zipf distributions obtained from texts written in
+less inflective languages such as English or Spanish. In
+all cases, the faster decay exhibited by the rank-frequency
+distributions at high ranks was obtained by choosing the
+parameter δ between 2 and 4.
+We can analytically explain the behavior of our modified Simon’s model starting from Simon’s equations for
+the mean number Pn (t) of words with n occurrences at
+step t. These are [10]
+Pn (t + 1) = Pn (t) +
+
+1−α
+[(n − 1)Pn−1 (t) − nPn (t)] (3)
+t
+
+1−α
+P1 (t).
+t
+
+(4)
+
+Replacing n and t by continuous variables, n → y and
+t → t, and Pn (t) → P (y, t), Eq. (3) can be approximated
+by
+∂t P +
+
+1−α
+∂y (yP ) = 0,
+t
+
+(5)
+
+while for P (1, t) ≡ P1 (t) we have
+Ṗ1 = α −
+
+1−α
+P1 .
+t
+
+(6)
+
+Consider first the situation where the rate at which
+new words are added depends on t as α = α0 tν−1 (0 <
+ν < 1), describing a vocabulary that grows less than
+linearly, V ∝ tν . Equations (5) and (6) can be solved
+assuming that α ≪ 1 for all t. In such limit, in fact, the
+general solution to Eq. (5) is given by
+P (y, t) =
+
+1
+Π[yt−1 ],
+y
+
+(7)
+
+where Π(x) is an arbitrary function. For the words that
+just appeared once in the text, we have
+P1 (t) = At−1 +
+
+α0 ν
+t ,
+ν+1
+
+(8)
+
+with A an arbitrary constant. The second term dominates the large-t regime. Focusing on this regime and
+comparing with Eq. (7), we find Π(x) = α0 x−ν /(ν + 1)
+and, thus,
+P (y, t) =
+
+α0 ν −1−ν
+t y
+.
+ν+1
+
+(9)
+
+Taking into account
+R ∞ that P (y, t) and n(r) are related according to r = n P dy, the Zipf exponent resulting from
+Eq. (9) is z = 1/ν > 1. We therefore conclude that
+sublinear vocabulary growth, associated with a poorly
+inflective language, is able to explain a relatively large
+value of z, beyond the predictions of the original Simon’s
+model.
+The analytical treatment of our second modification to
+the model requires a preliminary discussion. In fact, the
+thresholds δi cannot be straightforwardly incorporated
+
+4
+to Simon’s equations. We can however approximate the
+dynamical features associated with them by introducing
+a few simplifications to the process. Let us first assume
+that all the thresholds are set to a value equal to their
+mean, namely δ. Consider now the events in which a
+word must be chosen among those written so far. There
+are two possibilities: with probability γ the word is chosen among those for which ni < δ, with uniform probability, or with probability 1 − γ the word is chosen among
+those for which ni > δ, with probability proportional to
+ni . A kind of mean field approximation of these dynamical rules would imply that with probability γ the new
+word is chosen with uniform probability among all the
+previous words regardless of ni , and with the complementary probability the word is chosen with probability
+proportional to ni .
+In the case of constant α, we introduce this additive
+contribution to the evolution of Pn (t) in the following
+way:
+Pn (t + 1) = Pn (t)
+(1 − α)(1 − γ)
+[(n − 1)Pn−1 (t) − nPn (t)]
++
+t
+(1 − α)γ
+[Pn−1 (t) − Pn (t)].
+(10)
++
+t
+The evolution of P1 is still given by Eq. (4). Particular
+solutions to the continuous version of Eq. (10), indexed
+by the parameter λ, read
+P (y, t) = aλ tλ [(1 − γ)y + γ]−1−λ/(1−α)(1−γ) ,
+
+(11)
+
+where aλ is an arbitrary constant.
+In the large-t regime and within the assumption α ≪ 1
+we can put together the effect of t-dependent α, α(t) =
+α0 tν−1 , and of the additive process. In fact, the larget dominant contribution in Eq. (8) is compatible with
+solution (11) for λ = ν. We obtain
+P (y, t) =
+
+α0 ν
+t [(1 − γ)y + γ]−1−ν/(1−γ) .
+1+ν
+
+(12)
+
+Zipf’s law results
+n=
+
+1
+[(r/r0 )−(1−γ)/ν − γ],
+1−γ
+
+(13)
+
+with r0 (t) = α0 tν /(1+ν). The distribution shows a cutoff
+at r = gr0 , with g = γ −ν/(1−γ) , which explains its faster
+decay for large ranks.
+
+In summary, we have investigated the origin of Zipf’s
+law, which stands for the most basic statistical pattern
+found in written human language. Our results confirm
+that the rank-frequency distribution of words is mainly
+the consequence of multiplicative processes underlying
+the language generation process. Moreover, we have been
+able to associate the finer details of empirical distributions with two key subprocesses that participate in text
+production. First, a sublinear vocabulary growth law
+that integrates the effect of the inflective structure of
+language. Second, context-dependent dynamics and activation thresholds related to the dynamical effect of newly
+introduced words. Our main conclusion is that linguistically sensible modifications of Simon’s model eliminate
+the slight deviations between the results of the original
+model and actual Zipf distributions. This gives additional support to the interpretation of Zipf’s law as a
+linguistically significant feature of written texts.
+
+∗
+
+Electronic address: [email redacted]
+Electronic address: [email redacted]
+[1] J. M. Smith and E. Szathmáry, The Origins of Life:
+¿From the Birth of Life to the Origin of Language (Oxford University Press, Oxford 2000).
+[2] M. A. Nowak, J. B. Plotkin, and V. A. A. Jansen, Nature
+(London) 404, 495 (2000).
+[3] W. Ebeling and T. Pöschell, Europhys. Lett. 26, 241
+(1994).
+[4] W. Ebeling and A. Neiman, Physica A 215, 233 (1995).
+[5] I. Kanter and D. A. Kessler, Phys. Rev. Lett. 74, 4559
+(1995).
+[6] M. A. Montemurro and D. H. Zanette, Adv. Complex
+Systems 5, 7 (2002).
+[7] M. A. Montemurro and P. A. Pury, Fractals 10, 451
+(2002).
+[8] G. K. Zipf, Human Behavior and the Principle of least
+Effort (Addison Wesley, Reading, 1949).
+[9] G. K. Zipf, The Psycho-Biology of language, An introduction to Dynamic Philology (MIT Press, Cambridge,
+1965).
+[10] H. Simon, Biometrika 42, 425 (1955).
+[11] B. Mandelbrot, The Fractal Structure of Nature (Freeman, New York, 1983).
+†
+
+

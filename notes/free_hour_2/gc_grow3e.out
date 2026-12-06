@@ -1,0 +1,11 @@
+{'U': ['F', 'I', 'L', 'M', 'V'], 'C': ['A', 'P', 'S', 'T'], 'A': ['D', 'E', 'H', 'K', 'N', 'Q', 'Y'], 'G': ['C', 'G', 'R', 'S', 'W']}
+SGC PR {'U': 0.004, 'C': 0.172, 'A': 0.0, 'G': 0.0} all four columns =SGC set: 0.0
+SGC KD {'U': 0.0, 'C': 0.004, 'A': 0.0, 'G': 0.0} all four columns =SGC set: 0.0
+random PR {'U': 0.001, 'C': 0.024, 'A': 0.0, 'G': 0.0} all four columns =SGC set: 0.0
+random KD {'U': 0.003, 'C': 0.0, 'A': 0.001, 'G': 0.0} all four columns =SGC set: 0.0
+--- softer measure: mean fraction of each column's SGC amino acids recovered, and mean KD per column
+SGC column mean KD: {'U': np.float64(3.44), 'C': np.float64(-0.32), 'A': np.float64(-3.2), 'G': np.float64(-0.82)}
+SGC PR overlap {'U': np.float64(0.62), 'C': np.float64(0.7), 'A': np.float64(0.64), 'G': np.float64(0.47)} meanKD {'U': np.float64(1.74), 'C': np.float64(-0.02), 'A': np.float64(-2.05), 'G': np.float64(-1.07)}
+SGC KD overlap {'U': np.float64(0.74), 'C': np.float64(0.44), 'A': np.float64(0.85), 'G': np.float64(0.55)} meanKD {'U': np.float64(2.88), 'C': np.float64(0.98), 'A': np.float64(-3.62), 'G': np.float64(-0.47)}
+random PR overlap {'U': np.float64(0.25), 'C': np.float64(0.2), 'A': np.float64(0.37), 'G': np.float64(0.26)} meanKD {'U': np.float64(-0.49), 'C': np.float64(-0.38), 'A': np.float64(-0.6), 'G': np.float64(-0.39)}
+random KD overlap {'U': np.float64(0.23), 'C': np.float64(0.21), 'A': np.float64(0.33), 'G': np.float64(0.25)} meanKD {'U': np.float64(-0.6), 'C': np.float64(-0.46), 'A': np.float64(-0.38), 'G': np.float64(-0.56)}

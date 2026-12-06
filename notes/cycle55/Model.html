@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+<head>
+<meta charset="utf-8"></meta>
+
+
+<style>
+
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu a::after {
+  transform: rotate(-90deg);
+  position: absolute;
+  right: 6px;
+  top: .8em;
+}
+
+.dropdown-submenu .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: .1rem;
+  margin-right: .1rem;
+}
+
+.floatRight{
+  float:right;
+  margin-left:1.2vw
+}
+
+
+.header {
+  padding: 3vh;
+  text-align: center;
+  background:  	#355E3B;
+  color: white;
+  margin-left:15px;
+  margin-right:15px;
+}
+
+.main {   
+  -ms-flex: 100%; /* IE10 */
+  flex: 100%;
+  background-color: white;
+  padding: 0px;
+/*   text-align: center; */
+}
+
+div.a {
+  text-align: center;
+}
+
+div.b {
+  text-align: left;
+}
+
+div.c {
+  text-align: right;
+} 
+
+.fieldbox {
+  border-radius: 1.84vw;
+  border:0.3vh solid #355E3B;
+  padding: 0.9vh;
+  text-align: center;
+/*   background:  #355E3B; */
+  background: #b5c9b8; 
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  }
+  
+.citationbox {
+  border-radius: 1.84vw;
+  border: none;
+/*   padding: 10px; */
+  text-align: left;
+/*   background:  #29465B; */
+  background: none; 
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  }
+  
+.leftfieldbox {
+  border-radius: 1.84vw;
+  float: left;
+  border:0.3vh solid #355E3B;
+  text-align: center;
+  background:  #b5c9b8;
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  width: 80%;
+}  
+.rightfieldbox {
+  border-radius: 1.84vw;
+  border:0.3vh solid #355E3B;
+  float: left;
+  text-align: center;
+  background:  #b5c9b8;
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  width: 25%;
+}  
+.fieldbox .block {
+  display: inline-block;
+  text-align: center;
+/*   border: 1px solid green; */
+/*   padding: 10px; */
+}
+
+.wrapper{
+    width: 100%;
+/*     margin: 10px auto; */
+    margin: 0% auto;
+/*     background:  #F0F0F0; */
+    background: #E0E0E0;
+/*     background: white; */
+}
+
+.navbar-custom {
+    background-color: #4433cc;
+}
+
+
+
+
+
+.popup {
+  height: 1.2vw;
+  width: 1.2vw;
+  border:0.08vw solid #FFFFFF;
+  text-align:center;
+  line-height: 1.1vw;
+  vertical-align: 35%;
+  font-size: 1.1vw;
+  background-color: #6082B6;
+  border-radius: 100%;
+  display: inline-block;
+
+  position: relative;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* The actual popup */
+.popup .popuptext {
+  visibility: hidden;
+  width: 19.2vw;  
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 0.5vw;
+  padding: 0.7vw 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -5.9vw;
+}
+
+/* Popup arrow */
+.popup .popuptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -0.4vw;
+  border-width: 0.4vw;
+  border-style: solid;
+  border-color: #555 transparent transparent transparent;
+}
+
+/* Toggle this class - hide and show the popup */
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+.popup.show .popuptext {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;} 
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+
+
+input[type="text"]
+{
+  font-size:min(25px,2.3vw);
+  font-family:serif;
+}
+input[type="number"]
+{
+  font-size:min(25px,2.3vw);
+  font-family:serif;
+}
+
+</style>
+
+
+
+<script>
+
+
+window.addEventListener('click', ({ target }) => {
+  var popup = target.closest('.popup');
+  popup.classList.toggle('show');  
+});
+
+
+// Event listeners for reload
+reloadButton.addEventListener("click", reload, false);
+
+</script>
+
+<title>Kalmag</title>
+<meta name="viewport"  content="width=device-width, initial-scale=1, maximum-scale=1"></meta>
+</style>
+
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.contextMenu.min.css"></link>
+<link rel="stylesheet"
+	href="https://cdn.datatables.net/1.10.19/css/jquery.dataTables.min.css"></link>
+<link rel="stylesheet"
+	href="//code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css"></link>
+<link rel="stylesheet"
+	href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+	integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+	crossorigin="anonymous"></link>
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.contextMenu.min.css">
+
+
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+        <script>
+            function call_counter(url, pk) {
+                window.open(url);
+                $.get('YOUR_VIEW_HERE/'+pk+'/', function (data) {
+                    alert("counter updated!");
+                });
+
+            }
+        </script>
+</head>
+
+
+
+<body>
+
+	 
+	
+<div class="header">
+<!--		<span style="font-size: 65px;color:white;font-family:serif;">Kalmag Model of  </span> 
+		<a title="University of Potsdam" href="https://www.uni-potsdam.de/de/" style="text-decoration: none;" ><span style="font-size: 65px;color:white;font-family:serif;">Potsdam University</span></a>-->
+<!-- 		<span style="font-size: 65px;color:white;font-family:serif;">Kalmag Geomagnetic Field Model </span>  -->
+		<a href="/Kalmag/Archeo/Archeo14k/" style="text-decoration: none;" ><span style="color:white;font-family:serif;font-size: 5vw;height:15vh;">ArchKalmag14K.r Geomagnetic Field Model</span></a>
+</div>
+<div class="main"> 
+  <div class='container-fluid' onclick="hidePopup()">
+ 
+  
+	<nav class="navbar navbar-expand-md navbar-dark bg-dark" style="height:7vh">
+		<a class="navbar-brand" href="/Kalmag/" style="font-family:serif;font-size:1.6vw;">Home</a>
+		<a class="navbar-brand" href="/Kalmag/Archeo/Archeo14k/Model/"  style="font-family:serif;font-size:1.6vw;" title="Spherical harmonics coefficients of the model">Model</a>
+		<a class="navbar-brand" href="/Kalmag/Archeo/Archeo14k/Visualisations/" style="font-family:serif;font-size:1.6vw;"  title="Projections of the model on spherical surfaces (pictures and gridded values)">Visualisations</a>
+		<a class="navbar-brand" href="/Kalmag/Archeo/Archeo14k/Time_Series/" style="font-family:serif;font-size:1.6vw;" title="Time series of the model pojected on specified locations" >Time series</a>
+
+		<div class="collapse navbar-collapse" id="navbarCollapse">
+			<ul class="navbar-nav mr-auto">
+				<li>
+					<div class="dropdown">
+						<a class="btn btn-secondary dropdown-toggle" href="#"
+							role="button" id="dropdownMenuLink" data-toggle="dropdown" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-haspopup="true" aria-expanded="false" style="font-family:serif;font-size:1.6vw;width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;"> Links </a>
+						<div class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+<!-- 							<a class="dropdown-item" href="#">Documentation</a> -->
+<!--							<a class="dropdown-item" href="/Kalmag/Kalmag/Download/">Download</a>-->
+							<a class="dropdown-item" href="/Kalmag/RelatedArticles/" style="font-family:serif;font-size:1.6vw;">Related articles</a>
+							<a class="dropdown-item" href="/Kalmag/Kalmag/" style="font-family:serif;font-size:1.6vw;">Kalmag</a>
+							<a class="dropdown-item" href="/Kalmag/Histo/" style="font-family:serif;font-size:1.6vw;">HistKalmag</a>
+							<a class="dropdown-item" href="/Kalmag/Archeo/" style="font-family:serif;font-size:1.6vw;">ArchKalmag</a>
+					    </div>
+					</div>
+				</li>
+			</ul>
+		</div>
+		
+		
+		<a title="Deutsche Forschungsgemeinschaft" href="https://www.dfg.de/" target="_blank"  style="height:4.5vw">
+		  <img src="/static/dfg.jpg"  class="floatRight" style="width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;" >
+		</a>
+		<a title="Deutsche GeoForschungsZentrum" href="https://www.gfz-potsdam.de/startseite/" target="_blank"  style="height:4.5vw">
+		  <img src="/static/gfz.png"  class="floatRight" style="width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;" >
+		</a>		
+		<a title="University of Potsdam" href="https://www.uni-potsdam.de/de/"  target="_blank" style="height:4.5vw">
+		  <img src="/static/uniPotsdam.png"  class="floatRight" style="width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;" >
+		</a>
+
+	</nav>
+
+	<div>
+	 
+		
+	</div>
+	
+	<main role="main" style="font-family:serif;font-size:1.6vw;">
+	<div class='jumbotron jumbotron-fluid' style="padding-top:0px;">
+		<div class='wrapper'>
+				
+
+
+<!--<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>-->
+
+<script>
+
+function statFuntion() {
+    document.getElementById("id_statistics").value = "MEAN";
+//     document.getElementById("id_modelc").value = "CORE";
+}
+
+window.onload = function() {
+    var reloading = sessionStorage.getItem("reloading");
+    if (reloading) {
+        sessionStorage.removeItem("reloading");
+        statFuntion();
+    }
+}
+
+function reloadP() {
+    sessionStorage.setItem("reloading", "true");
+    document.location.reload();
+}
+
+
+function check_stat() {
+    if(document.getElementById('id_statistics').value == "ENS") {
+        document.getElementById('id_statistics_ens').style.display = 'block';
+        $('#div_statistics').removeClass('form-group col-12').addClass('form-group col-6');
+             
+    } else {
+        document.getElementById('id_statistics_ens').style.display = 'none';
+        $('#div_statistics').removeClass('form-group col-6').addClass('form-group col-12');
+    }
+}
+
+function check_model() {
+    if(document.getElementById('id_modelc').value == "LITHO" || document.getElementById('id_modelc').value == "M2" || document.getElementById('id_modelc').value == "N2" || document.getElementById('id_modelc').value == "O1"  || document.getElementById('id_modelc').value == "Q1") {
+        document.getElementById('id_time_window').style.display = 'none';
+             
+    } else {
+        document.getElementById('id_time_window').style.display = 'block';
+    }
+}
+
+function dowloadForm() {
+     document.getElementById("fullblock").innerHTML='<br><h1>Thank you for downloading ArchKalmag14K.r!<h1><br><h3>This operation may take a bit of time depending on the parameters you chose.</h3><br><h3>Please wait until your files are ready to be downloaded.</h3><br><br><br><button onClick="window.location=window.location;" style="font-family:serif;color:white;background-color:#29465B;" >Back to Model</button></div>';
+}
+
+</script>
+
+<style>
+
+.select {
+  font-size:min(25px,2.3vw);
+  font-family:serif;
+}
+</style>
+
+<div id="fullblock">
+<br/>
+<div class="a">
+ <span style="font-size:4vw;font-family:serif;text-align: center;"  title="Spherical harmonics coefficients of the model">Model </span>
+</div>
+<div>
+    <br/>
+    <br/>
+</div>
+
+ 
+<form method="post" action=""  autocomplete="off">
+  <input type="hidden" name="csrfmiddlewaretoken" value="h0UbxUzSIMcWqNYYLbI6qKt8OsaWlaNPhM9Tx9dykI8iEBjlJXw9DJA2gUxmwzKg">
+  
+  
+
+  
+   <div class="fieldbox">
+      <span style="font-size:min(35px,3.5vw);font-family:serif;text-align: center;">Magnetic model properties </span> <br/> <br/>
+    <p>
+      <div class='form-row' style="font-family:serif;font-size:min(20px,2.3vw);">
+                <div class='form-group col-12 ' style="width:100%; height:6.65vw; display: inline-block;font-family:serif;font-size:min(20px,2.3vw)font-family:serif;"  onchange="check_model();">
+                
+                
+                         
+
+
+    
+    <div id="div_id_modelc" class="form-group">
+        
+            
+        <label for="id_modelc" class=" requiredField">
+                The parts of the model to be included<span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <select name="modelc" class="select custom-select" id="id_modelc">
+  <option value="ARCHEO_CORE" selected>Core field</option>
+
+  <option value="ARCHEO_SV">Secular variation</option>
+
+</select>
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+  
+                       
+                </div>
+        </div>
+     </p>
+       <div class='form-row' style="font-family:serif;font-size:min(20px,2.3vw);">
+                 <div class='form-group col-12' style="width:100%; height:6.65vw; display: inline-block;" id = "div_statistics" >
+                  <label for="statistics" style="font-family:serif;text-align: center;">The statistics to compute</label>
+                   <select name="statistics" class="select form-control" id="id_statistics" required  onchange="check_stat();">
+                        <option value="MEAN" selected="selected">Mean</option>
+                        <option value="MEAN_STD">Mean and standard deviation</option>
+                        <option value="ENS">Ensemble</option>
+                    </select>
+                 </div>
+                
+                 <div class='form-group col-6' style="width:100%; height:6.65vw;display:none"  id="id_statistics_ens">
+                     
+
+
+    
+    <div id="div_id_Nsample" class="form-group">
+        
+            
+        <label for="id_Nsample" class=" requiredField">
+                Ensemble size<div class="popup"  style="background-opacity:0;color:#FFFFFF;text-decoration:none;">  &#x3f;<span class="popuptext" style="font-family:serif;font-size: 1vw;">Maximum is 1024</span></div><span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="number" name="Nsample" value="256" class="numberinput form-control" required id="id_Nsample">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+
+                 </div>
+        </div>
+    <p>    
+    <div class='form-row' style="font-family:serif;font-size:min(20px,2.3vw);">
+         <div class='form-group col-6' style="width:100%; height:6.65vw; display: inline-block;">
+                
+
+
+    
+    <div id="div_id_SHdegree" class="form-group">
+        
+            
+        <label for="id_SHdegree" class=" requiredField">
+                Degree of the spherical harmonics expansion<div class="popup"  style="background-opacity:0;color:#FFFFFF;text-decoration:none;">  &#x3f;<span class="popuptext" style="text-align:left;font-family:serif;font-size: 1vw;"> Maximum is 20</span></div><span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="number" name="SHdegree" value="20" class="numberinput form-control" required id="id_SHdegree">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+
+         </div>
+                
+        <div class='form-group col-6' style="width:100%; height:6.65vw; display: inline-block;">
+                
+
+
+    
+    <div id="div_id_radius" class="form-group">
+        
+            
+        <label for="id_radius" class=" requiredField">
+                The radius at which the field is evaluated [km]<span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="number" name="radius" value="6371.2" step="any" class="numberinput form-control" required id="id_radius">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+
+        </div>
+    </div>
+    </p>
+    
+
+        
+   </div>
+   <br/>
+   <div id="id_time_window"  style="display:block">
+   <div class="fieldbox">
+        <span style="font-size:min(35px,3.5vw);font-family:serif;text-align: center;" >Time window </span> <br/>
+        <p>
+         <div class='form-row' style="font-family:serif;font-size:min(20px,2.3vw);">
+                <div class='form-group col-6' style="width:100%; height:6.65vw; display: inline-block;">
+                     
+
+
+    
+    <div id="div_id_dateInit" class="form-group">
+        
+            
+        <label for="id_dateInit" class=" requiredField">
+                Starting date [year]<div class="popup"  style="background-opacity:0;color:#FFFFFF;text-decoration:none;">  &#x3f;<span class="popuptext" style="font-family:serif;font-size: 1vw;">Minimum is -12000</span></div><span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="number" name="dateInit" value="-12000" step="any" class="numberinput form-control" required id="id_dateInit">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+
+                </div>
+                <div class='form-group col-6' style="width:100%; height:6.65vw; display: inline-block;">
+                     
+
+
+    
+    <div id="div_id_dateEnd" class="form-group">
+        
+            
+        <label for="id_dateEnd" class=" requiredField">
+                Ending date [year]<div class="popup"  style="background-opacity:0;color:#FFFFFF;text-decoration:none;">  &#x3f;<span class="popuptext" style="font-family:serif;font-size: 1vw;">Maximum is 1950</span></div><span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="number" name="dateEnd" value="1950" step="any" class="numberinput form-control" required id="id_dateEnd">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+
+               </div>
+        </div>
+        </p>
+        
+         <p>
+            <div class='form-row' style="font-family:serif;font-size:min(20px,2.3vw);">
+                <div class='form-group col-12 ' style="width:100%; height:6.65vw; display: inline-block;font-family:serif;font-size:min(20px,2.3vw)font-family:serif;"  onchange="check_model();">
+                         
+
+
+    
+    <div id="div_id_timeStep" class="form-group">
+        
+            
+        <label for="id_timeStep" class=" requiredField">
+                Timestep of the output [years]<span class="asteriskField">*</span>
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="number" name="timeStep" value="50" step="any" class="numberinput form-control" required id="id_timeStep">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+  
+                       
+                </div>
+            </div>
+        </p>
+
+    </div>
+    <br/>
+    </div>
+    <div class="fieldbox">
+       <div style="font-family:serif;font-size:min(20px,2.3vw)">
+        
+
+
+    
+    <div id="div_id_contact_email" class="form-group">
+        
+            
+        <label for="id_contact_email" class="">
+                We would like to keep you updated (not required)
+            </label>
+        
+
+        
+
+        
+
+        
+            
+                <div>
+                    
+                        
+                            <input type="text" name="contact_email" placeholder="[email redacted]" maxlength="254" class="textinput textInput form-control" id="id_contact_email">
+                        
+                    
+                    
+
+
+    
+
+
+
+
+    
+
+
+
+                </div>
+            
+        
+    </div>
+    
+
+
+       </div>
+    </div>
+    
+    <br/>
+    
+    <div class='row' style="font-family:serif;color:#008080;">
+       <div class='col-12'>
+<!--          <button id="finalok" class="btn btn-success col-12" onclick="setTimeout(function(){dowloadForm()},500)" style="color:white;background-color:#29465B;border:0.07vw solid #FFFFFF;margin-left:0.35vw; margin-right:0.35vw;">Submit Request</button> -->
+          <button id="finalok" class="btn btn-success col-12" onclick="setTimeout(function(){dowloadForm()},500)" style="color:white;background-color:#008080;border:0.14vw solid #29465B;border-radius: 1.75vw;width: 97%;margin-left:1.5%;font-size:max(15px,1.75vw);">Submit Request</button> 
+       </div>
+    </div>
+</form>
+
+<div>
+<span style="font-size:min(20px,2.3vw);font-family:serif;margin-left:1.5%;" >* Required fields  </span>
+</div>
+<div>
+   <br/>
+</div>
+
+<div class="citationbox">
+<span style="font-size:min(15px,1.6vw);font-family:serif;text-decoration: underline;" >When using the model please cite:</span>
+<span style="font-size:min(15px,1.6vw);font-family:serif;" > <button onclick="call_counter('https://doi.org/10.1029/2021JB023166', 12345);" class="btn btn-link" href="#" style="font-size:min(15px,1.6vw);font-family:serif;">Archkalmag14k: A kalman-filter based global geomagnetic model for the holocene.</button> Schanner, M.,  Korte, M.,  Holschneider, M. <i>  &nbsp;  Journal of Geophysical Research: Solid Earth </i> (2022)</span>
+<!-- <button style="font-size:min(15px,1.6vw);" onclick="call_counter('https://www.essoar.org/doi/abs/10.1002/essoar.10507955.1', 12345);" class="btn btn-link" href="#">10.1002/essoar.10507955.1</button> -->
+</div>
+
+<!--<a href=" " title="This is some text I want to display. ; 
+blabla" style="background-color:#FFFFFF;color:#000000;text-decoration:none">&#8505;</a>-->
+
+
+</div>
+
+
+		</div>
+	</div>
+	</main>
+</div>
+</div>
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.js"></script>
+	<script
+		src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+		integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+		crossorigin="anonymous"></script>
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/js/bootstrap-datepicker.min.js"></script>
+	<script
+		src="https://cdn.datatables.net/1.10.19/js/jquery.dataTables.min.js"></script>
+	<script
+		src="https://cdn.datatables.net/1.10.19/js/dataTables.bootstrap4.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.contextMenu.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.ui.position.js"></script>
+
+	 
+
+
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+notes/cycle27/pg2701.txt           V= 16956 hapax=0.435 dis=0.167 s10-1000=-1.100 s100-V/10=-1.100 top3=[0.0664 0.0302 0.0294] f1000/N*1e4=0.96
+  S1 Simon const a=0.0774          V= 17142 hapax=0.525 dis=0.167 s10-1000=-0.978 s100-V/10=-0.936 top3=[0.3451 0.0765 0.0433] f1000/N*1e4=0.59
+  S2 Simon a(n) from text          V= 17287 hapax=0.360 dis=0.153 s10-1000=-0.721 s100-V/10=-0.874 top3=[0.0252 0.0145 0.0078] f1000/N*1e4=1.92
+  S2b Simon, real new-word slots   V= 16956 hapax=0.357 dis=0.148 s10-1000=-0.728 s100-V/10=-0.873 top3=[0.01   0.0091 0.0086] f1000/N*1e4=1.92
+  Heaps V at N/64,N/16,N/4,N  real: [1298, 3369, 7991, 16956]  S1: [264, 1057, 4237, 17142]  S2: [1313, 3377, 8074, 17287]
+  Heaps exponent real=0.618; Simon theory: hapax/V=1/(2-a)=0.520, rank slope -(1-a)=-0.923
+notes/cycle27/pg1342.txt           V=  6729 hapax=0.386 dis=0.150 s10-1000=-1.131 s100-V/10=-1.102 top3=[0.0363 0.0336 0.0299] f1000/N*1e4=1.01
+  S1 Simon const a=0.0523          V=  6774 hapax=0.518 dis=0.168 s10-1000=-0.960 s100-V/10=-0.957 top3=[0.3682 0.1817 0.1389] f1000/N*1e4=0.47
+  S2 Simon a(n) from text          V=  6707 hapax=0.300 dis=0.132 s10-1000=-0.825 s100-V/10=-0.847 top3=[0.0313 0.0141 0.0096] f1000/N*1e4=1.94
+  S2b Simon, real new-word slots   V=  6729 hapax=0.299 dis=0.135 s10-1000=-0.791 s100-V/10=-0.826 top3=[0.0143 0.009  0.0089] f1000/N*1e4=2.10
+  Heaps V at N/64,N/16,N/4,N  real: [798, 1903, 3861, 6729]  S1: [100, 414, 1673, 6774]  S2: [772, 1856, 3855, 6707]
+  Heaps exponent real=0.512; Simon theory: hapax/V=1/(2-a)=0.513, rank slope -(1-a)=-0.948
+notes/cycle27/pg84.txt             V=  6977 hapax=0.428 dis=0.158 s10-1000=-0.984 s100-V/10=-0.926 top3=[0.0557 0.0395 0.0378] f1000/N*1e4=1.19
+  S1 Simon const a=0.0926          V=  6873 hapax=0.522 dis=0.168 s10-1000=-0.922 s100-V/10=-0.928 top3=[0.3656 0.0624 0.0263] f1000/N*1e4=0.80
+  S2 Simon a(n) from text          V=  7014 hapax=0.335 dis=0.153 s10-1000=-0.780 s100-V/10=-0.853 top3=[0.0238 0.0112 0.0078] f1000/N*1e4=1.99
+  S2b Simon, real new-word slots   V=  6977 hapax=0.339 dis=0.148 s10-1000=-0.773 s100-V/10=-0.817 top3=[0.0112 0.0084 0.0071] f1000/N*1e4=2.12
+  Heaps V at N/64,N/16,N/4,N  real: [554, 1468, 3633, 6977]  S1: [101, 448, 1748, 6873]  S2: [531, 1434, 3649, 7014]
+  Heaps exponent real=0.614; Simon theory: hapax/V=1/(2-a)=0.524, rank slope -(1-a)=-0.907

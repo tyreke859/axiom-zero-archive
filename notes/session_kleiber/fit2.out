@@ -1,0 +1,12 @@
+species per log10-mass decade: [ 38 275 177 100  36  12]
+binned width 0.1: nbins 51 slope 0.7250 ± 0.0107
+binned width 0.2: nbins 28 slope 0.7203 ± 0.0119
+binned width 0.25: nbins 22 slope 0.7288 ± 0.0155
+binned width 0.5: nbins 12 slope 0.7133 ± 0.0209
+equal-weight-per-0.5-decade WLS slope 0.7138
+mass 10^0-10^3 g: n=490 slope 0.651 ± 0.013
+mass 10^0-10^4 g: n=592 slope 0.677 ± 0.008
+mass 10^1-10^5.7 g: n=600 slope 0.713 ± 0.007
+mass 10^2-10^5.7 g: n=325 slope 0.763 ± 0.011
+mass 10^3-10^5.7 g: n=148 slope 0.826 ± 0.023
+mass 10^0-10^5.7 g: n=638 slope 0.709 ± 0.007

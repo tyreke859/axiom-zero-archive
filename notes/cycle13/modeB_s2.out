@@ -1,0 +1,16 @@
+B d=3 M=400000 meanLn=8.4677 mean=58.6555 var=809.173 meanDev=-0.2131 seDev=0.0445 varDev=791.123
+B d=4 M=400000 meanLn=10.7685 mean=73.5878 var=995.975 meanDev=-1.2761 seDev=0.0495 varDev=978.473
+B d=5 M=400000 meanLn=13.0725 mean=89.6128 var=1210.410 meanDev=-1.2688 seDev=0.0546 varDev=1193.343
+B d=6 M=400000 meanLn=15.3747 mean=105.4497 var=1431.814 meanDev=-1.4368 seDev=0.0595 varDev=1414.605
+B d=7 M=400000 meanLn=17.6766 mean=121.5076 var=1669.946 meanDev=-1.3823 seDev=0.0643 varDev=1653.398
+B d=8 M=400000 meanLn=19.9795 mean=137.4120 var=1899.756 meanDev=-1.4878 seDev=0.0686 varDev=1882.823
+B d=9 M=400000 meanLn=22.2825 mean=153.5655 var=2140.890 meanDev=-1.3449 seDev=0.0729 varDev=2124.535
+B d=10 M=400000 meanLn=24.5838 mean=169.5949 var=2377.759 meanDev=-1.3143 seDev=0.0768 varDev=2361.051
+B d=11 M=400000 meanLn=26.8885 mean=185.4210 var=2589.479 meanDev=-1.5113 seDev=0.0802 varDev=2572.802
+B d=12 M=400000 meanLn=29.1901 mean=201.5049 var=2835.918 meanDev=-1.4284 seDev=0.0840 varDev=2819.732
+B d=13 M=400000 meanLn=31.4925 mean=217.5250 var=3066.750 meanDev=-1.4144 seDev=0.0873 varDev=3050.179
+B d=14 M=400000 meanLn=33.7946 mean=233.4422 var=3287.444 meanDev=-1.5016 seDev=0.0904 varDev=3270.111
+B d=15 M=400000 meanLn=36.0997 mean=249.6491 var=3543.481 meanDev=-1.3206 seDev=0.0939 varDev=3528.439
+B d=16 M=400000 meanLn=38.4009 mean=265.7362 var=3780.252 meanDev=-1.2313 seDev=0.0970 varDev=3762.769
+B d=17 M=400000 meanLn=40.6907 mean=281.4375 var=3994.057 meanDev=-1.4492 seDev=0.0997 varDev=3976.443
+B d=18 M=400000 meanLn=42.9700 mean=297.3078 var=4226.459 meanDev=-1.4245 seDev=0.1026 varDev=4208.232

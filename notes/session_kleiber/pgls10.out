@@ -1,0 +1,6 @@
+tree0 block-diag: shared λ 0.83/0.79 common slope 0.7210 LR=15.0 df=7 p=0.0363
+tree0 full V: shared λ 0.83/0.79 common slope 0.7211 LR=14.9 df=7 p=0.0372
+tree1 block-diag: shared λ 0.83/0.78 common slope 0.7210 LR=15.8 df=7 p=0.0269
+tree1 full V: shared λ 0.83/0.79 common slope 0.7210 LR=15.7 df=7 p=0.0277
+tree2 block-diag: shared λ 0.85/0.82 common slope 0.7216 LR=15.3 df=7 p=0.0325
+tree2 full V: shared λ 0.85/0.82 common slope 0.7217 LR=15.2 df=7 p=0.0333

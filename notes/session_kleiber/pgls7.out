@@ -1,0 +1,3 @@
+tree0 lam=0.826 Rodentia 0.695±0.019; Chiroptera 0.733±0.035; Carnivora 0.785±0.029; Eulipotyphla 0.587±0.057; Primates 0.746±0.047; Diprotodontia 0.700±0.034; Dasyuromorphia 0.741±0.037; Cetartiodactyla 0.759±0.046; (small orders pooled) 0.660±0.033
+tree1 lam=0.820 Rodentia 0.697±0.019; Chiroptera 0.734±0.035; Carnivora 0.783±0.029; Eulipotyphla 0.571±0.056; Primates 0.747±0.047; Diprotodontia 0.701±0.034; Dasyuromorphia 0.740±0.038; Cetartiodactyla 0.758±0.045; (small orders pooled) 0.661±0.034
+tree2 lam=0.844 Rodentia 0.696±0.019; Chiroptera 0.738±0.035; Carnivora 0.784±0.029; Eulipotyphla 0.578±0.057; Primates 0.748±0.047; Diprotodontia 0.699±0.034; Dasyuromorphia 0.739±0.038; Cetartiodactyla 0.761±0.046; (small orders pooled) 0.658±0.033

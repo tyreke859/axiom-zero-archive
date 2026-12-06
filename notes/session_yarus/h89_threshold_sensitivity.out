@@ -1,0 +1,7 @@
+tested triplets (non-dash): 44
+paper: per-aa CorrP<=0.01: n=10 set=['AGG', 'AUA', 'AUU', 'CAC', 'CGA', 'CGG', 'UAC', 'UAU', 'UGG', 'UUC'] ever-reassigned 2/10 vs 6/14; P(<=)=0.234 P(>=)=0.949
+study-wide Sidak over 44 triplets, alpha 0.01: n=8 set=['AGG', 'AUA', 'AUU', 'CAC', 'CGA', 'UAU', 'UGG', 'UUC'] ever-reassigned 2/8 vs 6/16; P(<=)=0.447 P(>=)=0.858
+uncorrected P<=0.01: n=13 set=['AGG', 'AUA', 'AUU', 'CAC', 'CAU', 'CGA', 'CGC', 'CGG', 'CUA', 'UAC', 'UAU', 'UGG', 'UUC'] ever-reassigned 3/13 vs 5/11; P(<=)=0.235 P(>=)=0.945
+per-aa CorrP<=0.05: n=13 set=['AGG', 'AUA', 'AUU', 'CAC', 'CAU', 'CGA', 'CGC', 'CGG', 'UAC', 'UAU', 'UGG', 'UUC', 'UUU'] ever-reassigned 2/13 vs 6/11; P(<=)=0.055 P(>=)=0.994
+codon column only (CorrP<=0.01): n=3 set=['AGG', 'AUU', 'CGG'] ever-reassigned 1/3 vs 7/21; P(<=)=0.751 P(>=)=0.723
+anticodon column only (CorrP<=0.01): n=7 set=['AUA', 'CAC', 'CGA', 'UAC', 'UAU', 'UGG', 'UUC'] ever-reassigned 1/7 vs 7/17; P(<=)=0.218 P(>=)=0.967

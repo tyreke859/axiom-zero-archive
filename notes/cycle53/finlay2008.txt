@@ -1,0 +1,945 @@
+                                                         Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+
+                                                                  Contents lists available at ScienceDirect
+
+
+                                        Physics of the Earth and Planetary Interiors
+                                                 journal homepage: www.elsevier.com/locate/pepi
+
+
+
+
+Historical variation of the geomagnetic axial dipole
+Christopher C. Finlay
+Institut für Geophysik, ETH Zürich, Zürich CH-8093, Switzerland
+
+
+
+
+a r t i c l e        i n f o                           a b s t r a c t
+
+Article history:                                       The geomagnetic axial dipole (hereinafter denoted g10 ) is the largest component of our planet’s magnetic
+Received 11 January 2008                               field. Its magnitude determines the morphology of solar-terrestrial electrical current systems and it is
+Received in revised form 19 June 2008                  the most fundamental diagnostic property of the core-generated geodynamo. Elucidating past and future
+Accepted 25 June 2008
+                                                       variations of g10 (t) is consequently of central importance in geomagnetism. Previous historical geomagnetic
+                                                       field models, such as gufm1 of Jackson et al. [Jackson, A., Jonkers, A.R.T., Walker, M.R., 2000. Four centuries
+Keywords:
+                                                       of geomagnetic secular variation from historical records. Philos. Trans. R. Soc. Lond. A 358, 957–990], used
+Geomagnetism
+                                                       direct observations to constrain g10 (t) only after 1840 A.D.; before this time a crude linear extrapolation of
+Secular variation
+Axial dipole
+                                                       the post-1840 A.D. rate of change (15 nT/year) was employed. In this contribution I construct historical field
+Historical field modelling                             models with g10 (t) instead constrained from 1590 A.D. to 1840 A.D. by an archaeointensity dataset compiled
+Archaeointensity                                       by Korte et al. [Korte, M., Genevey, A., Constable, C.G., Frank, U., Schnepp, E., 2005. Continuous geomagnetic
+                                                       field models for the past 7 millennia. 1. A new global data compilation. Geochem. Geophys. Geosyst.
+                                                       6, doi:10.1029/2004GC000800]. A range of possible linear models of the form g10 (t) = g10 (1840) + ˇ(t −
+                                                       1840) are first explored; ˇ = 2.74 ± 42.32 nT/year is found to explain the archaeointensity dataset with
+                                                       maximum likelihood, consistent with the recent findings of Gubbins et al. [Gubbins, D., Jones, A.L., Finlay,
+                                                       C.C., 2006. Fall in Earth’s magnetic field is erratic. Science 312, 900–902]. Relaxing the linear constraint in an
+                                                       effort to find more physically plausible models, I find it is necessary to artificially increase the weight given
+                                                       to the archaeointensity data in order to obtain acceptable models. Despite satisfactorily explaining both
+                                                       the historical and archaeointensity data, and possessing reasonable spatial and temporal complexity, such
+                                                       free evolution models perform worse than the simpler linearly constrained models when tested against
+                                                       the independent dataset of Gallet et al. [Gallet, Y., Genevey, A., Fluteau, F., 2005. Does Earth’s magnetic field
+                                                       secular variation control centennial climate change? Earth Plan. Sci. Lett. 236, 159–173]. Bayesian model
+                                                       comparison techniques indicate that a model (gufm1-g10c) involving no change in g10 (t) between 1590
+                                                       A.D. and 1840 A.D. is most probable given the presently available data and current modelling techniques.
+                                                       I propose that this new, empirically derived, constraint on the evolution of the geomagnetic axial dipole
+                                                       be incorporated into the next generation of historical field models.
+                                                                                                                               © 2008 Elsevier B.V. All rights reserved.
+
+
+
+
+1. Introduction                                                                          observations using a time-dependent, regularized, inversion tech-
+                                                                                         nique (Bloxham and Jackson, 1992; Jackson et al., 2000). A major
+    Knowledge concerning the evolution of Earth’s magnetic field                         deficiency in the dataset used to construct gufm1 is that prior
+can be conveniently represented in the form of time-dependent                            to 1840 A.D. it contains no direct observations of field intensity.
+spherical harmonic field models. Such models are derived from                            As has been pointed out by Jackson (2000), this implies that the
+large compilations of geomagnetic field observations during times                        absolute magnitude of field (and hence g10 ) prior to 1840 A.D. can
+when sufficient geographical coverage of data is available. They are                     only be known to within a time-varying scale factor. To avoid
+the basis for testing proposed mechanisms of field evolution (sec-                       this ambiguity Jackson et al. (2000) and earlier Bloxham and
+ular variation) and they underlie ongoing attempts to understand                         Jackson (1992) followed Barraclough (1974) and prescribed that
+and predict future field behaviour.                                                      g10 (t) = g10 (1840) + ˇ(t − 1840) with ˇ = 15 nT/year before 1840
+    At present, the most widely used historical field model is gufm1                     A.D. Barraclough (1974) justified this model on the grounds that
+(Jackson et al., 2000) which covers the interval from 1590 A.D.                          it was the extrapolation of a straight line fit to g10 values from single
+to 1990 A.D. and was constructed from more than 365,000 direct                           epoch field models spanning 1840–1970 A.D. when direct intensity
+                                                                                         measurements were available.
+                                                                                              Clearly this assumption is a very crude device; dg10 (t)/dt = ġ10 (t)
+    E-mail address: [email redacted].                                                has varied considerably since 1840 A.D. (see, for example, Fig. 1 in
+
+0031-9201/$ – see front matter © 2008 Elsevier B.V. All rights reserved.
+doi:10.1016/j.pepi.2008.06.029
+2                                                 C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+Jackson, 2000) and there is no physical reason to suppose it should                            The recent studies by Gubbins et al. (2006) and Korte and
+have been constant at earlier times. Furthermore, palaeomagnetic                          Constable (2005a,b, 2006a) have demonstrated that the assumed
+investigations of changes in field intensity on longer millennial to                      g10 (t) pre-1840 A.D. in historical field models such as gufm1 needs
+million year timescales (Hongre et al., 1998; Korte and Constable,                        to be reconsidered. In this study, I address this issue by inverting
+2005b; Valet, 2003) as well as theoretical investigations into the                        for new historical field models with g10 (t), for 1590 ≤ t ≤ 1840, con-
+nature of the geodynamo process in the low Ekman number regime                            strained by the archaeointensity dataset of Korte et al. (2005). By
+appropriate for Earth’s core (Zhang, 2000; Zhang and Gubbins,                             comparing such models I determine those historical variations of
+2000) suggest that the axial dipole field undergoes fluctuations                          the axial dipole field that are robust and should be interpreted with
+across a range of timescales. Given the undesireable nature of the                        confidence. The latter point is important, for example, in evaluat-
+linear extrapolation approach, it is evident that new strategies are                      ing the suggestion that historical changes in Earth’s geomagnetic
+need in order to find better models for the evolution of the geo-                         dipole field may have contributed towards past climatic variations
+magnetic axial dipole during the historical era.                                          (Gallet et al., 2005; Courtillot et al., 2007a,b).
+    Indirect palaeointensity or archaeointensity measurements                                  In Section 2, I outline the observations used in the construc-
+(see, for example, Tauxe and Yamazaki, 2007; Constable, 2007),                            tion of historical field models and discuss in detail the additional
+which are sensitive to g10 , can in principle be used as an additional                    archaeointensity dataset compiled by Korte et al. (2005) used in
+observational constraint to improve on Barraclough’s proposal.                            this study. The troublesome issue of error budget allocation for the
+Gubbins et al. (2006) recently proposed a simple strategy for com-                        archaeointensity dataset is discussed before a summary of the field
+bining directional information from existing historical field models                      modelling methodology is then given in Section 3. A suite of new
+and archaeointensity measurements. The key step in their method                           historical field models determined from the inversion of both the
+involved calculating the ratio of archaeointensity observations to                        Korte et al. (2005) archaeointensity data spanning 1590 A.D. to 1840
+the intensities predicted by a historical field model such as gufm1.                      A.D. and the historical and modern data used previously by Jackson
+By multiplying gufm1’s prediction for g10 at the observation time                         et al. (2000) are presented in Section 4. I report results from both
+by the ratio of the predicted to observed intensities, they obtained                      models in which the evolution of g10 (t) is forced to take a linear
+315 new estimates for g10 between 1590 A.D. and 1840 A.D. They                            form and also models without any explicit restriction on the form
+then carried out a total least squares straight line fit to these esti-                   of g10 (t) but involving a range of possible weights for the archaeoin-
+mates, using g10 (1840) from gufm1 as an anchor point, and found                          tensity data. The fit of these models to historical datasets as well as
+a best fitting slope of ˇ = 2.28 nT/year ± 2.72 nT/year. The stark                        to the independent dataset of Gallet et al. (2005) are presented and
+contrast of this result compared to the average post-1840 A.D. rate                       results of Bayesian model comparison calculations are reported.
+of change of 15 nT/year illustrated that major changes in the mean                        The interpretation of the results including comparisons with pre-
+rate of ġ10 have occurred on centennial timescales; Gubbins et al.                       vious models, implications for the physical mechanisms producing
+(2006) labelled this as ‘erratic’ behaviour.                                              axial dipole field change, compatibility with proposed tilted dipole
+    A graphical summary of previously published models of g10 (t)                         mechanisms for archaeomagnetic jerks, as well as perspectives for
+spanning the past 400 years, comprising both historical and                               future data collection strategies and new historical field models
+archaeomagnetic field models is presented in Fig. 1. The differences                      are set out in Section 5. A summary of the findings in Section 6
+between these models reflect differences in datasets and differ-                          concludes the paper.
+ences in the modelling procedures adopted. Notice that the most
+recent models (Korte and Constable, 2005a; Gubbins et al., 2006)                          2. Data and error estimates
+show a less rapid decrease in the magnitude of the axial dipole
+moment in the 16th, 17th and 18th centuries compared with the                                The inversions for historical field models reported here are
+earlier models of Hongre et al. (1998) and Jackson et al. (2000).                         based primarily on the direct observations previously used to con-
+
+
+
+
+Fig. 1. Previous models for g10 (t) showing the 15 nT/year rate of change employed by Jackson et al. (2000), the correction suggested by Gubbins et al. (2006) with a much
+smaller linear rate of change pre-1840 A.D., and the predictions of the archaeomagnetic field models of Korte and Constable (2005a) and Hongre et al. (1998).
+                                           C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14                                    3
+
+
+struct the model gufm1 by Jackson et al. (2000). These include the                 observation location and time, then effective intensity errors are
+pre-20th century sources described in the review paper of Jonkers                  calculated from age errors using the linear approximation "Ft ≃
+et al. (2003), together with first-differences of observatory annual               (∂F/∂t)"t. The second approach (referred to here as AGE-KC) fol-
+means post-1840 A.D., 20th century survey data and datasets from                   lows the suggestion of Korte et al. (2005) and Korte and Constable
+the POGO, DE2 and MAGSAT satellites. Further details of these                      (2005a) who encountered the same problem during the construc-
+datasets and how error estimates were assigned to them can be                      tion of their CALS7K.2 archaeomagnetic field model. They adopted
+found in the series of papers by Bloxham et al. (1989), Bloxham and                a qualitative scale whereby for age uncertainties less than 10 years
+Jackson (1989, 1992) and Jackson et al. (2000).                                    no extra intensity error was allocated ("Ft = 0 !T), for an age
+    The solitary additional dataset used in the inversions presented               error of 10–50 years an effective intensity error of "Ft = 1.5 !T
+here is a subset of the archaeomagnetic intensity database com-                    was allocated, for an error of 50–100 years "Ft = 2.5 !T was allo-
+piled by Korte et al. (2005), but restricted to the interval spanning              cated, for an age error of 100–500 years "Ft = 5 !T was allocated,
+1590–1840 A.D. Jones (2005) checked this dataset against origi-                    while if the age error was greater than 500 years the observation
+nal references and corrected three minor transcription errors. The                 was rejected. In both cases, the estimated intensity error coming
+resulting set of 315 intensity observations with associated age and                from age uncertainty ("Ft ) and that from measurement uncer-
+measurement error estimates is identical to that previously used                   tainty ("Fm ) were added
+                                                                                                         ! in quadrature to obtain a final intensity
+by Gubbins et al. (2006).                                                          error estimate "F =     "Fm + "Ft . In Section 4.1 the performance
+    This archaeointensity dataset contains measurements made by                    of these two approaches will be compared.
+a large number of authors using a range of experimental proce-                         With the known sources of error in the archaeointensity data
+dures, who often presented their data in different ways. For an                    all mapped into an intensity error the archaeointensity dataset
+overview of the merits of the various experimental archaeointen-                   described above is now suitable to be included alongside historical
+sity protocols, the interested reader should consult the reviews by                datasets in inversions for time-dependent historical field models.
+Valet (2003) and Tauxe and Yamazaki (2007). A complementary                        An outline of the regularized inversion procedure used to derive
+account comparing a number of palaeointensity techniques applied                   such field models is given in the next section.
+to archaeological samples is given by Donadini et al. (2007). Korte et
+al. (2005) made a commendable effort to distill from such diversity                3. Field modelling methodology
+a dataset that is internally consistent in its error estimations. Here,
+I briefly summarize how they arrived at their error estimates, since                   The regularized inversion technique for time-dependent field
+this will prove important for the interpretation of the resulting field            modelling employed in this study was developed and previously
+models reported in Section 4.                                                      used by Bloxham and Jackson (1992) and Jackson et al. (2000);
+    Korte et al. (2005) developed criteria for the consistent allo-                these references should be consulted for a detailed exposition of
+cation of measurement errors depending on the measurement                          the method as only a brief outline is given here.
+method used, the relative dispersion of the mean of the measure-                       Assuming the mantle to be (to a first approximation) an insula-
+ments of different samples from the same site, whether tests for                   tor, then the magnetic field outside Earth’s core can be expressed as
+alteration were carried out, whether the TRM anisotropy effect was                 the gradient of a scalar potential V which satisfies Laplace’s equa-
+taken into account, the number of samples per site and the num-                    tion and can be expanded in a basis of spherical harmonics at a
+ber of sub-samples analyzed per sample. It is worth emphasizing                    specified radius r such that
+that they did not rely on the error estimates reported in the original
+                                                                                                         l # $
+                                                                                                       L "
+papers. They further suggested that minimum measurement uncer-                                         "    a l+1
+tainty estimates of 5% were appropriate on the basis of comparisons                V (r, #, $, t) = a                   glm (t)Ylm (#, $),            (1)
+                                                                                                                   r
+of the archaeointensity data to gufm1 predictions for field intensity                                   l=1 m=0
+post-1840 A.D. The dataset used in the present study (spanning only                where Ylm (#, $) are the Schmidt quasi-normalized spherical har-
+1590–1840 A.D.) contains estimated measurement errors ranging                      monics of degree l and order m, L is the degree of truncation of the
+between 2.3 !T and 13.6 !T.                                                        expansion and a = 6371.2 km is Earth’s mean surface radius. Here
+    Archaeointensity data differ from the direct observations in that              the spherical harmonic expansions are truncated at degree L = 14,
+they also contain errors in their ages (an independent variable in                 by which point the power in the model is already negligible due to
+field modelling). Korte et al. (2005) derived error estimates for the              the regularization applied (see below). The Gauss coefficients glm (t)
+ages of the observations in their dataset, where possible using esti-              are further expanded in a fourth order (cubic) B-spline basis such
+mates from the original literature and re-calibrating Carbon-14 ages               that
+using the method of Stuiver and Reimer (1993). If no age uncertain-                            "
+ties were given by the authors then uncertainties of 100, 50 or 10                 glm (t) =       glmn Mn (t),                                       (2)
+years were assigned depending on the dating technique employed.                                n
+The dataset used in this study (spanning 1590–1840 A.D.) contains                  where Mn (t) > 0 if t%|tn , tn+4 | and is zero otherwise. 163 knots are
+estimated age errors ranging between 1 and 300 years. Gubbins et                   erected with a 2.5 years spacing to span the 400-year interval from
+al. (2006) dealt with the challenge of accounting for age errors by                1590 A.D. to 1990 A.D. The resulting field model consists of 36512
+employing a total least squares approach, finding the best-fitting                 free parameters. The observed magnetic field components X (north-
+straight line which minimized a weighted combination of age and                    ward field), Y (eastward field), Z (vertical field), D (declination),
+measurement misfits. Unfortunately such an approach is incom-                      I (inclination), F (total intensity) and H (horizontal intensity) can
+patible with the B-spline temporal expansion method employed                       straightforwardly be written in terms of the potential V and its gra-
+during time-dependent field modelling (see next section).                          dients (see, for example, Bloxham et al., 1989, p. 418) so observables
+    In Section 4.1, results from two alternative approaches for                    predicted by a given set of field model coefficients can easily be
+dealing with age errors are reported. The first (referred to here                  obtained. If the field observations are listed in a vector d, and the
+as AGE-CIT) involves an approach analogous to that adopted by                      model coefficients are listed in a vector m then the forward problem
+Jackson et al. (2000) for dealing with location inaccuracies in mar-               can be written in matrix form as
+itime observations. Denoting total intensity by F, it includes using
+the present iteration of the field model to estimate ∂F/∂t at the                  d = f(m) + e,                                                      (3)
+4                                                             C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+where f is the non-linear functional relating the data to the model                                   ized via an extra penalty term which is added to the objective
+and e is an error vector which gives the residual between the model                                   function (.
+predictions and the observations.                                                                          Having described both the data and methodology employed in
+    The inverse problem of geomagnetic field modelling involves                                       the historical field modelling, in the next section the results of new
+finding the model m (consisting of the parameters glmn ) that best                                    inversions are reported. First in Section 4.1 field models with lin-
+describes the evolution of the magnetic field at the core sur-                                        early constrained g10 (t) are described from a maximum likelihood
+face given the available geomagnetic observations. This problem                                       perspective. Section 4.2 reports models obtained when the linear
+is highly non-unique: many possible field models are capable of                                       constraint is released, and archaeointensity data alone constrain
+fitting the observations to within their estimated errors. Here, a                                    g10 (t) pre-1840 A.D. In Section 4.3 the fit of the models to datasets
+regularization or minimum norm strategy is adopted (following                                         used in the inversions are reported, while Section 4.4 describes the
+Shure et al., 1982; Gubbins, 1983; Gubbins and Bloxham, 1985) that                                    fit of models to the independent dataset of Gallet et al. (2005). Sec-
+allows smooth, well-converged, field models to be obtained at the                                     tion 4.5 gives an illustration of how Bayesian model comparison
+core surface. The technique requires the calculation of measures of                                   may be used to determine which of the reported field models is the
+model complexity; these are chosen to be the Ohmic dissipation                                        most probable. Detailed interpretation and discussion of the results
+norm of Gubbins (1975) measuring spatial field complexity                                             is delayed until Section 5.
+                          % te "
+                               L          l
+                                          "
+                  4&                                      2            2                              4. Results
+mT S−1 m =                            f (l)         [(glm ) + (mm
+                                                                l
+                                                                  ) ] dt,                  (4)
+                te − ts    ts
+                                l=1           m=0
+                                                                                                      4.1. Linear constraint on g10 (t) between 1590 A.D. and 1840 A.D.
+with
+                                      # a $2l+4                                                          As a first step, I constrain the axial dipole to evolve in a lin-
+          (l + 1)(2l + 1)(2l + 3)                                                                     ear manner between 1590 A.D. and 1840 A.D., as specified by the
+f (l) =                                               ,                                    (5)
+                      l                  c                                                            equation
+and the temporal curvature norm measuring temporal complexity
+                                                                                                      g10 (t) = g10 (1840) + ˇ(t − 1840)       with
+                          % te &
+    T −1         1                              2
+                                                                                                                − 150 nT/year ≤ ˇ ≤ 150 nT/year.                                      (9)
+m T        m=                         (∂t2 Br ) d' dt.                                     (6)
+              te − ts      ts
+                                CMB                                                                       In the inversions reported in this section, data rejection at
+                                                                                                      the 3*i level was applied to the historical data (as in gufm1),
+where ts and te denote that start and end times for the model. Esti-
+                                                                                                      but no rejection of archaeointensity data was carried. This facili-
+mates of the total errors associated with each type of observation
+                                                                                                      tates a meaningful comparison of fit of the various models to the
+(including the effects of crustal fields, external fields, measurement
+                                                                                                      archaeointensity data. In reporting the inversion results it is useful
+errors, mislocation errors and dating errors) are used to build a
+                                                                                                      to refer to a L2-norm measure of rms misfit between model predic-
+data covariance matrix Ce which enters naturally in the general-
+                                                                                                      tions and the observations that is normalized by error estimates *i
+ized least-squares inversion formalism (see, for example, Gubbins,
+                                                                                                      such that
+2004, pp. 97–100). Further details regarding the form of the covari-                                                   '
+ance matrix used for the historical data are given by Jackson et al.                                                   (       N
+                                                                                                            +  ( 1 " (d − [f (m)] )              2
+(2000). For the archaeointensity data, errors are assumed uncorre-                                    M2 = √ = )       i         i
+                                                                                                                                                                                    (10)
+lated so the covariance matrix takes a diagonal form. In Section 4.2                                         N   N         *i2
+                                                                                                                              i=1
+the consequences of ‘over-weighting’ the archaeointensity data are
+discussed. By ‘over-weighting’ I mean that the diagonal elements                                      where di is the ith observation, [f (m)]i is the prediction of the field
+of the matrix C−1                                                  2                                  model at the time and location of the ith observation and N is the
+                e for this dataset are multiplied by a factor Wf so
+that the error estimates are multiplied by a factor 1/Wf and the                                      number of observations considered. Fig. 2 shows how this normal-
+weighting given to the data is increased by a factor Wf .
+    Solving the regularized inverse problem involves finding a
+model that minimizes the objective function ( defined as
+
+((m) = [d − f(m)]T C−1              T −1
+                    e [d − f(m)] + m Cm m,                                                 (7)
+
+with the model covariance matrix taking account of both the spatial
+and temporal norms being
+
+C−1
+ m = ()S S
+           −1
+              + )T T−1 ),                                                                  (8)
+
+where )S is the spatial damping parameter (chosen following
+Jackson et al., 2000, to be 1 × 10−12 nT−2 ) and )T is the tempo-
+ral damping parameter (chosen following Jackson et al., 2000, to
+be 5 × 10−4 nT−2 year−4 ). The optimization problem of finding the
+model that minimizes ( is solved numerically using an iterative
+quasi-Newton scheme (LSQN); this is necessary because some of
+the observables (F, H, D and I) depend non-linearly on the model
+parameters glmn .                                                                                     Fig. 2. Normalized root mean square misfit (M2 ) between model predictions and
+    The models discussed in Section 4.1 are constrained so that g10 (t)                               the archaeointensity dataset described in Section 2 as a function of the imposed
+evolves linearly before 1840 A.D. This constraint is implemented by                                   linear rate of change of g10 (t) between 1590 A.D. and 1990 A.D. (i.e. ˇ). The two
+                                                                                                      curves show two different methods for converting age errors into effective intensity
+creating synthetic g10 data for each year working back from 1840
+                                                                                                      errors: AGE-CIT uses the value of ∂F/∂t at the observation location and time from
+A.D. to 1590 A.D., derived using the specified linear rate of change                                  the current model iterate while AGE-KC uses an a priori criteria (see Section 2 for
+(ˇ). Models which depart from these synthetic data are then penal-                                    further details).
+                                                     C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14                                     5
+
+
+                                                                                             Williamson (1968). In contrast, I mapped age errors into inten-
+                                                                                             sity errors because the B-spline field modelling formalism is not
+                                                                                             capable of dealing with errors in the independent variable. This
+                                                                                             could conceivably lead to over-estimated errors associated with
+                                                                                             age inaccuracy, hence to over-estimated errors for ,ˇ . Two dif-
+                                                                                             ferent mapping schemes (AGE-CIT and AGE-KC) were employed
+                                                                                             to try to combat this problem, each yielded identical error esti-
+                                                                                             mates on ,ˇ giving some indication that results found here are
+                                                                                             sensible.
+                                                                                                 Finally, Gubbins et al. (2006) artificially fixed the non-axial
+                                                                                             dipole spherical harmonic coefficients in their study. Such an
+                                                                                             approach is only strictly valid when the directional data used to
+                                                                                             construct the historical field model have perfect geographical cov-
+                                                                                             erage (Hulot et al., 1997). Here, I adopted a more self-consistent
+                                                                                             procedure; full inversions were carried out to find the field model
+                                                                                             that best fitted the archaeointensity data, given a particular value
+Fig. 3. Probability density function describing the likelihood of the 1590–1840 A.D.         of ˇ and a particular model regularization. The extra freedom in
+archaeointensity dataset of Korte et al. (2005) being explained by different values          this approach undoubtedly permits a larger range of ˇ to be con-
+of ˇ. Squares are results of inversions carried out with different values of ˇ and the       sistent with the data and this will contribute to the discrepancy in
+dashed line is a cubic B-spline fit to these. The maximum likelihood value of ˇ with
+                                                                                             the error estimates on ,ˇ . To summarize, I argue that the approach
+error bounds corresponding to 67% probability is ,ˇ = 2.74 ± 42.27 nT/year.
+                                                                                             presented here is a more direct method of testing whether a partic-
+                                                                                             ular linear constraint on g10 (t) is compatible with both the historical
+ized misfit M2 for the archaeointensity dataset varies as a function                         and archaeointensity observations. The consequences of large error
+of ˇ, for the two different methods of converting age error estimates                        bounds on ,ˇ for model selection and for physical interpretations
+into intensity error estimates (AGE-CIT and AGE-KC) discussed in                             will be discussed in Sections 4.5 and 5.
+Section 2.                                                                                       It is also important to remark here that models with ˇ =
+    It can be seen that the two approaches give rather similar results                       0 nT/year are almost as probable as the maximum likelihood solu-
+regarding the value of ˇ with smallest misfit and the range of values                        tion of ,ˇ = 2.74 nT/year. This is relevant because ˇ = 0 nT/year
+of ˇ that fit the data satisfactorily (M2 < 1). Differences between                          represents a simpler model (no change) than a linear varia-
+the two methods are found only when the chosen value of ˇ is                                 tion model. Henceforth, the model constructed here with ˇ =
+not compatible with the data. Consequently, in subsequent discus-                            0.0 nT/year 1590–1840 A.D. will be referred to as gufm1-g10c.
+sions only the results obtained using simpler method (AGE-KC) are                            Whether or not this model should be preferred to the maximum
+considered. Presented in Fig. 3 is the probability density function                          likelihood solution is discussed in Section 4.5.
+describing the likelihood of obtaining the observed archaeointen-
+sity data, as a function of ˇ. The continuous function plotted was                           4.2. Models without linear constraint on the evolution of g10 (t)
+obtained by fitting cubic B-splines to the values of p(D|ˇ, I) (the con-
+ditional probability of the observed archaeointensity data D being                               The obvious next step is to determine whether it is possible
+obtained given a value for ˇ and the setup of the inversion experi-                          to go beyond a simple linear model for g10 (t) and test whether
+ment I) which are shown as squares in the plot. p(D|ˇ, I) is related                         archaeointensity data, together with model regularization, are suf-
+to +2 and hence to M2 through the expression                                                 ficient to determine a physically plausible, freely evolving, g10 (t).
+                      2                                                                      In this scenario, the g10n spline coefficients are determined in the
+p(D|ˇ, I) = C e−(+ (ˇ)/2) ,                                                      (11)
+                                                                                             same way as all the other model coefficients through minimization
+where C is a positive constant, chosen so the probability density                            of the objective function ( defined in (7). It was found necessary to
+function integrated over all values of ˇ equals 1.0.                                         also reject archaeointensity data more than 3*i from current model
+   The value of ˇ with maximum likelihood (denoted by ,ˇ ) occurs                            iterate; the maximum likelihood model from Section 4.1 was used
+at 2.74 nT/year. An estimate of the error bar on this quantity can                           as the starting model. Convergence of the quasi-Newton iterative
+be obtained from the smallest range of ˇ within which 67% of                                 scheme typically occurred after three to four iterations. Illustrative
+the probability density function lies (e.g. Sivia and Skilling, 2006,                        examples of solutions for g10 (t) found in a series of inversions with
+p. 22). This approach leads to the maximum likelihood estimate                               different weighting factors Wf applied to the archaeointensity data
+for ˇ of ,ˇ = 2.74 ± 42.27nT/year. This result is compatible with                            (see Section 3) are presented in Fig. 4.
+the earlier study of Gubbins et al. (2006) who arrived at the esti-                              Finding acceptable solutions while allowing g10 (t) to evolve
+mate ,ˇ = 2.28 ± 2.72 nT/year. Although the estimated values of                              freely turns out to be somewhat difficult. Trouble arises because
+,ˇ obtained here and that found by Gubbins et al. are in agree-                              the constraint provided by the archaeointensity data is rather
+ment, the difference in the error bounds is striking. It is therefore                        weak. This is a consequence of the larger error estimates for these
+worth describing three factors that contribute to this discrepancy.                          data compared to those for historical data and because the spa-
+   Firstly, Gubbins et al. (2006) calculated their error bars indirectly                     tial and temporal regularization has been designed to balance
+from g10 values (and errors estimates) propagated from the original                          the desire to fit the historical data, not the weaker archaeointen-
+data using the ratio of the observed to gufm1 predicted intensity. In                        sity data. Trials showed that inversions using the archaeointensity
+contrast I calculated error bounds on ,ˇ directly from the likelihood                        error estimates suggested by Korte et al. (2005) resulted in unre-
+probability density function for ˇ, by finding the range of values of                        alistic g10 (t) histories that artificially decayed before 1840 A.D.,
+ˇ which account for the archaeointensity data with a probability                             when the archaeointensity data should have constrained the
+greater than 0.67. The propagation of errors to g10 could lead to an                         evolution of g10 (t). This undesirable effect occurs because the
+under-estimate of the true error on ˇ by Gubbins et al. (2006).                              objective function ( can be minimized by adopting low val-
+   Secondly, the approach of Gubbins et al. (2006) explicitly took                           ues for g10n (resulting in a small spatial Ohmic heating norm),
+into account age errors via the total-least squares procedure of                             while the penalty for not fitting the archaeointensity data is not
+6                                                 C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+
+
+Fig. 4. Examples of g10 (t) from three field models constructed without any linear constraint applied and with three different choices of weighting of the archaeointensity
+data (gufm1-g10Wf2, gufm1-g10Wf15 and gufm1-g10Wf40). Also shown for reference are gufm1 which had a ˇ = 15 nT/year linear constraint imposed and gufm1-g10c which
+had ˇ = 0 nT/year imposed.
+
+
+
+prohibitive because archaeointensity error estimates are rather                           tensity data. This causes models to become increasingly complex
+large.                                                                                    as measured by the Ohmic heating norm (4).
+     In an effort to force the field models to better fit the                                 In Fig. 5 the temporal evolution of the Ohmic heating norm (4)
+archaeointensity data, but without explicitly changing the global                         is presented for the field models previously shown in Fig. 4. Model
+regularization, I explored artifical over-weighting of the archaeoin-                     gufm1-g10Wf40 with Wf = 40 (strongly forced to fit the archaeoin-
+tensity dataset by a factor Wf . This was simply achieved by dividing                     tensity data) is found to possess a very complex field structure, with
+archaeointensity error estimates by Wf (see Section 3). The intro-                        the Ohmic heat norm taking values up to twice that in the linearly
+duction of Wf is certainly ad hoc and a horribly artificial procedure.                    constrained models and much greater than the values found post-
+Nevertheless, it was considered important to determine whether                            1840 A.D. Model gufm1-g10Wf2 has Ohmic heating norm much
+field models fitting both the historical and archaeointensity data                        lower than linearly constrained models, reflecting the unphysical
+and possessing physically plausible g10 (t) histories could be found.                     decay in g10 (t) found in Fig. 4 and discussed earlier. Finally, model
+Furthermore, the error estimates chosen by Korte et al. (2005)                            gufm1-g10Wf15 has Ohmic heating norm rather similar to that of
+apparently err on the side of being cautious, so it is reasonable to                      the linearly constrained models, with neither rapid growth nor
+experiment with over-weighting the archaeointensity data, in fact                         decay before 1840 A.D. It is therefore considered to be the most
+Korte and Constable, 2005a, also found it necessary to do this.                           physically plausible of the free evolution models discussed here.
+     Considering the post-1840 total intensity measurements used                              Fig. 6 further illustrates the point regarding changes in the spa-
+to construct gufm1, a mean intensity error estimate of 234.59 nT                          tial complexity of the field models with Wf . It shows snapshots of
+was allocated; this is a factor of 39.3 times smaller than the mean                       vertical field (Z) at the core surface in 1650 for each of the models
+error estimate (including age errors) used in the present study for                       presented in Figs. 4 and 5. Note that the contour levels are the same
+archaeointensity data (9225.94 nT). Therefore Wf = 40 represents                          in all the plots. Interestingly, the field morphology is remarkably
+the maximum factor by which archaeointensity data could sensi-
+bly be over-weighted assuming the mean accuracy of the historical
+intensity measurements is better than the mean accuracy of the
+archaeointensity data.
+     The g10 (t) histories resulting from inversions with illustrative
+examples of Wf = 2, 15 and 40 are shown in Fig. 4 together with
+g10 (t) from gufm1 (where ˇ = 15 nT/year) and from gufm1-g10c
+(where ˇ = 0.0 nT/year). For reference purposes, the models with
+Wf = 2, 15 and 40 will be henceforth be referred to as gufm1-
+g10Wf2, gufm1-g10Wf15 and gufm1-g10Wf40, respectively.
+     Considering g10 (t) for Wf = 2 it is apparent that the unrealistic
+decay of g10 (t) before 1840 A.D. is still a problem. However, when
+Wf = 15 and 40 more plausible histories, involving an oscillation of
+g10 (t) around the solution of ˇ = 0.0 nT/year, are found. For these
+solutions g10 is typically higher than its 1840 A.D. level before 1675
+A.D. and lower after 1675 A.D. The larger Wf is made, the higher the
+amplitude and shorter the timescale of oscillations in g10 (t) become,                    Fig. 5. Temporal evolution of the Ohmic heating norm (a measure of spatial com-
+as the model is forced more and more strongly to fit the archaeoin-                       plexity defined in eqs. (4) and (5)) for the models previously presented in Fig. 4.
+                                                   C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14                                               7
+
+
+
+
+Fig. 6. Contour maps of the vertical (Z) component of the core surface geomagnetic field in 1650 A.D. in units of !T. The map projection is Hammer–Aitoff equal area. These
+plots were produced using the magmap and colour plotting software developed by R.L. Parker. (a) Shows gufm1 in 1650, (b) shows gufm1-g10c in 1650, (c) shows gufm1-g10Wf2
+in 1650, (d) shows gufm1-g10Wf15 in 1650 and (e) shows gufm1-g10Wf40 in 1650.
+
+
+similar in all cases, with differences between gufm1, gufm1-g10c                           to the error estimates suggested by Korte et al. (2005). If one does
+and gufm1-g10Wf2 very minor. gufm1-g10Wf15 has relatively high                             not over-weight the data in this manner, g10 (t) artificially decays
+amplitude non-dipole field features in 1650 A.D., particularly in the                      before to 1840 A.D. as a result of the regularization applied dur-
+northern hemisphere, but the field morphology still looks simi-                            ing field modelling. On the other hand, if one over-weights the
+lar to that familiar from gufm1. In gufm1-g10Wf40 the amplitude                            archaeointensity data too much, unphysically large variations in
+and gradients of the non-dipole field features are much more                               the field complexity develop. Of the models investigated here that
+prominent, with some additional reverse flux features becoming                             fit the archaeointensity and historical data satisfactorily, gufm1-
+visible. Nonetheless, the morphology and location of field features                        g10Wf15 was found to have a temporally smooth g10 (t) evolution,
+remains largely similar to that found in the other models. The higher                      as well as physically plausible Ohmic heating and core surface field
+amplitude non-dipolar field structure found in gufm1-g10Wf40 are                           morphology. It is therefore preferred to gufm1-g10Wf2 and gufm1-
+apparently necessary to fit the archaeointensity data precisely. The                       g10Wf40. In the following sections, I will discuss whether this model
+similarity of the field morphologies to the post-1840 A.D. field                           should also be preferred over simpler field models with linearly
+of gufm1 demonstrates that moderate (up to say Wf = 20) over-                              constrained g10 (t).
+weighting of the archaeointensity data still results in plausible core
+surface field structures.                                                                  4.3. Comparison of models to datasets included in inversions
+    In order to find historical field models that have g10 (t) before 1840
+A.D. determined by archaeointensity data, it therefore appears nec-                           A number of field models with different pre-1840 A.D. g10 (t) have
+essary to artificially over-weight the archaeointensity data relative                      been reported in the previous sections. In Table 1 the rms (M2 )
+
+Table 1
+
+Model              Misfit to Arch. Int   Misfit to pre-1840 Historical    Global misfit    No. Accepted Data pre-1840           Total No. Accepted Data   SN         TN
+
+gufm1              0.839                 1.551                            1.156              113,564                            365,694                   3.51E+13   6.18E+04
+gufm1-g10c         0.835                 1.536                            1.153              114,008                            367,323                   3.28E+13   5.93E+04
+gufm1-g10Wf2       1.058                 1.493                            1.136              114,624                            367,937                   2.98E+13   5.88E+04
+gufm1-g10Wf15      0.693                 1.545                            1.156              113,565                            366,877                   3.44E+13   6.52E+04
+gufm1-g10Wf40      0.625                 1.575                            1.164              112,421                            365,736                   4.63E+13   1.17E+05
+
+M2 misfit between the model predictions and the archaeointensity dataset, the historical datasets spanning 1590–1840 A.D. and all datasets as well as the number of data
+accepted pre-1840 A.D. and the total number of accepted data. Note that gufm1 was constructed without archaeointensity data. The final two columns document the global
+spatial and temporal norms: SN denotes the Ohmic heating norm (4) in units of (nT)−2 and TN denotes the temporal curvature norm (6) in units of (nT)−2 (year)−4 .
+8                                                     C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+misfit of these models to the data involved in the inversions is pre-
+sented. The misfit of the models to the archaeointensity dataset, to
+historical data from 1590 A.D. to 1840 A.D. and to all the data used in
+the inversions are reported. The number of data accepted between
+1590 A.D. and 1840 A.D., and the total number of accepted data are
+also reported. Again, note that for the over-weighted models, data
+greater than three times the error estimate from the previous model
+iterate are rejected; models with linearly constrained g10 (t) evolu-
+tion have data rejection for the historical datasets only. The global
+spatial and temporal norms for the models are also presented in
+Table 1.
+    gufm1-g10c fits the archaeointensity data and pre-1840 A.D. his-
+torical data slightly better than gufm1 and less data is rejected
+during its construction. The free evolution model gufm1-g10Wf2 fits
+the archaeointensity data much worse than gufm1-g10c and gufm1.
+gufm1-g10Wf40 fits the archaeointensity data best of all the models                           Fig. 7. Independent dataset of Gallet et al. (2005) (black dots) with the author’s error
+considered, but does not fit the pre-1840 A.D. historical data as well                        bars added. Dashed lines are the field models with a linear ġ10 (t) imposed, solid lines
+as gufm1-g10c probably because incorrect variations in field ampli-                           are models without linear constraint on g10 (t), but with different weightings of the
+                                                                                              archaeointensity data. Note that for the purposes of comparison, the data of Gallet
+tudes have been introduced in the attempt to fit archaeointensity                             et al. (2005) has been relocated to Paris and that the field model predictions for
+data which probably contain significant errors. gufm1-g10Wf15 fits                            Paris are presented here. The misfits reported in Table 2 refer to data and model
+the pre-1840 A.D. historical data better than gufm1 (but not as well                          predictions at the original data locations, before relocation.
+as gufm1-g10c) and fits the archaeointensity data much better than
+either gufm1 or gufm1-g10c which are limited by their linearly con-
+strained g10 (t). Once more, the conclusion is that gufm1-g10Wf15 is                          to Paris (with error bars) are plotted in Fig. 7. Note that the misfits
+the most reasonable of the free evolution models tested in detail,                            reported in Table 2 are calculated at the original data site locations;
+though it fits the pre-1840 A.D. historical data no better that the                           relocation does not contribute to these misfits.
+linearly constrained models. Examining the fit of the various field                               It is apparent that none of the historical field models pre-
+models to the data used in the inversions thus suggests that simple                           sented in the previous section satisfactorily explain all the Gallet
+axial dipole evolution models, with linear constraints on g10 (t), are                        et al. (2005) archaeointensity data to within their suggested error
+capable of accounting for both archaeomagnetic and historical data                            estimates. The models gufm1, gufm1-g10c and gufm1-g10Wf15
+within their estimated errors.                                                                do fairly well, while gufm1-g10Wf2 and gufm1-g10Wf40 perform
+                                                                                              poorly. Evidently, forcing field models to fit the Korte et al. (2005)
+4.4. Comparison with the independent dataset of Gallet et al.                                 archaeointensity dataset very tightly does not help them to explain
+(2005)                                                                                        this independent intensity dataset. This leads to the conclusion the
+                                                                                              presently available archaeointensity data are insufficient to pro-
+    In this section, the fit of the field models to an independent                            duce reliable global models of rapid intensity variations during the
+dataset not included in the inversions is reported. The relative                              interval 1590–1840 A.D.
+success of models in fitting an independent dataset is a classic cri-                             This (admittedly limited) test also indicates that the best free
+terion for model comparison; in the present case this is a difficult                          evolution model gufm1-g10Wf15 does worse at predicting inde-
+task because there are very few archaeointensity data spanning                                pendent data than simpler models with g10 (t) linearly constrained.
+the interval 1590–1840 A.D. and almost all the reliable data have                             gufm1-g10c does marginally better than gufm1, though there is
+already been included in the dataset used in the inversion. Fortu-                            not a large difference. On the basis of this test involving indepen-
+nately, a new, high quality, dataset described by Gallet et al. (2005)                        dent data, gufm1-g10c should therefore be the favoured model. I
+and not included in the compilation of Korte et al. (2005) is avail-                          note however that this test is not as rigorous as one might wish
+able. This was acquired using a particularly strict archaeointensity                          due to the small and geographically limited nature of the Gallet
+protocol (Genevey and Gallet, 2002) and the authors helpfully pro-                            et al. (2005) dataset. It would be worthwhile to carry out more
+vided error estimates. Unfortunately, it consists of only a very small                        detailed tests in the future when further independent data become
+number of data and the observations are all located in France.                                available.
+Despite these limitations, this dataset can give a very useful indi-                              The inability of present historical field models to fit data show-
+cation of how good a job the various field models are doing at                                ing rapid intensity variations in the 17th, 18th and 19th century
+capturing intensity variations pre-1840 A.D. in Europe, where they                            is concerning, especially since these variations have been heav-
+might be expected to perform best. Table 2 reports the M2 misfit                              ily interpreted with regard to possible archaeomagnetic jerks
+of the models to the Gallet et al. (2005) dataset; the predicted evo-                         and potential mechanisms of climate change (Gallet et al., 2005;
+lution of intensity in Paris and the measured intensities relocated                           Courtillot et al., 2007a). None of the models reported here capture
+                                                                                              the 15 !T amplitude change in intensity suggested by the Gallet
+                                                                                              et al. (2005) data during the interval 1600–1800 A.D. Two expla-
+Table 2                                                                                       nations for this discrepancy seem likely. First, the error estimates
+M2 misfit (see (10) for definition) of historical field models to the independent Gallet      of Gallet et al. (2005) for their intensity measurements (based on
+et al. (2005) dataset, not included in the inversions
+                                                                                              the scatter of multiple samples from a single location and time) are
+Model                                       M2 misfit to Gallet et al. (2005)                 likely over-optimistic since sources of systematic error are ignored.
+gufm1                                       1.926
+                                                                                              Secondly, the historical field models are perhaps over-smoothed
+gufm1-g10c                                  1.914                                             in time in an effort to deal with the sparse data, thus are unable
+gufm1-g10Wf2                                3.351                                             to fit very rapid local changes in field intensity. It is nonetheless
+gufm1-g10Wf15                               2.618                                             interesting to note that the model gufm1-g10c predicts a trend of
+gufm1-g10Wf40                               3.865
+                                                                                              decreasing intensity in Paris between 1600 and 1800, with an oscil-
+                                           C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14                                    9
+
+
+lation about this trend leading to higher intensities around 1630                   (i) m1 : g10 (t) continues at its average post-1840 A.D. rate of decay
+and lower intensities around 1750. This is indeed the general pat-                      (15 nT/year as assumed in gufm1):
+tern suggested by the Gallet et al. (2005) data.
+                                                                                         g10 (t) = g10 (1840) + 15.0(t − 1840)     1590 ≤ t ≤ 1840   (13)
+
+4.5. Bayesian model comparison                                                      (ii) m2 : g10 (t) remains unchanged from 1840 A.D. to 1590 A.D.
+                                                                                         (referred to as gufm1-g10c in previous sections):
+    Thus far, the conventional frequentist approach to model com-                        g10 (t) = g10 (1840)    1590 ≤ t ≤ 1840                     (14)
+parison has been adopted; this involves determining which model
+best explains the data in a maximum likelihood sense and pre-                      (iii) m3 : g10 (t) can have any linear rate of change pre-1840 A.D. as
+ferring it. However, the field models presented involve different                        explored in Section 4.1:
+parameterizations and different weightings of the data; these dif-                       g10 (t) = g10 (1840) + ˇ(t − 1840)   1590 ≤ t ≤ 1840        (15)
+ferences as well as prior beliefs concerning what constitutes a
+physically reasonable model should also be taken into account
+                                                                                       Models m1 and m2 have no free parameters, while m3 is more
+when models are quantitatively compared. Here, I propose that the
+                                                                                   complex since it has one free parameter ˇ. It is further assumed that
+technique of Bayesian model comparison (Jeffreys, 1961; Jaynes,
+                                                                                   there is no reason to favour of any of these models in advance, so
+2003; MacKay, 2003; Sivia and Skilling, 2006; Trotta, 2007) is a
+                                                                                   that p(m1 |I) = p(m2 |I) = p(m3 |I). The posterior odds ratio needed
+useful framework for carrying out such comparisons. The advan-
+                                                                                   to compare of any two of the models (for example, A and B which
+tages of this approach include that it naturally takes into account
+                                                                                   could be any two of m1 , m2 or m3 ) in this case reduces to
+the complexity of models (in terms of the size of the model
+space) with assumptions concerning what is physically reason-                      p(A|D, I)   p(D|A, I)
+                                                                                             =           .                                           (16)
+able being encoded through prior probability density functions.                    p(B|D, I)   p(D|B, I)
+To my knowledge this technique has not been used before in                             To calculate quantities such as p(D|A, I), often known as the evi-
+the context of comparing geomagnetic field models; I therefore                     dence or marginal likelihood for a model A, see Sambridge et al.
+illustrate the method by applying it to a very simple problem:                     (2006), one must integrate over free parameters in the model A;
+comparing models of only g10 (t). The language and notation of                     doing this enables one to compare the complete ability of all models
+Sivia and Skilling (2006) is adopted in this section; their chapter                of the form A to account for the data D.
+4 should be consulted by those readers desiring a more detailed                        For models m1 and m2 the calculation of the evidence is
+exposition.                                                                        very straightforward because there are no free parameters to be
+    From a Bayesian perspective, the relative merit of two competing               integrated over; the likelihood probability density function for
+models A and B given a particular dataset D and an experimental                    particular choices of the linear constraint (ˇ) must simply be eval-
+setup I, can be compared by computing the (odds) ratio of their                    uated from Fig. 3. This is permissible because m1 and m2 are
+posterior probabilities                                                            formally equivalent to having Dirac delta functions at particular ˇ
+                                                                                   (at ˇ = 15.0 nT/year for m1 and at ˇ = 0.0 nT/year for m2 ) as prior
+p(A|D, I)   p(D|A, I) p(A|I)
+          =                                                            (12)        probability density functions for ˇ.
+p(B|D, I)   p(D|B, I) p(B|I)
+                                                                                       For model m3 things are a little more complicated. To obtain
+where p(A|D, I) and p(B|D, I) are the conditional posterior proba-                 the evidence, the posterior probability density function must be
+bilities of each model given the data D, p(D|A, I) and p(D|B, I) are               integrated over the free parameter ˇ
+the probabilities of the data given the model, and p(A|I) and p(B|I)                                %
+are the prior probabilities of the models before the arrival of the                p(D|m3 , I) =        p(D|m3 , ˇ, I)p(ˇ|m3 , I) dˇ                 (17)
+data, derived from previous and independent knowledge. Eq. (12)
+arises from the simple application of Bayes’ theorem to the poste-                 where p(D|m3 , ˇ, I) is the likelihood probability density function
+rior probabilities. It has proved extremely useful in a wide variety               of obtaining the observed data, given the model m3 and a partic-
+of model comparison problems in the physical sciences (see, for                    ular choice of ˇ; this is what was previously presented in Fig. 3. A
+example, Gregory, 2005).                                                           prior probability density function for ˇ, written (p(ˇ|m3 , I), is also
+    In the present simple example, D is the archaeointensity dataset               required in order to complete the calculation. In choosing the prior
+of Korte et al. (2005) spanning 1590–1840 A.D. as described in Sec-                probability density function, one must remember that only knowl-
+tion 2, while the models to be compared (denoted A and B above)                    edge available before new data (the archaeointensity data in this
+are examples of classes of field models with particular assumed                    case) arrives may be take into account. For example, it is not legiti-
+parameterizations for g10 (t) between 1590 A.D. and 1840 A.D. In                   mate to choose a prior probability density function with mean value
+principle, one could quantitatively compare any of the previously                  matching the maximum likelihood value of 2.74 nT/year obtained
+constructed models using the apparatus of Bayesian model com-                      after analysis of the archaeointensity dataset as in Section 4.1, or
+parison. In practice however, it would be a major undertaking to                   to test many such priors and choose (after the fact) that which one
+deal correctly with the effects of temporal regularization and vari-               performs best.
+able weighting factors Wf in the free evolution models for g10 (t):                    Respecting such considerations, I choose the prior probability
+such nuisance parameters should really be integrated over in the                   density function for ˇ to be a Gaussian distribution with a mean of
+Bayesian approach as discussed by MacKay (1992). In the interests                  15 nT/year. 15 nT/year is the average value of ˇ from 1840 A.D. to
+of a simple demonstration of the method, I accept the findings of                  1990 A.D., which is legitimate prior information regarding models
+Sections 4.3 and 4.4 that the linearly varying models are prefer-                  for the pre-1840 axial dipole evolution because it comes from an
+able to the free evolution models, and focus instead on the question               independent post-1840 dataset. Choosing the width of the Gaussian
+raised at the end of Section 4.1. There it was asked whether a model               prior is more troublesome. I therefore decided to investigate three
+with no change in g10 (t) between 1590 A.D. and 1840 A.D. (such as                 possible prior widths of 20 nT/year, 100 nT/year and 500 nT/year.
+gufm1-g10c) should be preferred to the maximum likelihood model                    The 20 nT/year width expresses a prior belief that the ˇ will likely
+with a linearly varying g10 (t). To answer this question, three models             be very similar to its post-1840 A.D. value, the 100 nT/year width
+are considered.                                                                    encompasses a wide range of physically (and palaeomagnetically)
+10                                                   C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+
+
+Fig. 8. Likelihood probability density function (solid line), and three Gaussian priors
+with widths 500 nT/year, 100 nT/year and 20 nT/year; these are used in the compu-
+tation of the posterior probability density functions for model m3 .
+
+
+
+plausible values for ˇ, while the width 500 nT/year quantifies a state
+of relative ignorance regarding the likely value ˇ. With these three
+choices I aim to span a wide range of possible prior beliefs con-
+cerning the value of ˇ; these prior beliefs play an important role
+in Bayesian inference, especially when the available data are not as
+informative as one would wish. The three prior probability density
+functions are shown together with the likelihood probability den-
+sity function for ˇ in Fig. 8. Note that assumptions regarding the
+prior are here stated explicitly: this is the hallmark of a Bayesian
+analysis.
+    Calculating the posterior odds ratios in the manner described
+above yields the results presented in Table 3 for the ratio of the
+posterior probability of m3 compared to that for m1 and m2 . The
+important point is that these posterior odds ratios are always less
+than 1 meaning that model m3 is always less probable than m1 and
+m2 . This result holds for all reasonable choices of prior probability
+density function. It is observed that the higher the degree of prior
+ignorance in ˇ (i.e. the larger of the width of the prior probability
+density function), the less probable model m3 becomes relative to
+m1 and m2 . This result demonstrates how Bayesian model com-
+parison naturally penalizes more complex models: the larger the
+model space, the easier it is for a model to explain any partic-
+ular set of observations, and consequently the less faith one has
+in it generalizing to other scenarios. Mathematically this is incor-
+porated in calculation by the integral carried out over the free
+parameter ˇ.
+    Comparisons between the normalized posterior and prior prob-
+ability density functions for the three choices of prior explored for                        Fig. 9. Prior and posterior probability density functions for model m3 showing how
+m3 are presented in Fig. 9. This illustrates how the information                             observers knowledge is updated after the arrival of the data. In all cases the max-
+supplied by the data has updated and improved the prior probabil-                            imum of the posterior probability density function is shifted to lower values than
+ity density functions for ˇ. Notice that in all cases the maximum                            the 15 nT/year mean assumed in the prior probability density functions.
+
+of the posterior probability density functions is shifted towards
+lower values of ˇ than the assumed prior mean of 15 nT/year. This                                Finally, it is worth pointing out that the ratio of posterior proba-
+plot firmly demonstrates that the data favour a value of ˇ lower                             bilities of models m1 and m2 is 0.95, meaning that model m2 with
+than 15 nT/year, as is also seen in the likelihood probability density                       constant g10 (t) is more probable than model m1 which involved the
+function plotted in Figs. 3 and 8.                                                           assumption that ˇ = 15 nT/year as in gufm1. This result is indepen-
+                                                                                             dent of any choice of prior since neither m1 nor m2 has any free
+                                                                                             parameters to be integrated over. This result could in fact already
+Table 3
+                                                                                             have been deduced from the likelihood probability density function
+Model                    m3 -20                   m3 -100                    m3 -500         of Fig. 3. Obviously, if one had proposed a model with the constant
+m1                       0.92                     0.42                       0.093           rate of change ˇ = 2.74 nT/year (the maximum likelihood value of
+m2                       0.87                     0.40                       0.088           ˇ) this model would be more probable than m2 . However, it is hard
+Posterior odds ratios for model m3 compared to models m1 and m2 . The ratios are             to envisage how this value of ˇ could have been proposed before
+always less than 1 meaning that models m1 and m2 are always more probable than               the arrival of the data, while ˇ = 15 nT/year and 0 nT/year (the
+model m3 , regardless of the choice of prior.                                                assumptions of models m1 and m2 ) represent conceivable prior
+                                                C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14                                  11
+
+
+
+
+                Fig. 10. Summary plot of previous inferences of g10 (t) evolution together with the preferred model gufm1-g10c from the present study.
+
+
+
+assumptions given previous knowledge and simplicity principles.                         1590–1840 A.D. is zero, and not mistaken as evidence for a truly
+For these reasons, I conclude that model m2 as incorporated in the                      constant g10 (t) from 1590 A.D. to 1840 A.D. Recourse to inferences
+field model gufm1-g10c and described in Figs. 4–7 and Tables 1 and 2                    concerning the an average rate of change over a 250-year inter-
+is the most probable model for g10 (t) given the Korte et al. (2005)                    val is unfortunately all that appears possible given the presently
+archaeointensity dataset.                                                               available data. Of course, the conclusions drawn in this study are
+                                                                                        dependent on the archaeointensity database of Korte et al. (2005)
+                                                                                        and the limitations of the data it includes. Is there any prospect of
+5. Discussion
+                                                                                        eventually being able to do better in retrieving more detail con-
+                                                                                        cerning g10 (t), and how might this be achieved? The present study
+5.1. Comparison to previous models of g10 (t) 1590–1840 A.D.
+                                                                                        certainly suggests that there is room for improvement. I would like
+                                                                                        to emphasize two issues on which progress is required in order for
+    The most probable model identified in the previous sections
+                                                                                        improved models of the historical evolution of the axial dipole field
+(gufm1-g10c) involves no change of g10 (t) between 1590 A.D. and
+                                                                                        to be possible.
+1840 A.D. In Fig. 10 this model is plotted together with previously
+                                                                                            Firstly and most obviously, further major efforts are required
+published models discussed in the introduction, in order to aid
+                                                                                        towards the collection of more accurate and better dated archaeoin-
+comparisons.
+                                                                                        tensity measurements. Good geographical coverage is especially
+    gufm1-g10c is consistent with the result of ˇ = 2.28 ±
+                                                                                        important during the 16th and 17th centuries because the
+2.72 nT/year obtained by Gubbins et al. (2006), who analyzed the
+                                                                                        geographical coverage of historical directional data is less com-
+same archaeointensity dataset using a different method. The minor
+                                                                                        prehensive during this time interval (Korte and Constable, 2006b;
+difference between their result and the findings of this study arise
+                                                                                        Hulot et al., 1997). This task is undoubtedly a major undertaking, but
+because I favour a simpler model with ˇ = 0 nT/year on the basis of
+                                                                                        presents a chance to foster close collaborations between the geo-
+the Bayesian model comparison analysis of Section 4.5. It is impor-
+                                                                                        magnetic and palaeomagnetic communities in the coming decades
+tant to emphasize that both the result of this study and that of
+                                                                                        towards achieving a common goal. The prospect of new methods for
+Gubbins et al. (2006) are better compatible with the shallowing
+                                                                                        extracting accurate absolute palaeointensity measurements (e.g.
+of ġ10 found in gufm1 between 1860 A.D. and 1840 A.D. than is the
+                                                                                        Genevey and Gallet, 2002; Le Goff and Gallet, 2004), exploitation
+ˇ = 15 nT/year assumption employed by Jackson et al. (2000).
+                                                                                        of alternative recorders of magnetization (e.g. bacterial magneto-
+    The lack of trend in g10 (t) from 1590 A.D. to 1840 A.D. suggested
+                                                                                        somes could be useful single domain recorders in lake sediments
+by gufm1-g10c is also in agreement with the axial dipole evolu-
+                                                                                        Snowball, 1994; Snowball and Sandgren, 2004; Snowball et al.,
+tion found during this time in the CALS7K.2 archaeomagnetic field
+                                                                                        2007) and improvements in modelling of currently under-exploited
+model of Korte and Constable (2005a). In contrast, axial dipole field
+                                                                                        relative palaeointensity records (Korte and Constable, 2006b) all
+decay over the interval 1590–1750 A.D. was inferred by Hongre et
+                                                                                        give hope for the future. As a specific point, archaeointensity mea-
+al. (1998). However, this model ran only to 1750 A.D., relied on a
+                                                                                        surements from the 15th and 16th century would be especially
+rather limited dataset in its last few hundred years, and likely has
+                                                                                        valuable for testing the validity of gufm1-g10c.
+endpoint problems during the 17th and 18th centuries.
+                                                                                            Secondly, further efforts are needed towards better characteri-
+                                                                                        zation of the errors inherent in the archaeointensity data, and how
+5.2. Prospects for future improvements in models of g10 (t)                             these can best be taken into account during global field modelling.
+                                                                                        Over-weighting the archaeointensity data relative to the estimates
+   The constant pre-1840 g10 (t) present in gufm1-g10c is obviously                     of Korte et al. (2005), it was found in this study that field models
+a gross simplification of the true evolution. This result should be                     with physically plausible Ohmic heating and temporal curvature
+interpreted as indicating that the average rate of change of g10 (t)                    norms could be obtained. This indicates that the error estimates of
+12                                           C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+Korte et al. (2005) for archaeointensities may be slightly too conser-               5.5. Physical origin of centennial timescale variations in g10 (t)
+vative and uncritically adopting these estimates may prevent the
+full information content of the data from being exploited.                               Detailed investigation of the physical mechanism underlying
+                                                                                     rapid axial dipole change is beyond the scope of the present study,
+5.3. Implications for core flow inversions pre-1840 A.D.                             but some remarks seem appropriate. It is surprising that the mech-
+                                                                                     anism producing temporal variations of a first order geophysical
+    Core flow inversions are routinely conducted using historical                    observable (the axial dipole field) is still very poorly understood,
+field models as input (see for example, Jackson, 1997; Amit and                      especially given the important consequences for solar-terrestrial
+Olsen, 2006), but they are usually limited to the post-1840 A.D.                     interactions and space technologies. One useful contemporary
+epoch. A major reason for this limitation is the ambiguity intro-                    paradigm within which to think about the problem is that of Zhang
+duced by the unjustified assumption regarding g10 (t) pre-1840 A.D.                  and Gubbins (2000): they see the geodynamo process as being
+made in the ufm and gufm1 field models (Jackson, 2000). Although                     intrinsically unstable due to the sensitivity of dynamo action to
+a step forward has been taken in this study by constructing a                        small changes in core flow, while at the same time small changes in
+model gufm1-g10c that involves a simple g10 (t) history constrained                  magnetic field structure can cause major alterations in the form of
+by archaeointensity data, it is far from capturing the complete                      the convection-driven, rapidly rotating flow. They envisaged these
+details of the true g10 (t) evolution produced by core processes. It                 feedbacks as leading to fluctuations occurring across a wide range of
+therefore remains inadvisable to undertake core flow inversions                      timescales, most prominently as excursions and reversals but also
+before 1840 A.D., even using improved historical field models such                   accounting for shorter term, smaller amplitude variations such as
+as gufm1-g10c.                                                                       the centennial variations of g10 (t) discussed in the previous section.
+                                                                                     Their suggestion certainly seems useful, but lacks a detailed mech-
+5.4. Centennial timescale variations in g10 (t)                                      anistic account of exactly how such variations might come about.
+                                                                                     Fortunately, some more precise proposals of how variations in g10 (t)
+    Detailed examination of ġ10 (t) post-1840 A.D. (Gubbins, 1987;                  could occur have recently been made on the basis of examinations
+Bloxham and Jackson, 1992), has shown decadal variations occur-                      of numerical geodynamo simulations.
+ring around a longer term trend. The important finding of Gubbins                        Episodic expulsion of toroidal flux by convective upwelling was
+et al. (2006) was that this longer term trend changed from rapid                     suggested by Gubbins et al. (2006) as an explanation for their obser-
+decay to being almost constant between the intervals 1590–1840                       vation of erratic variations in the rate of change of the axial dipole
+A.D. and 1840–1990 A.D. (centre of intervals separated by 200                        field during the past 400 years. Aubert et al. (2008) have shown
+years). This evidence suggested major and rapid centennial varia-                    how this might occur using novel visualization techniques to ana-
+tions in g10 (t) and it is supported by the results of the present study             lyze numerical geodynamo simulations: they were able to follow
+as embodied by the field model gufm1-g10c.                                           magnetic upwellings (field lines with large magnetic energy) from
+    When did the change in the centennial trend of g10 (t) occur and                 their birth place at the inner-core boundary to their expulsion at
+how rapidly? Considering a quantity averaged over two successive                     the core-mantle boundary. They found this to be a highly variable
+epochs, if a difference is observed, it is tempting to conclude the                  process, with the evolution in any given case dependent on the
+change happened rapidly at the boundary between the epochs. This                     precise flow and field configurations present. Another possibility
+would of course be an incorrect inference. Gubbins et al. (2006)                     has been highlighted by Busse and Simitev (2006). They describe
+deduced that the change in the centennial trend in g10 (t) occurred                  how dynamo waves (Parker, 1955) and convective relaxation oscil-
+rapidly (over several decades) close to 1840 A.D. not on this basis,                 lations (Busse, 2002) can interact to produce time-variations in the
+but because they noted the clear shallowing of g10 (t) to an almost                  poloidal field; it is however unclear whether this mechanism can
+constant level between 1860 A.D. and 1840 A.D. This shallowing                       produce variations on the centennial timescales of interest. Finally,
+coincided with concomitant changes in the growth rate of reversed                    Rotvig (2007) has proposed another mechanism on the basis of
+flux features in the Southern hemisphere at the core surface, which                  numerical experiments of rotating convection at lower (though still
+fitted with a known physical mechanism involving episodic flux                       far from Earth-like) Ekman number of order 10−6 and at highly
+expulsion. The fact that these changes occurred close to the bound-                  supercritical Rayleigh numbers. He finds convectively driven flow
+ary between the analysis intervals at 1840 A.D. was in their view                    patterns involving strong and latitudinally drifting zonal winds that
+simply an unfortunate coincidence.                                                   can act as kinematic dynamos and exhibit time variations in the
+    From the perspective of the present study, the new field model                   poloidal field energy as the zonal jets (ω-effect) drift through the
+gufm1-g10c can be interpreted in a very similar way: it contains                     region where columnar convection (˛-effect) occurs. The timing
+the same shallowing g10 (t) close to 1840 A.D., and its reversed flux                of field oscillations in this scenario depends on the occurrence of
+features evolve in a similar manner to that reported in Gubbins et                   bursts of zonal flow that could apparently operate on timescales as
+al. (2006) for their model with ˇ = 2.28 nT/year. It is remarkable                   short as centuries.
+that the morphology of reversed and normal flux features (but not                        At the moment all the above mechanisms remain rather specula-
+their amplitudes) are similar for all the models of g10 (t) investigated             tive, primarily because it is not yet clear whether the geodynamo is
+in Section 4 as illustrated by Fig. 6.                                               operating via an ˛2 mechanism (like most current numerical mod-
+    Can anything further be concluded about variations in g10 (t)                    els) or via an ˛ω mechanism which seems plausible at low Ekman
+from free evolution models such as gufm1-g10Wf15? Unfortunately                      numbers where strong zonal flows could be favoured. Perhaps some
+not: the oscillations found pre-1840 A.D. in these models clearly                    input from observations could be helpful in testing the plausibility
+depend on how strongly the archaeointensity data are weighted                        of these theoretical alternatives? If archaeointensity observations
+and it would therefore be foolhardy to interpret them, no matter                     and field modelling methods improve sufficiently in the future,
+how tempting this may be. At present the best one can do when                        and if the prediction of the theoretical mechanisms can be suit-
+studying centennial variations in g10 (t) is to consider average rates               ably parameterized, it should be possible to use the apparatus of
+of change over several hundred years (this study) or alternatively to                Bayesian model comparison to carry out such tests. Unfortunately
+look at archaeomagnetic field models such as CALS7K.2 (Korte and                     the prospect of such tests seems remote at present; as illustrated
+Constable, 2005a) which involve implicit smoothing kernels with                      in this study, all that can be determined with current data is the
+widths of several hundred years (Korte and Constable, 2008).                         linear rate of change of ġ10 over a 250 year interval—it is impos-
+                                                C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14                                   13
+
+
+sible to distinguish between the above mechanisms on the basis                          tude dipole latitude oscillations around the trend which is found in
+of such limited information. A pragmatic alternative to quantita-                       the linear evolution models.
+tive hypothesis testing is a qualitatively comparison of patterns of                        It should be acknowledged that, as shown in Section 4.4, none
+field evolution at the core surface with the predictions of different                   of the field models investigated here satisfactorily fit the Gallet et
+mechanisms found in numerical models. Such comparisons appear                           al. (2005) intensity data to within the error estimates suggested by
+to favour the flux expulsion mechanism proposed by Gubbins et al.                       the authors. To confirm whether sharp changes in field intensity
+(2006).                                                                                 occurred over a wide geographical region in 1600 A.D. and 1800
+                                                                                        A.D., further high accuracy, well dated, archaeointensity observa-
+5.6. Archaeomagnetic jerks since the 16th century and                                   tions from the 16th to 18th centuries in Europe are needed. It is
+implications for the hypothesis of geomagnetic control of climate                       possible that current historical field models are too smooth in time
+change                                                                                  (due to the poor time resolution of the data) and therefore inca-
+                                                                                        pable of capturing very rapid intensity variations. However, another
+     What can the models derived in Section 4 say concerning                            possibility is that the error estimates of Gallet et al. (2005) are too
+hypothesis of Gallet et al. (2005), that increases in geomagnetic                       optimistic. The observations in the archaeointensity database of
+field intensity observed at mid-latitudes on centennial timescales                      Korte et al. (2005) appear most consistent with the later possibility;
+(known archaeomagnetic jerks, though not to be confused with                            this is reflected in the field models presented here.
+geomagnetic jerks) are caused by a tilt of the geomagnetic dipole                           In summary, I find no evidence from time-dependent geomag-
+to lower latitudes? Gallet et al. (2005) used archaeomagnetic mea-                      netic field models, constructed from global databases of historical
+surements from France to suggest that such events occurred around                       and archaeomagnetic data spanning the past 400 years, for the
+1600 A.D. and 1800 A.D. These events lie within the timespan of                         rapid large amplitude motions of the geomagnetic dipole towards
+the models constructed here, so I can test whether or not large                         low latitudes in 1600 A.D. and 1800 A.D. required by the tilting
+movements of the geomagnetic dipole to lower latitudes occur in                         dipole hypothesis of Gallet et al. (2005). Such large dipole motions
+historical field models at these times.                                                 would created a clear global signature in historical and archaeoin-
+     In Fig. 11 the evolution of the latitudinal position of the northern               tensity observations that is not evident. The dipole tilt mechanism
+geomagnetic dipole for the historical field models gufm1, gufm1-                        for explaining archaeomagnetic jerks is the keystone in the story of
+g10c, gufm1-g10Wf2, gufm1-g10Wf15 and gufm1-g10Wf40 as well                             geomagnetic control of climate change promoted by Courtillot et
+as the archaeomagnetic field model CALS7K.2 are presented. All                          al. (2007a,b). Since there is no convincing evidence for large dipole
+historical field models display the same trend: the dipole latitude                     tilts having occurred in the last 400 years, their proposed expla-
+gradually moves to slightly lower latitudes (from around 85◦ to                         nation for cooling events around 1600A.D and 1800 A.D. (spanning
+around 78◦ ) between 1600 A.D. and 1800 A.D.; since then it has                         the little ice age) currently lacks observational support from geo-
+stayed approximately constant, with only minor variations in the                        magnetism. The findings of this study therefore add a further angle
+last 200 years. This gradual trend is in agreement with the mono-                       to the criticisms already made by Bard and Delaygue (2007), who
+tonic decrease in dipole latitude between 1600 A.D. and 1800 A.D.                       argued on other grounds that the case for geomagnetic control of
+found in CALS7K.2 (see Fig. 10 of Korte and Constable, 2008).                           climate has been over-stated.
+     It is noteworthy that neither gufm1 nor gufm1-g10c (with their
+g10 (t) constrained to evolve linearly at rather different rates) are                   6. Conclusions
+capable of producing the amplitude of dipole tilt required by
+the Gallet et al. (2005) hypothesis. Since g11 (t) and h11 (t) are well                     The investigations carried our here, using both historical and
+constrained by historical directional data, the only possibility for                    archaeointensity observations, indicate that between 1590 A.D. and
+producing large dipole tilts unconstrained by historical data is                        1840 A.D. no change in g10 (t) is the most probable model for the
+through rapid, large amplitude, variations in g10 (t). However, as                      evolution of the geomagnetic axial dipole. This conclusion is con-
+shown in Fig. 11, even field models such as gufm1-g10Wf15 and                           sistent with a decrease in ġ10 (t) observed between 1860 A.D. and
+gufm1-g10Wf40 that contain rapid oscillations in g10 (t) (see Fig. 4),                  1840 A.D. in gufm1, with the value of ġ10 (t) = 2.28 ± 2.72 nT/year
+and also fit satisfactorily the observed historical and archaeomag-                     obtained in the earlier study of Gubbins et al. (2006) by an alterna-
+netic data, are again not capable of producing the required large                       tive method, and with the CALS7K.2 archaeomagnetic field model
+dipole tilts. Instead they are only capable of producing small ampli-                   of Korte and Constable (2005a). The large errors, both in dating and
+                                                                                        measurement, inherent in the presently available archaeointensity
+                                                                                        data dictate that only very simple models of g10 (t) are defensible
+                                                                                        between 1590 A.D. and 1840 A.D.; consequently it is not yet pos-
+                                                                                        sible to reliably determine details of rapid time variations of g10 (t)
+                                                                                        before 1840 A.D. In future work it is planned to include the sim-
+                                                                                        ple working hypothesis of an unchanged axial dipole between 1590
+                                                                                        A.D. and 1840 A.D. as a constraint in the next generation of historical
+                                                                                        geomagnetic field models that will extend into the 21st century.
+
+
+                                                                                        Acknowledgments
+
+                                                                                           This work was first presented during a meeting organized by
+                                                                                        Keke Zhang held at the University of Exeter to celebrate David
+                                                                                        Gubbins’ 60th birthday in May 2007. I wish to thank David for stim-
+                                                                                        ulating my interest in this problem while I was a Ph.D. student at the
+                                                                                        University of Leeds. Andy Jackson provided helpful advice regard-
+Fig. 11. Latitude of northern geomagnetic dipole for gufm1, gufm1-g10c, gufm1-          ing Bayesian methods. Two anonymous reviewers are thanked for
+g10Wf2, gufm1-g10Wf15, gufm1-g10Wf40 and CALS7K.2.                                      a careful reading that helped to improve the manuscript. This
+14                                                      C.C. Finlay / Physics of the Earth and Planetary Interiors 170 (2008) 1–14
+
+
+research was initiated while the author held a postdoctoral position                            Jackson, A., Jonkers, A.R.T., Walker, M.R., 2000. Four centuries of geomagnetic
+at the University of Leeds funded by the NERC GEOSPACE program                                       secular variation from historical records. Philos. Trans. R. Soc. Lond. A 358,
+                                                                                                     957–990.
+(grant NER/O/S/2003/00674).                                                                     Jaynes, E.T., 2003. Probability Theory—The Logic of Science. Cambridge University
+                                                                                                     Press, 727 pp.
+References                                                                                      Jeffreys, H., 1961. Theory of Probability, 2nd edition. Clarendon Press, Oxford, 459
+                                                                                                     pp.
+                                                                                                Jones, A.L., 2005. The fall in the Earth’s magnetic dipole moment over the last four
+Amit, H., Olsen, P., 2006. Time-average and time-dependent parts of core flow. Phys.                 hundred years, M. Geophys. Dissertation, University of Leeds, 68 pp.
+    Earth Plan. Inter. 155, 120–139.                                                            Jonkers, A.R.T., Jackson, A., Murray, A., 2003. Four centuries of geomagnetic data from
+Aubert, J., Aurnou, J., Wicht, J., 2008. The magnetic structure of convection-driven                 historical records. Rev. Geophys. 41, doi:10.1029/2002RG000115.
+    numerical dynamos. Geophys. J. Int. 172, 945–956.                                           Korte, M., Constable, C.G., 2005a. Continuous geomagnetic field models
+Bard, E., Delaygue, M., 2007. Comment on “Are there connections between Earth’s                      for the past 7 millennia. 2. CALS7K. Geochem. Geophys. Geosyst. 6,
+    magnetic field and climate? by Courtillot, V., Gallet, Y., LeMouël, J.-L., Fluteau, F.,          doi:10.1029/2004GC000801.
+    and Genevey, A. Earth Plan. Sci. Lett. 253, 328–339, 2007”. Earth Plan. Sci. Lett.          Korte, M., Constable, C.G., 2005b. The geomagnetic dipole moment over the last 7000
+    265, 302–307.                                                                                    years—new results from a global model. Earth Plan. Sci. Lett. 236, 348–358.
+Barraclough, D.R., 1974. Spherical harmonic analyses of the geomagnetic field in                Korte, M., Constable, C.G., 2006a. Centennial to millennial geomagnetic secular vari-
+    eight epochs between 1600 and 1910. Geophys. J. R. Astron. Soc. 36, 497–513.                     ation. Geophys. J. Int. 167, 43–52.
+Bloxham, J., Gubbins, D., Jackson, A., 1989. Geomagnetic secular variation. Philos.             Korte, M., Constable, C.G., 2006b. On the use of calibrated relative paleointensity
+    Trans. R. Soc. Lond. A 329, 415–502.                                                             records to improve millennial-scale geomagnetic field models. Geochem. Geo-
+Bloxham, J., Jackson, A., 1989. Simultaneous stochastic inversion for geomagnetic                    phys. Geosyst. 7, doi:10.1029/2006GC001368.
+    main field and secular variation 2. 1820–1980. J. Geophys. Res. 97, 19537–19563.            Korte, M., Constable, C.G., 2008. Spatial and temporal resolution of millennial scale
+Bloxham, J., Jackson, A., 1992. A time-dependent mapping of the magnetic field at                    geomagnetic field models. Adv. Space Res. 41, 57–69.
+    the core-mantle boundary. J. Geophys. Res. 94, 15753–15769.                                 Korte, M., Genevey, A., Constable, C.G., Frank, U., Schnepp, E., 2005. Continuous geo-
+Busse, F.H., Simitev, R.D., 2006. Parameter dependences of convection-driven                         magnetic field models for the past 7 millennia: 1. A new global data compilation.
+    dynamos in rotating spherical fluid shells. Geophys. Astrophys. Fluid. Dyn. 100,                 Geochem. Geophys. Geosyst. 6, doi:10.1029/2004GC000800.
+    136–341.                                                                                    Le Goff, M., Gallet, Y., 2004. A new three-axis vibrating sample magnetometer
+Busse, F.H., 2002. Convective flows in rapidly rotating spheres and their dynamo                     for continuous high-temperature magnetization measurements: applications
+    action. Phys. Fluids 14, 1301–1314.                                                              to paleo- and archeo-intensity determinations. Earth Plan. Sci. Lett. 229,
+Constable, C., 2007. Centennial-to millennial-scale geomagnetic field variations. In:                31–43.
+    Kono, M. (Ed.), Treatise on Geophysics, Elsevier, vol. 5, pp. 337–372.                      MacKay, D.J., 1992. Bayesian interpolation. Neural Comp. 4 (3), 415–447.
+Courtillot, V., Gallet, Y., LeMouël, J.-L., Fluteau, F., Genevey, A., 2007a. Are there con-     MacKay, D.J., 2003. Information Theory, Inference, and Learning Algorithms. Cam-
+    nections between Earth’s magnetic field and climate? Earth Plan. Sci. Lett. 253,                 bridge University Press, 628 pp.
+    328–339.                                                                                    Parker, E.N., 1955. Hydromagnetic dynamo models. Astrophys. J. 122,
+Courtillot, V., Gallet, Y., LeMouël, J.-L., Fluteau, F., Genevey, A., 2007b. Response to             293–314.
+    comment on “Are there connections between Earth’s magnetic field and cli-                   Rotvig, J., 2007. Multiple zonal jets and drifting: thermal convection in a rapidly
+    mate? Earth Plan. Sci. Lett. 253, 328–339, 2007” by Bard, E. and Delaygue, M.                    rotating spherical shell compared to a quasigeostrophic model. Phys. Rev. E 76,
+    Earth Plan. Sci. Lett. 265, 308–311.                                                             046306(9 pages).
+Donadini, F., Kovacheva, M., Kostadinov, M., Casas, L., Pesonen, L.J., 2007. New                Sambridge, M., Gallagher, K., Jackson, A., Rickwood, P., 2006. Trans-dimensional
+    archaeointensity results from Scandinavia and Bulgaria. Rock magnetic studies                    inverse problems, model comparison and the evidence. Geophys. J. Int. 167,
+    inference and geophysical application. Phys. Earth Plan. Inter. 165, 229–247.                    528–542.
+Gallet, Y., Genevey, A., Fluteau, F., 2005. Does Earth’s magnetic field secular variation       Shure, L.A., Parker, R.L., Backus, G., 1982. Harmonic splines for geomagnetic mod-
+    control centennial climate change? Earth Plan. Sci. Lett. 236, 159–173.                          elling. Phys. Earth Plan. Inter. 28, 215–229.
+Genevey, A., Gallet, Y., 2002. Intensity of the geomagnetic field in western Europe             Sivia, D.S., Skilling, J., 2006. Data Analysis. A Bayesian Tutorial. Oxford University
+    over the past 2000 years: new data from ancient French pottery. J. Geophys. Res.                 Press, 246 pp.
+    107, 2285.                                                                                  Snowball, I., Sandgren, P., 2004. Geomagnetic field intensity changes in Sweden
+Gregory, P.C., 2005. Bayesian Logical Data Analysis for the Physical Sciences. Cam-                  between 9000 and 450 cal BP: extending the record of “archaeomagnetic jerks”
+    bridge University Press, 468 pp.                                                                 by means of lake sediments and the pseudo-Thellier technique. Earth Plan. Sci.
+Gubbins, D., 1975. Can the Earth’s magnetic field be sustained by core oscillations?                 Lett. 227, 361–376.
+    Geophys. Res. Lett. 2, 409–512.                                                             Snowball, I., Zillen, L., Ojala, A., Saarinen, T., Sandgren, P., 2007. FENNOSTACK and
+Gubbins, D., 1983. Geomagnetic field analysis—I. Stochastic inversion. Geophys. J. R.                FENNOPRIS: varve dated Holocene palaeomagnetic secular variation and rela-
+    Astron. Soc. 73, 641–652.                                                                        tive palaeointensity stacks for Fennoscandia. Earth Plan. Sci. Lett. 255, 106–115.
+Gubbins, D., 1987. Mechanism for geomagnetic polarity reversals. Nature 326,                    Snowball, I., 1994. Bacterial magnetite and magnetic properties of sediments in a
+    167–169.                                                                                         Swedish lake. Earth Plan. Sci. Lett. 126, 129–142.
+Gubbins, D., 2004. Time Series Analysis and Inverse Theory for Geophysicists. Cam-              Stuiver, M., Reimer, P.J., 1993. Extended Carbon-14 data base and revised CALIB 3.0
+    bridge University Press, 255 pp.                                                                 Carbon-14 age calibration. Radiocarbon 35, 215–230.
+Gubbins, D., Bloxham, J., 1985. Geomagnetic field analysis—III. Magnetic fields on              Tauxe, L., Yamazaki, T., 2007. Paleointensities. In: Kono, M. (Ed.), Treatise on Geo-
+    the core-mantle boundary. Geophys. J. R. Astron. Soc. 80, 695–713.                               physics, Elsevier, vol. 5. pp. 510–555.
+Gubbins, D., Jones, A.L., Finlay, C.C., 2006. Fall in Earth’s magnetic field is erratic.        Trotta, R., 2007. Applications of Bayesian model selection to cosmological parame-
+    Science 312, 900–902.                                                                            ters. Mon. Not. R. Astron. Soc. 378, 72–82.
+Hongre, L., Hulot, G., Khokhlov, A., 1998. An analysis of the geomagnetic field over            Valet, J.-P., 2003. Time variations in geomagnetic intensity. Rev. Geophys. 41,
+    the past 2000 years. Phys. Earth Plan. Inter. 106, 311–335.                                      doi:10.1029/2001RG000104.
+Hulot, G., Khokhlov, A., LeMouël, J.-L., 1997. Uniqueness of mainly dipolar magnetic            Williamson, J.H., 1968. Least-squares fitting of a straight line. Can. J. Phys. 46,
+    fields recovered from directional data. Geophys. J. Int. 129, 347–354.                           1845–1847.
+Jackson, A., 1997. Time-dependency of tangentially geostrophic core surface                     Zhang, K., 2000. Is the geodynamo process intrinsically unstable? Geophys. J. Int.
+    motions. Phys. Earth Plan. Inter. 103, 293–311.                                                  140, F1–F4.
+Jackson, A., 2000. Comment on “Time evolution of the fluid flow at the top of the               Zhang, K., Gubbins, D., 2000. Scale disparities and magnetohydrodynamics in the
+    core. Geomagnetic jerks” by Le Huy, M., Mandea, M., Le Mouel, J.-L., and Pais, A.                Earth’s core. Philos. Trans. R. Soc. Lond. A 358, 899–920.
+    Earth Plan. Space 52, 649.
+

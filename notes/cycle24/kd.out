@@ -1,0 +1,14 @@
+Berger-Hill check (mu=0) and sup over 200 phases:
+sig_ln      s    KD(mu=0)    KDsup_mu    BH bound  mu0/BH  sup/BH
+  0.80  0.347  2.9379e-02  5.8758e-02  3.0765e-02   0.955   1.910
+  1.00  0.434  7.6905e-03  1.5381e-02  8.0534e-03   0.955   1.910
+  1.20  0.521  1.4946e-03  2.9891e-03  1.5651e-03   0.955   1.910
+  1.50  0.651  7.3254e-05  1.4651e-04  7.6711e-05   0.955   1.910
+Dumbgen-Leuenberger Thm 6 check (sup over phases):
+s=0.167 m=1 KDsup=3.7317e-01 bound=7.5000e-01 ratio=4.98e-01
+s=0.250 m=2 KDsup=1.8544e-01 bound=5.3033e-01 ratio=3.50e-01
+s=0.350 m=4 KDsup=5.6720e-02 bound=2.2964e-01 ratio=2.47e-01
+s=0.500 m=9 KDsup=4.5785e-03 bound=2.2954e-02 ratio=1.99e-01
+s=0.750 m=20 KDsup=9.5891e-06 bound=1.1424e-04 ratio=8.39e-02
+s=1.000 m=36 KDsup=1.7031e-09 bound=4.4349e-08 ratio=3.84e-02
+0.75*h(36)= 4.4348999235830905e-08

@@ -1,0 +1,10 @@
+REAL {2: {'cen': 0.0529, 'p': 0.043, 'Q': 35.4099, 'pQ': 0.0788, 'zbar': 0.3452}, 3: {'cen': 0.1243, 'p': 0.0037, 'Q': 25.4124, 'pQ': 0.3851, 'zbar': 0.5171}, 4: {'cen': 0.1045, 'p': 0.0732, 'Q': 34.0323, 'pQ': 0.0505, 'zbar': 0.2932}}
+common15_s80: mean corrected k2 +0.078 k3 +0.091 k4 +0.101 | power(p<.05) k2 0.78 k3 0.59 k4 0.33 | P(k3 p<.01) 0.29 | P(p3<p2) 0.11 | hetero k3: mean Q 23.7, P(pQ3<.05) 0.04, P(Q3<=real 25.4) 0.68 | P(c3 within ±0.03 of 0.125) 0.34
+common25_s80: mean corrected k2 +0.202 k3 +0.237 k4 +0.256 | power(p<.05) k2 1.00 k3 1.00 k4 0.97 | P(k3 p<.01) 0.99 | P(p3<p2) 0.00 | hetero k3: mean Q 20.0, P(pQ3<.05) 0.00, P(Q3<=real 25.4) 0.84 | P(c3 within ±0.03 of 0.125) 0.03
+fb15: mean corrected k2 +0.070 k3 +0.143 k4 +0.152 | power(p<.05) k2 0.69 k3 0.90 k4 0.65 | P(k3 p<.01) 0.71 | P(p3<p2) 0.66 | hetero k3: mean Q 25.4, P(pQ3<.05) 0.09, P(Q3<=real 25.4) 0.51 | P(c3 within ±0.03 of 0.125) 0.41
+fb10: mean corrected k2 +0.042 k3 +0.090 k4 +0.098 | power(p<.05) k2 0.39 k3 0.61 k4 0.34 | P(k3 p<.01) 0.35 | P(p3<p2) 0.70 | hetero k3: mean Q 24.6, P(pQ3<.05) 0.04, P(Q3<=real 25.4) 0.64 | P(c3 within ±0.03 of 0.125) 0.40
+/workspace/axiom-zero/notes/cycle35/hmm_power.py:14: RuntimeWarning: Mean of empty slice
+  mu=np.nanmean(nulls,1); sd=np.nanstd(nulls,1)
+/workspace/axiom-zero/.venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+mix5fb35: mean corrected k2 +0.043 k3 +0.062 k4 +0.067 | power(p<.05) k2 0.41 k3 0.34 k4 0.19 | P(k3 p<.01) 0.17 | P(p3<p2) 0.44 | hetero k3: mean Q 30.5, P(pQ3<.05) 0.23, P(Q3<=real 25.4) 0.26 | P(c3 within ±0.03 of 0.125) 0.21

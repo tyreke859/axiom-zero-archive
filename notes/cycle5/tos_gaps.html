@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang=en>
+<!-- Tomás Oliveira e Silva [2016] -->
+<head>
+<meta charset=utf-8>
+<meta name=keywords content="Prime numbers, Prime gaps, First occurrences, Hardy-Littlewood prime k-tuple constants, Jumping champions">
+<meta name=description content="Prime numbers, Prime gaps, First occurrences, Hardy-Littlewood prime k-tuple constants, Jumping champions">
+<meta name=author content="Tomás Oliveira e Silva">
+<link rel=stylesheet type="text/css" href="style.css">
+<link rel=icon type="image/gif" href="icon.gif">
+<title>Gaps between consecutive primes</title>
+</head>
+<body>
+<article>
+<header>
+<blockquote><hr></blockquote>
+<h1>Gaps between consecutive primes</h1>
+<blockquote><hr><nav class=ac>&nbsp;<a href="#i">Introduction</a>&nbsp;&nbsp;<a href="#c">Results</a>&nbsp;&nbsp;<a href="#hl">HL data</a>&nbsp;&nbsp;<a href="#t">Top 50</a>&nbsp;&nbsp;<a href="#w">Contributors</a>&nbsp;&nbsp;<a href="#r">References</a>&nbsp;&nbsp;<a href="#l">Links</a>&nbsp;&nbsp;<a href="#z">Contact</a>&nbsp;&nbsp;<a href="hobbies.html">[Up]</a>&nbsp;</nav><hr></blockquote>
+</header>
+<section>
+<h2 id=i>Introduction</h2>
+<p>The computation of the first occurrence of <b>prime gaps</b> of a given (even) size between
+consecutive primes has some theoretical interest&nbsp;<a href="#r1">[1, problem&nbsp;A8]</a>,
+<a href="#r2">[2]</a>. Let <i>p_k</i> be the <i>k</i>-th prime number, i.e., <i>p_1=2</i>,
+<i>p_2=3</i>, <i>p_3=5</i>, ..., and let <i>g_k=p_(k+1)-p_k</i> be the gap between the
+consecutive primes <i>p_k</i> and&nbsp;<i>p_(k+1)</i>. Harald Cramér&nbsp;<a href="#r3">[3]</a>
+conjectured, based on probabilistic ideas, that the large values of <i>g_k</i> grow
+like&nbsp;<i>(log p_k)^2</i>. Our empirical data does not allow us to discriminate between this
+growth rate and, for example, <i>(log&nbsp;pi(p_k))^2</i>, where <i>pi(x)</i> is the usual prime
+counting function (note that <i>pi(p_k)=k</i>). Furthermore, the bounds presented below suggest
+yet another growth rate, namely, that of the square of the so-called
+<a href="http://mathworld.wolfram.com/LambertW-Function.html">Lambert&nbsp;W function</a>. These
+growth rates differ by very slowly growing factors (like <i>log log p_k</i>). Much more data is
+needed to verify empirically which one is closer to the true growth rate.</p>
+<p>Let <i>P(g)</i> be the least prime such that <i>P(g)+g</i> is the smallest prime larger than
+<i>P(g)</i>. The values of <i>P(g)</i> are bounded, for our empirical data, by the functions</p>
+<pre class=a>
+                         0.5                                     0.5
+                  0.5   g                                 0.5   g
+P_min(g) = 0.12  g     e        and    P_max(g) = 30.83  g     e     .
+</pre>
+<p>For large&nbsp;<i>g</i>, there bounds are in accord with a conjecture of Marek
+Wolf&nbsp;<a href="#r4">[4]</a>.</p>
+<h2 class=a id=c>Computational results</h2>
+<p>Our prime gap computations are a by-product of our <a href="goldbach.html">Goldbach conjecture
+verification</a> effort&nbsp;<a href="#r5">[5]</a>.
+We have computed the gaps between all prime numbers smaller than <i>4&middot;10^18</i>, and, so far, double-checked our results up to <i>4&middot;10^17</i>
+(see the <a href="goldbach.html#status">detailed status</a> of this extensive computation). Our
+results agree with whose presented in&nbsp;<a href="#r6">[6]</a>, <a href="#r7">[7]</a>,
+<a href="#r8">[8]</a>, and&nbsp;<a href="#r9">[9]</a>. In this
+<a href="gaps/t0.txt.gz">table [14KiB, compressed with gzip]</a>
+we present the values of <i>P(g)</i> we were able to compute, as well as counts of the number of
+times each gap occurred. The record-holders, i.e., numbers larger than all previous ones of the
+same kind, are clearly marked in the table. The following figure presents a graph with the
+available values of&nbsp;<i>P(g)</i>. The black line represents the lower bound for <i>P(g)</i>
+suggested by Cramér's conjecture.</p>
+<div class=a>
+<img src="gaps/i0.gif" width=923 height=435 alt="Graph of P(g)">
+</div>
+<p>The two kinds of record-holders marked in the table mentioned above correspond to the values of
+<i>P(g)</i> closer to one of the two bounds presented in the introduction. In this figure it can
+be seen that the first occurrence of a prime gap of&nbsp;1132 is abnormally small.</p>
+<p>Let <i>D(x;g)</i> be the relative frequency of occurrence of the gap <i>g</i> for all
+prime numbers not larger than&nbsp;<i>x</i>. The following figure presents a graph of this
+function, computed for our current verification limit of the Goldbach conjecture.</p>
+<div class=a>
+<img src="gaps/i1.gif" width=930 height=375 alt="Graph of D(x;n)">
+</div>
+<p>The approximate exponential decay of <i>D(x;g)</i> is explained in&nbsp;<a href="#r10">[10]</a>.
+It is visible in this figure that the values of <i>D(x;g)</i> when&nbsp;<i>g</i> is a multiple
+of <i>6=2&middot;3</i> (white dots) are larger than those of their neighbors (yellow dots); those
+of the multiples of <i>30=2&middot;3&middot;5</i>, and of <i>210=2&middot;3&middot;5&middot;7</i>, are even larger.</p>
+<section>
+<h3 id=hl>Hardy-Littlewood constants and jumping champions</h3>
+<p>If one assumes the truth of the
+<a href="http://www.utm.edu/research/primes/glossary/PrimeKtupleConjecture.html"><b>prime
+<i>k</i>-tuple conjecture</b></a>&nbsp;<a href="#r11">[11]</a>, it is possible to estimate the
+number of occurrences up to <i>x</i> of a prime gap of&nbsp;<i>g</i>, denoted here by <i>N(x;g)</i>,
+for relatively small values of <i>g</i>&nbsp;<a href="#r5">[5]</a>,&nbsp;<a href="#r12">[12]</a>. With
+the help of <a href="http://zigherzog.net/primes/index.html">Siegfried Herzog</a> we managed to
+compute all relevant constants necessary to do this for all (even) <i>g</i> smaller than&nbsp;214.
+(We double-checked each other's results in full up to <i>g=190</i> and I checked some of
+<a href="http://zigherzog.net/primes/mathconstants/trk.html">Zig's results</a> for larger
+values of&nbsp;<i>g</i>.) The constants, and minimal details about how they can be used to estimate
+<i>N(x;g)</i>, can be found <a href="gaps/t1.txt.gz">here [97KiB, compressed with gzip]</a>.</p>
+<p>It was observed empirically that these estimates of <i>N(x;g)</i> appear to not deviate from
+their true values by more that
+<pre class=a>
+sqrt(2 N(x;g) log log N(x;g))
+</pre>
+(law of the iterated logarithm). Using a tolerance 100 times larger than this, our data suggests
+that:
+<pre class=a>
+N(x;6) is larger  than N(x;30) for x &lt;= 1.74274357320*10^35
+N(x;6) is smaller than N(x;30) for x &gt;= 1.74274357327*10^35
+
+N(x;30) is larger  than N(x;210) for
+  x &lt;= 6.42869106260176003801404998376634178448636748209672
+         30934734000364513469429976733667048809926190112851
+         62815790254884411833280961248151172061805903500614
+         28807728994628470520846144445274265143048582533167
+         857*10^425
+N(x;30) is smaller than N(x;210) for
+  x &gt;= 6.42869106260176003801404998376634178448636748209672
+         30934734000364513469429976733667048809926190112851
+         62815790254884411833280961248151172061805903500614
+         28807728994628470520846144445274265143048582533167
+         861*10^25
+</pre>We expect a change of <a href="http://primes.utm.edu/glossary/page.php?sort=JumpingChampion">jumping
+champion</a>&nbsp;<a href="#r10">[10]</a> inside the intervals delimited by these bounds.</p>
+</section>
+</section>
+<section>
+<h2 class=a id=t>Top 50</h2>
+<p>The following table presents the 50 largest <i>g</i> (prime gaps) found
+so far, with <i>P(g)&lt;4&middot;10^18</i>, either by contributors to this project or by other discoverers
+(those have an * before the discoverer name). Repeated values of <i>g</i> were excluded from this list.</p>
+<table class=repulse>
+<tr class="ac am">
+<th>&nbsp;&nbsp;Rank&nbsp;&nbsp;</th>
+<th>&nbsp;&nbsp;<i>g</i>&nbsp;&nbsp;</th>
+<th>&nbsp;&nbsp;<i>P(g)</i>&nbsp;&nbsp;</th>
+<th>&nbsp;&nbsp;Discoverer&nbsp;&nbsp;</th>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;1&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1476&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1425&nbsp;17282&nbsp;44376&nbsp;99411&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;2&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1454&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3219&nbsp;10718&nbsp;24928&nbsp;71783&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;3&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1442&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;804&nbsp;21283&nbsp;06866&nbsp;77669&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;4&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1418&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3725&nbsp;23553&nbsp;35041&nbsp;01511&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;5&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1416&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3750&nbsp;99252&nbsp;93399&nbsp;78877&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;6&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1410&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2635&nbsp;28193&nbsp;24815&nbsp;39903&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;7&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1400&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3431&nbsp;65779&nbsp;58583&nbsp;78003&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;8&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1398&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2424&nbsp;70872&nbsp;97267&nbsp;67749&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;9&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1392&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1480&nbsp;03203&nbsp;79396&nbsp;34731&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;10&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1390&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3492&nbsp;65766&nbsp;10051&nbsp;61107&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;11&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1388&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2975&nbsp;20552&nbsp;41233&nbsp;01149&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;12&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1386&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3449&nbsp;34008&nbsp;02746&nbsp;51527&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;13&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1380&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1031&nbsp;50183&nbsp;31302&nbsp;43273&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;14&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1374&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2812&nbsp;81423&nbsp;52816&nbsp;09869&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;15&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1370&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;418&nbsp;03264&nbsp;59367&nbsp;12127&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;*&nbsp;D.&nbsp;Knuth&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;16&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1364&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1051&nbsp;14088&nbsp;80512&nbsp;30423&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;17&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1362&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3937&nbsp;45795&nbsp;06462&nbsp;69397&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;18&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1360&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1153&nbsp;27764&nbsp;73035&nbsp;40597&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;19&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1358&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;523&nbsp;25522&nbsp;06146&nbsp;45319&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;20&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1356&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;401&nbsp;42992&nbsp;59991&nbsp;53707&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;*&nbsp;D.&nbsp;Knuth&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;21&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1354&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2805&nbsp;56288&nbsp;34484&nbsp;62853&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;22&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1350&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1180&nbsp;35175&nbsp;22041&nbsp;37089&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;23&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1348&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3754&nbsp;93042&nbsp;77306&nbsp;28273&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;24&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1344&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;753&nbsp;91763&nbsp;53808&nbsp;95597&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;25&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1342&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1578&nbsp;16910&nbsp;61411&nbsp;87727&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;26&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1340&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1954&nbsp;31746&nbsp;71273&nbsp;10787&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;27&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1338&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2927&nbsp;64805&nbsp;72684&nbsp;73633&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;28&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1336&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2221&nbsp;89928&nbsp;82387&nbsp;68093&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;29&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1334&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2722&nbsp;01256&nbsp;97476&nbsp;81653&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;30&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1332&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3103&nbsp;25146&nbsp;45367&nbsp;97599&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;31&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1330&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2918&nbsp;47807&nbsp;68491&nbsp;34103&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;32&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1328&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;352&nbsp;52122&nbsp;34513&nbsp;64323&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;33&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1326&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2075&nbsp;06944&nbsp;41432&nbsp;79153&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;34&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1324&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2937&nbsp;02084&nbsp;97138&nbsp;56977&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;35&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1322&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1106&nbsp;02843&nbsp;61874&nbsp;67937&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;36&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1320&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;605&nbsp;04633&nbsp;00290&nbsp;26447&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;37&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1318&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2216&nbsp;27085&nbsp;98031&nbsp;42601&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;38&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1316&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;2187&nbsp;39466&nbsp;98657&nbsp;44117&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;39&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1314&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1214&nbsp;11964&nbsp;65476&nbsp;13277&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;40&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1312&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1396&nbsp;48771&nbsp;92534&nbsp;03577&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;41&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1310&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1918&nbsp;58679&nbsp;96576&nbsp;17591&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;42&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1308&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;749&nbsp;56545&nbsp;75543&nbsp;71299&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;43&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1306&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;3278&nbsp;01806&nbsp;91024&nbsp;80227&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;44&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1304&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1188&nbsp;13437&nbsp;93823&nbsp;95323&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;45&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1302&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1731&nbsp;08087&nbsp;63942&nbsp;28577&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;46&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1300&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1141&nbsp;04186&nbsp;63848&nbsp;33123&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;47&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1298&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1739&nbsp;01802&nbsp;68170&nbsp;67239&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;48&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1296&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1799&nbsp;23519&nbsp;83799&nbsp;03447&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Christian&nbsp;Kern&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;49&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1294&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;1868&nbsp;32618&nbsp;47640&nbsp;55803&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+</tr>
+<tr>
+<td class="ac tt">&nbsp;&nbsp;50&nbsp;&nbsp;</td>
+<td class="ac tt">&nbsp;&nbsp;1292&nbsp;&nbsp;</td>
+<td class="ar tt">&nbsp;&nbsp;494&nbsp;65339&nbsp;43054&nbsp;48051&nbsp;&nbsp;</td>
+<td class=ac>&nbsp;&nbsp;Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva&nbsp;&nbsp;</td>
+</tr>
+</table>
+</section>
+<section>
+<h2 class=a id=w>Contributors</h2>
+<p>The following table presents some details about the contribution of all (past and present)
+individuals or organizations which donated computing power to this project.</p>
+<table class=repulse>
+<tr class="ac am">
+<th rowspan=2>&nbsp;&nbsp;Name&nbsp;&nbsp;</th>
+<th rowspan=2>&nbsp;&nbsp;Location&nbsp;&nbsp;</th>
+<th rowspan=2>&nbsp;&nbsp;Number&nbsp;of&nbsp;&nbsp;<br>&nbsp;&nbsp;tasks&nbsp;&nbsp;</th>
+<th colspan=2>&nbsp;&nbsp;Number&nbsp;of&nbsp;first&nbsp;(known)&nbsp;occurrences&nbsp;&nbsp;</th>
+</tr>
+<tr class="ac am">
+<th>&nbsp;&nbsp;<a href="goldbach/t0.txt.gz">Minimal&nbsp;Goldbach&nbsp;partitions</a>&nbsp;&nbsp;</th>
+<th>&nbsp;&nbsp;<a href="gaps/t0.txt.gz">Prime&nbsp;gaps</a>&nbsp;&nbsp;</th>
+</tr>
+<tr class=ac>
+<td rowspan=5>&nbsp;&nbsp;<a href="http://www.ieeta.pt/~tos/">Tomás&nbsp;Oliveira&nbsp;e&nbsp;Silva</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;All&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2100920&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;325&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;70&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class="ac cd">
+<td>&nbsp;&nbsp;<a href="http://www.ua.pt/deti/">DETUA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1510546&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;191&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;51&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class="ac cd">
+<td>&nbsp;&nbsp;Home&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;440316&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;11&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;12&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class="ac cd">
+<td>&nbsp;&nbsp;<a href="http://www.nics.tennessee.edu/computing-resources/kraken">Kraken</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;109000&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;4&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class="ac cd">
+<td>&nbsp;&nbsp;<a href="http://wiki.ieeta.pt/wiki/index.php/Main_Page">IEETA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;41058&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;119&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;6&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;Siegfried&nbsp;"Zig"&nbsp;Herzog&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://www.psu.edu/">PSU</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1471605&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;80&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;52&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;Silvio&nbsp;Pardi&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://www.na.infn.it/">INFN</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;869080&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;15&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;9&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;Christian&nbsp;Kern&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;Germany&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;48999&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;3&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;John&nbsp;Fettig&nbsp;&&nbsp;Nahil&nbsp;Sobh&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://www.ncsa.uiuc.edu/">NCSA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;33641&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;João&nbsp;Manuel&nbsp;Rodrigues&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://www.ua.pt/deti/">DETUA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;16072&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;9&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;<a href="http://www.ieeta.pt/~ajst/">António&nbsp;Teixeira</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://wiki.ieeta.pt/wiki/index.php/Main_Page">IEETA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;14995&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;0&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;Carlos&nbsp;Bastos&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://www.ua.pt/deti/">DETUA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;8646&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;11&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;SIAS&nbsp;Group&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://wiki.ieeta.pt/wiki/index.php/Main_Page">IEETA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;7752&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;0&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;Rui&nbsp;Arnaldo&nbsp;Costa&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://wiki.ieeta.pt/wiki/index.php/Main_Page">IEETA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;3847&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;4&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;0&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;<a href="http://www.ieeta.pt/~ap/">Armando&nbsp;Pinho</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://wiki.ieeta.pt/wiki/index.php/Main_Page">IEETA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;3285&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;1&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;<a href="http://www.ieeta.pt/~mos/">Miguel&nbsp;Oliveira&nbsp;e&nbsp;Silva</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;<a href="http://www.ua.pt/deti/">DETUA</a>&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;2659&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;7&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;0&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class=ac>
+<td>&nbsp;&nbsp;Laurent&nbsp;Desnoguès&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;France&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;200&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;0&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;0&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+<tr class="ac cd">
+<td>&nbsp;&nbsp;All&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;All&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;4581701&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;460&nbsp;(0)&nbsp;&nbsp;</td>
+<td>&nbsp;&nbsp;139&nbsp;(0)&nbsp;&nbsp;</td>
+</tr>
+</table>
+<p>This work was partially supported by the National Center for Supercomputing Applications
+and utilized the NCSA Xeon cluster.</p>
+<p>This research was partially supported by an allocation of advanced computing resources
+supported by the National Science Foundation. Part of the computations were performed on Kraken
+(a Cray XT5) at the <a href="http://www.nics.tennessee.edu/">National Institute for Computational Sciences</a>.</p>
+</section>
+<section>
+<h2 class=a id=r>References</h2>
+<div class=ref>
+<table>
+<tr>
+<td class=a id=r1>[1]</td>
+<td class=b>
+<b>Richard K. Guy</b>,
+<i>Unsolved problems in number theory</i>,
+third edition, Springer-Verlag, 2004.
+</td>
+</tr>
+<tr>
+<td class=a id=r2>[2]</td>
+<td class=b>
+<b>Hans Riesel</b>,
+<i>Prime numbers and computer methods for factorization</i>,
+second edition, Birkhäuser, 1994.
+</td>
+</tr>
+<tr>
+<td class=a id=r3>[3]</td>
+<td class=b>
+<b>Harald Cramér</b>,
+<i>On the order of magnitude of the difference between consecutive prime numbers</i>,
+Acta Arithmetica, vol.&nbsp;2, pp.&nbsp;23-46, 1936.
+</td>
+</tr>
+<tr><td class=a id=r4>[4]</td>
+<td class=b>
+<b>Marek Wolf</b>,
+<a href="http://pracownicy.uksw.edu.pl/mwolf/firstocc.ps"><i>First occurrence of a given gap between consecutive primes</i></a>,
+preprint, April&nbsp;1997.
+</td>
+</tr>
+<tr>
+<td class=a id=r5>[5]</td>
+<td class=b>
+<b>Tomás Oliveira e Silva</b>,
+<b>Siegfried Herzog</b>, and
+<b>Silvio Pardi</b>,
+<i>Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4&middot;10^18</i>,
+<a href="http://www.ams.org/mcom/">Mathematics of Computation</a>, vol.&nbsp;83, no.&nbsp;288, pp.&nbsp;2033-2060, July&nbsp;2014
+(published electronically on November&nbsp;18, 2013).
+</td>
+</tr>
+<tr>
+<td class=a id=r6>[6]</td>
+<td class=b>
+<b>Jeff Young</b> and
+<b>Aaron Potler</b>,
+<i>First occurrence prime gaps</i>,
+<a href="http://www.ams.org/mcom/">Mathematics of Computation</a>, vol.&nbsp;52, no.&nbsp;185, pp.&nbsp;221-224, January&nbsp;1989.
+</td>
+</tr>
+<tr>
+<td class=a id=r7>[7]</td>
+<td class=b>
+<b>Thomas R. Nicely</b>,
+<a href="http://www.trnicely.net/gaps/gaps.html"><i>New maximal prime gaps and first occurrences</i></a>,
+<a href="http://www.ams.org/mcom/">Mathematics of Computation</a>, vol.&nbsp;68, no.&nbsp;227, pp.&nbsp;1311-1315, July&nbsp;1999.
+</td>
+</tr>
+<tr>
+<td class=a id=r8>[8]</td>
+<td class=b>
+<b>Thomas R. Nicely</b> and
+<b>Bertil Nyman</b>,
+<a href="http://www.trnicely.net/gaps/gaps2.html"><i>First occurrence of a prime gap of 1000 or greater</i></a> (unpublished).
+</td>
+</tr>
+<tr>
+<td class=a id=r9>[9]</td>
+<td class=b>
+<b>Bertil Nyman</b> and
+<b>Thomas R. Nicely</b>,
+<a href="http://cs.uwaterloo.ca/journals/JIS/VOL6/Nicely/nicely2.pdf"><i>New prime gaps between 10^15 and 5&middot;10^16</i></a>,
+<a href="http://cs.uwaterloo.ca/journals/JIS/">Journal of Integer Sequences</a>, vol.&nbsp;6, no.&nbsp;3, article&nbsp;03.3.1, August&nbsp;2003 (published electronically).
+</td>
+</tr>
+<tr>
+<td class=a id=r10>[10]</td>
+<td class=b>
+<b>Andrew Odlyzko</b>,
+<b>Michael Rubinstein</b>, and
+<b>Marek Wolf</b>,
+<a href="http://www.emis.de/journals/EM/restricted/8/8.2/odlyzko.ps"><i>Jumping champions</i></a>,
+<a href="http://www.emis.de/journals/EM/">Experimental Mathematics</a>, vol.&nbsp;8, no.&nbsp;2, pp.&nbsp;107-118, 1999. (For a layman explanation of the results of this paper, see <b>Ian Stewart</b>, <i>Jumping champions</i>, <a href="http://www.sciam.com/">Scientific American</a>, vol.&nbsp;283, no.&nbsp;6, pp.&nbsp;80-81, December&nbsp;2000.)
+</td>
+</tr>
+<tr>
+<td class=a id=r11>[11]</td>
+<td class=b>
+<b>G. H. Hardy</b> and
+<b>J. E. Littlewood</b>,
+<i>Some problems of `partitio numerorum'; III: on the expression of a number as a sum of primes</i>,
+Acta Mathematica, vol.&nbsp;44, pp.&nbsp;1-70, 1922.
+</td>
+</tr>
+<tr>
+<td class=a id=r12>[12]</td>
+<td class=b>
+<b>Richard P. Brent</b>,
+<i>The distribution of small gaps between sucessive primes</i>,
+<a href="http://www.ams.org/mcom/">Mathematics of Computation</a>, vol.&nbsp;28, no.&nbsp;125, pp.&nbsp;315-324, January&nbsp;1974.
+</td>
+</tr>
+</table>
+</div>
+</section>
+<section>
+<h2 class=a id=l>Additional links</h2>
+<ul>
+<li>Our <a href="goldbach.html">Goldbach conjecture verification</a> page.</li>
+<li>Our <a href="twin_gaps.html">twin prime gaps</a> page.</li>
+<li>MathWorld's <a href="http://mathworld.wolfram.com/k-TupleConjecture.html"><i>k</i>-tuple conjecture</a> page.</li>
+<li>The <a href="http://primerecords.dk/primegaps/gaps20.htm">top-20 prime gaps</a> page.</li>
+</ul>
+</section>
+<hr>
+<footer class=footer id=z>
+<table>
+<tr>
+<td rowspan=2 colspan=3>
+<address>
+Tomás Oliveira e Silva<br>
+Departamento de Eletrónica, Telecomunicações e Informática<br>
+Universidade de Aveiro<br>
+3810-193 AVEIRO<br>
+PORTUGAL
+</address>
+</td>
+<td rowspan=4>
+&nbsp;&nbsp;&nbsp;&nbsp;
+</td>
+<td class=c>
+December 30, 2015
+</td>
+</tr>
+<tr>
+<td class=a rowspan=3>
+<img src="tos_logo.gif" width=125 height=60 alt="My personal logo">
+</td>
+</tr>
+<tr>
+<td class=b>
+Phone: +351-234-370379<br>
+Fax: +351-234-370545
+</td>
+<td>
+&nbsp;&nbsp;&nbsp;&nbsp;
+</td>
+<td class=b style="width: 90%">
+Phone (internal): 23013<br>
+Office: DETI 4.2.37
+</td>
+</tr>
+<tr>
+<td class=b colspan=3>
+E-mail address: <a href="mailto:[email redacted]">[email redacted]</a><br>
+Home page: <a href="https://sweet.ua.pt/tos/">https://sweet.ua.pt/tos/</a>
+</td>
+</tr>
+</table>
+</footer>
+</article>
+</body>
+</html>

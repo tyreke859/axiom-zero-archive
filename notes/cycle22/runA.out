@@ -1,0 +1,33 @@
+seed=fc0eeda8370750d3 M=20000000 threads=8
+d=3 meanDev=-0.21424 seDev=0.00629
+d=4 meanDev=-1.29022 seDev=0.00698
+d=5 meanDev=-1.27196 seDev=0.00772
+d=6 meanDev=-1.38892 seDev=0.00842
+d=7 meanDev=-1.40067 seDev=0.00909
+d=8 meanDev=-1.40910 seDev=0.00971
+d=9 meanDev=-1.40975 seDev=0.01029
+d=10 meanDev=-1.38853 seDev=0.01085
+d=11 meanDev=-1.40913 seDev=0.01137
+d=12 meanDev=-1.41492 seDev=0.01187
+d=13 meanDev=-1.41650 seDev=0.01236
+d=14 meanDev=-1.43594 seDev=0.01282
+d=15 meanDev=-1.43579 seDev=0.01326
+d=16 meanDev=-1.40368 seDev=0.01370
+d=17 meanDev=-1.40570 seDev=0.01412
+d=18 meanDev=-1.42845 seDev=0.01453
+frac2bin=0 n=16739100 meanDev=-1.33333 seDev=0.01304
+frac2bin=1 n=17354800 meanDev=-1.56083 seDev=0.01278
+frac2bin=2 n=16715464 meanDev=-1.49109 seDev=0.01279
+frac2bin=3 n=15811571 meanDev=-1.22888 seDev=0.01315
+frac2bin=4 n=15214865 meanDev=-1.49573 seDev=0.01362
+frac2bin=5 n=15838815 meanDev=-1.50261 seDev=0.01337
+frac2bin=6 n=16550204 meanDev=-1.25380 seDev=0.01308
+frac2bin=7 n=16890941 meanDev=-1.44065 seDev=0.01291
+frac2bin=8 n=16051756 meanDev=-1.47324 seDev=0.01315
+frac2bin=9 n=15374100 meanDev=-1.37394 seDev=0.01363
+frac2bin=10 n=15870270 meanDev=-1.44039 seDev=0.01343
+frac2bin=11 n=16575047 meanDev=-1.42760 seDev=0.01311
+frac2bin=12 n=17059439 meanDev=-1.30538 seDev=0.01296
+frac2bin=13 n=16355192 meanDev=-1.48393 seDev=0.01308
+frac2bin=14 n=15573309 meanDev=-1.46630 seDev=0.01345
+frac2bin=15 n=16025127 meanDev=-1.30240 seDev=0.01330

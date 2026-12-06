@@ -1,0 +1,20 @@
+
+== PR unweighted: full p=1.20e-04 z=2.79
+  log(SGC/null) per stereo aa: {'R': -0.601, 'I': -0.785, 'H': -0.728, 'F': -2.693, 'W': -0.712, 'Y': 0.204}
+  mean log ratio stereo=-0.886 vs all-20 mean=-0.748; fraction of all 38760 6-sets with mean <= stereo: 0.295
+  fix stereo set, permute other 14: p=4.50e-05 z=2.80; random-6-set controls z: median 2.52, range 2.00-3.62, frac >= stereo z 0.19
+
+== PR FH-weighted: full p=0.00e+00 z=3.70
+  log(SGC/null) per stereo aa: {'R': -0.805, 'I': -2.086, 'H': -0.96, 'F': -2.867, 'W': -0.661, 'Y': 0.361}
+  mean log ratio stereo=-1.170 vs all-20 mean=-1.333; fraction of all 38760 6-sets with mean <= stereo: 0.696
+  fix stereo set, permute other 14: p=0.00e+00 z=3.72; random-6-set controls z: median 3.37, range 2.62-4.54, frac >= stereo z 0.18
+
+== KD unweighted: full p=7.68e-03 z=2.30
+  log(SGC/null) per stereo aa: {'R': 0.244, 'I': 0.17, 'H': -0.912, 'F': -1.331, 'W': -0.558, 'Y': -0.871}
+  mean log ratio stereo=-0.543 vs all-20 mean=-0.486; fraction of all 38760 6-sets with mean <= stereo: 0.345
+  fix stereo set, permute other 14: p=1.12e-03 z=2.81; random-6-set controls z: median 2.43, range 1.53-3.53, frac >= stereo z 0.17
+
+== KD FH-weighted: full p=1.15e-04 z=3.69
+  log(SGC/null) per stereo aa: {'R': 0.013, 'I': -0.698, 'H': -2.139, 'F': -1.819, 'W': -0.511, 'Y': -1.021}
+  mean log ratio stereo=-1.029 vs all-20 mean=-1.138; fraction of all 38760 6-sets with mean <= stereo: 0.663
+  fix stereo set, permute other 14: p=3.10e-04 z=3.35; random-6-set controls z: median 3.41, range 2.36-4.31, frac >= stereo z 0.56

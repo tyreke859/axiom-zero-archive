@@ -1,0 +1,22 @@
+tips hit by >1 BAS species (averaged): 4
+with sequence data (Bases>0): 557
+{'Rodentia': 250, 'Chiroptera': 77, 'Carnivora': 53, 'Eulipotyphla': 38, 'Primates': 26, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Cetartiodactyla': 20, 'Lagomorpha': 11, 'Didelphimorphia': 11, 'Afrosoricida': 10, 'Peramelemorphia': 8}
+Carnivora: n=53 fams=13 slope 0.768±0.033 -> +family 0.779±0.037
+              n     Mmed    res
+fam                            
+Herpestidae   3    611.0 -0.012
+Mephitidae    1    624.0 -0.089
+Eupleridae    1   2260.0 -0.035
+Viverridae    4   2585.0 -0.115
+Mustelidae   11   2950.0  0.140
+Procyonidae   6   3006.5 -0.092
+Nandiniidae   1   4270.0 -0.271
+Canidae       9   4440.0  0.059
+Ailuridae     1   5740.0 -0.362
+Hyaenidae     2  21200.0 -0.111
+Felidae      10  23850.0 -0.050
+Phocidae      3  54000.0  0.218
+Ursidae       1  66957.0 -0.198
+Rodentia: n=250 fams=22 slope 0.652±0.014 -> +family 0.687±0.020
+Chiroptera: n=77 fams=11 slope 0.741±0.036 -> +family 0.738±0.047
+Primates: n=26 fams=11 slope 0.784±0.041 -> +family 0.786±0.088

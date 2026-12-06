@@ -1,0 +1,79 @@
+2020 | ( g−2 ) anomalies and neutrino mass | https://doi.org/10.1103/physrevd.102.075005
+2020 | A two-loop induced neutrino mass model, dark matter, and LFV processes ℓ → ℓγ, and μe → ee in a hidden local U(1) symmetry | https://doi.org/10.1016/j.nuclphysb.2020.115236
+2020 | Determination of the fine-structure constant with an accuracy of 81 parts per trillion | https://doi.org/10.1038/s41586-020-2964-7
+2020 | Fine-Structure Constant Connects the Polarizability of Atoms and Vacuum | https://doi.org/10.48550/arxiv.2007.02992
+2020 | Low scale U(1)X gauge symmetry as an origin of dark matter, neutrino mass and flavour anomalies | https://doi.org/10.1007/jhep12(2020)052
+2020 | Minimal model for the fermion flavor structure, mass hierarchy, dark matter, leptogenesis, and the electron and muon anomalous magnetic moments | https://doi.org/10.1103/physrevd.102.055002
+2020 | Muon and electron g − 2 and the origin of the fermion mass hierarchy | https://doi.org/10.1093/ptep/ptaa098
+2020 | Muon and electron g-2 and the origin of the fermion mass hierarchy | None
+2020 | Non-standard interactions in radiative neutrino mass models | https://doi.org/10.1007/jhep03(2020)006
+2020 | Nonrelativistic energies and fine-structure splittings for the Rydberg P states of lithium | https://doi.org/10.1103/physreva.102.052815
+2020 | Standard model of particle physics tested by the fine-structure constant | https://doi.org/10.1038/d41586-020-03314-0
+2021 | Calculation of the Fine Structure Constant derived from Principle Theory. | https://doi.org/10.21203/rs.3.rs-696488/v1
+2021 | Calculation of the Fine Structure Constant derived from Principle Theory. | https://doi.org/10.21203/rs.3.rs-696488/v2
+2021 | Deuteron-to-Proton Mass Ratio from Simultaneous Measurement of the Cyclotron Frequencies of H2+ and D+ | https://doi.org/10.1103/physrevlett.127.243001
+2021 | Electron and muon g − 2, radiative neutrino mass, and ℓ′ → ℓγ in a U(1)− model | https://doi.org/10.1016/j.nuclphysb.2021.115314
+2021 | Estimation of an absolute theoretical value of the Sommerfeld’s fine structure constant in the electron–proton capture process | https://doi.org/10.1140/epjd/s10053-021-00253-x
+2021 | Fermion mass hierarchies from vectorlike families with an extended 2HDM and a possible explanation for the electron and muon anomalous magnetic moments | https://doi.org/10.1103/physrevd.103.115024
+2021 | Fermion mass hierarchy and g − 2 anomalies in an extended 3HDM Model | https://doi.org/10.1007/jhep10(2021)036
+2021 | Fine-Structure Constant Connects Electronic Polarizability and Geometric van-der-Waals Radius of Atoms | https://doi.org/10.1021/acs.jpclett.1c02461
+2021 | Implications of the Muon g-2 result on the flavour structure of the lepton mass matrix | https://doi.org/10.1140/epjc/s10052-021-09741-1
+2021 | Neutrino mass models by the 1000s! | https://doi.org/10.1088/1742-6596/2156/1/012001
+2021 | One colorful resolution to the neutrino mass generation, three lepton flavor universality anomalies, and the Cabibbo angle anomaly | https://doi.org/10.1007/jhep09(2021)043
+2021 | Probing the Time Variation of a Fine Structure Constant Using Galaxy Clusters and the Quintessence Model | https://doi.org/10.3847/1538-4357/ac2150
+2021 | Radiative lepton mass and muon g − 2 with suppressed lepton flavor and CP violations | https://doi.org/10.1007/jhep08(2021)043
+2021 | The AME 2020 atomic mass evaluation (I). Evaluation of input data, and adjustment procedures* | https://doi.org/10.1088/1674-1137/abddb0
+2021 | Xenon1T excess from electron recoils of non-relativistic Dark Matter | https://doi.org/10.1016/j.physletb.2021.136310
+2022 | $W$ boson mass shift, dark matter and $(g-2)_\ell$ in a scotogenic-Zee model | https://doi.org/10.48550/arxiv.2205.02217
+2022 | A flavor-inspired radiative neutrino mass model | https://doi.org/10.1007/jhep08(2022)270
+2022 | A model of vector-like leptons for the muon $$g-2$$ and the W boson mass | https://doi.org/10.1140/epjc/s10052-022-10635-z
+2022 | A roadmap for universal high-mass matter-wave interferometry | https://doi.org/10.1116/5.0080940
+2022 | Atom interferometer with Bose-Einstein Condensate : toward a determination of fine-structure constant α | https://doi.org/10.70675/10178c6fz2650z4d1fza0cdz4a550abab0ac
+2022 | Constraining a possible time-variation of the speed of light along with the fine-structure constant using strong gravitational lensing and Type Ia supernovae observations | https://doi.org/10.1088/1475-7516/2022/08/062
+2022 | Dark Matter and (g - 2)μ,ein radiative Dirac neutrino mass models | https://doi.org/10.1088/1475-7516/2022/08/076
+2022 | Dark sector as origin of light lepton mass and its phenomenology | https://doi.org/10.1007/jhep05(2022)070
+2022 | Effective comparison of neutrino-mass models | https://doi.org/10.1103/physrevd.105.115041
+2022 | Highly Accurate Relations between the Fine Structure Constant and Particle Masses, with Application to Its Cosmological Measurement | https://doi.org/10.4236/jmp.2022.135038
+2022 | Implications of W-Boson Mass Anomaly for Atomic Parity Violation | https://doi.org/10.3390/atoms10040149
+2022 | Magnetic moments of leptons, charged lepton flavor violations and dark matter phenomenology of a minimal radiative Dirac neutrino mass model | https://doi.org/10.1007/jhep08(2022)202
+2022 | Marriage between neutrino mass and flavor anomalies | https://doi.org/10.1103/physrevd.106.055003
+2022 | Non-standard interactions in radiative neutrino mass models | https://doi.org/10.1007/jhep03%282020%29006
+2022 | Possible Relations of Cosmic Microwave Background with Gravity and Fine-Structure Constant | https://doi.org/10.4236/jmp.2022.137058
+2022 | Standard model anomalies: lepton flavour non-universality, g − 2 and W-mass | https://doi.org/10.1007/jhep08(2022)125
+2022 | Type II Dirac seesaw with observable ΔNeff in the light of W-mass anomaly | https://doi.org/10.1016/j.physletb.2022.137297
+2022 | Unified explanation of the anomalies in semileptonic B decays and the W mass | https://doi.org/10.1103/physrevd.106.033005
+2022 | Universal inverse seesaw mechanism as a source of the SM fermion mass hierarchy | https://doi.org/10.1140/epjc/s10052-022-10011-x
+2023 | Fermion mass hierarchy in an extended left-right symmetric model | https://doi.org/10.1007/jhep12(2023)075
+2023 | Gauged L − L − L symmetry, fourth generation, neutrino mass and dark matter | https://doi.org/10.1016/j.physletb.2023.138011
+2023 | Lepton $$g-2$$ and W-boson mass anomalies in the DFSZ axion model | https://doi.org/10.1140/epjc/s10052-023-12195-2
+2023 | Minimal Zee model for lepton g − 2 and W -mass shifts | https://doi.org/10.1103/physrevd.107.055034
+2023 | Quantum gravity constraints on fine structure constant from GUP in braneworlds | https://doi.org/10.1140/epjc/s10052-023-11515-w
+2023 | Recoil frequency measurement with ppb-level uncertainty by Li6 atom interferometer | https://doi.org/10.1103/physrevresearch.5.023052
+2023 | The links of 137 to the fine structure constant, Planck length, Coulomb and gravitational constants, and mass ratios of elementary particles | https://doi.org/10.21203/rs.3.rs-2693719/v1
+2023 | W boson mass shift, dark matter, and (g−2)ℓ in a scotogenic-Zee model | https://doi.org/10.1103/physrevd.107.015002
+2024 | A common framework for fermion mass hierarchy, leptogenesis and dark matter | https://doi.org/10.1007/jhep08(2024)235
+2024 | Atom interferometry using frequency comb and progress on atomic recoil measurement | https://doi.org/10.70675/188da9b9za4d6z40a5z8cadzef015fb2e576
+2024 | Effective Interactions for the SM Fermion Mass Hierarchy and their Possible UV Realization | https://doi.org/10.1093/ptep/ptae162
+2024 | JWST Observations Constrain the Time Evolution of Fine Structure Constants and Dark Energy-electromagnetic Coupling | https://doi.org/10.1088/1674-4527/ad9198
+2024 | Measurement of the W-Boson Mass with the ATLAS Detector at the LHC | https://doi.org/10.70675/e8dff9d6zdacbz4341zb5b9zd011cf6d021e
+2024 | Neutrino mass and nature through its mediation in atomic clock interference | https://doi.org/10.1116/5.0169613
+2024 | On the Fermi Gas, the Sommerfeld Fine Structure Constant, and the Electron–Electron Scattering in Conductors | https://doi.org/10.1007/s13538-024-01611-x
+2024 | Precision Measurement of the n=2 Triplet P J=1 to J=0 Fine Structure of Atomic Helium Using Frequency-Offset Separated Oscillatory Fields | https://doi.org/10.1103/physrevlett.132.163001
+2024 | Quantum Field Theory for Multipolar Composite Bosons with Mass Defect and Relativistic Corrections | https://doi.org/10.1103/prxquantum.5.020322
+2024 | Semivisible dark photon in a model with vectorlike leptons for the ( g − 2 ) e , μ and W -boson mass anomalies | https://doi.org/10.1103/physrevd.109.015031
+2024 | Single-photon large-momentum-transfer atom interferometry scheme for Sr or Yb atoms with application to determining the fine-structure constant | https://doi.org/10.1103/physreva.110.053309
+2024 | The impact of the X17 boson on particle physics anomalies: Muon anomalous magnetic moment, Lamb shift and W mass | https://doi.org/10.1016/j.dark.2024.101748
+2024 | Top-quark FCNC decays, LFVs, lepton g − 2, and W mass anomaly with inert charged Higgses | https://doi.org/10.1088/1361-6471/ad560e
+2025 | Desirability of Reduced Mass Concept, Conflicting CODATA Values of Some Constants: Variants of Fine Structure Constant and Rydberg Constant Equations | https://doi.org/10.9734/ajr2p/2025/v9i1180
+2025 | Exploring the null results in the direct detection experiments, (g − 2)ℓ and neutrino mass in an extended $$ \textrm{U}{(1)}_{L_{\mu }-{L}_{\tau }} $$ model constrained through the Z → ℓ+ℓ− decays | https://doi.org/10.1007/jhep12(2025)075
+2025 | General relativistic center-of-mass coordinates for composite quantum particles | https://doi.org/10.1103/physrevd.111.064005
+2025 | Multi-Configuration Dirac–Hartree–Fock Calculations of Pr9+ and Nd10+: Configuration Resolution and Probing Fine-Structure Constant Variation | https://doi.org/10.3390/atoms13060054
+2025 | Neutrinoless double beta decay from scalar leptoquarks: interplay with neutrino mass and flavor physics | https://doi.org/10.1007/jhep01(2025)004
+2025 | The Fine-Structure Constant in the Bivector Standard Model | https://doi.org/10.3390/axioms14110841
+2025 | The fine structure constant: a review of measurement results and possible space-time variations | https://doi.org/10.32446/0368-1025it.2025-2-5-12
+2026 | A Conditional Structural Derivation of the Fine-Structure Constant from Neutral Codimension-Two Holonomy Capacity | https://doi.org/10.3390/sym18091418
+2026 | Constraining the new contributions to electron g − 2 in a radiative neutrino mass model | https://doi.org/10.1103/ptm1-rmsm
+2026 | On the relativistic and semiclassical origin of the fine-structure constant | https://doi.org/10.1209/0295-5075/ae746a
+2026 | Solid Angle and the Fine-Structure Constant: A Geometric View of Hydrogen Length Scales | https://doi.org/10.4236/jmp.2026.178041
+== 10.1038/s41586-020-2964-7 W3109247367
+== 10.1126/science.aap7706 W2798096064

@@ -1,0 +1,33 @@
+total table rows: 538
+1(a). AI standalone                    n= 61 {'incorrect': 10, 'unverified': 9, 'full': 19, 'partial': 23}
+1(b). AI alongside literature          n= 25 {'partial': 10, 'full': 15}
+1(c). AI building on literature        n= 38 {'partial': 24, 'full': 14}
+1(d). AI collaborating with humans     n=132 {'?': 132}
+2(a). Literature search                n= 84 {'partial': 41, 'full': 40, 'incorrect': 3}
+2(b). Formalization                    n=185 {'?': 185}
+2(c). Rewriting                        n= 10 {'full': 7, 'partial': 3}
+2(d). Computation                      n=  3 {'?': 3}
+1(a) distinct problems with full solution: 18 ['38', '90', '125', '205', '457', '619', '694', '741', '960', '987', '990', '1014', '1051', '1091', '1141', '1196', '1202', '1217']
+1(b) full distinct: 14
+1(c) full distinct: 13
+1(d) full distinct: 0
+1(a) full outcomes text: Counter({'🟢 Full solution': 13, '🟢 Full solution (Lean)': 6})
+38 proved (Lean) no ['number theory']
+90 disproved (Lean) $500 ['geometry', 'distances']
+125 disproved (Lean) no ['number theory', 'base representations']
+205 disproved (Lean) no ['number theory']
+457 proved (Lean) no ['number theory']
+619 solved (Lean) no ['graph theory']
+694 solved (Lean) no ['number theory']
+741 solved (Lean) no ['additive combinatorics']
+960 disproved no ['geometry']
+987 proved (Lean) no ['analysis', 'discrepancy']
+990 disproved (Lean) no ['analysis']
+1014 proved (Lean) no ['graph theory', 'ramsey theory']
+1051 proved (Lean) no ['irrationality']
+1091 solved no ['chromatic number', 'graph theory']
+1141 disproved (Lean) no ['number theory', 'primes']
+1196 proved (Lean) no ['number theory', 'primitive sets']
+1202 solved no ['number theory', 'primes']
+1217 proved no ['number theory', 'divisors', 'primitive sets']
+Counter({'proved': 7, 'disproved': 6, 'solved': 5})

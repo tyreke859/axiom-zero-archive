@@ -1,0 +1,8 @@
+A=0.0 tau=0.5 steps=40000 M=1201: <W>=2.9531 dF=-0.0000 Sigma=2.9531 tau*Sigma=1.477 tau*(W-ln2)=1.130 P(right)=0.5000 | stage tau*Sigma: 0.643 0.000 0.819 0.014 | stage W: 13.639 0.000 -10.685 0.000
+A=0.0 tau=1.0 steps=40000 M=1201: <W>=1.4877 dF=-0.0000 Sigma=1.4877 tau*Sigma=1.488 tau*(W-ln2)=0.795 P(right)=0.5000 | stage tau*Sigma: 0.692 0.000 0.791 0.004 | stage W: 13.044 0.000 -11.556 0.000
+A=0.0 tau=2.0 steps=40000 M=1201: <W>=0.7469 dF=-0.0000 Sigma=0.7469 tau*Sigma=1.494 tau*(W-ln2)=0.107 P(right)=0.5000 | stage tau*Sigma: 0.720 0.000 0.772 0.002 | stage W: 12.712 0.000 -11.965 0.000
+A=0.0 tau=4.0 steps=40000 M=1201: <W>=0.3754 dF=-0.0000 Sigma=0.3754 tau*Sigma=1.501 tau*(W-ln2)=-1.271 P(right)=0.5000 | stage tau*Sigma: 0.737 0.000 0.763 0.001 | stage W: 12.536 0.000 -12.161 0.000
+A=0.0 tau=8.0 steps=40000 M=1201: <W>=0.1893 dF=-0.0000 Sigma=0.1893 tau*Sigma=1.515 tau*(W-ln2)=-4.031 P(right)=0.5000 | stage tau*Sigma: 0.751 0.000 0.764 0.000 | stage W: 12.446 0.000 -12.257 0.000
+A=0.0 tau=16.0 steps=40000 M=1201: <W>=0.0962 dF=-0.0000 Sigma=0.0962 tau*Sigma=1.540 tau*(W-ln2)=-9.551 P(right)=0.5000 | stage tau*Sigma: 0.766 0.000 0.773 0.000 | stage W: 12.400 0.000 -12.304 0.000
+A=0.0 tau=32.0 steps=40000 M=1201: <W>=0.0497 dF=-0.0000 Sigma=0.0497 tau*Sigma=1.589 tau*(W-ln2)=-20.592 P(right)=0.5000 | stage tau*Sigma: 0.793 0.000 0.796 0.000 | stage W: 12.377 0.000 -12.327 0.000
+A=0.0 tau=64.0 steps=40000 M=1201: <W>=0.0264 dF=-0.0000 Sigma=0.0264 tau*Sigma=1.687 tau*(W-ln2)=-42.674 P(right)=0.5000 | stage tau*Sigma: 0.843 0.000 0.844 0.000 | stage W: 12.365 0.000 -12.339 0.000

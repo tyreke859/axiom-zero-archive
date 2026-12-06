@@ -1,0 +1,22 @@
+alpha=5/3, D=6, MAD vs start phase s (log10 a):
+11.0 0.041048
+11.2 0.022859
+11.4 0.029323
+11.55 0.032315
+11.7 0.037731
+11.9 0.040432
+12.0 0.041048
+alpha 1.5 D 3 min 0.0154 max 0.0314 mean 0.0263
+alpha 1.5 D 6 min 0.0154 max 0.0314 mean 0.0263
+alpha 1.5 D 12.0 min 0.0154 max 0.0314 mean 0.0263
+alpha 1.667 D 3 min 0.0207 max 0.0412 mean 0.0346
+alpha 1.667 D 6 min 0.0207 max 0.0412 mean 0.0346
+alpha 1.667 D 12.0 min 0.0207 max 0.0412 mean 0.0346
+alpha 2 D 3 min 0.0304 max 0.0594 mean 0.0502
+alpha 2 D 6 min 0.0304 max 0.0594 mean 0.0502
+alpha 2 D 12.0 min 0.0304 max 0.0594 mean 0.0502
+alpha=5/3 aligned vs D+0.5 span:
+1.5 0.049805
+3.5 0.041416
+6.5 0.041052
+12.5 0.041048

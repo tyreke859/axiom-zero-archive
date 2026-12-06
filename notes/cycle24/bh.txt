@@ -1,0 +1,923 @@
+                                                                                                     J. Appl. Prob. 55, 353–367 (2018)
+                                                                                                               doi:10.1017/jpr.2018.23
+                                                                                                     © Applied Probability Trust 2018
+
+
+             ON THE SIGNIFICANDS OF UNIFORM
+             RANDOM VARIABLES
+
+                    ARNO BERGER ∗ ∗∗ and
+                    ISAAC TWELVES,∗ ∗∗∗ University of Alberta
+
+
+                                                                         Abstract
+                        For all α > 0 and real random variables X, we establish sharp bounds for the smallest
+                        and the largest deviation of αX from the logarithmic distribution also known as Benford’s
+                        law. In the case of uniform X, the value of the smallest possible deviation is determined
+                        explicitly. Our elementary calculation puts into perspective the recurring claims that a
+                        random variable conforms to Benford’s law, at least approximately, whenever it has large
+                        spread.
+                        Keywords: Signiﬁcand; Benford random variable; Kolmogorov distance; spread; uniform
+                        random variable
+                        2010 Mathematics Subject Classiﬁcation: Primary 60E15;
+                                                                Secondary 62E15; 97F50
+
+                                                                   1. Introduction
+                 For every nonzero real number x, denote by S(x) the (decimal) signiﬁcand of x, i.e. S(x)
+             is the unique number in S := [1, 10) satisfying |x| = S(x) × 10k with a (necessarily unique)
+             integer k; for convenience, let S(0) = 0. A real-valued random variable X is Benford (base 10) if
+
+                                                     P{S(X) ≤ s} = log s              for all s ∈ S;                                     (1.1)
+             here and throughout, log denotes the decimal logarithm. Benford random variables represent
+             one major pathway into the study of Benford’s law, an intriguing, multi-faceted phenomenon
+             that attracts interest from a wide range of disciplines; see, for example, [3] for an introduction,
+             and [7] for a panorama of recent work. Note that if X is Benford, and D1 (X) denotes the
+             leading (decimal) digit of X, then
+
+                                                                          d +1
+                                           P{D1 (X) = d} = log                        for all d = 1, . . . , 9.                          (1.2)
+                                                                            d
+             Though the validity of this ﬁrst-digit law is also sometimes referred to as Benford’s law, (1.2)
+             is clearly weaker than (1.1), and it turns out to be much less amenable to a fruitful analysis;
+             see, for example, [3] and [8].
+                While few random variables are Benford, many more may be perceived as being close to
+             satisfying (1.1). So compelling is this perception that it has spawned a considerable literature;
+             see, for example, [1], [5]–[7], and [9] and the references therein. One particularly popular line
+             of thinking in this regard suggests that if a random variable X has, in one sense or another,
+
+             Received 13 January 2017; revision received 22 December 2017.
+             ∗ Postal address: Mathematical and Statistical Sciences, University of Alberta, Edmonton, AB, T6G 2G1, Canada.
+             ∗∗ Email address: [email redacted]
+             ∗∗∗ Email address: [email redacted]
+
+
+                                                                            353
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             354                                                                                       A. BERGER AND I. TWELVES
+
+
+             ‘large spread’ then, under mild regularity assumptions, it will nearly satisfy (1.1) in that the
+             deviation
+                                       X := sup |P{S(X) ≤ s} − log s| ∈ [0, 1]                         (1.3)
+                                                            s∈S
+             will be small. As documented in [2], quantitative results in this spirit can be traced back at least
+             to [4, pp. 61–64]. Though suggestive and mathematically correct, such results provide little
+             real insight into Benford’s law, especially its ubiquity throughout the sciences. In particular, the
+             catchy conclusion that ‘large spread implies Benford’s law’ is not only unsuitable for back-of-
+             the-envelope explanations of that phenomenon; taken literally, it is in fact wrong for virtually
+             every notion of large spread. Note also that, in statistical parlance, X is simply the Kolmogorov
+             (or uniform) distance between S(X) and S(Y ) for any Benford random variable Y . To illustrate
+             X with a concrete example, consider a real-valued random variable X with
+                                                ⎧
+                                                ⎪           x−1
+                                                ⎨log x −           log e if 1 ≤ x < 10,
+                                  P{X ≤ x} =                −
+                                                              x
+                                                ⎪
+                                                ⎩1 −
+                                                       100     x
+                                                                 log e     if 10 ≤ x < 100.
+                                                          10x
+             Since X is Benford, X = 0 and indeed αX = 0 for all α > 0. By contrast, if, for instance, Xσ
+             is log-normal with parameters (0, σ 2 ) then Xσ is not Benford. Still, it can be proved that
+
+                                                 0 < Xσ < 13 e−2π σ (log e)
+                                                                          2 2         2
+                                                                                          for all σ ≥ 1,
+             which shows Xσ to be quite small even for moderate σ .
+                The aim of this paper is to substantiate the reservations expressed earlier through sharp
+             quantitative results that extend and complement [2]. Speciﬁcally, in Section 3 we show that
+             for many familiar ensembles of random variables, including all uniform, exponential, and
+             normal X, the quantity X is bounded below by a positive constant, no matter how large the
+             ‘spread’ of X. In Sections 4 and 5 we then focus on the case of uniform X. In our main
+             result, Theorem 5.1 below, we explicitly identify the largest δ > 0 such that X ≥ δ for every
+             uniform X.
+
+                                                         2. Probabilistic preliminaries
+                All random variables in this paper are understood to be real-valued. Given a random
+             variable X, denote by FS(X) the distribution function of S(X) on S, i.e.
+                                                  FS(X) (s) = P{S(X) ≤ s} for all s ∈ S.
+             For any two random variables X, Y , let
+                                              δX,Y (s) = FS(X) (s) − FS(Y ) (s)              for all s ∈ S,
+                         −                           +
+             as well as δX,Y := − inf s∈S δX,Y (s), δX,Y := sups∈S δX,Y (s), and also
+                                                           −      +                                       −      +
+                             X,Y := sup |δX,Y (s)| = max{δX,Y , δX,Y },                         X,Y := δX,Y + δX,Y .
+                                           s∈S
+
+             Note that the function δX,Y is right-continuous with left limits (càdlàg); hence, δX,Y (s−) :=
+                                                                                               −     +
+             limε↓0 δX,Y (s − ε) exists for all 1 < s ≤ 10, and δX,Y (10−) = 0. Clearly, δX,Y     , δX,Y are
+             nonnegative, and 0 ≤ X,Y ≤ X,Y ≤ 1. The quantity X,Y , in particular, is useful for the
+             purpose of this paper since, as the following elementary observations show, it controls how
+             much X,Y may vary under scaling.
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                355
+
+
+             Lemma 2.1. Let X, Y be random variables. Then, for every α > 0,
+                 (i) αX,αY ≤ X,Y + |P{X = 0} − P{Y = 0}|;
+                (ii) αX,αY ≥ 21 X,Y − 21 |P{X = 0} − P{Y = 0}|.
+                Proof. Since S(10x) = S(x) for all x ∈ R, and both assertions are clearly correct for α = 1,
+             we can assume that 1 < α < 10. Also, let c = P{X = 0}−P{Y = 0} for convenience. Observe
+             that
+                                ⎧                                        
+                                ⎪
+                                ⎪                      10s             10
+                                ⎨P{X = 0} + FS(X)            − FS(X)      −     if 1 ≤ s < α,
+                   FS(αX) (s) =                       α            α                                (2.1)
+                                ⎪
+                                ⎪            s              10
+                                ⎩1 + FS(X)       − FS(X)       −                if α ≤ s < 10.
+                                             α               α
+             Therefore, for every 1 ≤ s < α,
+                                                                                                          
+                                                                                 10s                     10
+                                              δαX,αY (s) = c + δX,Y                        − δX,Y           − .                          (2.2)
+                                                                                  α                      α
+                                            −                              +
+             Since inf 1<s≤10 δX,Y (s−) = −δX,Y and sup1<s≤10 δX,Y (s−) = δX,Y by the right-continuity of
+             δX,Y , (2.2) implies that
+                                                −      +                         −      +
+                                        −|c| − δX,Y − δX,Y ≤ δαX,αY (s) ≤ |c| + δX,Y + δX,Y .                                            (2.3)
+
+             Similarly, for every α ≤ s < 10,
+                                                                        
+                                                           s           10      +      −
+                                        δαX,αY (s) = δX,Y     − δX,Y      − ≤ δX,Y + δX,Y ,
+                                                           α           α
+                                       −         +
+             but also δαX,αY (s) ≥ −δX,Y    − δX,Y   . Together with (2.3), this establishes (i).
+                                                                                        +
+                To prove (ii), pick a sequence (sn+ ) in S such that δX,Y (sn+ ) → δX,Y    ; assume without loss
+             of generality (w.l.o.g.) that (sn+ ) is monotone and limn→∞ sn+ = s + for some 1 ≤ s + ≤ 10.
+             Observe that if 1 < s + < 10/α then α < αsn+ < 10 for all sufﬁciently large n, and
+                                                                                    
+                                                                               10
+                                        δαX,αY (αsn+ ) = δX,Y (sn+ ) − δX,Y       − ,
+                                                                                α
+             which, in turn, leads to                                                             
+                                                                  +                            10
+                                                        αX,αY ≥ δX,Y − δX,Y                      − .                                    (2.4)
+                                                                                               α
+             Similarly, if 10/α < s + < 10 then 1 < αsn+ /10 < α for all sufﬁciently large n. In this case
+                                            +                                   
+                                             αsn                              10
+                                    δαX,αY         = c + δX,Y (sn+ ) − δX,Y      −
+                                              10                              α
+             and, hence,                                                                              
+                                                                   +                               10
+                                                     αX,αY ≥ c + δX,Y − δX,Y                         − .                                (2.5)
+                                                                                                   α
+             In a completely similar way, the remaining cases s + = 1, s + = 10/α, and s + = 10 all yield
+             either (2.4) or (2.5).
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             356                                                                                       A. BERGER AND I. TWELVES
+
+                                                                                  −
+                 Next pick a monotone sequence (sn− ) in S with δX,Y (sn− ) → −δX,Y  , and let s − = limn→∞ sn− .
+                                    −
+             If, for instance, 1 < s < 10/α then
+                                                                    
+                                                                10
+                          δαX,αY (αsn− ) = δX,Y (sn− ) − δX,Y      −     for all sufﬁciently large n,
+                                                                α
+
+             which, in turn, implies that
+                                                                                                
+                                                                  −                          10
+                                                        αX,αY ≥ δX,Y + δX,Y                    − .                                      (2.6)
+                                                                                             α
+
+             Completely analogous arguments show that every other possible value of s − either leads to
+             (2.6) as well, or else yields
+                                                                          
+                                                          −            10
+                                           αX,αY ≥ −c + δX,Y + δX,Y      − .                     (2.7)
+                                                                       α
+                                                                           −      +
+             Adding (2.4) or (2.5) to (2.6) or (2.7) shows that 2αX,αY ≥ δX,Y + δX,Y − |c|.                                                 
+                The following examples illustrate Lemma 2.1. In particular, they show that neither inequality
+             can be improved in general without further assumptions on X and Y .
+             Example 2.1. (i) Let X and Y be uniform random variables on [0, 1] and [0, 3], respectively.
+             Then FS(X) (s) = 19 (s − 1) for all s ∈ S, and
+                                                                  
+                                                                      27 (s − 1)       if 1 ≤ s < 3,
+                                                                      10
+                                                 FS(Y ) (s) =
+                                                                      27 (s + 17)      if 3 ≤ s < 10,
+                                                                      1
+
+
+                       +             −
+             hence, δX,Y  = 0 and δX,Y   = −δX,Y (3) = 1427 = X,Y = X,Y , showing that equality may hold
+             in Lemma 2.1(i) for some α > 0. A short calculation conﬁrms that αX,αY = X,Y precisely
+             if, for some integer k, either α = 10k or α = 13 × 10k .
+                 On the other hand,
+                                                                           
+                              2
+                                (s − 1)      if 1 ≤ s < 5,                    20
+                                                                                 (s − 1)  if 1 ≤ s < 23 ,
+              FS(5X) (s) = 91                                  FS(5Y ) (s) = 27
+                              45 (s + 35) if 5 ≤ s < 10,                      27 (2s + 7) if 2 ≤ s < 10,
+                                                                               1             3
+
+
+             from which it is clear that 5X,5Y = −δ5X,5Y ( 23 ) = δ5X,5Y (5) = 27
+                                                                                 7
+                                                                                   = 21 X,Y , and so equality
+             may hold in Lemma 2.1(ii) also. Again, it is readily conﬁrmed that αX,αY = 21 X,Y if and
+             only if, for some integer k, either α = 21 × 10k or α = 132
+                                                                         × 10k .
+             (ii) Assume that P{X = 0} = 21 , P{X = 1} = P{X = 2} = 41 , and let Y be Benford. Then
+              −          +
+             δX,Y  = 0, δX,Y  = 43 = X,Y , and Lemma 2.1 yields 18 ≤ αX,αY ≤ 45 for all α > 0. Since
+             FS(αX) (1) ≥ 2 , clearly αX,αY ≥ 41 . On the other hand, αX,αY ≤ 1. In this example,
+                           1
+
+             inf α>0 αX,αY > 21 X,Y − 21 |P{X = 0} − P{Y = 0}| as well as supα>0 αX,αY < X,Y +
+             |P{X = 0} − P{Y = 0}|.
+                                                               −         +
+             (iii) If X = 1 and Y = 2 with probability 1 then δX,Y = 0, δX,Y = 1 = X,Y , and αX,αY =
+             1 > 2 for all α > 0. Therefore, inf α>0 αX,αY may be larger than 21 X,Y even when
+                     1
+
+             P{X = 0} = P{Y = 0} = 0.
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                357
+
+
+             (iv) To see that, unlike in (ii), Lemma 2.1(i) may yield an equality for some α > 0 even when
+             P{X = 0} = P{Y = 0}, let P{X = 0} = 23 , P{X = 1} = 19 , and P{X = 2} = 29 , as well as,
+             with some 0 < ε < 19 ,
+
+                  P{Y = 0} = 13 ,              P{Y = 1} = 49 ,              P{Y = 2} = 29 (1 − 9ε),                  P{Y = 3} = 2ε.
+                   −              +
+             Then δX,Y = 0 and δX,Y   = 2ε = X,Y = X,Y . Note that P{S(5X) = 1} = 29 and
+             P{S(5X) = 5} = 9 , whereas
+                            1
+
+
+                     P{S(5Y ) = 1} = 29 (1 − 9ε),                    P{S(5Y ) = 1.5} = 2ε,                  P{S(5Y ) = 5} = 49 .
+
+             With this, 5X,5Y = 2ε + 13 = X,Y + |P{X = 0} − P{Y = 0}|.
+                                                                                 −
+             (v) With the same X and Y as in (iv), let X = 5X and Y = 5Y . Then δX, Y
+                                                                                      = 0 and
+              +
+             δX,Y = 2ε + 3 = X,Y . Since S(2X) = S(X) and S(2Y ) = S(Y ),
+                          1
+
+
+                                2X,2Y −         2 X,Y − 2 |P{X = 0} − P{Y = 0}|
+                                                 1        1
+                                                                                                     = X,Y − ε = ε.
+
+             From this we see that the difference between the two sides of the inequality in Lemma 2.1(ii)
+             may be arbitrarily small for some α > 0 even when P{X = 0} = P{Y = 0}.
+             (vi) Assume that the distribution functions of X and Y are
+                                                                       
+                                      1
+                                        s if 1 ≤ s < 2,                   0                               if 1 ≤ s < 5,
+                         FX (s) =     2                        FY (s) = 1
+                                     1     if 2 ≤ s < 10,                 10 s                            if 5 ≤ s < 10,
+                      −            +
+             so that δX,Y = 0 and δX,Y = 1 = X,Y . Utilizing (2.1), it is readily conﬁrmed that
+                                                    ⎧
+                                                    ⎪  1
+                                                    ⎪
+                                                    ⎪       if 1 ≤ α < 2,
+                                                    ⎪
+                                                    ⎨α
+                                          αX,αY = 1 if 2 ≤ α < 5,
+                                                    ⎪
+                                                    ⎪
+                                                    ⎪
+                                                    ⎪  5
+                                                    ⎩       if 5 ≤ α < 10.
+                                                       α
+             In this example, inf α>0 αX,αY = 21 = 21 X,Y , but αX,αY > 21 for all α. Note that P{X =
+             0} = P{Y = 0} = 0, and X and Y both only have a single atom.
+                As seen Example 2.1(iii), inf α>0 αX,αY may be larger than the bound in Lemma 2.1(ii)
+             even when P{X = 0} = P{Y = 0} = 0. When equality does occur, it may be the case
+             that αX,αY > 21 X,Y for all α > 0, i.e. the inﬁmum may not be attained, as demonstrated
+             by Example 2.1(vi). Similarly, supα>0 αX,αY may be smaller than the bound provided by
+             Lemma 2.1(i), though it is easily checked that supα>0 αX,αY = X,Y whenever P{X = 0} =
+             P{Y = 0}. Examples in the spirit of Example 2.1(vi) show that even under the latter assumption
+             the supremum may not be attained. Not surprisingly, mild additional assumptions on X and Y
+             rule out these situations altogether.
+             Lemma 2.2. Let X and Y be random variables. If P{X = 0} = 0 and Y is continuous, or vice
+             versa, then minα>0 αX,αY = 21 X,Y and maxα>0 αX,αY = X,Y .
+                Proof. Since X,Y = Y,X and X,Y = Y,X , assume w.l.o.g. that P{X = 0} = 0 and Y
+             is continuous. Observe ﬁrst that the function δX,Y has the following property. If a < b but
+             δX,Y (a) > δX,Y (b) for some a, b ∈ S, then, for every δ with δX,Y (b) < δ < δX,Y (a), there
+             exists a continuity point c of δX,Y with a < c < b such that δX,Y (c) = δ.
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             358                                                                                       A. BERGER AND I. TWELVES
+
+                                                    +
+                Pick s + ∈ S with δX,Y (s + ) = δX,Y    , and a monotone sequence (sn− ) such that δX,Y (sn− ) →
+                −                    +      1 +          −           −
+             −δX,Y . Note that δX,Y ≥ 2 (δX,Y − δX,Y         ) ≥ −δX,Y    , and both inequalities are strict, unless
+              −          +
+             δX,Y = δX,Y = 0; in the latter case, X,Y = 0, and the assertions of the lemma trivially hold
+             since αX,αY = 0 for all α > 0.
+                                     +       −                                  +
+                Assume ﬁrst that δX,Y    > δX,Y  . In this case, δX,Y (s + ) = δX,Y > 0, and since δX,Y (10−) = 0,
+             the property of δX,Y noted above yields a continuity point s ∗ of δX,Y with s + < s ∗ < 10 and
+                                +      −
+             δX,Y (s ∗ ) = 21 (δX,Y − δX,Y ). From (2.1), we deduce that
+                                                +                    +            ∗
+                                                      ∗ , 10Y/s ∗ = δX,Y − δX,Y (s ) = 2 X,Y .
+                                                                                       1
+                                               δ10X/s                                                                                    (2.8)
+
+             On the other hand, sn = s ∗ for all sufﬁciently large n, and (2.1) yields
+                                                −                    −            ∗
+                                                      ∗ , 10Y/s ∗ = δX,Y + δX,Y (s ) = 2 X,Y ,
+                                                                                       1
+                                               δ10X/s
+
+             which, together with (2.8), leads to 10X/s ∗ , 10Y/s ∗ = 21 X,Y .
+                                   +        −
+               Next assume that δX,Y   < δX,Y  . Since δX,Y (1) ≥ 0 and
+                                               −                            +      −
+                                             −δX,Y = lim δX,Y (sn− ) < 21 (δX,Y − δX,Y ) < 0,
+                                                          n→∞
+
+                                                                                             +        −
+             there exists a continuity point s ∗ > 1 of δX,Y with δX,Y (s ∗ ) = 21 (δX,Y         − δX,Y  ), and the
+                                                                    +        −
+             remaining argument is identical to the one for the δX,Y > δX,Y case considered earlier. Finally,
+                 +        −                           ±
+             if δX,Y = δX,Y  then clearly X,Y = δX,Y       = 21 X,Y . In all three cases, therefore, αX,αY =
+             1
+             2 X,Y for some α > 0.
+                 To prove that α → αX,αY also attains the maximal possible value X,Y , let s − =
+                                                           −
+             limn→∞ sn− . If s − = 1 or s − = 10 then δX,Y     = 0 and, hence, X,Y = X,Y . If 1 < s − < 10
+                                                                                −                              −
+             then either s is a continuity point of δX,Y , and δX,Y (s − ) = −δX,Y
+                          −                                                        , or else δX,Y (s − −) = −δX,Y .
+             In the former case, from (2.1), we deduce that
+                                                 +                    +            −
+                                                δ10X/s − , 10Y/s − = δX,Y − δX,Y (s ) = X,Y                                             (2.9)
+
+             and, hence, 10X/s − , 10Y/s − ≥ X,Y . In the latter case, δX,Y (s − ) in (2.9) has to be replaced
+             by δX,Y (s − −), but this does not in any way alter the conclusion that 10X/s − , 10Y/s − ≥ X,Y .
+             Thus, in either case, αX,αY = X,Y for some α > 0.                                              
+             Remark 2.1. (i) A close inspection of the above proof shows that, for P{X = 0} = 0 and
+             continuous Y , αX,αY = 21 X,Y if and only if α = 10k /s for some k ∈ Z with 1 < s ≤ 10
+                                         +      −
+             satisfying δX,Y (s−) = 21 (δX,Y − δX,Y ). Similarly, αX,αY = X,Y if and only if, for some
+                                                        +                    −
+             k ∈ Z, α = 10 /s and either δX,Y (s−) = δX,Y
+                            k                               or δX,Y (s−) = −δX,Y .
+             (ii) The function α → αX,αY may be discontinuous even under the assumptions of Lemma 2.2.
+             For example, assume that P{X = 1} = P{X = 5} = 21 , and let Y be uniform on [5, 10]. Then
+                                            ⎧                
+                                            ⎪  1            4
+                                            ⎨ 1+ 3−               if 1 ≤ α < 2,
+                                   αX,αY = 2               α
+                                            ⎪
+                                            ⎩1                    if 2 ≤ α < 10,
+                                               2
+             and, hence, limα↑2 αX,αY = 1 whereas 2X,2Y = 21 . Clearly, however, α → αX,αY is
+             continuous whenever X and Y are both continuous.
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                359
+
+
+                                                      3. Deviations from Benford’s law
+                Note that if Y is Benford then FS(αY ) = FS(Y ) for all α > 0. This fact, a manifestation
+             of the scale-invariance of Benford’s law, is evident from (2.1); see also [3, Section 5.1]. To
+                                                                                                           ±
+             simplify the notation, the dependence on Y is henceforth suppressed in all symbols δX,Y , δX,Y    ,
+             X,Y , and X,Y whenever Y is Benford. Thus, for instance, X,Y is written simply as X in
+             this case; this notation is consistent with (1.3).
+                As outlined in the introduction, in this paper we quantify the conformance to Benford’s
+             law (or the lack thereof) of any random variable X by providing sharp bounds for X , i.e.
+             the Kolmogorov distance between S(X) and S(Y ) for any Benford random variable Y . Aside
+             from its popularity and conceptual simplicity, usage of X is also advantageous for theoretical
+             reasons. On the one hand, it is well known that the sup-norm metrizes the convergence in
+             distribution on the space of all continuous random variables (a complete and separable metric
+             space dense in the space of all S-valued variables). Thus, if one is interested primarily in
+             continuous random variables, then using the sup-norm yields the simplest compatible metric.
+             On the other hand, since every Benford random variable is (absolutely) continuous, it is clear that
+             even for a sequence of arbitrary random variables, Xn → 0 is equivalent to (Xn ) converging
+             in distribution to Benford’s law. For X thus identiﬁed as an appropriate quantiﬁcation for the
+             deviation of X from Benford’s law, Lemma 2.2 has an immediate corollary.
+
+             Proposition 3.1. Let X be a random variable. If P{X = 0} = 0 then minα>0 αX = 21 X
+             and maxα>0 αX = X .
+
+                Recall that many widely used families of random variables are closed under dilations (i.e.
+             scalings) and translations. For example, if X is uniform on [a, b] then X = a + (b − a)U0,1 ,
+             where U0,1 is uniform on [0, 1]. Similarly, if X is normal with mean μ and variance σ 2 then
+             X = μ + σ N , where N is standard normal. The following lemma is a simple observation
+             regarding X for such families.
+
+             Lemma 3.1. For every random variable X, the following are equivalent:
+
+                 (i) inf a,b∈R aX+b = 0;
+                (ii) X + x is Benford for some x ∈ R.
+
+                Proof. To prove (i) ⇒ (ii), assume that for every x ∈ R, the random variable X + x is not
+             Benford. As the following argument shows, this forces inf a,b∈R aX+b > 0.
+                Clearly, if a = 0 then aX+b = b ≥ 21 . Henceforth, assume that a = 0. If X has an atom,
+             of weight p, say, then aX+b ≥ 21 p > 0 for all a, b. Thus, it is enough to consider the case of
+             continuous X where, with Proposition 3.1,
+
+                                                     aX+b ≥ 21 X+b/a ≥ 21 inf X+x .
+                                                                                         x∈R
+
+             Given any 0 < ε < 21 , pick ξ > 0 so large that P{2|X| ≤ εξ } ≥ 1 − ε, and note that whenever
+             |x| ≥ ξ ,
+                                       X+x = |x|Xε /(1+ε) ≥ 21 Xε ≥ 21 Xε ,
+
+             where Xε = (1 + ε)(X + x)/|x|. Since
+
+                            P{S(Xε ) ≤ 1 + 2ε} ≥ P{(1 + ε)|X| ≤ ε|x|} ≥ P{2|X| ≤ ε|x|} ≥ 1 − ε,
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             360                                                                                       A. BERGER AND I. TWELVES
+
+
+             it follows that Xε ≥ 1 − ε − log(1 + 2ε) > 1 − 2ε, and, hence, X+x ≥ 21 − ε > 0.
+             Note that the function x → X+x is continuous (by dominated convergence) and positive (by
+             assumption). Thus, inf a,b∈R aX+b > 0, as claimed.
+                 The reverse implication (ii) ⇒ (i) is obvious.                                     
+             Remark 3.1. The authors conjecture that if X + x1 and X + x2 are both Benford then x1 = x2 .
+             If indeed this is correct then (i) and (ii) in Lemma 3.1 are equivalent to:
+               (iii) X + x is Benford for a unique x ∈ R.
+                If the random variable X is uniform then X +x is not Benford for any x ∈ R, simply because
+             FS(X+x) is piecewise linear. Similar arguments apply in the case of exponential or normal X
+             and, hence, Lemma 3.1 has the following corollary.
+             Proposition 3.2. Let X be a random variable. If X is uniform, exponential, or normal, then
+             inf a,b∈R aX+b > 0.
+             Remark 3.2. If a family X does not consist entirely of scaled and translated copies of a single
+             random variable, then inf X∈X X may well be 0. For example, for every α > 0, let Xα be
+             α-Pareto, i.e. P{Xα > x} = x −α for all x ≥ 1. Then
+                                                                    α
+                                                      Xα =              + O(α 2 )          as α ↓ 0
+                                                                 8 log e
+             and, consequently, inf α>0 Xα = 0; see also [3, Theorem 3.11].
+                Note that Proposition 3.2 guarantees, for all uniform, exponential, and normal random
+             variables X, the existence of a positive lower bound on the distance of S(X) from any Benford
+             random variable, regardless of the spread of X. In the remainder of this paper we explicitly
+             determine the value of inf a,b∈R aX+b for uniform X. A similar analysis for exponential or
+             normal X may be the subject of future work.
+             Remark 3.3. While throughout this paper α is simply a (nonrandom) positive number, an
+             intriguing, open-ended question raised by one referee allows α in αX to be random as well:
+             if A and X are independent, how is AX related to A and X ? To the best of the authors’
+             knowledge, this question has so far been addressed in special cases only. While it is easy to see
+             that AX = 0 if A X = 0, the converse is not true in general. It is true, however, if A and X
+             have the same distribution, in fact X1 ···Xn > 0 for any independent and identically distributed
+             random variables X1 , . . . , Xn with X1 > 0, and a mild assumption on X1 then guarantees
+             that limn→∞ X1 ···Xn = 0; see [3, Section 8.2] for details.
+
+                                                    4. A general minimization problem
+                 By providing context and introducing some convenient notation, the considerations of this
+             section are primarily setting the stage for the results presented in the next section. They may,
+             however, also be of independent interest.
+                 For convenience, denote by R the (open) rectangle (1, 10)×(0, 1) and, for every (σ, τ ) ∈ R,
+             let Xσ,τ be a random variable with
+                                                 ⎧ τ
+                                                 ⎪
+                                                 ⎨        (s − 1)           if 1 ≤ s < σ,
+                                                   σ −1
+                                P{Xσ,τ ≤ s} =            1−τ                                             (4.1)
+                                                 ⎪
+                                                 ⎩1 +           (s − 10) if σ ≤ s < 10.
+                                                        10 − σ
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                361
+
+
+             Thus, the distribution function of Xσ,τ is piecewise linear, its graph consisting of the two line
+             segments joining the three points (1, 0), (σ, τ ), and (10, 1). As seen in Example 2.1(i) and, in
+             more detail, in Section 5 below, for some uniform random variables X and the appropriate σ
+             and τ , the distributions of S(X) and Xσ,τ coincide. Since, however, not every variable Xσ,τ
+             arises that way, the goal of this section is to study more generally the function  : R → [0, 1]
+             with (σ, τ ) = Xσ,τ , and, in particular, to determine its minimal value. For this, it is
+             convenient to utilize : R+ → R given by
+
+                                                       (x) = x − log x − log e + log log e.
+
+             Note that is smooth, nonnegative, convex, and (log e) =  (log e) = 0. For later use, it
+             also is convenient to introduce two nonnegative, monotone C 1 -functions − , + : R+ → R,
+                                      −                                              +
+                                          (x) =     (min{x, log e}),                     (x) =     (max{x, log e}),
+
+             for which = − + + = max{ − , + }.
+                Observe ﬁrst that δXσ,τ is continuous and piecewise smooth with
+                                                             ⎧τ     log e
+                                                             ⎪
+                                                             ⎨    −                       if 1 ≤ s < σ,
+                                               
+                                              δX     (s) = σ − 1      s
+                                                          ⎩ 1 − τ − log e
+                                                          ⎪
+                                                 σ,τ
+                                                                                          if σ < s < 10.
+                                                            10 − σ      s
+             Since δXσ,τ (1) = δXσ,τ (10−) = 0 and δX (s) > 0 for s = σ , the function δ
+                                                       σ,τ                                     Xσ,τ attains its
+             maximal value either at s = 1, where δXσ,τ (1) = 0, or at s = σ , where δXσ,τ (σ ) = τ − log σ ;
+             thus,
+                                              +
+                                             δXσ,τ
+                                                   = max{0, τ − log σ }.                                 (4.2)
+
+             On the other hand, δXσ,τ has a local minimum at s1− = (σ −1) log e/τ , provided that 1 ≤ s1− < σ ,
+             or, equivalently, τ ≤ (σ − 1) log e < σ τ , and in this case
+                                                                                     
+                                           −           τ                            στ
+                                 −δXσ,τ (s1 ) =               = log σ − τ +               .               (4.3)
+                                                     σ −1                        σ −1
+
+             Similarly, δXσ,τ has a local minimum at s2− = (10 − σ ) log e/(1 − τ ), provided that σ (1 − τ ) <
+             (10 − σ ) log e < 10(1 − τ ), in which case
+                                                                                         
+                                       −             1−τ                             1−τ
+                              −δXσ,τ (s2 ) =     10          = log σ − τ +       σ           .            (4.4)
+                                                    10 − σ                          10 − σ
+             Combining (4.2)–(4.4), it is readily conﬁrmed that
+                          ⎧                                                 
+                          ⎪                         −      1−τ        +    στ
+                          ⎪
+                          ⎨log σ − τ + max              σ          ,               if 0 < τ < log σ,
+                                                          10 − σ          σ −1
+               (σ, τ ) =                                                    
+                          ⎪
+                          ⎪                                τ              1−τ
+                          ⎩τ − log σ + max −                    , + 10             if log σ ≤ τ < 1.
+                                                        σ −1             10 − σ
+             Note that the function  has a nontrivial symmetry; namely,  ◦ h =  with
+                                                           
+                                                  10
+                                     h(σ, τ ) =      ,1 − τ    for all (σ, τ ) ∈ R.
+                                                   σ
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             362                                                                                       A. BERGER AND I. TWELVES
+
+
+
+
+                       1.0
+                                                                                                                  e
+
+
+
+
+                                                                            R                            C
+                                                           C
+
+                       0.5
+                                     e
+
+
+
+
+                                                                                                                                e
+                                                  C
+                                         R
+
+
+                                                                                  C
+                                                                  C
+                       0.0
+                             1                      
+                                                   10                             σ                                                   10
+
+             Figure 1: The diffeomorphism h of R = (1, 10) × (0, 1) maps regions of like shading onto one√another
+             and leaves the curves C ± invariant. On R, the function  attains its minimal value at (σ, τ ) = ( 10, 21 ),
+             the unique ﬁxed point of h; see Proposition 4.1. Values of (σ, τ ) for which Xσ,τ = S(Uc,1 ) with some
+             −1 ≤ c < 1 correspond to curves Ck and are shown as dashed lines (if c > 0 and, hence, k > 0) and
+                             solid (if c < 0 and, hence, k < 0), respectively; see Section 5 for details.
+
+             The diffeomorphism h of R is involutory,
+                                               √           i.e. h ◦ h = idR , where ‘id’ is the identity function,
+             and has a unique ﬁxed point ( 10, 21 ). Moreover, h admits many smooth invariant curves
+             intersecting at that ﬁxed point, two of which are relevant for what follows. One curve is simply
+             given by C + = {(σ, log σ ) : 1 < σ < 10}. A second, less obvious h-invariant curve is
+                                                                                     
+                                       −          γ (x)                              +
+                                     C =                 , γ (x) − γ (10x) : x ∈ R ,                         (4.5)
+                                                 γ (10x)
+             where γ : R+ → R+ is the smooth decreasing (and convex) function
+                                                  ⎧
+                                                  ⎨ log x if x = 1,
+                                          γ (x) = x − 1
+                                                  ⎩log e    if x = 1.
+             As a consequence, h maps the regions of like shading shown in Figure 1 onto one another in a
+             one-to-one manner.
+                To identify the minimal value of the function , ﬁrst observe that the latter has a continuous
+             extension to the compact rectangle R = [1, 10] × [0, 1], henceforth denoted also by , and so
+             a (global) minimum exists. Speciﬁcally,
+                                                                      
+                                        10                          σ
+                         (σ, 0) =        , 1 = log σ + −                   for all σ ∈ [1, 10],
+                                        σ                        10 − σ
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                363
+
+
+             as well as
+                                                                                               
+                                                                               +        1−τ
+                               (1, τ ) = (10, 1 − τ ) = τ +                        10               for all τ ∈ [0, 1];
+                                                                                         9
+             here,      − (∞) :=         + (0) := 0. In particular, (σ, τ ) ≥                ( 19 ) for all (σ, τ ) ∈ ∂R. In fact,
+                                                        
+                                                        1               σ −1           σ −1
+                                    (σ, τ ) >             whenever τ <      or τ > 10      ,                                            (4.6)
+                                                        9                 9             9σ
+             i.e. whenever (σ, τ ) lies in the part of R shaded light in Figure 1.
+                 Next note that due to symmetry, it is enough to consider the part of R below C + . Thus,
+             assume that τ ≤ log σ , and observe that if σ τ ≤ (σ − 1) log e then
+                                           ⎧               
+                                           ⎨          1−τ
+                                                 10            if σ (1 − τ ) < (10 − σ ) log e,
+                             (σ, τ ) =              10 − σ
+                                           ⎩
+                                             log σ − τ         if σ (1 − τ ) ≥ (10 − σ ) log e.
+             Similarly, if σ (1 − τ ) ≥ (10 − σ ) log e then
+                                                ⎧
+                                                ⎨logσ − τ  if σ τ < (σ − 1) log e,
+                                     (σ, τ ) =           τ
+                                                ⎩            if σ τ ≥ (σ − 1) log e.
+                                                       σ −1
+             From these equations and the properties of                     , it is clear that on the compact set
+                       {(σ, τ ) ∈ R : σ τ ≤ (σ − 1) log e} ∪ {(σ, τ ) ∈ R : σ (1 − τ ) ≥ (10 − σ ) log e},
+             i.e. on the union of the unshaded and the light shaded regions below C + in Figure 1, the
+             function  attains its minimal value on the boundary. A global minimum of , therefore, can
+             be found in
+                      R0 := {(σ, τ ) ∈ R : τ ≤ log σ, σ τ ≥ (σ − 1) log e, σ (1 − τ ) ≤ (10 − σ ) log e},
+             i.e. in the union of the dark shaded and hatched regions below C + in Figure 1. For (σ, τ ) ∈ R0 ,
+                                                                                
+                                                             τ              1−τ
+                                       (σ, τ ) = max              ,    10            ,
+                                                           σ −1            10 − σ
+             and if (σ, τ ) is minimal then necessarily
+                                                                                          
+                                                   τ                                   1−τ
+                                                         =                         10          .
+                                                 σ −1                                 10 − σ
+             The latter is readily seen to be equivalent to (σ, τ ) ∈ C − . In other words, on R0 , and, hence, on
+             all of R as well,  attains its global minimal value on R0 ∩ C − . Utilizing the parametrization
+             (4.5) of C − , note that
+                                                       
+                                γ (x)                                                        √
+                                      , γ (x) − γ (10x) = ◦ γ (10x) for all x ∈ [1/ 10, 1].                 (4.7)
+                               γ (10x)
+             Since x →        ◦ γ (10x)
+                                   √ is increasing√ on [ 101, +∞),
+                                                          1
+                                                              √    the minimal value in (4.7) is attained
+             precisely at x = 1/ 10. With γ ( 10) = 18 ( 10 + 1), therefore, the preceding analysis
+             identiﬁes the minimal value of  on R. (Here and throughout, real numbers are displayed to
+             four correct signiﬁcant decimal digits.)
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             364                                                                                       A. BERGER AND I. TWELVES
+
+
+             Proposition 4.1. Let the random variable Xσ,τ be given by (4.1). Then
+                                                            √
+                                          Xσ,τ ≥      1
+                                                      18  (   10 + 1) = 0.070 66,                                                        (4.8)
+                                                   √
+             and (4.8) is strict unless (σ, τ ) = ( 10, 21 ).
+
+                                            5. Sharp bounds for uniform random variables
+                 In this concluding section we identify a sharp universal lower bound for X , where the
+             random variable X = Ua,b is uniform on [a, b] with a < b. To this end, we ﬁrst determine
+             the value of X . In view of Proposition 3.1, and replacing X by −X if necessary (recall that
+             S(−x) = S(x) for all x ∈ R), we can assume that |a| ≤ 1 and b = 1. Throughout, therefore,
+             let X = Uc,1 with −1 ≤ c < 1.
+                 Note ﬁrst that if c = −1 or c = 0 then simply
+                                                                                                        s−1
+                      FS(X) (s) =            P{U0,1 ∈ [10k , 10k s]} =                10k (s − 1) =                  for all s ∈ S.
+                                                                                                           9
+                                       k<0                                      k<0
+
+             Thus, with the random variable Xσ,τ and the function  introduced in the previous section,
+             clearly S(U−1,1 ) and S(U0,1 ) have the same distribution as Xσ,(σ −1)/9 for any 1 < σ < 10,
+             and                                                           
+                                                               σ −1           1
+                                     U−1,1 = U0,1 =  σ,              =         .
+                                                                 9            9
+             Next, for 0 < |c| < 1, a short calculation yields
+                                            ⎧
+                                            ⎪  S(c) − 10c
+                                            ⎪
+                                            ⎨               (s − 1)      if 1 ≤ s < S(c),
+                                              9S(c)(1 − c)
+                            FS(Uc,1 ) (s) =
+                                            ⎪
+                                            ⎪        S(c) − c
+                                            ⎩1 +                (s − 10) if S(c) ≤ s < 10.
+                                                  9S(c)(1 − c)
+             In this case, therefore, S(Uc,1 ) has the same distribution as Xσ,τ with
+
+                                                                              S(c) − 10c S(c) − 1
+                                                 σ = S(c),             τ=                         .                                      (5.1)
+                                                                                9S(c)     1−c
+             To write (5.1) in a form more convenient for the purpose of this section, denote by x the
+             largest integer not larger than x ∈ R; also let sign(x) equal 1, 0, or −1 depending on whether
+             x > 0, x = 0, or x < 0, respectively. For every k ∈ Z, deﬁne fk : S → [0, 1] as
+
+                                   10|k| − 10 sign(k) s − 1   s−1       sign(k)   (10 − s)(s − 1)
+                       fk (s) =       |k|
+                                                            =     − |k|                           .
+                                    10 − s sign(k) 9           9   10 − s sign(k)        9
+             Note that fk (s) → 19 (s − 1) = f0 (s) uniformly on S as |k| → ∞. Utilizing the functions fk ,
+             the value of the parameter τ in (5.1) can be expressed neatly as τ = fk(c) ◦ S(c), where
+             k(c) = −log |c| sign(c), and, consequently,
+
+                                       Uc,1 = (S(c), fk(c) ◦ S(c)) for all c ∈ [−1, 1) \ {0}.
+
+             Thus, to minimize the value of Uc,1 for −1 ≤ c < 1, the function  only has to be considered
+             along the (countable) family of curves Ck , k ∈ Z, where Ck = {(σ, fk (σ )) : 1 < σ < 10}.
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                365
+
+
+
+
+             Figure 2: Plots of Uc,1 for −1 < c < 0 (solid) and 0 < c < 1 (dashed), respectively. Together with
+             Proposition 3.1, this graph illustrates why X ≥ 21 ( 29 log 112 ) for every uniform random variable X
+             (Theorem 5.1), whereas, in fact, X ≥ 21 ( 19 ) whenever X is nonnegative (or nonpositive) with
+                                                    probability 1 (Theorem 5.2).
+
+             A few of these curves are displayed in Figure 1 as dashed curves (for k > 0) and solid curves
+             (for k < 0). Note that every curve Ck lies below C + ; if k > 0 then Ck even lies below C0 ,
+             the latter simply being one diagonal of the rectangle R. From (4.6), recall that  ≥ ( 19 )
+             below that diagonal, and so Uc,1 ≥ ( 19 ) whenever 0 ≤ c < 1. On the other hand, to ﬁnd the
+             minimal value of  on Ck for k < 0, note that
+                                                                       
+                                          1 10|k| + 1       10 10|k| + 10
+                (σ, fk (σ )) = max                    ,                        for all σ ∈ [1, 10]. (5.2)
+                                          9 10|k| + σ        9 10|k| + σ
+             From the properties of , it is evident that the minimal value in (5.2) is attained exactly when
+             the two expressions on the right-hand side are equal. As seen in Section 4, this means that
+             (σ, fk (σ )) ∈ C − . In other words, for every k < 0, the function  attains its minimal value
+             on Ck at the one-point intersection
+                                                                         
+                                  −        γ (xk )                                     10|k| + 1
+                          Ck ∩ C =                  , γ (xk ) − γ (10xk )    with xk = |k|       .
+                                          γ (10xk )                                   10 + 10
+             From this and (4.7), it follows that
+                                             min (σ, fk (σ )) =               ◦ γ (10xk )      for all k < 0.                           (5.3)
+                                          σ ∈[1,10]
+
+             Since x−1 = 20
+                          11
+                             < x−2 < · · · < 1, and x → ◦ γ (10x) is increasing on [ 10 1
+                                                                                          , +∞), clearly
+             the minimal value appears on the right-hand side of (5.3) for k = −1, i.e.
+                                        min Uc,1 =              min         (σ, fk (σ )) =          ◦ γ (10x−1 );                      (5.4)
+                                     −1≤c<0                 k<0,σ ∈[1,10]
+
+             see also Figure 2. In essence, this observation establishes the following main result.
+             Theorem 5.1. Let X be a uniform random variable. Then
+                                                       X ≥ 21          2     11
+                                                                        9 log 2      = 0.075 89,                                         (5.5)
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             366                                                                                       A. BERGER AND I. TWELVES
+
+
+             and (5.5) is strict unless X or −X is uniform on 10k [−1 + log 11
+                                                                             2 , log 2 ], where k ∈ Z, and
+                                                                                     11
+                                      20 −1     11 −1
+              > 0 satisﬁes min{ ( 9  ), ( 9  )} = 2 ( 9 log 2 ).
+                                                           1   2     11
+
+               Proof. For convenience, let ψ = ◦ γ (10x−1 ) = ( 29 log 11    2 ). Thus, Uc,1 ≥ ψ for all
+             −1 ≤ c < 1, by (5.4), and equality holds if and only if k(c) = −1 and
+                                                                γ (x−1 )        10
+                                                    S(c) =                =           − 10,
+                                                               γ (10x−1 )   log(11/2)
+             i.e. precisely if c = 1 − 1/log(11/2). In this case, note that
+                                                                         
+                            δUc,1 (s) = min   s 29 log 11
+                                                       2 ,
+                                                                11
+                                                              s 90 log 11
+                                                                       2    −ψ                             for all s ∈ S;
+
+             hence, δU+c,1 = 0 and δU−c,1 = ψ = Uc,1 .
+                 Let X be uniform on [a, b] with a < b, and replacing X by −X if necessary, assume
+             that |a| ≤ b. Then X = bUa/b,1 , and Proposition 3.1 yields X ≥ 21 Ua/b,1 ≥ 21 ψ, which
+             proves (5.5). Furthermore, by Remark 2.1(i), X = 21 ψ if and only if a/b = c and
+             b = 10k /s, where k ∈ Z and 1 < s ≤ 10 satisﬁes δUc,1 (s) = 21 (δU+c,1 − δU−c,1 ) = − 21 ψ,
+                                                                   −1 := 1 s log 11 > 0, therefore,
+                                 2 ), (s 20 log 2 )} = 2 ψ. With 
+             i.e. min{ (s 29 log 11       11    11      1
+                                                                         10      2
+                                                                                          
+                                 10k                11                              11
+                            b=        = 10k−1  log ,       a = bc = 10k−1  log       −1 ,
+                                   s                 2                              2
+                            −1      11 −1
+                         9  ), ( 9  )} = 2 ψ, proving that [a, b] has the form asserted in the theorem.
+             and min{ ( 20                 1
+
+             This completes the proof.                                                                 
+                Assuming that X is nonnegative (or nonpositive) nearly doubles the lower bound in (5.5), as
+             we demonstrate in the following theorem; see also Figure 2. The result is a (slightly improved)
+             version of [3, Theorem 3.13], with 10−∞ := 0 for convenience.
+             Theorem 5.2. Let X be a uniform random variable. If X ≥ 0 (or X ≤ 0) with probability 1
+             then
+                                            X ≥ 21 19 = 0.1344,                               (5.6)
+             and (5.6) is strict unless X (or −X) is uniform on 10k  [10−n , 1], where k ∈ Z, n ∈ N ∪ {∞},
+             and  > 0 satisﬁes ( 19 −1 ) = 21 ( 19 ).
+                Proof. From (4.6), recall that (σ, τ ) ≥ ( 19 ) for τ ≤ 19 (σ − 1), and the former inequality
+             is strict whenever the latter is strict. It follows that Uc,1 ≥ ( 19 ) for all 0 ≤ c < 1, with
+             equality holding if and only if either c = 0 or else S(c) = 1, i.e. c = 10−n for some n ∈ N.
+             In summary, therefore, Uc,1 = ( 19 ) precisely if c = 10−n for some n ∈ N ∪ {∞}. Note that,
+             for any such c,
+
+                                   δUc,1 (s) = 19 (s − 1) − log s =                1
+                                                                                   9s    −       1
+                                                                                                 9      for all s ∈ S;
+
+             hence, δU+c,1 = 0 and δU−c,1 = ( 19 ) = Uc,1 .
+                Let X be uniform on [a, b], and w.l.o.g. assume that 0 ≤ a < b. Again, X = bUa/b,1 ,
+             and X ≥ 21 Ua/b,1 ≥ 21 ( 19 ), which proves (5.6). Furthermore, equality holds if and only if
+             a/b = 10−n and b = 10k /s, where k ∈ Z and 1 < s ≤ 10 satisﬁes δUc,1 (s) = 21 (δU+c,1 −δU−c,1 ) =
+             − 21 ( 19 ). With  := s −1 > 0, therefore, b = 10k , a = 10k−n , and                                  ( 19 −1 ) = 21 ( 19 ).
+             This completes the proof.                                                                                                    
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+             On the signiﬁcands of uniform random variables                                                                                367
+
+                                                                            −1     11 −1
+             Remark 5.1. In Theorem 5.1, the two solutions of min{ ( 20  9  ), ( 9  )} = 2 (log 2 ),
+                                                                                                 1      11
+
+             determined numerically, are  = 1.642 and  = 9.856. Thus, equality holds in (5.5) precisely
+             if, for some k ∈ Z, the random variable 10k X or −10k X is uniform on either [−0.4263, 1.215]
+             or [−2.558, 7.297]. In Theorem 5.2, the two solutions of ( 19 −1 ) = 21 ( 19 ) are  = 0.1275
+             and  = 0.6324.
+
+                                                                       References
+                [1] Aldous, D. and Phan, T. (2010). When can one test an explanation? Compare and contrast Benford’s law and
+                    the fuzzy CLT. Amer. Statistician 64, 221–227.
+                [2] Berger, A. and Hill, T. P. (2011). Benford’s law strikes back: no simple explanation in sight for mathematical
+                    gem. Math. Intelligencer 33, 85–91.
+                [3] Berger, A. and Hill, T. P. (2015). An Introduction to Benford’s Law. Princeton University Press.
+                [4] Feller, W. (1971). An Introduction to Probability Theory and Its Applications, Vol II, 2nd end. John Wiley,
+                    New York.
+                [5] Fewster, R. M. (2009). A simple explanation of Benford’s law. Amer. Statistician 63, 26–32.
+                [6] Gauvrit, N. and Delahaye, J.-P. (2011). Scatter and regularity imply Benford’s law…and more. In
+                    Randomness Through Complexity, ed. H. Zenil, World Scientiﬁc, Singapore, pp. 53–69.
+                [7] Miller, S. J. (ed.) (2015). Benford’s Law: Theory and Applications. Princeton University Press.
+                [8] Raimi, R. A. (1976). The ﬁrst digit problem. Amer. Math. Monthly 83, 521–538.
+                [9] Wagon, S. (2009). Benford’s law and data spread. Available at http://demonstrations.wolfram.com/
+                    BenfordsLawAndDataSpread.
+
+
+
+
+Downloaded from https://www.cambridge.org/core. University of Alberta Libraries, on 26 Jul 2018 at 17:48:22, subject to the Cambridge Core terms of use,
+available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/jpr.2018.23
+

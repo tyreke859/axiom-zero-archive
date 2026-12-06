@@ -1,0 +1,408 @@
+Recent progress toward a new measurement of
+  rubidium recoil using atom interferometry
+
+              S. Guellati-Khelifa
+                                                    The fine-structure constant ⍺
+
+
+                                            : Dimensionless constant governing all electromagnetic interactions
+
+
+    Transition frequencies measurement                                                                     Recoil measurement
+                                                     Anomalous Magnetic Moment of    Quantum Hall effect
+    Muonium ground-state hyperfine splitting
+                                                             the Electron
+
+                                                                                                                Paris, Berkeley
+
+
+
+
+Test of the Standard Model, New physics ?
+                                               Test of the Standard at low energy scale
+
+                                        Electron magnetic moment (𝒈𝒆)
+                         The most precisely measured quantity of a fundamental particle
+
+
+
+
+                 Measurement                                                  Standard Model prediction
+𝑔𝑒
+   = 1.001 159 652 180 59 13                  0.13 ppt
+                                                              =                  ∞
+                                                                        𝑔𝑒            𝛼 𝑛
+2                                                             or           = 1 + ෍ 𝐶𝑛     + 𝑎𝑒 Weak + 𝑎𝑒 Hadron
+                                                                        2             2
+                                                                                𝑛=1
+   X. Fan, et al., Phys. Rev. Lett. 130, 071801 (2023)        ≠             → depends on ⍺ from atomic recoil
+                (See Gabrielse’s talk)                                              measurement
+
+
+                    Uncertainty in 𝛼 is bottleneck for most precise tests of Standard Model
+                                       Electron magnetic’s SM prediction
+
+▪ Electron magnetic moment
+
+                                                                       ▪ Recent update
+                                                             • New evaluation of the tenth order
+                                                             • New evaluation of hadronic contribution
+                                                             Adopting the simple mean of KNT19 and KNT19/CMD-3
+
+
+
+
+                                                                •   R. Aliberti et al., https://arxiv.org/abs/2505.21476
+                                                                •   T. Aoyama, T. Kinoshita, M. Nio, Phys. Rev. D 2018, 97, 036001.
+                                     hadronic contribution      •   S. Laporta, Phys. Lett. B 2017, 772, 232–238.
+                                tenth-order QED                 •   T. Aoyama, T. Kinoshita and M. Nio, Atoms 2019, 7, 28.
+                             Fine-structure constant            •   R.H. Parker et al, Science 2018, 360, 191–195.
+                                                                •   L. Morel et al., Nature 588, 61-68 (2020)
+                    𝛼 from atomic recoil measurement: state-of-the art
+
+     So far only two group are measuring atomic recoil with atom interferometers - Berkeley and Paris -
+                                           ⍺ at the level of 10-10
+
+
+
+
+Testing Standard Model at current precision of the electron measurement requires that this Cs/Rb
+                                    discrepancy be resolved.
+
+
+                                                  • R.H. Parker et al, Science 2018, 360, 191–195.
+                                                  • L. Morel et al., Nature 588, 61-68 (2020)
+                                           Outline
+
+
+
+
+▪ Measurement of the ratio h/m using atom interferometry based on Raman diffraction
+
+▪ Recent work on the Paris experiment
+                           Fine-structure constant from the photon recoil measurement
+
+                                                                Measured quantity              Relative uncertainty
+▪ Hydrogen atom:
+                                                                   Rydberg constant                  1.9 × 10−12
+                                                                          Ar (e)                     1.8 × 10−11
+                                                                        Ar(87Rb)                     7.0 × 10−11
+
+                                                              • G. Audi et al., 2014 Nuclear Data Sheets 120, 1-5 (2014)
+▪ Limitation:      (or absolute atomic mass in the new SI)    • S. Sturm et al. Nature 506, 476-470 (2014),
+                                                              • E. Tiesinga et al., Rev. Mod. Phys. 93, 025010
+                                  Measurement of the recoil velocity
+
+
+
+
+▪ Transfer to the atoms a large number N of photon momenta
+         ⇒ Coherent acceleration in an optical lattice (Bloch oscillations)
+
+▪ Quantum velocity sensor
+          ⇒ Atom interferometer based on Raman transitions with a sensitivity:
+                               Atom interferometry using Raman diffraction
+
+▪ Atomic beam splitter                                          ▪ Stimulated Raman transition
+                                                                                 Atom
+
+
+
+                         |2⟩
+                     |1⟩
+  atom
+
+
+     |2⟩                 |2⟩
+     |1⟩                 |1⟩
+
+
+           photon
+            (𝜔, 𝑘)
+
+
+
+
+                                               ▪ Contra-propagation laser beams: velocity sensitive Raman transitions
+                                               ▪ The internal degrees of freedom are labelled by the external degrees
+                        Velocity sensor based on atom interferometry using Raman diffraction
+                                                                                         Measure
+
+
+                                                                                               or
+                                                                                        |1⟩         |2⟩
+
+                                          𝑃0
+
+                           +
+      |2⟩
+      |1⟩                                  𝑃0
+
+
+
+
+▪ Feynman Path Integral:
+
+
+▪ Atomic phase shift:
+▪ We scan the phase of the laser to compensate (probe) the atomic phase:
+                                                        Experimental method
+   Optical molasses =10 8 atoms (87Rb) @ T=4 𝜇K, size = 3 mm
+                                                                  ▪ We scan the frequency of the laser to measure the Doppler
+                                                                     shift due to
+
+
+
+
+▪ Bloch pulses
+  (Bloch oscillations in accelerated optical lattice)
+
+▪ Raman laser pulses
+                                                      2020 measurement
+                                 L. Morel et al., Nature 588, 61-68 (2020)
+
+
+
+
+▪ Relative uncertainty of 8.1 × 10−11
+▪ Statistical uncertainty of 4.3 × 10−11 on 48h
+▪ New systematic effects were considered
+             Error budgets
+
+Paris 2020                   Berkeley 2018
+                     Our strategy to solve 5 𝜎 discrepancy
+
+
+
+▪ New method to probe in-situ the spatial laser beam profile
+         Better evaluation of the wave vectors ?
+
+▪ New measurement using AI based Bragg diffraction (Berkeley scheme)
+                   Systematics due to atomic beam splitter methods
+                                    Photon momentum in a gaussian beam
+
+
+▪ Plane wave :
+  ▪ Gaussian beam: Gouy phase and wavefront curvature
+
+
+
+
+                                                             Size of the atomic cloud
+
+
+
+
+                                                          Curvature of the wavefront
+
+
+         ▪ Related to the dispersion of wavevectors     Effect on 𝛼: (108.2 ± 5.4) × 10−11
+                                            Photon momentum in a distorted wavefront
+
+
+
+
+Correlation between the wavevector correction and the survival probability P (I)
+                  during Bloch oscillations (recoil transfer)
+
+
+
+
+                  S. Bade et al., Phys. Rev. Lett. 121, 073603 (2018)
+                Clean Gaussian beam and Bose-Eintein condensate
+
+
+                                     BEC = 2x105 atoms@ 100 nK in F=1 mF=0 in 3.6 s
+▪ New optical setup
+
+
+
+
+                                     Size of the BEC= = 350 𝜇m after 190 ms of free fall (start
+                                     of the measurement sequence)
+                                                          Preliminary measurement with Bose-Einstein condensate
+
+        ▪ Measurements alternating between BEC and optical molasses
+                     1e 8
+
+               1.5                                                              BEC
+                                                                                Optical molasses
+Relative h/m
+
+
+
+
+               1.0
+
+
+               0.5
+
+
+               0.0
+
+
+               0.5
+
+
+               1.0
+
+                                     h            h            h            h                 h              h
+                                3 00         3 12         3 00         3 12              00               12
+                              /0           /0           /0           /0            /03              /03
+                            04           04           05           05            06               06
+
+
+
+
+▪ Temporal fluctuation observed using the BEC
+               (parasitic interference in the new optical setup)                                                 Size of the BEC= = 350 𝜇m ; Size of the molasse = 3 mm
+
+
+
+➢ Use BEC as probe to measure the spatial distribution of k-vectors and the intensity profile of laser beams in
+               situ
+Probing the spatial distribution of k-vectors in situ with the BEC
+
+                   After 190 ms the size of the BEC = 350 𝜇m
+
+
+
+
+                                                               2D grid of 121 positions
+                         How we construct the spatial distribution of k-vectors
+
+
+
+
+▪ Measurement of frequency 𝜈𝐷 directly provides the correction 𝜅𝑧
+            How to move the BEC ?
+
+We move the condensate by imparting a transverse velocity
+
+
+                ➢ The frequencies of the two AOMs (reservoir/dimple)
+                   are quickly shifted by few MHz, to displace the center
+                   of the trap.
+
+
+
+
+                ➢ After 10 ms, the laser beams are turned off, leaving the BEC
+                   with an initial transverse velocity
+                           Control and calibration of transverse velocity
+
+➢ We calibrate the BEC velocity by tracking the cloud trajectory using absorption imaging
+➢ Maximum velocity of 10 mm/s along both x and y directions responds to a displacement of nearly 2 mm.
+➢ The RMS cloud size of 350 μm.
+                               Measurement with « clean » Gaussian beam
+
+
+
+
+▪ Typical uncertainty on 𝜈𝐷 is 80 mHz 2.8 × 10−9
+▪ Each data point represents an average 18 such measurements statistical uncertainty of 6 × 10−10 on 𝜅
+▪ Full data were acquired over 117 hours, using BEC and optical molasses alternately.
+▪ We use as reference value the average of 53 values with optical molasses (𝜎𝑟 = 3.8 × 10−10 with 𝜒 2 = 1.2)
+                         Measurement with a « clean » Gaussian beam
+
+
+
+
+                                                             For displacements in the range r = 0 to 2 mm, and
+                                                             waist=5 mm, 𝜅𝑧 ≈ 1x10−9
+
+
+
+
+➢ Local fluctuations in laser beam intensities induce a dispersion of k-vectors much larger than that
+   expected from a simple Gaussian model.
+
+
+                                                                                                         24
+      Measurement with a Gaussian beam on a 2 x 2 mm² grid
+
+
+
+
+▪ Measurement using a 2D grid on 121 positions
+▪ The average value matches the value obtained using an optical molasse.
+                                                                           25
+                             Measurement by clipping the upward Bloch beam
+
+       ▪ Spatial distribution of the k-vectors of the upward Bloch beam clipped by a 4 mm diameter iris
+
+
+
+
+➢ We observe locally an “extra recoil” where the photon recoil exceeds the nominal value ℎ𝜈/𝑐
+                                                                                                          26
+                               Model and Monte Carlo simulations
+
+
+
+▪ Monte-Carlo approach: Simulate many classical atom trajectories with initial position/velocity dispersion,
+  compute the interferometer phase shift and probability amplitude for each, then average over the atomic
+  cloud.
+
+
+▪ Evaluate the laplacian term at the position of the atoms, by numerically propagating a truncated Gaussian
+  beam
+
+
+
+                            ➢ Need to know the intensity profile of laser beams
+                           Measurement of intensity probe of the beam in-situ
+
+▪ Ramsey sequence with a « the upward Bloch beam pulse » switched on in between the two π/2 pulses
+▪ It induces a differential light shift proportional to the intensity
+                                                            Intensity profile of the upward Bloch beam
+                                                        ▪ Gaussian beam               ▪ Clipped beam
+
+
+
+
+                                                                                                         28
+                Measurement with clipped beam: Experiment/simulations
+▪ Spatial distribution of the k-vectors of the upward Bloch beam clipped by a 4 mm diameter iris
+
+
+
+
+                                                                   Around each point, we recorded the intensity on a
+                                                                   3x3 matrix of adjacent points and calculated the
+                                                                   Laplacian of the intensity.
+
+
+
+
+               S. Gaudout, R. Si-Ahmed, C. Debavelaere, M. Door, P. Cladé and S. Guellati-Khelifa arXiv:2507.19157
+                                              Summary and Outlook
+
+• A new method for measuring the spatial distribution of k-vectors and the laser intensity profile in-situ.
+
+• Development of a full numerical simulation of the recoil velocity measurement protocol and a simple model to
+   evaluate the correction due to laser intensity profiles. Both are in agreement with experimental data.
+
+• Statistical uncertainty is limited by the time required to scan the full beam profile.
+
+
+
+
+   • Outlook:
+   ▪ The use of a 2D BEC array combined with imaging techniques would
+      allow to probe simultaneously different regions of the laser beam's
+      transverse profile.
+
+
+
+
+                                                                            K. Stolzenberg et al, Phys. Rev. Lett. 134, 143601 (2025)
+                                                    R. Si-ahmed
+L. Morel   L.Morel
+              Z. Yao   C. Carrez   C. Debavelaere
+
+
+
+
+                                        P.Cladé        S.Guellati
+

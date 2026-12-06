@@ -1,0 +1,14 @@
+{'Rodentia': 250, 'Chiroptera': 77, 'Carnivora': 53, 'Eulipotyphla': 38, 'Primates': 26, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Cetartiodactyla': 20, 'Lagomorpha': 11, 'Didelphimorphia': 11, 'Afrosoricida': 10, 'Peramelemorphia': 8}
+               n    Mmed    res      Tb
+grp                                    
+Crocidurinae  12   11.75 -0.125  35.460
+Erinaceidae    7  451.50 -0.011  35.371
+Soricinae     13    8.05  0.108  37.810
+Talpidae       6   55.00  0.027  37.367
+ly~lx                  n=38 slope=0.472±0.038
+ly~lx+C(fam)           n=38 slope=0.475±0.087
+ly~lx+C(grp)           n=38 slope=0.566±0.072
+ly~lx+Tb               n=30 slope=0.585±0.030 Tb=0.091
+ly~lx+Tb+C(grp)        n=30 slope=0.752±0.065 Tb=0.102
+Crocidurinae within slope 0.53 ± 0.069 n 12
+Soricinae within slope 0.645 ± 0.181 n 13

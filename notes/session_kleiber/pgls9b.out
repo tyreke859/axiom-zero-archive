@@ -1,0 +1,21 @@
+tree0: common 0.7253 LR=8.72 p=0.273
+tree1: common 0.7288 LR=7.60 p=0.369
+tree2: common 0.7243 LR=9.34 p=0.229
+tree3: common 0.7257 LR=8.40 p=0.299
+tree4: common 0.7257 LR=8.62 p=0.281
+tree5: common 0.7242 LR=9.04 p=0.250
+tree6: common 0.7244 LR=10.24 p=0.175
+tree7: common 0.7247 LR=10.55 p=0.160
+tree8: common 0.7307 LR=6.28 p=0.507
+tree9: common 0.7238 LR=10.05 p=0.186
+tree10: common 0.7249 LR=9.34 p=0.229
+tree11: common 0.7269 LR=7.92 p=0.339
+tree12: common 0.7274 LR=8.30 p=0.307
+tree13: common 0.7300 LR=7.53 p=0.375
+tree14: common 0.7277 LR=8.38 p=0.300
+tree15: common 0.7264 LR=7.63 p=0.366
+tree16: common 0.7250 LR=8.62 p=0.281
+tree17: common 0.7273 LR=7.82 p=0.349
+tree18: common 0.7301 LR=7.51 p=0.378
+tree19: common 0.7272 LR=7.98 p=0.335
+n 20 LR 6.28 10.55 p 0.16 0.507 common 0.7238 0.7307

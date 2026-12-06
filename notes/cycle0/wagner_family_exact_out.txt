@@ -1,0 +1,5 @@
+a=7 b=7 n=17 mu=2 lambda1=3 ~3.000000 (numeric 3.000000)  lambda1+mu=5.000000  bound=5.000000  violates=False
+a=8 b=7 n=18 mu=2 lambda1=sqrt(2*sqrt(5) + 34)/2 ~3.101296 (numeric 3.101296)  lambda1+mu=5.101296  bound=5.123106  violates=True
+a=8 b=8 n=19 mu=2 lambda1=sqrt(10) ~3.162278 (numeric 3.162278)  lambda1+mu=5.162278  bound=5.242641  violates=True
+a=9 b=8 n=20 mu=2 lambda1=sqrt(2*sqrt(5) + 38)/2 ~3.258532 (numeric 3.258532)  lambda1+mu=5.258532  bound=5.358899  violates=True
+symmetric a=b: lambda1^2 = a+2; violation iff sqrt(a+2)+2 < sqrt(2a+2)+1 <=> (a-7)(a+1)>0 <=> a>7: (a - 7)*(a + 1)

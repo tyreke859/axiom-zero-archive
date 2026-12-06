@@ -1,0 +1,2 @@
+A=0.25 tau=4.0 steps=40000 M=1201: <W>=1.0849 dF=0.6931 Sigma=0.3918 tau*Sigma=1.567 tau*(W-ln2)=1.567 P(right)=1.0000 | stage tau*Sigma: 0.737 0.514 0.302 0.014 | stage W: 12.536 -4.942 -20.089 13.579
+A=0.25 tau=16.0 steps=40000 M=1201: <W>=0.7946 dF=0.6928 Sigma=0.1018 tau*Sigma=1.628 tau*(W-ln2)=1.623 P(right)=1.0000 | stage tau*Sigma: 0.766 0.524 0.318 0.019 | stage W: 12.400 -5.038 -20.145 13.577

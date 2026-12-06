@@ -1,0 +1,21 @@
+  mx=smf.mixedlm('y~x',m,groups=m['order'],re_formula='~x').fit()
+order matched 638 of 638 ; matchType counts {'EXACT': 627, 'FUZZY': 7, 'HIGHERRANK': 4}
+pooled (matched rows) slope 0.7087±0.0067
+order fixed effects (common slope) 0.6988±0.0094
+family fixed effects (common slope) 0.7109±0.0128  n families 103
+mixed model (random intercept+slope by order): fixed slope 0.6929±0.0221; slope SD across orders 0.078
+          order   n    lo    hi  slope    se  meanx
+   Soricomorpha  31 0.380 2.114  0.452 0.070  1.134
+     Chiroptera  82 0.568 3.010  0.739 0.036  1.451
+   Afrosoricida  13 0.839 2.813  0.555 0.101  1.868
+ Dasyuromorphia  22 0.851 3.762  0.736 0.024  1.880
+       Rodentia 286 0.854 4.421  0.667 0.014  1.947
+Didelphimorphia  11 1.114 3.396  0.762 0.029  2.487
+  Diprotodontia  24 1.000 4.512  0.708 0.018  2.891
+       Primates  28 1.805 4.228  0.772 0.039  2.899
+     Lagomorpha  11 2.037 3.481  0.652 0.062  3.026
+      Carnivora  53 1.875 5.176  0.768 0.033  3.694
+   Artiodactyla  20 3.209 5.610  0.754 0.034  4.693
+unweighted mean within-order slope 0.688 ; inverse-variance weighted 0.706
+corr(order mean log mass, order slope) 0.562 n orders 11
+between-order slope (order means, n>=3, 20 orders) 0.690±0.042

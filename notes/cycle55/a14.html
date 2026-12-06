@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+<head>
+<meta charset="utf-8"></meta>
+
+
+<style>
+
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu a::after {
+  transform: rotate(-90deg);
+  position: absolute;
+  right: 6px;
+  top: .8em;
+}
+
+.dropdown-submenu .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: .1rem;
+  margin-right: .1rem;
+}
+
+.floatRight{
+  float:right;
+  margin-left:1.2vw
+}
+
+
+.header {
+  padding: 3vh;
+  text-align: center;
+  background:  	#355E3B;
+  color: white;
+  margin-left:15px;
+  margin-right:15px;
+}
+
+.main {   
+  -ms-flex: 100%; /* IE10 */
+  flex: 100%;
+  background-color: white;
+  padding: 0px;
+/*   text-align: center; */
+}
+
+div.a {
+  text-align: center;
+}
+
+div.b {
+  text-align: left;
+}
+
+div.c {
+  text-align: right;
+} 
+
+.fieldbox {
+  border-radius: 1.84vw;
+  border:0.3vh solid #355E3B;
+  padding: 0.9vh;
+  text-align: center;
+/*   background:  #355E3B; */
+  background: #b5c9b8; 
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  }
+  
+.citationbox {
+  border-radius: 1.84vw;
+  border: none;
+/*   padding: 10px; */
+  text-align: left;
+/*   background:  #29465B; */
+  background: none; 
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  }
+  
+.leftfieldbox {
+  border-radius: 1.84vw;
+  float: left;
+  border:0.3vh solid #355E3B;
+  text-align: center;
+  background:  #b5c9b8;
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  width: 80%;
+}  
+.rightfieldbox {
+  border-radius: 1.84vw;
+  border:0.3vh solid #355E3B;
+  float: left;
+  text-align: center;
+  background:  #b5c9b8;
+  color: black;
+  margin-left:0.9vw;
+  margin-right:0.9vw;
+  font-family:serif;
+  width: 25%;
+}  
+.fieldbox .block {
+  display: inline-block;
+  text-align: center;
+/*   border: 1px solid green; */
+/*   padding: 10px; */
+}
+
+.wrapper{
+    width: 100%;
+/*     margin: 10px auto; */
+    margin: 0% auto;
+/*     background:  #F0F0F0; */
+    background: #E0E0E0;
+/*     background: white; */
+}
+
+.navbar-custom {
+    background-color: #4433cc;
+}
+
+
+
+
+
+.popup {
+  height: 1.2vw;
+  width: 1.2vw;
+  border:0.08vw solid #FFFFFF;
+  text-align:center;
+  line-height: 1.1vw;
+  vertical-align: 35%;
+  font-size: 1.1vw;
+  background-color: #6082B6;
+  border-radius: 100%;
+  display: inline-block;
+
+  position: relative;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* The actual popup */
+.popup .popuptext {
+  visibility: hidden;
+  width: 19.2vw;  
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 0.5vw;
+  padding: 0.7vw 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -5.9vw;
+}
+
+/* Popup arrow */
+.popup .popuptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -0.4vw;
+  border-width: 0.4vw;
+  border-style: solid;
+  border-color: #555 transparent transparent transparent;
+}
+
+/* Toggle this class - hide and show the popup */
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+.popup.show .popuptext {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;} 
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+
+
+input[type="text"]
+{
+  font-size:min(25px,2.3vw);
+  font-family:serif;
+}
+input[type="number"]
+{
+  font-size:min(25px,2.3vw);
+  font-family:serif;
+}
+
+</style>
+
+
+
+<script>
+
+
+window.addEventListener('click', ({ target }) => {
+  var popup = target.closest('.popup');
+  popup.classList.toggle('show');  
+});
+
+
+// Event listeners for reload
+reloadButton.addEventListener("click", reload, false);
+
+</script>
+
+<title>Kalmag</title>
+<meta name="viewport"  content="width=device-width, initial-scale=1, maximum-scale=1"></meta>
+</style>
+
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.contextMenu.min.css"></link>
+<link rel="stylesheet"
+	href="https://cdn.datatables.net/1.10.19/css/jquery.dataTables.min.css"></link>
+<link rel="stylesheet"
+	href="//code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css"></link>
+<link rel="stylesheet"
+	href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+	integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+	crossorigin="anonymous"></link>
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.contextMenu.min.css">
+
+
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+        <script>
+            function call_counter(url, pk) {
+                window.open(url);
+                $.get('YOUR_VIEW_HERE/'+pk+'/', function (data) {
+                    alert("counter updated!");
+                });
+
+            }
+        </script>
+</head>
+
+
+
+<body>
+
+	 
+	
+<div class="header">
+<!--		<span style="font-size: 65px;color:white;font-family:serif;">Kalmag Model of  </span> 
+		<a title="University of Potsdam" href="https://www.uni-potsdam.de/de/" style="text-decoration: none;" ><span style="font-size: 65px;color:white;font-family:serif;">Potsdam University</span></a>-->
+<!-- 		<span style="font-size: 65px;color:white;font-family:serif;">Kalmag Geomagnetic Field Model </span>  -->
+		<a href="/Kalmag/Archeo/Archeo14k/" style="text-decoration: none;" ><span style="color:white;font-family:serif;font-size: 5vw;height:15vh;">ArchKalmag14K.r Geomagnetic Field Model</span></a>
+</div>
+<div class="main"> 
+  <div class='container-fluid' onclick="hidePopup()">
+ 
+  
+	<nav class="navbar navbar-expand-md navbar-dark bg-dark" style="height:7vh">
+		<a class="navbar-brand" href="/Kalmag/" style="font-family:serif;font-size:1.6vw;">Home</a>
+		<a class="navbar-brand" href="/Kalmag/Archeo/Archeo14k/Model/"  style="font-family:serif;font-size:1.6vw;" title="Spherical harmonics coefficients of the model">Model</a>
+		<a class="navbar-brand" href="/Kalmag/Archeo/Archeo14k/Visualisations/" style="font-family:serif;font-size:1.6vw;"  title="Projections of the model on spherical surfaces (pictures and gridded values)">Visualisations</a>
+		<a class="navbar-brand" href="/Kalmag/Archeo/Archeo14k/Time_Series/" style="font-family:serif;font-size:1.6vw;" title="Time series of the model pojected on specified locations" >Time series</a>
+
+		<div class="collapse navbar-collapse" id="navbarCollapse">
+			<ul class="navbar-nav mr-auto">
+				<li>
+					<div class="dropdown">
+						<a class="btn btn-secondary dropdown-toggle" href="#"
+							role="button" id="dropdownMenuLink" data-toggle="dropdown" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-haspopup="true" aria-expanded="false" style="font-family:serif;font-size:1.6vw;width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;"> Links </a>
+						<div class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+<!-- 							<a class="dropdown-item" href="#">Documentation</a> -->
+<!--							<a class="dropdown-item" href="/Kalmag/Kalmag/Download/">Download</a>-->
+							<a class="dropdown-item" href="/Kalmag/RelatedArticles/" style="font-family:serif;font-size:1.6vw;">Related articles</a>
+							<a class="dropdown-item" href="/Kalmag/Kalmag/" style="font-family:serif;font-size:1.6vw;">Kalmag</a>
+							<a class="dropdown-item" href="/Kalmag/Histo/" style="font-family:serif;font-size:1.6vw;">HistKalmag</a>
+							<a class="dropdown-item" href="/Kalmag/Archeo/" style="font-family:serif;font-size:1.6vw;">ArchKalmag</a>
+					    </div>
+					</div>
+				</li>
+			</ul>
+		</div>
+		
+		
+		<a title="Deutsche Forschungsgemeinschaft" href="https://www.dfg.de/" target="_blank"  style="height:4.5vw">
+		  <img src="/static/dfg.jpg"  class="floatRight" style="width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;" >
+		</a>
+		<a title="Deutsche GeoForschungsZentrum" href="https://www.gfz-potsdam.de/startseite/" target="_blank"  style="height:4.5vw">
+		  <img src="/static/gfz.png"  class="floatRight" style="width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;" >
+		</a>		
+		<a title="University of Potsdam" href="https://www.uni-potsdam.de/de/"  target="_blank" style="height:4.5vw">
+		  <img src="/static/uniPotsdam.png"  class="floatRight" style="width:auto;height:auto;max-width:90%;max-height:90%;padding-top: 10%;" >
+		</a>
+
+	</nav>
+
+	<div>
+	 
+		
+	</div>
+	
+	<main role="main" style="font-family:serif;font-size:1.6vw;">
+	<div class='jumbotron jumbotron-fluid' style="padding-top:0px;">
+		<div class='wrapper'>
+				
+
+
+<style>
+.margin{
+ margin-left: 10.21vw;
+}
+
+.box {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.pictureBox {
+  display: inline-block; 
+  border-radius: 1.75vw;
+  width: 31.5%;
+  border:0.21vw solid #29465B;
+/*   padding: 0.7vw; */
+  text-align: center;
+/*   background:  #29465B; 
+  background: #ADD8E6; */
+  background: white;
+  color: black;
+  margin-left: 1.05vw;
+  margin-right: 1.05vw;
+  font-family:serif;
+  font-size:1.6vw;
+  }
+  
+  .container_image {
+  display: block;
+  max-width: 100%;
+  max-height: 75%;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+
+<script> 
+    $(function(){
+      $("#includedContent").load("table.html"); 
+    });
+</script> 
+
+<br/>
+<br/>
+<div class="box">
+ <a class="pictureBox" href="/Kalmag/Archeo/Archeo14k/Model/" style="text-decoration: none;height:26vw">
+ <span style="font-size:2.3vw;font-family:serif;text-align: center;text-decoration: none;" title="Spherical harmonics coefficients of the model">Model Coefficients </span><br/><br/>
+ <img class="container_image" src="/static/tableArcheo.png"   >
+ </a>
+
+ <a class="pictureBox" href="/Kalmag/Archeo/Archeo14k/Visualisations/" style="text-decoration: none;height:26vw" title="Projections of the model on spherical surfaces (pictures and gridded values)">
+ <span style="font-size:2.3vw;font-family:serif;text-align: center;text-decoration: none;">Visualisations </span><br/><br/>
+ <img class="container_image" src="/static/IntensityArcheo.png" >
+ </a>
+
+ <a class="pictureBox" href="/Kalmag/Archeo/Archeo14k/Time_Series/" style="text-decoration: none;height:26vw" title="Time series of the model pojected on specified locations">
+ <span style="font-size:2.3vw;font-family:serif;text-align: center;text-decoration: none;">Time Series </span><br/><br/>
+ <img class="container_image" src="/static/G10ArcheoTmeSeries.png"   >
+ </a>
+ 
+
+
+
+		</div>
+	</div>
+	</main>
+</div>
+</div>
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.js"></script>
+	<script
+		src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+		integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+		crossorigin="anonymous"></script>
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/js/bootstrap-datepicker.min.js"></script>
+	<script
+		src="https://cdn.datatables.net/1.10.19/js/jquery.dataTables.min.js"></script>
+	<script
+		src="https://cdn.datatables.net/1.10.19/js/dataTables.bootstrap4.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.contextMenu.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.7.1/jquery.ui.position.js"></script>
+
+	 
+
+
+
+</body>
+</html>

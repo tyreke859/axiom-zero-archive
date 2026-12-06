@@ -1,0 +1,8 @@
+BRW lnN=10.9151 mean=78.0256 dev=2.1426 se=0.0533 var=1136.18 var/ln=104.093 E[undershoot]=0.2959 pred_dev=E[u]*K=2.0568
+BRW lnN=15.5203 mean=109.9130 dev=2.0143 se=0.0633 var=1600.32 var/ln=103.112 E[undershoot]=0.2955 pred_dev=E[u]*K=2.0547
+BRW lnN=20.1254 mean=141.9337 dev=2.0193 se=0.0719 var=2067.84 var/ln=102.748 E[undershoot]=0.3006 pred_dev=E[u]*K=2.0900
+BRW lnN=24.7306 mean=173.8389 dev=1.9088 se=0.0794 var=2523.90 var/ln=102.056 E[undershoot]=0.3020 pred_dev=E[u]*K=2.0993
+BRW lnN=29.3358 mean=206.0825 dev=2.1368 se=0.0868 var=3010.36 var/ln=102.617 E[undershoot]=0.2995 pred_dev=E[u]*K=2.0822
+BRW lnN=33.9409 mean=237.9248 dev=1.9634 se=0.0931 var=3467.27 var/ln=102.156 E[undershoot]=0.2970 pred_dev=E[u]*K=2.0646
+BRW lnN=38.5461 mean=270.0007 dev=2.0236 se=0.0991 var=3925.48 var/ln=101.839 E[undershoot]=0.2952 pred_dev=E[u]*K=2.0526
+BRW lnN=43.1513 mean=302.2473 dev=2.2545 se=0.1051 var=4419.38 var/ln=102.416 E[undershoot]=0.2951 pred_dev=E[u]*K=2.0512

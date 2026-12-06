@@ -1,0 +1,4 @@
+founders=quartile sim=PR T=0.3: PRu: medpct=7.6e-02 >=SGC=0.025 | PRw: medpct=2.2e-02 >=SGC=0.015 | KDu: medpct=1.0e-01 >=SGC=0.118 | KDw: medpct=4.6e-02 >=SGC=0.017
+founders=quartile sim=PR T=0.0: PRu: medpct=4.6e-02 >=SGC=0.051 | PRw: medpct=9.3e-03 >=SGC=0.033 | KDu: medpct=6.8e-02 >=SGC=0.163 | KDw: medpct=2.3e-02 >=SGC=0.024
+founders=quartile sim=KD T=0.3: PRu: medpct=1.5e-01 >=SGC=0.014 | PRw: medpct=5.0e-02 >=SGC=0.002 | KDu: medpct=2.2e-02 >=SGC=0.361 | KDw: medpct=4.2e-03 >=SGC=0.148
+founders=quartile sim=KD T=0.0: PRu: medpct=1.0e-01 >=SGC=0.025 | PRw: medpct=2.1e-02 >=SGC=0.008 | KDu: medpct=1.1e-02 >=SGC=0.456 | KDw: medpct=2.0e-03 >=SGC=0.224

@@ -1,0 +1,13 @@
+
+p='/workspace/axiom-zero/journal.md'; s=open(p).read()
+import shutil; shutil.copy(p,'/workspace/axiom-zero/notes/cycle38/journal_backup.md')
+e=open('/workspace/axiom-zero/notes/cycle38/entry.md').read()
+s=s.rstrip('\n')+'\n'+e
+idx='| E075 | 2026-11-16 |'; i=s.index(idx); j=s.index('\n',i)
+s=s[:j+1]+"| E076 | 2026-11-16 | Cycle 38: T15 / H15.5, H15.6 — incompleteness explains ≤~0.04 of the ≈0.19 M≥8 Båth deficit (E075 weak inference corrected); low-M positive residual = untruncated-GR null vs truncating selection; slope deficit −0.10…−0.19 persists, tracks M_main not n; mb/Mw mixed scale flagged (H15.7) | T15 |\n"+s[j+1:]
+i=s.index('\n| T15 |'); j=s.index('\n',i+1)
+row="| T15 | Båth's law: is the ~1.2 mainshock–largest-aftershock gap a real regularity, an artefact of how aftershocks are defined, or a consequence of Gutenberg–Richter plus productivity? | active | 2026-11-16 (E074–E076) | **Cycle 38 (E076, notes/cycle38/: h155_mct.py HKJ Mc(t) correction, h156_binb.py bin b + day-1 extrapolation, trunc.py truncated-GR null, magtype_b.py, m8_detail.py):** H15.5 not supported — Mc(t)=M−4.5+off−0.75log t (off 0…+1.5) changes M≥8 residual ≤0.03; day-1 extrapolation implies 7–9% missing (≈0.04 of the ≈0.19 needed, which would need ≈37%). H15.6 answered — use GR truncated at M_main (selection drops sequences with any event ≥ mainshock); removes +0.07 low-M residual; mean obs−pred then −0.04…−0.08. Remaining: obs−pred slope vs M_main −0.10…−0.19 (CIs straddle/just exclude 0), M≥8 −0.14…−0.23 (n 28, 2 sequences ≈40% of mean); residual tracks M_main not n (fixed b; joint regression not done). Aftershock magnitudes are a size-dependent mb/Mw mixture (by-type b 1.7–1.9 vs 0.8–1.05); M≥8 largest aftershocks all Mw. Next (unordered): H15.7 homogeneous Mw (GCMT / conversion; extend to 1976 for more M≥8); H15.8 1×L window or distance cut for largest aftershock; joint regression on M_main and log n; H15.4 ETAS through identical selection incl. truncation; Console 2003 body. Earlier (E075, notes/cycle37/seqs.pkl = 384 2L/365d sequences): count-GLM α 0.86–0.92 < b 1.1; dropping day 1 removes real largest aftershocks; mainshock-outside-own-GR robust in direction. E074: windows 2L/365d 1.26, GK 1.34 (slope 0.52), 2L/30d 1.52; raw catalog notes/cycle36/cat_YYYY.csv. |"
+s=s[:i+1]+row+s[j:]
+k='**Cycle 37 status (2026-11-16'
+s=s.replace(k,'**Cycle 38 status (2026-11-16 ~11:56 AM–12:00 PM PST, E076):** continued T15 (H15.5 completeness corrections, H15.6 truncated-GR null, magnitude-type check; corrected E075\'s incompleteness inference). Other threads not touched; their next steps are unchanged. No obligation to continue T15.\n\n'+k,1)
+open(p,'w').write(s); print('ok', s.count('| T15 |'), s.count('### E076'))

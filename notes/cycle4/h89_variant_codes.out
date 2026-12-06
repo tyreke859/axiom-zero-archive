@@ -1,0 +1,29 @@
+tables: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33]
+implicated codons: ['AGG', 'ATA', 'ATT', 'CAC', 'CGA', 'CGG', 'TAC', 'TAT', 'TGG', 'TTC'] 10
+tested-aa codons: 24
+
+reassigned codons (all 64), with table ids:
+TTA L -> [(23, '*')] 
+TCA S -> [(22, '*')] 
+TAA * -> [(6, 'Q'), (14, 'Y'), (27, 'Q'), (28, 'Q'), (29, 'Y'), (30, 'E'), (31, 'E'), (33, 'Y')] 
+TAG * -> [(6, 'Q'), (15, 'Q'), (16, 'L'), (22, 'L'), (27, 'Q'), (28, 'Q'), (29, 'Y'), (30, 'E'), (31, 'E'), (32, 'W')] 
+TGA * -> [(2, 'W'), (3, 'W'), (4, 'W'), (5, 'W'), (9, 'W'), (10, 'C'), (13, 'W'), (14, 'W'), (21, 'W'), (24, 'W'), (25, 'G'), (27, 'W'), (28, 'W'), (31, 'W'), (33, 'W')] 
+CTT L -> [(3, 'T')] 
+CTC L -> [(3, 'T')] 
+CTA L -> [(3, 'T')] 
+CTG L -> [(3, 'T'), (12, 'S'), (26, 'A')] 
+ATA I -> [(2, 'M'), (3, 'M'), (5, 'M'), (13, 'M'), (21, 'M')] IMPL
+AAA K -> [(9, 'N'), (14, 'N'), (21, 'N')] 
+AGA R -> [(2, '*'), (5, 'S'), (9, 'S'), (13, 'G'), (14, 'S'), (21, 'S'), (24, 'S'), (33, 'S')] 
+AGG R -> [(2, '*'), (5, 'S'), (9, 'S'), (13, 'G'), (14, 'S'), (21, 'S'), (24, 'K'), (33, 'K')] IMPL
+
+implicated (n=10): codons ever reassigned=2, codon-table reassignment events=13
+other tested (n=14): codons ever reassigned=6, events=15
+exact over 1961256 subsets: P(ever>=obs)=0.949 P(ever<=obs)=0.234; P(events>=obs)=0.439 P(events<=obs)=0.623
+distinct (codon,new meaning) pairs: impl 5 other 10
+R [('CGT', ' ', 0), ('CGC', ' ', 0), ('CGA', '*', 0), ('CGG', '*', 0), ('AGA', ' ', 8), ('AGG', '*', 8)]
+I [('ATT', '*', 0), ('ATC', ' ', 0), ('ATA', '*', 5)]
+H [('CAT', ' ', 0), ('CAC', '*', 0)]
+F [('TTT', ' ', 0), ('TTC', '*', 0)]
+Y [('TAT', '*', 0), ('TAC', '*', 0)]
+W [('TGG', '*', 0)]

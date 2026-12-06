@@ -1,0 +1,9 @@
+[cols] sim=PR T=inf : unw mean=9.401 med pct=5.00e-01 frac<=SGC=0.0001 | FHw mean=7.625 med pct=5.04e-01 frac<=SGC=0.0000 top1e-3=0.001 best=3.195
+[cols] sim=PR T=0.3 : unw mean=7.643 med pct=1.00e-01 frac<=SGC=0.0158 | FHw mean=5.495 med pct=4.37e-02 frac<=SGC=0.0057 top1e-3=0.137 best=1.885
+[cols] sim=PR T=0.0 : unw mean=7.485 med pct=7.68e-02 frac<=SGC=0.0335 | FHw mean=5.290 med pct=3.04e-02 frac<=SGC=0.0163 top1e-3=0.188 best=1.783
+[cols] sim=KD T=0.3 : unw mean=8.084 med pct=1.84e-01 frac<=SGC=0.0088 | FHw mean=5.891 med pct=8.56e-02 frac<=SGC=0.0021 top1e-3=0.082 best=2.060
+[cols] sim=KD T=0.0 : unw mean=7.918 med pct=1.57e-01 frac<=SGC=0.0156 | FHw mean=5.638 med pct=5.37e-02 frac<=SGC=0.0050 top1e-3=0.128 best=1.839
+[cols] sim=HW T=0.3 : unw mean=8.015 med pct=1.61e-01 frac<=SGC=0.0046 | FHw mean=5.886 med pct=8.17e-02 frac<=SGC=0.0014 top1e-3=0.068 best=2.061
+[cols] sim=HW T=0.0 : unw mean=7.866 med pct=1.36e-01 frac<=SGC=0.0076 | FHw mean=5.700 med pct=5.97e-02 frac<=SGC=0.0022 top1e-3=0.094 best=2.067
+[cols] sim=MW T=0.3 : unw mean=9.468 med pct=5.19e-01 frac<=SGC=0.0001 | FHw mean=7.633 med pct=5.00e-01 frac<=SGC=0.0000 top1e-3=0.002 best=3.119
+[cols] sim=MW T=0.0 : unw mean=9.267 med pct=4.67e-01 frac<=SGC=0.0001 | FHw mean=7.388 med pct=4.34e-01 frac<=SGC=0.0000 top1e-3=0.004 best=2.792

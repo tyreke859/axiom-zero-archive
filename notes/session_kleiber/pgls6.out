@@ -1,0 +1,27 @@
+exact 552  resolved incl. synonyms 590  of 636
+tips hit by >1 BAS species (averaged): 4
+with sequence data (Bases>0): 557
+{'Rodentia': 250, 'Chiroptera': 77, 'Carnivora': 53, 'Eulipotyphla': 38, 'Primates': 26, 'Diprotodontia': 24, 'Dasyuromorphia': 22, 'Cetartiodactyla': 20, 'Lagomorpha': 11, 'Didelphimorphia': 11, 'Afrosoricida': 10, 'Peramelemorphia': 8}
+n 588 orders 23 big orders ['Rodentia', 'Chiroptera', 'Carnivora', 'Eulipotyphla', 'Primates', 'Diprotodontia', 'Dasyuromorphia', 'Cetartiodactyla']
+tree0 lin                lam=0.847 slope=0.7173±0.0100  | OLS slope=0.7073±0.0069  MLlogL=346.3 p=2
+tree0 quad               lam=0.841 slope=0.7026±0.0109 b2=0.0178±0.0056  | OLS slope=0.6773±0.0080 b2=0.0345  MLlogL=351.5 p=3
+tree0 lin+ord            lam=0.843 slope=0.7151±0.0110  | OLS slope=0.6832±0.0096  MLlogL=359.8 p=24
+tree0 quad+ord           lam=0.838 slope=0.7032±0.0115 b2=0.0181±0.0058  | OLS slope=0.6719±0.0098 b2=0.0268  MLlogL=365.1 p=25
+tree0 lin+ord+ordslope   lam=0.823 slope=0.6863±0.0164  | OLS slope=0.6532±0.0138  MLlogL=369.8 p=31
+  LRT order slopes (ML, PGLS): LR=19.9 df=7 p=0.00583
+  LRT order intercepts (ML, PGLS): LR=27.0 df=22 p=0.211
+tree1 lin                lam=0.846 slope=0.7171±0.0100  | OLS slope=0.7073±0.0069  MLlogL=341.8 p=2
+tree1 quad               lam=0.840 slope=0.7018±0.0109 b2=0.0183±0.0055  | OLS slope=0.6773±0.0080 b2=0.0345  MLlogL=347.2 p=3
+tree1 lin+ord            lam=0.842 slope=0.7152±0.0110  | OLS slope=0.6832±0.0096  MLlogL=355.3 p=24
+tree1 quad+ord           lam=0.837 slope=0.7027±0.0115 b2=0.0187±0.0058  | OLS slope=0.6719±0.0098 b2=0.0268  MLlogL=360.9 p=25
+tree1 lin+ord+ordslope   lam=0.817 slope=0.6881±0.0164  | OLS slope=0.6532±0.0138  MLlogL=365.9 p=31
+  LRT order slopes (ML, PGLS): LR=21.2 df=7 p=0.00352
+  LRT order intercepts (ML, PGLS): LR=27.0 df=22 p=0.21
+tree2 lin                lam=0.861 slope=0.7165±0.0101  | OLS slope=0.7073±0.0069  MLlogL=348.0 p=2
+tree2 quad               lam=0.856 slope=0.7020±0.0109 b2=0.0179±0.0056  | OLS slope=0.6773±0.0080 b2=0.0345  MLlogL=353.2 p=3
+tree2 lin+ord            lam=0.860 slope=0.7150±0.0111  | OLS slope=0.6832±0.0096  MLlogL=360.9 p=24
+tree2 quad+ord           lam=0.855 slope=0.7030±0.0116 b2=0.0183±0.0058  | OLS slope=0.6719±0.0098 b2=0.0268  MLlogL=366.2 p=25
+tree2 lin+ord+ordslope   lam=0.841 slope=0.6865±0.0165  | OLS slope=0.6532±0.0138  MLlogL=371.2 p=31
+  LRT order slopes (ML, PGLS): LR=20.7 df=7 p=0.00432
+  LRT order intercepts (ML, PGLS): LR=25.8 df=22 p=0.261
+OLS LRT order slopes: LR=70.8 df=7 p=1.02e-12

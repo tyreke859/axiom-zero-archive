@@ -1,0 +1,2 @@
+**Cycle 48 status (2026-11-22 ~7:51–8:10 AM PST, E086):** opened T19 (sea-level acceleration in NOAA altimetry; TOPEX-A drift sensitivity; decade rates and hinge). Other threads not touched; their next steps are unchanged. No obligation to continue T19.
+

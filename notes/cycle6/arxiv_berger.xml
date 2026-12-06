@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/BrVM9dKrVrCqaMM03rm3VRW166o</id>
+  <title>arXiv Query: search_query=&amp;id_list=1909.07527,1005.2598&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-06T04:09:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=1909.07527,1005.2598" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1005.2598v1</id>
+    <title>Fundamental Flaws in Feller's Classical Derivation of Benford's Law</title>
+    <updated>2010-05-14T18:38:15Z</updated>
+    <link href="https://arxiv.org/abs/1005.2598v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1005.2598v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Feller's classic text 'An Introduction to Probability Theory and its Applications' contains a derivation of the well known significant-digit law called Benford's law. More specifically, Feller gives a sufficient condition ("large spread") for a random variable $X$ to be approximately Benford distributed, that is, for $\log_{10}X$ to be approximately uniformly distributed modulo one. This note shows that the large-spread derivation, which continues to be widely cited and used, contains serious basic errors. Concrete examples and a new inequality clearly demonstrate that large spread (or large spread on a logarithmic scale) does not imply that a random variable is approximately Benford distributed, for any reasonable definition of "spread" or measure of dispersion</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-05-14T18:38:15Z</published>
+    <arxiv:comment>7 pages</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Arno Berger</name>
+    </author>
+    <author>
+      <name>Theodore P. Hill</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.07527v3</id>
+    <title>The Mathematics of Benford's Law -- A Primer</title>
+    <updated>2020-04-20T23:09:39Z</updated>
+    <link href="https://arxiv.org/abs/1909.07527v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.07527v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article provides a concise overview of the main mathematical theory of Benford's law in a form accessible to scientists and students who have had first courses in calculus and probability. In particular, one of the main objectives here is to aid researchers who are interested in applying Benford's law, and need to understand general principles clarifying when to expect the appearance of Benford's law in real-life data and when not to expect it. A second main target audience is students of statistics or mathematics, at all levels, who are curious about the mathematics underlying this surprising and robust phenomenon, and may wish to delve more deeply into the subject. This survey of the fundamental principles behind Benford's law includes many basic examples and theorems, but does not include the proofs or the most general statements of the theorems; rather it provides precise references where both may be found.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.HO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-17T00:16:53Z</published>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Arno Berger</name>
+    </author>
+    <author>
+      <name>Theodore P. Hill</name>
+    </author>
+  </entry>
+</feed>

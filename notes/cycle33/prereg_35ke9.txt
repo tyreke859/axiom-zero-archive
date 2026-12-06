@@ -1,0 +1,1995 @@
+    Accelerating Research on Consciousness – Version 3.3                           May 13, 2021
+
+
+
+
+ Project working title: Accelerating research on Consciousness: An adversarial
+ collaboration to test contradictory predictions of Global Neuronal Workspace
+                       and Integrated Information Theory
+
+
+Project personnel:
+Center PIs: Lucia Melloni, Liad Mudrik and Michael Pitts
+Project PIs: Hal Blumenfeld, Sasha Devore, Floris de Lange, Ole Jensen, Gabriel Kreiman, Huan
+Luo and Lucia Melloni
+Scientific Personnel: Katarina Bendtz, Oscar Ferrante, Urszula Gorska, Rony Hirschhorn, Aya
+Khalaf, Csaba Kozma, Alex Lepauvre, Ling Liu, David Mazumder, David Richter, Hao Zhou
+Research Assistants: Karolis Degutis, Tara Ghafari, Dorottya Hetenyi, Jay Jesche, Sarah Kusch,
+Stephanie Montenegro, Alia Seedat, Abdo Sharaf, Shujun Yang
+Science steering committee: David Chalmers, Stanislas Dehaene, Christof Koch, Lucia Melloni,
+Liad Mudrik, Michael Pitts and Giulio Tononi
+Expert panel: Francis Fallon, Essa Yacoub, Sylvain Baillet, Michael Kahana, Radoslaw Cichy
+Adversarial collaboration advisor: Dawid Potgieter
+
+
+
+
+Acknowledgments:
+We are indebted to Heather Berlin, William Jaworski, Hakwan Lau and Cyriel Pennartz for
+insightful discussions during the two-day meeting organized by the Templeton World Charity
+Foundation at the Allen Institute, Seattle in March 2018; to Hakwan Lau for helping conceptualize
+the proposed experiments; to Melanie Boly, Johannes J. Fahrenfort, Sebastien Marti and Cyriel
+Pennartz for insightful comments on earlier versions of this manuscript and to Dawid Potgieter
+for spearheading this initiative and coordinating the process leading up to the submission of this
+preregistration. We further thank Ganesh Chandrasekaran, Jingyun Chen, Shai Fischer, Rony
+Hirschhorn, Dooyoing Kim, Andrew Kyroudis, Alex Lepauvre and Kevin Ortego for running pilot
+experiments, and Felix Bernoully, Rony Hirschhorn, Alex Lepauvre and Kevin Ortego for preparing
+stimuli. Experiment 1 was programmed by Katarina Bentz, Aya Khalaf, Alex Lepauvre and Yoav
+Roll and the video game used in Experiment 2 was programmed by Konstantinos Vasileiadis, Aris
+Semertzidis and Nick Gregos. We thank Tanya Brown, Marianne Durand-Lagarde and Diana
+Nicmorus for project management and Katja Elborg for grant management.
+
+This preregistration was amended following piloting of Experiments 1 and 2,
+and their implementation in the different labs. While some of the experimental
+details have changed, the hypotheses and planned analyses remained the same.
+
+
+
+                                                                                                 1
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+Content of preregistration:
+
+Background & Hypotheses _________________________________________________ 4
+  Overview of the theories _____________________________________________________________4
+      Global neuronal workspace theory _________________________________________________4
+      Integrated Information Theory ____________________________________________________5
+  Research question and differential predictions of the theories ______________________________5
+      Neural Activations related to consciousness __________________________________________6
+      Decoding contents of consciousness ________________________________________________6
+      Temporal dynamics of neural activity supporting a conscious experience ___________________6
+      Connectivity patterns ____________________________________________________________8
+  Overall Rationale for Testing the Competing Predictions ___________________________________8
+Preregistration Stages and Project Plan _____________________________________ 10
+  Sampling plan ____________________________________________________________________ 10
+  Preregistration plan _______________________________________________________________ 11
+Experiment 1 ___________________________________________________________ 12
+  Design and variables ______________________________________________________________ 12
+  Methods ________________________________________________________________________ 13
+      Participants, sample size rationale, exclusion criteria and stopping rule __________________ 13
+      Stimuli ______________________________________________________________________ 14
+      Procedure ___________________________________________________________________ 14
+      fMRI related modifications of the design ___________________________________________ 15
+      ECoG related modifications of the design __________________________________________ 16
+      Total duration and trial counts __________________________________________________ 16
+  Overview of operational hypotheses of the theories_____________________________________ 18
+  Planned analyses _________________________________________________________________ 18
+       Multivariate decoding of category and orientation and generalization across tasks _________ 19
+       Activation patterns across stimulus durations for task-irrelevant stimuli__________________ 19
+       Inter-areal communication: patterns of synchronization ______________________________ 20
+       Putative NCC analysis: contrast/conjunction analysis of the three trial types ______________ 21
+  Expected outcomes _______________________________________________________________ 22
+      Multivariate decoding of category and orientation and cross task generalization __________ 22
+      Activation patterns across stimulus durations for task-irrelevant stimuli__________________ 22
+      Inter-areal communication: patterns of synchronization/coupling _______________________ 23
+      Putative NCC analysis: contrast/conjunction analysis of the three trial types ______________ 23
+Experiment 2 ___________________________________________________________ 23
+  Design and variables ______________________________________________________________ 24
+  Methods ________________________________________________________________________ 24
+      Participants, sample size rationale, exclusion criteria and stopping rule __________________ 24
+
+
+
+                                                                                                    2
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+       Stimuli ______________________________________________________________________ 24
+       Procedure ___________________________________________________________________ 25
+       fMRI related modifications of the design ___________________________________________ 29
+       Total duration and trial counts ____________________________ Error! Bookmark not defined.
+  Overview of operational hypotheses of the theories_____________________________________ 31
+  Planned analyses _________________________________________________________________ 32
+    Localization & Validation analyses: __________________________________________________________ 33
+       Regions of Interest (ROI) analyses ________________________________________________ 33
+       Stimulus localizer _____________________________________________________________ 33
+       Signal strength assessment _____________________________________________________ 33
+       Possible effects of the video game stimuli __________________________________________ 33
+    Critical analyses for testing the theories: _____________________________________________________ 34
+       Levels of activation and synchrony _______________________________________________ 34
+       Temporal dynamics of the neural differences between stimuli reported as seen vs. unseen ___ 34
+       Baseline differences between stimuli reported as seen vs. unseen _______________________ 34
+       Multivariate decoding of category and location – activation patterns ____________________ 35
+  Expected outcomes _______________________________________________________________ 35
+      Levels of activation and synchrony _______________________________________________ 35
+      Temporal dynamics of the neural differences between stimuli reported as seen vs. unseen ___ 36
+      Baseline differences between stimuli reported as seen vs. unseen _______________________ 36
+      Multivariate decoding of category and location – activation patterns ____________________ 36
+Combined results of Experiments 1 and 2 ____________________________________ 36
+Data collection procedures _______________________________________________ 39
+    fMRI __________________________________________________________________________________ 39
+    M-EEG ________________________________________________________________________________ 39
+    Electrocorticography (ECoG) _______________________________________________________________ 40
+
+References_____________________________________________________________ 42
+
+
+
+
+                                                                                                      3
+    Accelerating Research on Consciousness – Version 3.3                           May 13, 2021
+
+
+                                Background & Hypotheses
+Understanding how consciousness arises from neural activity in the human brain remains one of
+the greatest scientific challenges of modern times (Crick, 1994). Phenomenologically,
+consciousness has been defined as subjective experience, or what it is like to perceive, feel, or
+think from a first-person perspective (Chalmers, 1998). Scientifically, the neural correlates of
+consciousness (NCCs) have been defined as the minimal set of neuronal events jointly sufficient
+for a specific conscious experience (Crick & Koch, 2003). Significant progress in consciousness
+research has come from focusing on the search for the NCC. This has led to the development of
+several promising theories, but these competing accounts have evolved without much cross talk
+between them and empirical research has focused on testing aspects of each theory separately,
+rather than on directly contrasting them to evaluate their explanatory and predictive power.
+
+To accelerate progress, the current study is based on adversarial collaboration involving the
+scientists who co-developed two leading theories of consciousness: Global Neural Workspace
+(GNW) and Integrated Information Theory (IIT). In addition, this project has been preregistered
+and includes built-in replications by at least two independent laboratories with separate subject
+populations, open data/protocols for reproducibility, and large sample sizes for statistical
+robustness. Taken together, these open science and collaborative practices are intended to yield
+reliable results that can arbitrate between the theories by testing opposing predictions.
+
+In a unified experimental approach, this study combines complementary neuroimaging methods,
+so that each experimental design (detailed below) is used with three methodologies: functional
+magnetic resonance imaging (fMRI), electrocorticography (ECoG) and simultaneous
+magnetoencephalography/electroencephalography (M-EEG). This maximizes sensitivity,
+spatiotemporal resolution, and whole brain coverage to test core and auxiliary predictions of the
+theories. As a model system, we focus on conscious vision in adult human subjects, which
+historically provides the clearest background in terms of known anatomical and functional
+properties. We start by briefly overviewing key postulates of the theories to then derive a set of
+contradictory predictions.
+
+
+Overview of the theories
+Global neuronal workspace theory
+Global neuronal workspace theory (GNW) posits that what we subjectively experience as a
+conscious state, at any given moment, is the global broadcasting of information (Baars, 1989), in
+an interconnected network of prefrontal-parietal areas and many distant high-level sensory areas
+(Dehaene & Changeux, 2011; Dehaene, Charles, King, & Marti, 2014; Dehaene & Naccache,
+2001). Specifically, preconscious processing is thought to occur in parallel in many localized,
+modular circuits such as the ventral visual stream. This processing remains unconscious, unless
+the activity triggers an ignition of the global neuronal workspace that causes information to
+become broadcasted and sustained, thereby becoming conscious (Dehaene & Changeux, 2011).
+The global neuronal workspace is a hypothesized network of long-range cortical neurons with
+
+
+                                                                                                4
+    Accelerating Research on Consciousness – Version 3.3                             May 13, 2021
+
+
+reciprocal projections to homologous neurons in other cortical areas, distributed over prefrontal
+(PFC), parieto-temporal and cingulate associative cortices. These neurons, mostly originating
+from the pyramidal cells of layers 2 and 3, are connected through long-range excitatory axons to
+high-level sensory areas, allowing for flexible, domain-general amplification, distribution and
+exchange of information to various cognitive systems such as those involved in language,
+memory, planning, and voluntary action. Thus, according to GNW, a hallmark of conscious
+processing is a late (after ~250 ms) global broadcasting and amplification of information in an
+interconnected network of prefrontal, parietal and high-level sensory areas (Del Cul, Baillet, &
+Dehaene, 2007).
+
+Integrated Information Theory
+Integrated information theory (IIT) is based on a phenomenological axiomatic approach. It starts
+from the essential properties that characterize any phenomenal experience to derive the
+necessary requirements for a physical system to be conscious (Tononi, 2004, 2008, 2013).
+According to IIT, the physical substrate of consciousness is a maximum of irreducible intrinsic
+cause–effect power, as determined from the intrinsic perspective of the system (Tononi, Boly,
+Massimini, & Koch, 2016). IIT defines a scalar measure for integrated information, known as phi
+(ϕ), which can theoretically be used to locate this physical substrate within the brain (or any
+other physical system). This is predicted to be a local maximum of intrinsic, integrated cause-
+effect power (Tononi, 2013). Quantifying phi in the human brain is challenging in practice, yet
+current theoretical and neuroanatomical considerations suggest that a complex of maximum phi
+is likely to reside primarily in the posterior cerebral cortex, in a temporo-parietal-occipital “hot
+zone” (Koch, Massimini, Boly, & Tononi, 2016b). This is because the ‘pyramid-of-grids’-like
+connectivity architecture of posterior areas is more likely to specify a high number of higher-
+order distinctions and relations leading to a higher phi (Tononi et al., 2016) compared to the
+different connectivity of prefrontal regions. Currently, however, this remains an auxiliary
+hypothesis as the exact anatomy and fine-grained connectivity architecture of different parts of
+the brain is only partially known. Having said this, IIT does not exclude that certain anterior
+regions may contribute to the NCC of certain specific aspects of experience (such as interoception
+or thought, Koch et al., 2016b).
+
+
+Research question and differential predictions of the theories
+The overarching goal of this study is to arbitrate between the two theories. Accordingly, our
+research question is which of the two theories better explains the neural substrate of
+consciousness. To that end, the current study focuses on several aspects in which the theories
+make differentiable and testable predictions concerning the physical substrate of consciousness.
+Below we briefly describe these opposing predictions at a theoretical level, from which specific
+predictions can then be derived and tested in the current experiments. These predictions serve
+as opposing theoretical hypotheses made by the two theories. Following the experimental
+design, we provide more specific, operational hypotheses regarding the potential results.
+Notably, while each operational hypothesis on its own may not suffice to critically challenge one
+
+
+
+                                                                                                  5
+     Accelerating Research on Consciousness – Version 3.3                                          May 13, 2021
+
+
+theory or the other, the combination of tests across hypotheses provides a uniquely high bar for
+either theory to pass, especially considering the high powered and multimodal studies.
+
+Neural Activations related to consciousness
+GNW assigns a key contribution to prefrontal and parietal areas, where workspace neurons are
+hypothesized to be particularly dense. It accordingly predicts that every conscious experience
+should be accompanied by activation of a prefrontal-parietal network in tandem with high-level
+sensory cortices representing the global broadcasting of information across the network. A
+current auxiliary prediction of IIT, on the other hand, states that the physical substrate of
+consciousness resides primarily in a “posterior hot zone” in temporo-parietal-occipital cortex due
+to the connectivity architecture of those areas (‘pyramid-of-grids’-like) that is more suited for
+high phi than the different connectivity of prefrontal regions. To date, these predictions regarding
+PFC vs. posterior activations remain the most viable in differentiating between GNW and IIT given
+current experimental techniques (e.g., Boly et al., 2017; Koch, Massimini, Boly, & Tononi, 2016a;
+Odegaard, Knight, & Lau, 2017). Thus, for GNW, activation of prefrontal1 areas is a prerequisite
+for conscious experience, while IIT, in contrast, submits that activity in posterior areas is
+sufficient for consciousness.
+
+Decoding contents of consciousness
+A second set of predictions relates to decoding of information about the specific contents of
+consciousness. The theories provide conflicting accounts as to where in the brain such decoding
+should be expected. GNW posits that information about the content of experience should be
+present in prefrontal (and parietal) areas in addition to high-level sensory cortices, as a key
+function of consciousness is information sharing (broadcasting) across the network. Thus, under
+GNW, conscious states should result in consistent decodability of the content of the subject’s
+conscious experience in these wide-spread networks, reflecting the global broadcasting of
+information. IIT does not adhere to an information broadcasting perspective: for IIT, information
+is a structure, not a ‘message’ to be ‘broadcasted’ or ‘passed’. In IIT, information about the
+content of consciousness is specified intrinsically (by the system and for the system) in the form
+of an integrated cause-effect structure made of distinctions and relations that are specified by
+regions with a ‘pyramid-of-grids’-like architecture, presumed to be primarily located in posterior
+cortex. For these reasons, according to IIT, information about the contents of consciousness
+should be primarily decodable from posterior cortex. In short, GNW predicts that the content of
+consciousness should be decodable from prefrontal areas, whereas IIT predicts that they
+should be maximally decodable from posterior areas.
+
+Temporal dynamics of neural activity supporting a conscious experience
+When conscious experiences persist over time, GNW assumes that all experiences – regardless
+of their temporal extent – are accompanied by an initial ignition, followed by a decay of signal
+and maintenance of information in the form of an activity-silent state, with only occasional bursts
+of reactivation, similar to the concept of silent working memory (Stokes, 2015). A brief ignition is
+
+1
+ Though GNW refers to prefrontal and parietal areas (or frontoparietal networks), in this and the following
+predictions we focus mostly on PFC, as this is the main point of disagreement between the theories.
+
+
+                                                                                                              6
+        Accelerating Research on Consciousness – Version 3.3                                          May 13, 2021
+
+
+also expected at the offset of the stimuli, reflecting the conscious update at the moment of the
+disappearance of the stimulus. In between the initial and final ignition reflecting the updates of
+the content in consciousness, GNW predicts that the persistence of a conscious percept whose
+duration extends beyond the initial ignition is transiently encoded in working memory as “a fixed
+stimulus of duration x”, unless subjects actively and attentively scrutinize the visual object, in
+which case brief intermittent bouts of activity should rather be observed. Thus, GNW does not
+assume that the neural workspace remains similarly active throughout the conscious experience.
+For IIT, a conscious experience should be identified with a complex of specifically interconnected
+units in a state that specifies an integrated ‘cause-effect structure’ (Tononi et al., 2016). In this
+view, the temporal persistence of a conscious experience should be concomitant with the state
+of the physical neural substrate that specifies that experience, such that if an experience extends
+over a longer period, so should its physical substrate with its specific state and connectivity. For
+IIT this refers to the persistent activity pattern of a complex of interconnected units over time2.
+The persistence of a stimulus in consciousness is not to be confused with a separate explicit
+representation of the temporal duration of a stimulus which may last a shorter or longer time
+than the actual stimulus, nor with the conscious experience of duration, or the memory trace of
+a stimulus which can last longer than the actual exposure to the stimulus. In sum, GNW predicts
+a phasic ignition of the workspace followed by a decay (until a new content is consciously
+experienced), while IIT predicts, independent of any phasic transient, a sustained content-
+specific activity pattern persisting for as long as the stimulus is consciously experienced.
+
+GNW also posits specific neural dynamics that characterize the emergence of a conscious percept
+(irrespective of the maintenance of that stimulus over time). Specifically, consciousness is held
+to be instantiated by a late (i.e., > 250ms post-stimulus onset) ignition of the global neuronal
+workspace (in prefrontal and parietal areas), which broadcasts and amplifies information across
+the network of interconnected areas. The ignition is held to be preceded by similar levels of
+activation for consciously experienced and non-consciously processed stimuli in high-level
+sensory areas. Thus, when studying the microgenesis of consciousness, GNW predicts an
+ignition and non-linear amplification of conscious content after ~250 ms marking the activation
+of the global neuronal workspace.
+
+In addition, another point of disagreement between the theories pertains to the underlying
+causes for a given stimulus to fail to become consciously perceived. GNW states that stimuli may
+fail to reach consciousness either if stimulation is too weak to be propagated across the network
+and reach the global neural workspace, or because the global neural workspace is in a refractory
+state as it is ‘occupied’ with other content, e.g., when attention is diverted to other stimuli. Thus,
+whether a stimulus is consciously experienced should be predicted from pre-stimulus activity in
+prefrontal - parietal areas; with higher pre-stimulus activity for reported-unseen trials. IIT,
+conversely, holds that it is the state of posterior cortical areas that determines the likelihood of
+a new stimulus to be consciously perceived. And so, higher pre-stimulus excitability within
+category-specific areas or greater synchrony between these regions and lower-level areas should
+increase the chances of a new stimulus being consciously experienced. In short, for GNW, a
+
+2
+    A delay between stimulus onset and conscious perception is predicted, due to initial processing time.
+
+
+                                                                                                                7
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+stimulus is more likely to be consciously perceived if it is accompanied by a more quiescent
+workspace, approximated by lower pre-stimulus activation in prefrontal areas; while IIT
+predicts that higher pre-stimulus activity/synchrony in posterior areas should increase these
+chances.
+
+Connectivity patterns
+The theories make differential predictions regarding the connectivity patterns and interactions
+among cortical regions necessary for conscious perception. GNW postulates that global
+information sharing is mediated by a meta-stable state of long-range interareal interactions
+including prefrontal areas, and category specific areas, depending on the content of conscious
+perception. This pattern of information sharing can be approximated by measures of
+(gamma/beta) synchronization. IIT, on the other hand, claims that the substrate of consciousness
+is a maximum of integrated information, presumed to be primarily located in posterior cortex.
+Specifically, it posits that conscious visual experience of a particular content depends on the
+pattern of activity of specifically interconnected cells primarily in posterior cortex which specifies
+a cause-effect structure composed of specific distinctions and relations. The existence of
+relations (bindings) among active units could be approximated by enhanced interareal short-
+range synchrony. Here, each distinct conscious experience should lead to distinct patterns of
+synchronization between areas in posterior cortex i.e., category selective areas and early sensory
+areas. For IIT, while synchrony may also occur between sensory and prefrontal areas during some
+experiences, it is not a prerequisite. In sum, GNW predicts content-dependent synchronous
+activations between prefrontal areas and high-level sensory areas while per IIT such
+synchronous activations should primarily reside within the posterior hot-zone, i.e., between
+high-level and low-level sensory areas.
+
+
+Overall Rationale for Testing the Competing Predictions
+
+A common approach to study the NCC is to relate behavioral measures (e.g., seen versus unseen
+reports) to brain responses using the so-called contrastive method (Baars, 1989; Myerson,
+Miezin, & Allman, 1981). A challenge inherent to this approach is that parts of the neural activity
+differentiating seen versus unseen stimuli might relate to either precursors or consequences of
+consciousness, and not to the neural correlates of consciousness itself (Aru, Bachmann, Singer,
+& Melloni, 2012). This is especially relevant since in most studies, subjects perform subjective
+and/or objective tasks on the critical stimuli to assess if, and to what extent, they were
+consciously perceived. Yet this approach will inevitably lead to an overestimation of the true NCC,
+as a portion of the neural activation will relate to cognitive and motor processing required to
+perform the task and/or generate the report (Frässle, Sommer, Jansen, Naber, & Einhäuser, 2014;
+Pitts, Padwal, Fennelly, Martínez, & Hillyard, 2014). The predictions of both theories pertain to
+the true NCC, and should accordingly hold true regardless of the subjects’ task. A critical point of
+contention between GNW and IIT refers to whether neural activations, decoding, and inter-areal
+communication, specifically involving prefrontal areas, relates to the correlates of consciousness
+proper or to task-related processes. Thus, the current study includes critical manipulations of
+task, as means to test if the predicted patterns are indeed task-independent.
+
+
+                                                                                                    8
+     Accelerating Research on Consciousness – Version 3.3                                              May 13, 2021
+
+
+
+To capture and test the above differential predictions, the current study will be divided into two
+experiments, asking two complementary sets of questions that, together, can yield conclusive
+answers confirming some of the theories’ predictions, and – more importantly – negating others.
+The first experiment will focus on the mechanisms of processing clearly visible, undoubtedly
+consciously perceived stimuli, only some of which are relevant to the task at hand. The second
+experiment will target the comparison between reported-seen and reported-unseen stimuli, that
+are of equal physical strength. Critically, the first experiment will allow us to examine key
+predictions concerning areas involved in conscious experience and its maintenance. Yet these
+findings will be incomplete as they cannot isolate conscious perception per se, for the same
+physical stimulus – which is the goal of Experiment 2. The latter will not be sufficient to arbitrate
+among the theories, as the ‘seen’/’unseen’ contrast inevitably involves (subjective) report, which
+partially confounds the search for the neural correlates of consciousness as it inevitably
+introduces report-related processes. This problem will be avoided in Experiment 1. And so, the
+two experiments will complement one another and compensate for the limitations of each other.
+In addition, these complementary experiments are needed because the theories are based on
+different assumptions, and accordingly yield predictions that relate to somewhat different
+aspects of conscious perception. Thus, the interpretation of the results of each of the two
+experiments separately will be incomplete; only the combination of both sets of results will lead
+to definitive answers (summarized in Fig 7).
+
+Specifically, in Experiment 1, suprathreshold visual stimuli (faces, objects, letters, false-fonts) will
+be presented in isolation, at high contrast, for extended durations (up to 1.5 seconds), and with
+constant attentional demands to ensure that every stimulus is consciously perceived. Task
+relevance and stimulus duration will be manipulated. This experiment will test several
+predictions (detailed below) of GNW and IIT: the most critical for GNW relates to its predictions
+concerning information about a clearly visible stimulus (even if task-irrelevant) whose
+decodability should not depend on whether the percept is task relevant or not3; and IIT’s
+prediction that the physical substrate of consciousness should remain active throughout the
+presentation of a clearly visible stimulus, whether task relevant or not.
+
+In Experiment 2, critical stimuli (faces and objects) will be embedded within an attentionally
+demanding video game task, so that they will sometimes be consciously perceived and
+sometimes fail to be perceived. In different conditions, detection of the stimuli will be either
+secondary to the task of playing the video game or be the primary task itself. This experiment will
+test several predictions of GNW as well as some predictions of IIT (detailed below). GNW’s
+hypotheses are more directly related to the contrast between reported-seen and reported-
+unseen trials, while IIT’s predictions focus on the seen trials across different task manipulations.
+The most critical tests of GNW will relate to the decodability of conscious content in prefrontal
+areas for seen stimuli, regardless of task manipulations, as well as the prediction that ignition of
+the global workspace (information sharing) – as measured by long-range synchrony between the
+
+3
+ Notably, this refers to predictions given an idealized scenario, irrespective of current limitations of the methods
+and decoding analyses.
+
+
+                                                                                                                       9
+    Accelerating Research on Consciousness – Version 3.3                            May 13, 2021
+
+
+prefrontal and sensory cortices – is key to conscious perception (again, regardless of the task).
+IIT’s central prediction in this experiment is that activity and patterns of connectivity within
+posterior cortical areas will be consistent across all task conditions for seen stimuli triggering
+similar experiences (within the same category), but different for seen stimuli triggering different
+experiences (across different categories).
+
+
+                         Preregistration Stages and Project Plan
+The current preregistration is an initial public declaration by the group regarding the conflicting
+predictions made by the theories, which have been identified and agreed upon within this
+adversarial collaboration. The specific predictions to be tested are made available here to attest
+that the group – including proponents of both GNW and IIT – commit to the predictions as stated.
+We further outline possible outcomes of the experiments, and how each outcome would be
+interpreted by the group with regards to the two theories (Figure 7). We are strongly committed
+to open science practices, evidenced by this predefinition of the hypotheses, interpretations of
+the possible outcomes of the two planned experiments and, ultimately, making all experimental
+procedures, experimental data and analysis code publicly available.
+
+This preregistration includes a description of both experiments with respect to planned
+experimental designs, sample sizes and sampling plan, experimental methods, planned analyses
+and replications. Notably, our original preregistration marked the completion of the conceptual
+stage of this project, in which the group devised the design, the general analysis strategies, and
+the predictions. We subsequently entered a piloting stage in which the experiments were tested,
+refined, and optimized to ensure the desired behavioral results (e.g., similar proportions of seen
+and unseen trials in Experiment 2); and to evaluate the impact of nuisance variables on the
+relevant brain measures (e.g., eye movements). The piloting phase led to adjustments of the
+experimental designs and this updated preregistration documents all of these modifications.
+Following deployment of the experiments in the labs, a few further changes were introduced,
+that are detailed in the current version of the preregistration. Notably, the predictions and the
+analyses remain unchanged. Any further diversions from the updated preregistration will be
+explicitly documented, along with appropriate justifications to assure complete transparency
+throughout the process. We further had to modify our data acquisition plan due to the covid-19
+pandemic which impacted the timing of the planned phases of the project. These changes are
+documented in the current, amended preregistration.
+
+
+
+Sampling plan
+
+For both planned experiments we will acquire functional magnetic resonance imaging (fMRI), and
+in parallel experiments, Magneto-Electroencephalography (M-EEG), in healthy adult populations.
+This selection of techniques accommodates a trade-off between temporal and spatial precision
+inherent to the methods currently used in human neuroscience. In addition, we will acquire
+invasive electrophysiological measures, electrocorticography (ECoG), in patients with refractory
+
+
+                                                                                                10
+     Accelerating Research on Consciousness – Version 3.3                                            May 13, 2021
+
+
+epilepsy. These measures provide much higher temporal and spatial resolution, as well as higher
+signal-to-noise ratio (Buzsáki, Anastassiou, & Koch, 2012), yet those recordings are serendipitous
+by their nature as the cortical areas surveyed are determined solely based on clinical
+considerations irrespective of the purpose of experimental protocols. This combination of non-
+invasive and invasive methodologies is expected to provide the best tests of the hypotheses,
+considering current limitations of the methods available for human neuroscience. To ensure that
+the experiments are conducted with unquestionable rigor, we have recruited a set of impartial
+researchers for each arm of the project (fMRI, M-EEG and ECoG). Furthermore, all data will be
+collected in duplicate, in two separate laboratories (50 subjects each, for each experiment, in
+fMRI and M-EEG; 25 subjects each in ECoG, assuming patient availability; see ‘Sample size’ below)
+and with two independent participant samples, to assure simultaneous replication of the results
+and generalization across laboratories and participant populations (see ‘Data collection
+procedures’ below).
+
+
+Preregistration plan
+
+Due to the complex, multi-method nature of the project, the novelty of the experimental
+paradigms, and the rapid pace of development of analysis methods in the field (e.g., machine
+learning for decoding), we opted to divide the project into three phases, each marked by a
+specific set of milestones (Figure 1). Our initial protocol included three phases (detailed below)
+which were planned to be conducted successively, yet due to delays in data acquisition caused
+by the covid-19 pandemic of 2020-2021, now phase 1 and phase 2 will overlap. Prior to phase 1,
+we conducted behavioral pilots to determine the optimal parameters for stimulation. An
+amendment to the original preregistration was filed, incorporating all changes in the
+experimental design stemming from the piloting phase (preregistration, version 2). Then, after
+the experimental designs were optimized, phase 1 began (in the fall of 2020) and will be ongoing
+until all data is acquired. While deploying the experiments in the labs, additional changes were
+introduced, and were again preregistered (preregistration, version 3). In phase 2, now conducted
+in parallel to phase 1, the acquired data will be split into two halves so that each half is composed
+of an equal mixture of data stemming from each of the two labs for each brain recording
+technique (50% of the data acquired in lab A, and 50% of the data acquired in lab B)4. The first
+half of the data will be analyzed by the labs acquiring the data. In tandem, the data monitoring
+team composed of the developers of the two theories, two of the center PIs, and a methods-
+experts panel will monitor data quality and work on methods optimization for multimodal
+integration to assure the best and most sensitive analysis protocols at the completion of phase 2
+(e.g., specific preprocessing methods, classifier choices, etc.). Importantly, this form of
+adversarial collaboration, with the involvement of both theory-developers and the neutral center
+PIs, will assure that the agreed-upon protocols are impartial and not biased towards any of the
+theories. After the successful completion of phase 2, the preregistration will be amended again
+
+4
+  Patient studies are limited by the volume of subjects and their suitability and willingness to participate in the
+studies. Because of these limitations, collection of ECoG data is expected to extend further than the fMRI and M-
+EEG portion, and last two years. Notwithstanding that limitation, analysis pipelines will proceed based on the first
+half of collected data (year 1), while replication will be done on an independent dataset collected on year 2.
+
+
+                                                                                                                   11
+    Accelerating Research on Consciousness – Version 3.3                                   May 13, 2021
+
+
+to its final, unchangeable form, so to include a detailed plan for data analysis for the second,
+independent half of the already acquired data. After the amendment has been filed, phase 3 will
+commence, in which the second half of the data will be analyzed using the agreed-upon protocol,
+thereby allowing an in-house replication of the results obtained in phase 2. Thus, the project will
+include both between-labs (i.e., between populations and across platforms) replication, and
+within-lab data replication, by separating the data in halves and using the second, independent
+half as the critical test for the theories. Following publication of the main adversarial
+collaboration project, all experimental codes, experimental data and analysis protocols will be
+made available in public repositories.
+
+
+
+
+       Figure 1. Time-line outlining the stages planned for data acquisition, analysis, and replication.
+
+
+                                            Experiment 1
+The general goals of Experiment 1 will be to measure brain activity elicited by stimuli that are
+undoubtedly consciously perceived while manipulating (1) the task, such that some stimuli are
+relevant while others are irrelevant (following Farooqui & Manly, 2018); and (2) stimulus
+duration, such that some stimuli are perceived briefly while others are perceived for extended
+periods of time (Gerber, Golan, Knight, & Deouell, 2017). This will enable us to test several key
+predictions, as we will be able to disentangle consciousness-related activations from task related
+ones, test which areas convey information about the content of consciousness irrespective of
+task, and examine the persistence of the content of consciousness over time. Below, we provide
+experimental design details, planned analyses, and an overview of potential outcomes. The
+primary goal of this experiment will be to test competing predictions of GNW and IIT, and only
+secondarily to identify potential neural correlates of consciousness (NCCs).
+
+
+Design and variables
+This is a 3x3x4x2 design, with the following factors:
+Relevance of stimulus to the task: task-relevant target / task-relevant non-target / task-
+irrelevant stimulus.
+
+
+                                                                                                           12
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+Stimulus duration: 500ms / 1000ms / 1500ms.
+Stimulus category: Stimuli will belong to one of four categories: Faces / Objects / Letters / False-
+fonts. These four categories will be used to define task relevance and for decoding.
+Stimulus orientation: side view / front view. This will be used for decoding.
+
+
+Methods
+Participants, sample size rationale, exclusion criteria and stopping rule
+Sample sizes for Experiments 1 and 2 (we aim to have the same subjects participate in both
+experiments whenever possible) were determined for each methodology as being 2.5 times
+larger than common sample sizes in the literature for that methodology (Simonshon, 2015; 50
+subjects for fMRI and for M-EEG, 25 subjects for ECoG). These samples sizes refer to data that
+will be collected in each individual laboratory, i.e. total sample sizes when the data is combined
+across labs will be one hundred for fMRI, one hundred for M-EEG, and fifty for ECoG. Since we
+will use a within-subject design, this sample size will give us >90% power to detect differences of
+medium effect size (Cohen’s d=>0.5).
+
+Data acquisition began only after the piloting phase and after the original preregistration was
+amended to incorporate any changes in the experimental design. The data will be analyzed by
+the data monitoring team during collection to ensure data quality. This will be done both
+behaviorally, aimed at excluding subjects who do not meet our predefined criteria (see below),
+and physiologically, to test data quality (e.g., by assessing signal to noise ratio in the neural data,
+eye movement patterns in the eye tracking data, etc.). These data quality checks are orthogonal
+to the tested predictions by the theories. The first half of the data will be analyzed during phase
+2 to develop the final analysis protocols, which will be preregistered. These will be used to
+analyze the second half of the data, only after all data has been collected. We will stop collecting
+data upon completing the predefined sample size. No further rejection of subjects will occur after
+this stage.
+
+Exclusion criteria: The generic exclusion criteria to be used across experiment 1 and 2 will
+include: (a) insufficient amount of trials in each of the experimental conditions, due to excessive
+eye movements, muscular artifacts, movement, noisy recording, or subjects deciding to stop the
+experiments (<30 for M-EEG or <20 for fMRI. If analyses show that a good enough signal can be
+obtained with fewer trials, these numbers will be amended); and (b) low performance in the
+attention tasks. In Experiment 1, this translates into: <80% hits, >20% FAs for fMRI and M-EEG
+subjects; <70% hits, >30% FAs for ECoG patients. For Experiment 2 performance criteria, see
+below.
+
+For the fMRI and M-EEG studies, all participants will be older than 18 years old, have reportedly
+normal or corrected-to-normal visual acuity and no known history of psychiatric or neurological
+disorders. For the ECoG studies, subjects will be 10-65 years old, be able to provide informed
+consent, have IQ > 70, be fluent in English, self-reported normal hearing, normal or corrected-to-
+normal vision, and show cognitive and language abilities within or above the normal range in
+
+
+                                                                                                    13
+    Accelerating Research on Consciousness – Version 3.3                              May 13, 2021
+
+
+formal neuropsychological testing performed before surgery and must not have had an
+electrographic seizure within 3-hours prior to testing. When available, information concerning
+language dominance as assessed by the intracarotid sodium amobarbital (Wada) will be
+reported. Informed consent will be obtained after the experimental procedures are explained to
+the subjects. In the case of minors, assent will be obtained from the minor and informed consent
+will be obtained from a parent or a legal guardian. IRB approval will be obtained from each local
+site in which the experiments will be conducted. Patients will be informed that participation in
+the study will not affect their clinical care and that they could withdraw their participation from
+the study at any point without affecting their clinical care. All subjects will be informed that data
+will be made publicly available for a minimum of 5 years after the publication of the main results.
+Only subjects agreeing to the data sharing procedure will be recruited.
+
+Stimuli
+Stimuli will belong to four categories that naturally fall into two groups that are clearly distinct
+from each other: pictures (20 faces and 20 objects) and symbols (20 letters and 20 false-fonts).
+Face stimuli were created using the FaceGen Modeler 3.1 program and object stimuli were taken
+from the Object Databank (Tarr, 1996). Faces and objects were grey-scaled (RGB: 125, 125, 125),
+and manipulated to have similar size and equal luminance using the SHINE toolbox (Willenbockel
+et al., 2010). Equal proportion of male and female faces will be presented. They will all have hair
+and belong to different ethnicities (e.g., Caucasian, Asian, African American) to facilitate face
+individuation. The orientation of the stimuli will be manipulated, such that half of the stimuli
+from each category will have a side view and the other half a front view. All letter stimuli and
+false fonts were generated with MAXON CINEMA 4D Studio (RC - R20) 20.059 on macOS 10.14,
+appearing in gray (RGB: 125, 125, 125). Three views were rendered for each font set (real font,
+false/pseudo font) at 0°, 30° and -30° horizontal viewing angle with the following settings:
+Extrusion depth 9.79% of character height, camera distance 5.65 times character height and 18°
+above the center of the letter (High Angle), with a simulated focal length of 135 mm (35 mm
+equiv.). All stimuli will be presented on a rectangular aperture at an average visual angle of 6˚ by
+6˚.
+
+Procedure
+Stimuli will be presented in a sequence, all supra-threshold, with half being task-relevant and half
+task-irrelevant. Only one stimulus will be present on the screen at any given time. To define task
+relevance, on a subset of stimuli, subjects will be instructed to detect (press a button; non-
+speeded response) the occurrences of two targets belonging to two different categories,
+regardless of their orientation. This online reporting will allow for an explicit assessment of
+subjects’ performance, and will engage report-related areas, which will later be identified in one
+of the planned analyses (see ‘Putative NCC’ analysis below). In each block, subjects will be asked
+to perform the task on stimuli from different categories, thereby redefining task relevance of the
+different stimuli.
+
+The experiment will be divided into runs, with four blocks each. During each block, a ratio of 34-
+38 trials will be presented, with 32 non-targets (8 of each category) and 2-6 targets (number
+
+
+
+                                                                                                  14
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+chosen randomly) (these numbers apply to the M-EEG and ECoG protocol, details for fMRI are
+specified below in the Trial Counts section). A block will start by notifying the subject about the
+two target stimuli. These will either be pictorial (faces and objects) or symbolic (letters and false
+fonts). These couplings are designed to create a clear difference between the task-relevant and
+the task-irrelevant stimuli, thereby making their classification as either relevant or irrelevant
+trivial. At the beginning of each block, the specific target stimuli will be disclosed by presenting
+the instruction “detect face A and object B” or "detect letter C and false-font D" for a face/object
+or letter/false font block, respectively (targets will not repeat across blocks). Each run will contain
+two blocks of the Face/Object task and two blocks of the Letter/False-font task. The order will be
+counterbalanced across runs. Subjects will be further asked to maintain central fixation on a circle
+throughout each trial. Gaze will be monitored online through an eye tracker, and repeated
+calibrations will be performed to assure good quality eye tracking data.
+
+Each block will include a sequence of stimuli belonging to all four categories, and each stimulus
+will be presented for one of the three predefined durations (Figure 2), followed by a blank period,
+such that overall trial length is fixed at 2000 ms. To avoid periodic presentation of the stimuli,
+random jitter will be added to the end of each trial (mean inter-trial interval of 400 ms, jittered
+200-2000 ms, with truncated exponential distribution). Each block will contain three different
+trial types: i) Task Relevant Targets, which are the two stimuli being detected (e.g., the specific
+face and the specific object); ii) Task Relevant Non-Targets, which are the stimuli from the task
+relevant categories that are not the two specific targets (e.g., other faces and other objects); and
+iii) Task Irrelevant Stimuli, which are the stimuli from the two other categories (e.g., letters and
+false-fonts; see Figure 3 for the different trial types). Distinguishing these three different trial
+types is an important advantage of this design as it will enable a differentiation of neural
+responses related to task goal, task relevance, and simply consciously seeing a stimulus.
+
+For M-EEG, stimuli will be administered over 10 different runs, for fMRI over 8 runs, and for the
+ECoG, over 5 runs. Runs will be separated by a short break between each of them. For fMRI, it
+also entails stopping then restarting EPI acquisition sequences and for MEG, it entails starting a
+new recording. The acquisition of separate runs for each condition will allow for cross-validation
+with training and testing of classifiers on independent data sets, the latter being essential for
+avoiding over-fitting and for decreasing false positives in decoding results (Mumford, Davis, &
+Poldrack, 2014). The use of different orders of randomized presentations of stimuli for different
+subjects is also held to decrease decoding biases (see again Mumford et al., 2014).
+
+fMRI related modifications of the design
+The above procedure will be used in the M-EEG and ECoG versions of this experiment. For the
+fMRI experiment, we will adapt the protocol as follows: (1) The random jitter between trials will
+be increased (mean inter-trial interval of 3 seconds, jittered 2.5-10 sec, with truncated
+exponential distribution; increased inter-trial intervals will help avoid non-linearities in BOLD
+signal which may impact fMRI decoding (Glover, 1999). To increase detection efficacy for
+amplitude-based analyses we will introduce 3 additional baseline periods of 12 seconds each
+between each block within each run (see below).
+
+
+
+                                                                                                    15
+          Accelerating Research on Consciousness – Version 3.3                                     May 13, 2021
+
+
+ ECoG related modifications of the design
+ Due to the reduced number of blocks (10 as compared to 20 in the original version), only half of
+ the stimuli will be used as targets for the ECoG experiments. The selection of target faces will
+ keep the balance of gender and ethnicity similar to the original version. Letters will be chosen in
+ equal amounts from the first and second parts of the alphabet, and the corresponding false-fonts
+ will be used. All stimuli will be presented as relevant non-targets and irrelevant stimuli, matching
+ the designs of the M-EEG and ECoG procedures.
+  Face/object task
+                                                                                             Task relevant target
+   Press when these appear:
+                                                                                             Task relevant non-target
+                                                                                             Task irrelevant
+
+
+
+
+Letter/false font task
+                                                                                                               +
+   Press when these appear:
+
+
+
+
+      overall trial length 2s
+                                                                                                               +
+
+       500                    Blank
+
+      1000
+
+       1500 ms
+           Stimulus
+
+
+              Figure 2. Block sequence, illustrating the experimental design. In separate blocks (top
+              row, bottom row), subjects will be asked to detect target stimuli from two categories: a
+              face and an object (upper row), or a letter and a false-font (lower row). The stimuli will
+              be the same across blocks, but the task will determine which of the three trial types each
+              stimulus belongs to: task relevant targets, task relevant non-targets, task irrelevant
+              stimuli. In addition to task manipulations, the orientation (side view / front view) and
+              duration (500, 1000, 1500 ms) of the stimuli will be manipulated to allow for specific
+              analyses that will test key predictions of the theories. Colored frames are shown for
+              illustration purposes only. Blank intervals between stimuli not depicted here.
+
+ Trial counts
+ For M-EEG there will be 10 runs containing 4 blocks each and 34-38 trials per block, 32 non-
+ targets (8 of each category) and 2-6 targets, with each trial lasting 2.4 seconds approximately, for
+ a total of 1,440 trials. For ECoG, there will be 5 runs containing 4 blocks each, and the same
+ number of trials, non-targets and targets per block as in the M-EEG arm, for a total of 720 trials.
+ For fMRI, there will be 8 runs containing 4 blocks each and 17-19 trials per block, out of which 16
+
+
+
+                                                                                                                    16
+    Accelerating Research on Consciousness – Version 3.3                                  May 13, 2021
+
+
+are non-targets (4 of each category) and 1-3 are targets, with each trial lasting 5.5 seconds
+approximately, for a total of 576 trials. Breaks and pauses between runs and blocks will be
+included.
+
+Trial division will be pseudorandomized with respect to two factors: the assignment of non-target
+stimuli to a miniblock, and the number of trials with specific durations within each task-relevance
+level. The assignment of non-targets will be restricted by two constraints: i) Each stimulus will be
+presented an equal number of times as a non-target stimulus (and as an irrelevant one)
+throughout the experiment. ii) Non-targets will be, by definition, different from the targets in
+that specific miniblock. To meet these constraints, two pseudorandomized versions were made
+where the targets and non-target stimuli of each miniblock were determined. To balance the
+duration division between categories and orientation, three additional versions were prepared
+for each target/non-target division. In each version, slight imbalances (maximum difference of
+four trials) existed between the different durations for each condition (targets, non-targets,
+irrelevants). This imbalance was a necessary consequence of keeping the balance in duration and
+category across orientation and across category as the numbers were not evenly divisible by
+three. The imbalances will cancel-out over the entire experiment so there will be a perfect
+duration balance across the experiment: an equal amount of stimuli will be presented for 500,
+1000 and 1500 ms durations. The imbalances between durations within each relevance condition
+will be balanced across the three versions. In total, six different versions will be assigned to the
+subjects in consecutive order, repeating every six subjects.
+
+
+
+
+       Figure 3. Division of trial types in Experiment 1. Red columns denote target trials, blue
+       columns denote non-target, yet task-relevant, trials, and green columns denote task-
+       irrelevant trials. The orientation row denotes stimuli presented in side (S) or front (F)
+       views. Note that each stimulus type will be present in all trial types across the
+       experiment. Trial numbers reflect the number of trials for each condition for the M-EEG
+       branch of the studies, calculated to optimize signal-to-noise ratios and it is based on
+
+
+
+                                                                                                   17
+    Accelerating Research on Consciousness – Version 3.3                                     May 13, 2021
+
+
+       previous studies. ECoG will contain half of the trial numbers. For fMRI, there will be 160
+       task relevant trials (32 targets + 128 non-targets), and 128 task-irrelevant trials in the
+       letter/false-font task, and in the face/object task, so that together, there will be 576
+       trials. Overall proportion of trial types in all techniques: 55.6% task relevant; 44.4% task
+       irrelevant; 11.1% targets.
+
+
+Overview of operational hypotheses of the theories
+Based on the opposing predictions of the theories, we will focus on testing three predictions. The
+first refers to decodability of content of consciousness (see analysis #1 below). Decoding will be
+tested for category as well as for orientation (which is a task-irrelevant feature, because – as
+opposed to category – it is completely orthogonal to the task itself). As the stimuli will be clearly
+visible in this experiment, the theories predict that information about the content of
+consciousness should be consistently found in the underlying neural substrates, even if the
+stimulus (or one of its features, like orientation) is task-irrelevant. Thus, according to GNW, such
+information should be found in prefrontal areas, while according to IIT it should be primarily
+found in posterior areas (see the theoretical predictions above). The critical test of these
+predictions will accordingly be whether decoding of category and orientation generalizes from
+the task-relevant (non-target) condition to the task-irrelevant condition, within the predicted
+brain regions (PFC for GNW versus posterior hot zone for IIT). The second prediction refers to the
+maintenance of a percept over time, manipulated here via stimuli duration (see analysis #2
+below). GNW predicts transient activity, reflecting an updating mechanism at stimulus onset and
+offset, while IIT predicts that the physical substrate of consciousness should remain in a similar
+activity pattern throughout the duration of the conscious experience (here, as long as the
+stimulus was presented). The third prediction focuses on inter-areal communication between
+different cortical regions during conscious perception (see analysis #3 below). GNW and IIT
+postulate different nodes (topologies) related to consciously perceiving a stimulus: for GNW,
+long-range synchrony is predicted between prefrontal and category-selective areas in high-level
+sensory cortex; for IIT, synchronization is predicted within the posterior hot-zone, between
+category-selective regions in high-level sensory cortex and lower-level visual areas. Finally, an
+additional goal of this experiment is to pinpoint the putative NCC, while detecting areas that
+cannot be regarded as such, as their activity reflects task-related processes (see analysis #4
+below). This bears implications for the theories, as they differ in their theoretical predictions
+about the NCC (see the ‘Neural Activations related to consciousness’ above).
+
+
+Planned analyses
+To address the key contradictory predictions of the theories, different analyses are planned.
+Considering the different sensitivities of the methods at hand (fMRI, M-EEG, ECoG) and their
+suitability to arbitrate among the key predictions for each analysis and potential outcome, we
+specify the method(s) that have the highest sensitivity for the question under scrutiny.
+
+
+
+
+                                                                                                      18
+    Accelerating Research on Consciousness – Version 3.3                              May 13, 2021
+
+
+Multivariate decoding of category and orientation and generalization across tasks
+To test which cortical areas contain information about clearly consciously perceived stimuli
+irrespective of task, we will decode both stimulus category (face/object or letter/false-font) and
+orientation (side view/front view) in the task-relevant (non-target) condition (a necessary pre-
+condition for this analysis) and then test whether decoding generalizes to the task-irrelevant
+condition. Note that as opposed to information on category, which is sometimes relevant and
+sometimes irrelevant (depending on the task), information on orientation is task-irrelevant
+throughout the whole experiment, having no bearing on the task, despite being clearly
+phenomenologically experienced. Decoding analyses will be performed in all modalities, i.e.,
+fMRI, MEG and ECoG. Yet, a higher weight will be given to the results stemming from M-EEG and
+ECoG as GNW predicts generalization of decoding across tasks specifically from 300-500 ms. This
+analysis is thus most suited for time-resolved decoding of category and orientation. As a starting
+procedure, decoding will be implemented by a leave-one-run-out procedure (e.g., a 10-fold cross
+validation procedure, with training on stimuli from 9 runs and testing on the 10th independent
+one), using linear Support Vector Machine (SVM) algorithms.
+
+Activation patterns across stimulus durations for task-irrelevant stimuli
+This analysis will target the relations between the neural responses and the temporal extent of
+the conscious experience, or the persistence of stimuli in awareness. Because in this experiment
+subjects will be asked to observe clearly visible stimuli that will be presented in isolation on the
+screen, we assume that they will experience the stimuli for as long as they are presented on
+screen. This accordingly serves as a coarse approximation of the persistence of the conscious
+percept over time, as the latter will not necessarily exactly correspond to stimulus duration.
+Importantly, this approximation is likely to be quite accurate in the present experimental setting,
+because subjects’ attention and performance are constantly monitored and a consistent fixation
+of the stimuli is ensured via eye-tracking. We also assume that subjects will consciously perceive
+all stimuli regardless of the task demands. This assumption was validated in a control experiment
+testing for explicit memory (N=39 subjects), in which we established that stimuli, regardless of
+the task, are remembered with comparable confidence. Thus, in the present context, this
+approximation should suffice for testing the theories, as they make diagnostically different
+predictions about the corresponding neural activations while the stimuli are presented on screen
+and subjects are continuously attending to them and experiencing them. Because time-resolved
+signals are required for this analysis, the focus will be on ECoG, as well as on M-EEG for full brain
+coverage. A potential caveat with M-EEG is that brief stochastic ignition of the global neural
+workspace observable as sporadic bouts of activity – predicted by GNW – might be smoothed out
+and appear as continuous (lower amplitude) activity. ECoG can resolve these different forms of
+activation – continuous vs. bursty – and will therefore be the preferred method.
+
+For all durations, we will focus on four different time windows, capturing the duration of the
+stimuli and their offset responses (Figure 4). The differential predictions of the two theories will
+be tested by comparing activation levels across the three stimulus durations within the second
+and third analysis time windows (800-1000 ms and 1300-1500 ms; see Figure 4), as well as during
+a fourth analysis time windows (1800-2000 ms), occurring during the blank period. We will
+further attempt to decode the neural responses over time using a temporal generalization
+
+
+                                                                                                  19
+    Accelerating Research on Consciousness – Version 3.3                                    May 13, 2021
+
+
+analysis which approximates the similarity of responses across time (King & Dehaene, 2014).
+Finally, we will use Representational Similarity Analysis (RSA; Kriegeskorte, Mur, & Bandettini,
+2008) comparing responses across time to demonstrate not only whether or not there is
+activation across the duration of the stimulus but also that a similar content is present throughout
+the response.
+
+                            Stimulus
+                                     1             0             0             0
+
+
+                                      1             1            0             0
+
+
+                                      1            1             1 Blank 0
+
+
+                           0             500        1000         1500         2000
+
+                                                Time (ms)
+       Figure 4. Comparison of neural activity across durations. To determine if the neural
+       responses scale with the extent of the conscious experience, we will define four time-
+       bins for analysis (colored columns), lasting 200 ms each, for which we will compare
+       activation across conditions. The end of each of the three first time-bins will be locked
+       to the offset of the stimulation (to avoid onset-related responses). In the first time-bin
+       (blue), both theories predict no differences across duration conditions (rows). In the
+       second (pink) and third (orange) time-bin, IIT predicts differences in activation across
+       stimulus durations in the posterior hot-zone, while GNW predicts no difference in
+       prefrontal areas. The fourth time-bin (green) allows us to compare activations across
+       time-bins for each stimulus duration. For example, for the long stimulus duration
+       (bottom row, 1500ms stimulus), IIT predicts equivalent activation for the first three
+       time bins, differing from the fourth one. GNW predicts all last three time-bins to have
+       similar and low (or no) activity in prefrontal areas, differing from the first time-bin (in
+       which the ignition takes place). Note that according to GNW, the fourth time-bin might
+       also show a higher response, in case of an ignition triggered by the offset of the
+       stimulus.
+
+
+Inter-areal communication: patterns of synchronization
+This analysis will focus on information sharing/integration between different cortical regions for
+each specific stimulus category, which can be approximated by measures of interareal
+synchronization (using ECoG and M-EEG) and by analysis of psychophysiological interactions
+(fMRI). GNW predicts a specific pattern of long-range coupling involving prefrontal areas and
+category-selective areas depending on the content of the conscious experience e.g., when
+
+
+                                                                                                     20
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+subjects consciously perceive faces it would involve PFC and Fusiform Face Area (FFA) and when
+subjects consciously perceive objects it would involve PFC and Lateral Occipital Cortex (LOC). IIT
+predicts strong bindings (‘relations’ in IIT) among neural units in high-level sensory areas (FFA for
+faces; LOC for objects) and earlier visual areas (V1/V2). We will accordingly test for content-
+dependent patterns of interareal interactions, both between PFC and FFA/LOC, and between
+FFA/LOC and V1/V2. Since these patterns of synchronization should be present regardless of the
+task, these analyses will compare coupling patterns across stimuli and across tasks.
+
+Putative NCC analysis: contrast/conjunction analysis of the three trial types
+The goal of this analysis will be to differentiate between areas that could potentially be involved
+in visual consciousness from those related to its consequences, such as performing a task on the
+conscious content. To that end, we will run the following contrast/conjunction analyses, which
+can be performed on univariate fMRI activation maps as well as on multivariate fMRI decoding
+maps. The first two analyses (A & B) will be aimed at identifying areas that are most likely involved
+in the consequences of consciousness and are unlikely to be related to neural processes mediating
+consciousness per se. The third analysis (C) will be aimed at identifying areas that may contain
+NCCs and/or sensory precursors to visual consciousness. We note that the contrasts proposed
+below might underestimate the consequences of consciousness (analysis A and B) and
+overestimate the NCC (analysis C). We have adopted a conservative approach which has the
+advantage of firmly, while not exhaustively, distinguishing between areas that might participate
+in consciousness vs. those that definitely do not.
+
+     A) Areas that are sensitive to task goal (attending, detecting, & responding to target
+        stimuli), showing greater activity for task-relevant targets vs. baseline (bsl, blank inter-
+        trial intervals), and no differential activity for non-targets (both for task-relevant or task-
+        irrelevant) vs. baseline (blank ITIs). Or, more formally, areas which show the following
+        pattern of activity/decoding (at the very least, these should be the motor areas directly
+        involved in subjects’ motor responses):
+
+               [TaskRelTar > bsl] & [(TaskRelNonTar = bsl) & (TaskIrrel = bsl)]
+
+     Bayesian analyses will be used to determine the evidence for the null hypothesis (i.e., no
+     difference in activity between non-targets and blanks).
+
+     B) Areas that are sensitive to task-relevance (attending & detecting stimuli of the relevant
+        categories), and accordingly are responsive to all task-relevant stimuli, whether targets
+        or not, but are not responsive to task-irrelevant stimuli. Or, more formally, areas which
+        show the following pattern of activity/decoding:
+
+               [(TaskRelTar > bsl) & (TaskRelNonTar ≠ bsl)] & [TaskIrrel = bsl]
+
+      The ‘not equals’ sign here is used to accommodate possible deactivations induced by a no-
+      go response to the relevant, non-target stimuli.
+
+
+
+                                                                                                    21
+    Accelerating Research on Consciousness – Version 3.3                                        May 13, 2021
+
+
+     C) Additional analyses will highlight the possible candidate areas for mediating conscious
+        perception (putative NCCs). In essence, we will look for the conjunction of areas
+        sensitive to changes in the content of consciousness (stimulus present vs. blank ITIs)
+        within each stimulus category (e.g., faces vs. blank, objects vs. blank, letters vs. blank,
+        false fonts vs. blank). Thus, we will look for areas with the following pattern of activity:
+
+         [(TaskRelTar (stim id) ≠ bsl) & (TaskRelNonTar (stim id) ≠ bsl) & (TaskIrrel (stim id) ≠ bsl)]
+
+      Stim id refers to each stimulus category over which this analysis will be performed. While
+      this analysis will overestimate the putative NCCs, it serves as a positive counterpart (“ruling
+      in” areas) compared to the first two analyses which help “rule out” areas.
+
+
+Expected outcomes
+Multivariate decoding of category and orientation and cross task generalization
+GNW predicts that conscious content should be decodable in prefrontal areas independently of
+the task. Thus, as per GNW, we expect information about category and orientation to be
+decodable from the PFC in the task relevant condition, and for decoding to generalize between
+the task-relevant and task-irrelevant conditions, specifically during the 300-500 ms time window.
+IIT predicts that content-specific NCCs should primarily be found in the posterior hot zone (while
+traces may also be found in prefrontal areas due to consequences of conscious percepts). Thus,
+as per IIT, we expect maximal decoding about category and orientation from posterior cortical
+areas and for generalization of decoding between the task-relevant and task-irrelevant
+conditions to be maximal in posterior cortical areas.
+
+Activation patterns across stimulus durations for task-irrelevant stimuli
+GNW predicts ignitions within the prefrontal (parietal) areas following stimulus onset and offset,
+constituting updates to conscious perception, with virtually no activity between updates (except
+for occasional stochastic bursts of spontaneous reactivation, as described by Lundqvist et al.,
+2016). Thus, for consciously perceived, but task-irrelevant stimuli, activation levels in PFC should
+be minimal and equivalent across the three stimulus durations during the latter two analysis time
+windows which fall beyond the time-period of ignition (see Figure 4). In RSA, GNW predicts
+patterns of activity in the first time-window to differ from patterns of activity in the second and
+third time-windows in the 1.5 s duration condition. The latter should be similar to the fourth
+time-window (unless there is an ignition following the offset of the stimulus).
+IIT predicts sustained, content-specific activity patterns in a complex of neural units in posterior
+cortex throughout the duration of the percept. Therefore, activation levels within posterior areas
+should be higher for longer-duration (and still consciously seen) than shorter-duration (and no
+longer seen) stimuli during the second and third analysis time windows (see Figure 4). In RSA,
+high similarity should be found between content-specific patterns of activity in all three time-
+windows (300-500 ms, 800-1000 ms and 1300-1500 ms) in the 1.5s duration condition,
+independent of any initial transient. This activity should differ from the one found during the
+fourth time-window, when the stimulus is no longer presented.
+
+
+                                                                                                          22
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+
+Inter-areal communication: patterns of synchronization/coupling
+GNW predicts that conscious perception, regardless of task, relies on long-range information
+sharing between prefrontal (parietal) areas and high-level category-selective sensory areas. Thus,
+for seen faces, synchronization/coupling should be highest between PFC and FFA and for seen
+objects between PFC and LOC. This synchronization/coupling should be more consistent across
+tasks (for a given stimulus category) than across stimuli (for a given task).
+IIT predicts stronger bindings between category-selective areas and lower-level visual areas
+when specific conscious content is experienced, regardless of the task. Hence, patterns of
+synchronization should be found between category-selective regions (FFA and LOC) and early
+visual cortex (V1/V2). Specifically, between FFA and V1/V2 for seen faces and between LOC and
+V1/V2 for seen objects. This synchronization/coupling should be more consistent across tasks
+(for a given stimulus category) than across stimuli (for a given task).
+
+Putative NCC analysis: contrast/conjunction analysis of the three trial types
+GNW hypothesizes that specialized neurons which constitute the global neuronal workspace are
+located in prefrontal (and parietal) areas. Therefore, as per GNW, we should observe both
+activation and generalization of decoding in prefrontal cortex for all conditions, that are
+independent of task goal and task relevance. Thus, the putative NCC should still include
+prefrontal cortex after ruling out areas based on task contrasts.
+IIT hypothesizes that the maximally irreducible complex of neural units (integrated and
+differentiated) is located mainly in posterior cortex. As for IIT, we should observe more consistent
+content-specific activation and decoding in posterior vs. frontal areas across all conditions, that
+are accordingly independent of task goal and task relevance. Thus, the putative NCC should be
+mapped primarily onto posterior areas, after ruling out areas based on task contrasts.
+
+
+                                          Experiment 2
+The general goal of Experiment 2 will be to measure brain activity elicited by salient visual stimuli
+that are reported as seen versus unseen in the context of a secondary task due to competing
+attentional demands. Reporting visibility in the context of a secondary task is expected to reduce
+the relevance of the stimuli compared to a task where reporting on visibility is the main
+instruction given to the subjects. This will allow us to test key predictions about neural differences
+between conscious and unconscious processing of strong and physically identical stimuli.
+Specifically, this study will focus on investigating differences in activation, decoding, and level of
+inter-regional synchronization/coupling between reported-seen and reported-unseen stimuli.
+Special attention will be paid to the temporal dynamics of the differences between reported-
+seen and reported-unseen stimuli (including prestimulus responses as well as early vs. late
+poststimulus responses). We will test whether baseline differences may explain why a given
+stimulus is consciously perceived, as such differences are diagnostic of key postulates of GNW.
+Key predictions of IIT will also be tested with respect to synchrony between category-specific
+areas and lower-level areas in the reported-seen condition, as well as in seen conditions across
+different task manipulations (described below).
+
+
+                                                                                                   23
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+Design and variables
+This is a 2x2x2 nested design, with the following factors:
+Stimulus category: Faces / Objects. This enables decoding of category, and the manipulation of
+go/no-go responses (see below).
+Location: Left/Right visual field.
+Tasks: attended (AT) vs. distracted attention (dAT).
+Within the attended task, we will manipulate the instructions per category, so that in one
+condition, subjects will be asked to report when seeing faces (GO) and to withhold response (NO-
+GO) when seeing objects, and for the other condition, the opposite instruction will be given (GO
+for objects and NO-GO for faces).
+In the distracted attention task, subjects will play a video game as their primary task, while
+occasionally being probed about whether they saw a face or object appear in the background.
+Thus, their attention will be distracted from the critical stimuli.
+
+An additional factor which will be measured but not manipulated:
+Visibility: seen vs. unseen (i.e., trials will be divided based on subjects’ reports in the distracted
+attention condition).
+
+
+Methods
+Participants, sample size rationale, exclusion criteria and stopping rule
+We aim at using the same subjects in both experiments (whenever possible). As in Experiment 1,
+the data will be monitored for quality during the data collection phase of the project. Half the
+data will be analyzed as part of phase 2, and the other half will only be analyzed during phase 3
+i.e., replication phase, after data collection is completed. We will stop collecting data upon
+completing the pre-defined sample size.
+
+Exclusion criteria: We will use comparable generic exclusion criteria as in Experiment 1. Here
+subjects will be included if performance in the AT task is: >80% hits, <20% FAs for fMRI and M-
+EEG subjects; >65% hits, <40% FAs for ECoG patients or if there is at least a 30% increase in hit
+rates in the AT task vs. seen rates in the dAT task. In addition, subjects will be excluded if they
+have too few seen/unseen trials in the dAT condition to conduct proper analyses (for a given
+stimulus category, if seen or unseen trial counts are <30 for M-EEG or <20 for fMRI. If analyses
+show that a good enough signal can be obtained with fewer trials, these numbers will be
+amended).
+
+Stimuli
+Stimuli will include 10 faces and 10 objects. The faces were created using the FaceGen Modeler
+3.1 program, and the objects were taken from the BOSS stimulus bank (Brodeur, Dionne-Dostie,
+Montreuil, & Lepage, 2010). Faces and objects were selected in a pilot experiment, aimed at
+identifying stimuli yielding higher consistency in terms of visibility across observers while also
+minimizing visibility differences between the stimuli in the two categories. In this pilot
+
+
+                                                                                                   24
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+experiment, 144 faces, 144 objects and 144 blobs (scramble texture patterns) were briefly
+presented (16 ms) in one out of 4 locations (matching the size and eccentricity of the stimuli
+presented in the videogame, see below). Subjects (N=25) were asked to rate their visibility
+(selecting between "saw the face/object", "brief glimpse", "didn't see"). Then, the faces with the
+most consistent "brief glimpse" responses across subjects were chosen, and objects were
+selected so to match the visibility ratings of the selected faces. The final faces and objects images
+were then processed in the same way as the stimuli used in Experiment 1.
+
+Stimuli (2.3° visual angle; front view only) will be presented for 500 ms durations, so that in the
+first 250 ms the stimulus will be presented at full size, and in the following 250ms it will gradually
+shrink from full size to 0 and decrease in contrast from 100% to 0 (i.e., abrupt onset, followed by
+fading out). The stimuli will be presented at one of four different locations (above and below the
+vertical meridian, both in the left and right visual field), while scrambled texture patterns
+(Freeman & Simoncelli, 2011) made from the average of two face and two object stimuli will be
+presented in the other three locations, as well as in some of the rotating squares within an area
+of 26.47° X 15.15° of the display (square selection will be randomly determined throughout the
+game). The stimuli will be displayed on top of rotating square shapes in the background of a video
+game (6.4° eccentricity, diagonally from fixation to center of stimuli). On “blank” trials, one of
+the background squares at the four key locations will contain nothing while the other three will
+contain a scrambled pattern (for ECoG patients, the contrast of the scrambled patterns may be
+reduced to increase visibility of the stimuli). The background square shapes will rotate every ~1.5
+sec (jittered from 1-2.2 sec), and a face or object stimulus (or blank) will appear on one of the
+background squares approximately every 4.5 sec (jittered from 3-6 sec; for fMRI, jitter will be of
+4-7 sec, with a truncated exponential distribution with the mean of 4.8 sec; see section 4. below
+describing modifications to optimize design efficiency for fMRI). Event codes will mark the onset
+of the background shape changes with face stimuli (“faces”), object stimuli (“objects”), or without
+face or object stimuli (“blanks”).
+
+Procedure
+There will be two different tasks: first, a distracted attention (dAT) task (video game task), then
+an attended (AT) task (active report tasks). The first task (dAT) will start with a short tutorial and
+practice session, in which the players will be familiarized with the rules of the game, as well as
+instructed about the awareness probes (see below). In this dAT condition, subjects will be
+instructed to exclusively focus on playing the video game (see video game description below)
+while intermittent “awareness probes” will assess whether subjects consciously perceived a
+subset of the background stimuli. The instructions will make it clear that detecting the stimuli in
+the background confers no advantage in the game, and that their goal will be to play the video
+game by getting as many points as possible. These points will be displayed between levels of the
+game in a fake “leaderboard”, thereby increasing their motivation to focus on the game.
+Awareness probes will be presented every 13.5 sec on average (jittered between 9-18 sec,
+uniform distribution; see below for slightly altered fMRI design); with a varying ratio between the
+non-probed face and object stimuli and the probed face and object stimuli (for MEG and ECoG,
+about a third probed stimuli will be preceded by one non-probed stimuli, another third by two
+stimuli, and another third by three stimuli. Less than 1% of probed stimuli will be preceded by
+
+
+                                                                                                   25
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+either four, five of six stimuli each. For fMRI, about half the probed stimuli will be preceded by
+one stimulus, 45% by two stimuli, about 5% by three stimuli, and less than 1% by either four or
+five stimuli). The purpose of presenting the awareness probes at sparse intervals is to devalue
+them, and to allow enough time for the subject to re-engage with the game after the awareness
+probes (in which the game momentarily pauses).
+
+The awareness probes will take the form of a small yellow arrow cue presented on top of a white
+central fixation pattern (see Figure 6). The arrow will point towards the location (upper-left,
+upper-right, lower-left, lower-right) of the most recently presented face or object (or blank).
+Subjects will be instructed to respond to each awareness probe by pressing one of two keys
+(labeled: Yes/No) to indicate: “Yes, I just saw a face or object at that location / No, I did not just
+see a face or object at that location”. Behavioral pilot studies (N=60) that included a third
+response option (“brief glimpse”, i.e. “I saw something but couldn’t tell what it was”), confirmed
+that for this particular attention-based manipulation of awareness, detection and identification
+were tightly coupled (<5% of trials were reported as brief glimpses in our final pilot experiment,
+and brief glimpse rates were equivalent for stimulus and blank trials). Thus, on the large majority
+of trials (>95%), subjects reported either seeing nothing or seeing a particular identifiable
+stimulus (face or object), therefore validating our use of a 2-alternative forced choice procedure
+(seen/unseen) for probed stimuli. The arrow cues will appear immediately after the offset of the
+face or object while the video game is simultaneously paused. On blank “catch probe” trials, the
+arrow cue will point to the location in which no stimuli or scrambled texture appeared (“blank”).
+The purpose of these retrospective location cues is to minimize the concern that subjects might
+have consciously perceived the stimulus yet quickly forgot it when asked or might not have
+realized to which stimulus the awareness probe refers, as several stimuli are shown in between
+each probe. We acknowledge that while this manipulation minimizes these concerns, rendering
+alternative explanations less likely, it does not fully resolve the problem, i.e., subjects may still
+rapidly forget a fleeting conscious experience. Note, however, that immediate post-stimulus cues
+of this sort have been used previously in the field for similar purposes (Sligte, Scholte, & Lamme,
+2008, 2009; Vandenbroucke, Sligte, Fahrenfort, Ambroziak, & Lamme, 2012; Vandenbroucke,
+Sligte, & Lamme, 2011).
+
+Over the course of the experiment (dAT video game = 16 levels, divided into 4 “worlds”), 200
+such awareness probes will be presented, 160 immediately after a face or an object is presented,
+and 40 after a blank trial (i.e., ‘catch probes’). ECoG patients will complete half the number of
+levels/worlds, such that 100 total probes will be presented. fMRI modifications are provided
+below. All trials in which a face or an object was presented and the awareness probe was
+answered with a “yes” will be considered reported-seen. All trials in which a face or object was
+presented and the probe is answered with a “no” will be considered reported-unseen. Any blank
+trials in which the “yes” option is selected will be considered false alarms.
+
+In the attended (AT) condition, the same visual display as in the dAT condition (video game) will
+be presented, serving as an exact ‘replay’ of the video game, but subjects will be given the
+opposite instructions: now, they will be asked to ignore the video game, and to instead, “be on
+the lookout” for either faces or objects appearing in the background, depending on the block.
+
+
+                                                                                                   26
+    Accelerating Research on Consciousness – Version 3.3                             May 13, 2021
+
+
+Eight different blocks of the AT condition will be performed: during four of these blocks, subjects
+will be instructed to press a button when they see a face, but not when they see an object, such
+that faces elicit a “go” response and objects a “no-go” response. The instructions will be inverted
+in the other four blocks, so that faces will elicit a no-go and objects a go response. The stimulus
+assignment to the eight AT blocks will be counterbalanced across subjects. During all AT blocks,
+the video game stimuli will consist of an exact replay clip recorded from levels 1, 2, 5, 6, 9, 10,
+13, 14 (for even sequences) or 3, 4, 7, 8, 11, 12, 15, 16 (for odd sequences) of the dAT condition
+(for ECOG: 1, 2, 5, 6, all sequences are even), previously seen by the participant, in order to keep
+the overall physical stimulation consistent across the dAT and AT conditions. As stimuli
+(faces/objects) will be suprathreshold and subjects’ full attention will be directed to the
+background stimuli as opposed to playing the videogame, we expect a high proportion of the
+faces and objects to be correctly detected in the AT task, at least for fMRI and M-EEG subjects
+(as suggested by pilot testing). The AT condition will serve both to define the ROIs for the dAT
+condition, and as an independent condition, to enable comparison of decoding in the AT (go and
+no-go) and dAT conditions.
+
+Overall, the experiment includes six types of trials (Table 3, Figure 5):
+
+Table 3. Trial types in Experiment 2
+
+ Trial type           Label            Trial description
+ DISTRACTED-          dAT-seen         Faces/objects reported as “seen” in the awareness probes
+ ATTENTION
+ Reported-Seen
+ DISTRACTED-          dAT-unseen       Faces/objects reported as “unseen” in the awareness
+ ATTENTION                             probes
+ Reported-Unseen
+ DISTRACTED-          dAT-blank        Background changes identical to face/object trials, but
+ ATTENTION                             with no face or object presented, and correctly reported
+ Blanks                                as “no” in the awareness probes
+ ATTENDED Seen-       AT-seen-go       Faces/objects in the AT task that are the target category
+ Go                                    eliciting a go response
+ ATTENDED Seen-       AT-seen-         Faces/objects in the AT task that are not the target
+ Nogo                 nogo             category and thus elicit a no-go response
+ ATTENDED Blanks AT-blank              Background changes identical to face/object trials, but
+                                       with no face or object presented in the AT task
+
+
+
+
+                                                                                                  27
+    Accelerating Research on Consciousness – Version 3.3                                     May 13, 2021
+
+
+
+
+       Figure 5. Division of trial types in Experiment 2 for fMRI and M-EEG (trials counts will
+       be cut in half for ECoG). Yellow columns denote seen trials of all types, orange columns
+       denote unseen trials, and grey columns denote correctly classified blank trials of all
+       types. “Blanks” refer to trials in which one of the four main locations will be blank, while
+       “Fillers” refer to intervening trials in which scrambled texture will be presented at all
+       four main locations. Only stim and blank trials will ever be probed.
+
+In the dAT task, a ~50/50 ratio between dAT-seen and dAT-unseen trials will be targeted. To
+achieve this, the difficulty of the game (defined by the number and speed of the falling “essences”
+to be collected or avoided) will be adapted online for each individual player, such that
+performance (converted to d-prime values by considering the rates of good essences collected
+as hits, bad essences avoided as correct rejections, good essences avoided as misses, and bad
+essences collected as false alarms) remains at a “sweet spot” of challenge (see a separate
+document on the project OSF page detailing the adaptive difficulty function of the game). The
+goal will be to ensure a balanced proportion of dAT-seen and dAT-unseen trials across all levels
+of the game, while keeping the adaptive difficulty orthogonal to the seen/unseen report ratios.
+
+For fMRI, the dAT task will be divided over 8 different runs (2 levels per run), and for the AT task
+- over 4 runs (again, 2 levels per run), separated by a short break in between (for fMRI, it also
+entails stopping then restarting EPI acquisition sequences, and for MEG starting a new recording).
+For MEG, each world (i.e., 4 levels) constitutes a run, so that there are four runs in the dAT task,
+and 2 in the AT task. Finally, for ECoG, the dAT task will be divided over 8 different levels and for
+the AT task – over 4 levels. For the dAT task, each run should contain a similar number of dAT-
+seen-face, dAT-seen-object, dAT-unseen-face and dAT-unseen-object trials. For the AT task, each
+run will contain one block of AT-face-go trials and one block of AT-object-go trials (order
+randomized within each run).
+
+For the player, the general goal of the video game will be to avoid hitting some falling “essences”
+while collecting others (defined by color matches / mismatches between the character players
+are controlling and the color of the essences). The more essences of the right color collected and
+
+
+
+                                                                                                      28
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+the more of the wrong color avoided, the higher one’s score. Immediate feedback (sound effects
+when collecting good essences or hitting bad essences) will indicate good and bad performance.
+
+To keep players engaged in the video game, they will complete a journey consisting of different
+“worlds”, each containing four levels. Throughout the different worlds and levels, the
+background and critical stimuli will remain exactly identical, while various aspects of the game
+will change. Specifically, the color of the character that players are controlling will change in
+different worlds of the game (fMRI & MEG: worlds 1 and 3 are blue, worlds 2 and 4 are orange,
+ECoG: world 1 is blue, world 2 is orange), while the background and color of good/bad falling
+essences will also change accordingly. In addition, several features will be added in successive
+worlds. In worlds 2-4, some falling essences will jump lanes mid-fall to increase the attentional
+demands of multiple object tracking. In worlds 3-4, “power-ups” will be introduced in which
+moving left or right of the farthest tracks will allow all of the good essences currently falling to
+be collected immediately or all of the bad essences falling to be destroyed immediately. These
+changes are designed to keep the game challenging and interesting as players progress while
+keeping the physical stimulation differences to an absolute minimum. Figure 6 depicts a few
+example frames from the video game.
+
+fMRI related modifications of the design
+In the fMRI version of the dAT task, the mean inter-trial interval between stimuli will be ~4.3 sec,
+with jitter of 4-7 sec (truncated exponential distribution). Increased inter-trial intervals of > 4 sec
+will help avoid non-linearities in BOLD signal which may impact fMRI decoding (Glover, 1999). In
+addition, 12 sec fixation-only periods will be inserted at the end of each run (in which case the
+game will fade to black and subjects will be instructed to passively fixate on the central fixation
+pattern). Subjects will complete the tutorial, information and practice levels outside of the
+scanner. Once inside the scanner, subjects will repeat the practice level before moving on to level
+1 of the game.
+
+Behavioral pre-screening
+Based on extensive behavioral pilot testing, inter-subject variability in the rates of stimuli
+reported as seen/unseen is expected. To ensure a sufficient number of trials for the planned
+analyses, subjects in the fMRI and M-EEG studies will participate in a behavioral pre-screening
+session (prior to recruitment for Experiment 1). In this pre-screening, subjects will play the first
+world of the game, which includes 50 awareness probes (40 faces/objects and 10 blank catch-
+trials). Subjects who report seeing between 5-32 faces/objects (12.5-80% of probed stimuli) and
+report seeing stimuli on 4 or fewer blank catch-trials (40% or less) will pass the pre-screening and
+will be recruited for participation in the full experiments. This procedure is designed to screen-
+out subjects who consciously perceive too many or too few of the critical stimuli (thus preventing
+a full analysis of the brain data due to insufficient numbers of trials) as well as subjects who are
+not careful enough about reporting what they see (i.e., subjects with too many false alarms).
+
+
+
+
+                                                                                                    29
+Accelerating Research on Consciousness – Version 3.3                                      May 13, 2021
+
+
+
+
+ Figure 6. A) The structure of the video game (dAT condition) in Experiment 2. Main menu
+ (left) showing tutorial (T), informational (I), practice (P) levels, four worlds of the game,
+ with four levels in each world (1-16), and the replay levels (R1-R8). In worlds 1 & 3
+ (middle) the player controls a shiny blue orb at the bottom of the screen to collect falling
+ disks of the same color (on three vertical tracks), while avoiding falling disks of a different
+ color (size of full game display in degrees of visual angle indicated in the middle panel).
+ In worlds 2 & 4 the colors are swapped and players control an orange orb (right). B)
+
+
+                                                                                                   30
+     Accelerating Research on Consciousness – Version 3.3                                          May 13, 2021
+
+
+       Examples of stimuli presented in the background (central portion of screen blown-up for
+       display purposes): face (left), object (middle), blank (right). Size of stimuli and
+       eccentricity indicated in left panel. C) During gameplay, at 3-6sec intervals, an
+       object/face/blank appears on one of four background squares for 500ms (middle). On
+       some trials (every 9-18sec), the stimulus is immediately followed by an awareness probe
+       (right) in which the game pauses and a small arrow appears indicating subjects to report
+       whether they had noticed a stimulus in that location. D) Schematic of the background
+       animation which defines the trial timing, stimulus timing, and probe timing. In the
+       background animation, two sets of interleaved squares rotate while
+       increasing/decreasing in size in counter-phase cycles (in the left and right panel of C, one
+       set of squares is shown at max size, while in the middle panel the other set is shown at
+       max size). Stimuli appear abruptly immediately after one set of the background squares
+       stop rotating and reach maximal size. Stimuli are presented at full contrast, maximum
+       size, for 250ms, and then rotate, shrink, and are contrast reduced (from 100% to 0%)
+       during the next 250ms. On probed trials, the probe arrow appears immediately after the
+       stimuli disappear (500ms post stimulus-onset). For a video demonstration of the video
+       game, visit the preregistration website).
+
+
+
+Overview of operational hypotheses of the theories
+Four different hypotheses will be tested in this experiment. The first set of predictions relates to
+levels of activations and inter-areal communication for stimuli reported as seen vs. unseen in the
+dAT task (see analysis #1 below), with GNW proposing that a network of prefrontal5 and high-
+level sensory areas should be found for this contrast, while IIT postulates that differences should
+be present in posterior cortex, in category-selective areas and early sensory areas (per IIT,
+prefrontal cortex activity is not necessary for consciousness, but differences in prefrontal activity
+may be found in the dAT condition, given that this is a report paradigm with a secondary target
+detection task, as opposed to Experiment 1). As for inter-areal communication and synchrony,
+we aim to test the role of integration, and more specifically the areas over which information is
+integrated/distributed for conscious percepts. Like in Experiment 1, GNW and IIT postulate
+different nodes (topologies) related to consciously perceiving a stimulus: when subjects report
+perceiving faces, GNW predicts long-range synchrony between PFC and Fusiform Face Area (FFA);
+and for consciously perceiving objects, GNW predicts long-range synchrony between PFC and
+Lateral Occipital Cortex (LOC). The specific topological pattern of synchronization should be
+present regardless of the task (although its timecourse may be prolonged under task-relevant
+conditions). Thus, the content-specific pattern of synchronization is expected to be found both
+for stimuli reported as seen in the dAT and for seen stimuli in the go/no-go conditions in the AT
+tasks. It should, however, be absent on “unseen” trials of the dAT condition, except possibly for
+a brief and early (earlier than 300 ms) transient (failed ignition). For IIT, on the other hand, if a
+stimulus such as a face is seen, face selective cells in FFA should be activated and there should
+
+5
+ Since opposing predictions between GNW and IIT concern mostly prefrontal cortex, we focus the analyses and
+predictions on this area. Note however that as per GNW prefrontal and parietal cortices as well as the cingulate
+are part of the global neuronal workspace.
+
+
+                                                                                                                   31
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+be strong bindings (‘relations’ in IIT) among neural units in posterior cortical areas, from FFA
+down to earlier visual areas (V1/V2), which should translate into synchronization between these
+areas. By contrast, when an object is seen, object-selective cells in LOC should be activated and
+there should be strong bindings from LOC down to earlier visual areas (V1/V2), which can be
+measured as increased synchronization between these areas. These patterns should be present
+when stimuli are reported as seen in the dAT condition as well as in the go/no-go conditions of
+the AT task.
+        A second prediction focuses on the temporal dynamics of the process leading to a
+conscious percept (see analysis #2 below). According to GNW, during the first 250 ms, activity
+should be similar in reported-seen and reported-unseen trials. After 250 ms, an ignition marks
+the activation of the global neuronal workspace by the stimulus, so higher activation in prefrontal
+areas for reported-seen trials, compared to reported-unseen ones, should be found during this
+later time-window. This prediction will only be tested for GNW, as it does not have direct bearings
+on IIT.
+        Relatedly, we will test a third set of predictions about the likelihood of a stimulus to be
+consciously perceived (see analysis #3 below). GNW predicts that higher pre-stimulus activity in
+PFC should be found in reported-unseen trials compared to reported-seen trials. IIT, conversely,
+holds that higher pre-stimulus excitability or greater synchrony within the posterior hot zone
+should increase the chances of a new stimulus to be perceived.
+        A fourth set of predictions tests in which brain areas the content of conscious perception
+can be decoded (see analysis #4 below). We will first test decoding of faces vs. objects in the AT
+task, and then subsequently test decoding of faces vs. objects in the dAT-seen and dAT-unseen
+conditions separately. Location of the stimulus (left/right visual field) will also be decoded first in
+the AT task and then for dAT-seen and dAT-unseen conditions separately. GNW predicts that
+conscious content (i.e., category and location) should be decodable from PFC during the time
+period of ignition (~300-500 ms), while unconscious content should not be decodable from these
+areas during this time period. IIT predicts that conscious contents should be best decoded from
+posterior cortex and with activity patterns that should be similar for seen stimuli across the go
+and no-go conditions in the AT task and for stimuli reported as seen in the dAT task.
+
+
+Planned analyses
+Similar to Experiment 1, we describe the planned analyses and specify the method (fMRI, M-EEG,
+ECoG) that has the highest sensitivity for each analysis. All standard parametric tests will be
+complemented with Bayes Factors in order to distinguish between an insensitive statistical test
+(not providing evidence in favor or against the null hypothesis) from a genuine absence of
+difference. In this experiment, the analyses are divided into two classes. First, we describe
+analyses geared at defining ROIs and evaluating the sensitivity of the methods. Then, we describe
+the critical analyses which directly test the theoretical predictions.
+
+
+
+
+                                                                                                    32
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+Localization & Validation analyses:
+Regions of Interest (ROI) analyses
+To maximize the sensitivity of the analyses in the video game, regions of interest (ROIs) will be
+defined in the AT task. This will be done both for activation and for decoding. In the activation
+ROI analysis, we will target the putative areas related to consciously perceiving the faces and
+objects during the video game task. We will contrast faces vs. blanks (in the Face-Go AT blocks),
+and objects vs. blanks (in the Object-Go AT blocks), hereby including areas involved in reporting
+the consciously perceived stimuli. In the decoding ROI analysis, we will identify ROIs (both for go
+and no-go trials) by recursive feature elimination for optimal decoding of faces vs. objects, as well
+as for optimal decoding of location of the stimulus left/right. Aside from increasing sensitivity of
+the decoders during the video game condition, the decoding ROI analysis will ascertain that this
+content can be decoded well above chance, despite the busy visual display. This validation is
+crucial for making conclusions based on potential null-results for decoding in the video game
+condition. We will further use trials from Experiment 1 where faces and objects were presented
+in front view, and for which there was no report nor motor response, to aid localization of
+relevant areas for analysis in Experiment 2, as well as to train the decoders, and test for their
+generalization, thereby increasing their sensitivity. Importantly, a combination of whole brain
+and ROI-based analyses will be employed to compensate for the limitations of each approach,
+and if activation or decoding is evident in either type of analysis, we will interpret the results as
+a positive finding overall.
+
+Stimulus localizer
+This procedure is aimed at determining the cortical representation in early visual areas of stimuli
+similar in location and size to the critical stimuli presented in the game at one of the four
+locations. In a separate “localizer run” conducted after the main fMRI experiment, subjects will
+complete a task at fixation (detecting infrequent dimming of the fixation cross) while contrast
+reversing black and white checkerboards (4Hz) will be alternately presented at two of the four
+locations for 15.25 s (diagonally opposite locations, upper-left & lower-right alternating with
+upper-right & lower-left). Stimuli will be presented in 10 blocks lasting 30.5 s each, with 15.25 s
+for each pair of checkerboard stimuli, and 15.25 s blank fixation intervals, introduced after the
+first and the second thirds of the localizer, that will serve as baseline. The borders of early visual
+areas V1 and V2 will be defined based on individual subjects’ anatomical images using Freesurfer
+6.0 for cortical segmentation (Dale, Fischl, & Sereno, 1999).
+
+Signal strength assessment
+To evaluate whether the stimuli evoke enough signal in the context of the rich, dynamic video
+game task, we will compare dAT-seen faces with dAT-blanks and dAT-seen objects with dAT-
+blanks. To localize stimulus selective areas (e.g., fusiform face area, lateral occipital complex), we
+will also compare faces to objects in both the AT and dAT tasks.
+
+Possible effects of the video game stimuli
+This analysis will be aimed at ensuring that the differences between dAT-seen and dAT-unseen
+trials are not driven by some systematic variation in the video game itself, and if it does, to make
+
+
+
+                                                                                                   33
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+sure we account for it in the analyses. To that end, a support vector machine classifier with a
+linear kernel will be trained on a subset of the pilot data to classify probed events as seen/unseen,
+using features of the game that we judge could possibly affect the probability of a subject
+perceiving or not perceiving a stimulus: number of video game obstacles, their spatial position,
+color, and velocity, level, world, stimulus type as well as motor responses. The classifier will then
+be evaluated on a separate subset of the same pilot data. If the classifier succeeds in classifying
+these events based on the aforementioned variables above chance level, we will proceed by
+entangling which variables contribute the most to the successful classification by training a
+classifier on each variable separately.
+
+Critical analyses for testing the theories:
+Levels of activation and synchrony
+To test the anatomical predictions concerning the substrates of consciousness, we will test for
+differential activity and synchrony between dAT-seen and dAT-unseen trials within the
+activation-ROIs (as well as with whole brain analyses), separately for faces/objects and blank
+trials. Additional regression models will be created with nuisance variables related to the video
+game (see above). We plan to calculate the synchrony/coupling between prefrontal ROIs and
+category selective areas, as well as between category selective areas and early visual areas (all
+identified with freesurfer parcellation) for: (a) go/no-go conditions separately, per stimulus
+category, vs. blanks in the AT task; and (b) dAT-seen and dAT-unseen separately, per stimulus
+category, in the dAT condition. As GNW’s predictions regarding levels of activation pertain
+specifically to the time-period of ignition (~300-500 ms), time-resolved measures are necessary.
+Thus, both activation and synchrony analyses will focus on M-EEG and ECoG. Complementary,
+psychophysiological interaction analysis will be performed in fMRI.
+
+Temporal dynamics of the neural differences between stimuli reported as seen vs. unseen
+We will test GNW's prediction that a global ignition marks the difference between stimuli that
+are reported as seen vs. unseen. Neural ignition should be reflected in a late (>250 ms) amplitude
+difference between dAT-seen and dAT-unseen trials. In earlier time windows (<250 ms),
+activation for dAT-unseen stimuli should be strong, if not equal to dAT-seen activity reflecting a
+fast feedforward sweep propagating from posterior to anterior cortices as well as local recurrent
+processing within posterior areas. The same is true for decoding of content (see analysis 4 below),
+which should be found in prefrontal areas in the late time window, and in posterior areas in both
+early and late time windows. Thus, these effects will be tested both as a main effect (seen vs.
+unseen) and as a possible interaction between visibility and time. Given the need for a high
+temporal resolution, this analysis will focus on M-EEG and ECoG.
+
+Baseline differences between stimuli reported as seen vs. unseen
+We will test GNW's prediction that the fate of a stimulus’ visibility depends on whether or not
+the global neuronal workspace is occupied just prior to stimulus presentation: If the workspace
+is not occupied with other contents, subjects are more likely to see the stimulus; while if the
+workspace is occupied, subjects are less likely to see it. To that end, pre-stimulus baseline activity
+will be compared between dAT-seen vs. dAT-unseen trials. We will run a logistic regression with
+
+
+                                                                                                   34
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+the categorical variables: reported-as-seen/reported-as-unseen and the continuous variable:
+amplitude. For IIT, on the other hand, higher activity should be found in category-specific areas,
+in order to favor conscious perception of a stimulus of that category. This could be due to either
+increased baseline excitability favoring local activation when the stimulus is presented, or to
+facilitated synchronization between category-specific areas and lower visual cortices, because of
+local neuronal depolarized state. We will run a logistic regression with the categorical variables:
+reported-as-seen/reported-as-unseen, and the continuous variables: amplitude and synchrony
+between category selective and early visual areas. This analysis will focus on time-resolved
+methods.
+
+Multivariate decoding of category and location – activation patterns
+This analysis will first test decoding of faces vs. objects in the AT task, and then subsequently test
+decoding of faces vs. objects in the dAT-seen and dAT-unseen conditions separately. Location of
+the stimulus (left/right visual field) will also be decoded first in the AT task and then for dAT-seen
+and dAT-unseen conditions separately. Within the ROI for decoding analyses identified in the
+localizer task, we will decode faces vs. objects and left vs. right locations for dAT-seen, dAT-
+unseen, AT-seen-go, and AT-seen-nogo trials. Decoding within an ROI vs. across the whole brain
+offers complimentary advantages (in terms of sensitivity and generalizability across tasks) and
+we will utilize both strategies, considering positive results in either approach to be indicative of
+decodability. All three techniques will be useful for these analyses, with fMRI providing high
+spatial resolution (but including time-periods pre- and post-ignition), M-EEG providing high
+temporal resolution (but relying on source estimation to spatially localize signals), and ECoG
+providing both spatial and temporal precision (but with limited coverage based on clinical
+criteria).
+
+
+Expected outcomes
+Levels of activation and synchrony
+GNW predicts that specialized neurons in prefrontal (and parietal) areas, which constitute key
+nodes of the global neuronal workspace, are activated for consciously perceived stimuli. Thus,
+higher activations are expected in dAT-seen vs. dAT-unseen trials in PFC during the time period
+of ignition (~300-500 ms). Additionally, GNW predicts that the substrate of consciousness is the
+broadcasting of information in the global workspace. Therefore, consistent patterns of
+synchronizations are predicted both for the go/no-go conditions in the AT tasks and the dAT-seen
+involving specific visual selective areas such as FFA and LOC (for faces or objects, respectively),
+and PFC.
+
+IIT predicts that the neural substrate of consciousness is a complex of specifically interconnected
+neural units in a specific state that supports a maximum of integrated information (PHI),
+presumed to be located mainly in posterior cortex. Hence, consistent patterns of activation and
+a specific topology for synchrony are expected across all seen conditions (i.e., in dAT-seen, AT-
+seen-go and AT-seen-nogo conditions) for stimuli of the same category/location, while differing
+in systematic ways across categories/locations. Synchrony patterns are expected to involve
+
+
+                                                                                                   35
+     Accelerating Research on Consciousness – Version 3.3                                            May 13, 2021
+
+
+specific visually selective areas such as FFA and LOC, and early sensory areas, such as V1/V2 (for
+faces or objects, respectively).
+
+Temporal dynamics of the neural differences between stimuli reported as seen vs. unseen
+GNW predicts that following an initial stage of unconscious processing, a global ignition marks
+the activation of the global workspace, thereby differentiating between stimuli that are reported
+as seen vs. unseen. Therefore, late (>250 ms) differences in amplitude in prefrontal (and parietal)
+areas between dAT-seen and dAT-unseen trials are expected, with little or no differences earlier
+in time. IIT does not make explicit predictions about the temporal dynamics differentiating seen
+vs. unseen conditions.
+
+Baseline differences between stimuli reported as seen vs. unseen
+GNW predicts that the probability of conscious perception of a stimulus depends on the state of
+the global workspace: if it is occupied, a new stimulus will be less likely to be consciously
+experienced than if the workspace is ‘quiet’. Hence, higher pre-stimulus baseline activity in PFC
+is expected for dAT-unseen than for dAT-seen trials. IIT predicts higher pre-stimulus baseline
+activity (fMRI BOLD, or ECoG/M-EEG frequency bands) in category specific areas, or higher pre-
+stimulus baseline synchrony between category specific areas and lower visual cortices, in dAT-
+seen than in dAT-unseen trials6.
+
+Multivariate decoding of category and location – activation patterns
+GNW predicts that conscious content is broadcasted from the global neuronal workspace. Thus,
+per GNW decoding of category and location should be found in PFC for all types of seen trials and
+it should also generalize across tasks (AT-go-seen, AT-nogo-seen, dAT-seen), specifically in the
+300-500 ms time-window (when time-resolved methods are utilized). IIT hypothesizes that the
+maximum of integrated information (PHI) is located mainly in posterior cortex. Therefore,
+decoding of category and location should be maximal in posterior cortical areas for all types of
+seen trials, and this decoding should also generalize across tasks (AT-go-seen, AT-nogo-seen,
+dAT-seen) with a maximum in posterior cortical areas.
+
+
+                            Combined results of Experiments 1 and 2
+Though some of the key predictions will only be tested in one of the two experiments, some
+predictions are tested in both. In some ways, each experiment will compensate for potential
+limitations of the other such that the results of both experiments will be maximally informative
+when considered in combination. Below we provide an overview of such combined results, and
+their possible interpretations regarding the theories. Given the multitude of possible outcomes
+and their complexity, we only focus on key tests that pertain to the most crucial predictions of
+each theory and summarize them here in a simplified manner. In the figure below a “PASS” means
+the pattern of results confirms one of the predictions of the theory, a “FAIL” means that the
+
+6
+ It is acknowledged that testing these predictions under a rich and complex visual display as the one used in the
+video game and with access to only aggregate measures of brain activity makes evaluating this prediction
+challenging.
+
+
+                                                                                                                    36
+    Accelerating Research on Consciousness – Version 3.3                                  May 13, 2021
+
+
+pattern of results provides substantial evidence against the predictions of the theory, and a
+“CHALLENGE” means that there is some evidence against the theory but the overall pattern is
+inconclusive due to limitations of the current methods.
+
+
+
+
+       Figure 7. Core predictions, analyses, and potential results combined across Experiment 1
+       and 2. For each theory (white circles), the core predictions are listed (white rectangles),
+       and the possible outcomes (colored rectangles) in Experiment 1 and 2 are summarized.
+       Green squares denote positive outcomes to the theory, red ones denote negative
+       outcomes to the theory, and yellow squares denote negative outcomes that are less
+       conclusive, as they might stem from limitations of the methods or analyses. On the right,
+
+
+
+                                                                                                     37
+Accelerating Research on Consciousness – Version 3.3                                  May 13, 2021
+
+
+  we conclude how each specific combination of results would reflect on the theory. Note
+  that some predictions require time-resolved measures of brain activity (M-EEG, ECoG),
+  while others can be tested with all three techniques, including fMRI (see text for details).
+  PFC refers to Prefrontal cortex; RSA to representational similarity analysis.
+
+
+
+
+                                                                                                 38
+    Accelerating Research on Consciousness – Version 3.3                             May 13, 2021
+
+
+                                 Data collection procedures
+
+fMRI
+Imaging will be conducted both at the Yale Magnetic Resonance Research Center (MRRC) in New
+Haven and at the Donders Centre for Cognitive Neuroimaging (DCCN), of Radboud University
+Nijmegen in Netherlands. Both centers have a Siemens 3.0T Prisma research scanner with high
+performance gradients (max. gradient strength 40mT/m, 200mT/m/s rise time, 100% duty cycle),
+32-channel parallel imaging and a 32-channel head coil.
+
+The systems are equipped with behavioral testing apparatus including visual display on a screen
+projected to a mirror fixed to the head coil, a button response system, and software for display
+and recording of behavioral tasks synchronized with the MRI data acquisition. The scanners are
+also equipped with an MRI-compatible eye tracking and pupillometry system.
+
+Anatomical and functional images will be acquired on a 3.0T Prisma scanner (Siemens, Erlangen,
+Germany), using a 32-channel head coil. Anatomical images will be acquired using a T1-weighted
+magnetization prepared rapid gradient echo sequence (MP-RAGE; GRAPPA acceleration factor =
+2, TR/TE = 2300/3.03 ms, voxel size 1 mm isotropic, 8° flip angle). Functional images will
+be acquired using a whole-brain T2*-weighted multiband-4 sequence (time repetition [TR] / time
+echo [TE] = 1500/39.6 ms, 68 slices, voxel size 2 mm isotropic, 75° flip angle, A/P phase encoding
+direction, FOV = 210 mm, BW = 2090 Hz/Px).
+
+Eye position will be monitored with an MR-compatible EyeLink 1000 Plus (SR Research Ltd.,
+Ottawa, Canada) eye tracker. Only the one eye will be recorded in the scanner: the left eye in
+Donders and the right one in Yale. Pupil and corneal reflection will be sampled at 1000 Hz
+and analyzed to ensure that participants fixate at the accurate position. The eye tracker will
+be calibrated at the beginning of each session and repeated between runs if necessary.
+
+M-EEG
+MEG recordings will be acquired at the Centre for Human Brain Health (CHBH), University of
+Birmingham, and the Center for MRI Research, Peking University (PKU). Both centers have a 306-
+channel, whole-head TRIUX MEG system from MEGIN (York Instruments; formerly Elekta). The
+MEG system comprises 204 planar gradiometers and 102 magnetometers in a helmet-shaped
+array. An integrated EEG system using a 64 electrodes cap will also be used. The MEG system is
+equipped with a zero boil-off Helium recycling system and the noise-resilient ARMOR sensors and
+placed in a shielded room (2 layers of mu-metal and 1 layer of aluminium). The 68 degree of MEG
+gantry position will be used to covers the brain more homogeneously. Prior to each study, a 3-
+minute MEG signals from empty room will be recorded. We will also record 3 min of rest-data for
+each participant.
+
+MEG/EEG signals will be sampled at a rate of 1 kHz and band-pass filtered between 0.01 and 330
+Hz prior to sampling. The positions of the 64 EEG electrodes will be estimated using a 3-D digitizer
+system (Polhemus Isotrack). A set of bipolar electrodes will be placed on the subject’s chest
+
+
+                                                                                                 39
+    Accelerating Research on Consciousness – Version 3.3                             May 13, 2021
+
+
+(upper left and lower right chest position) to record the cardiac signal. Two sets of bipolar
+electrodes will be placed around the eyes (two located at the outer canthi of the right and left
+eyes and two above and below the center of the right eye) to record the eye movements and
+blinks. Ground and reference electrodes will be placed on the right arm and on the right mastoid
+respectively. Eye movements will be monitored and recorded on the left eye at 1 kHz using MEG
+compatible EyeLink eye-tracker (SR Research).
+
+The participant’s head position inside the MEG system will be measured at the beginning and the
+the end of each session using head position indicator coils placed at four distributed points on
+the scalp. Four head position coils will be placed next to the left and right mastoids and on left
+and right frontal areas. Their location will be digitalized with a Polhemus Isotrak System relative
+to anatomical landmarks.
+
+For each subject, a high resolution T1-weighted MRI data (3T Siemens MRI Primas scanners, 32
+channel coil) with a resolution of 1 x 1 x 1 mm, 208 sagittal slices; field of view (FOV): 256 × 256
+matrix) will be acquired after the MEG acquisition to later perform accurate source localization
+using individual-subject realistic head model.
+
+The stimuli will be presented on a screen placed in front of the participant with a PROPixx DLP
+LED projector (VPixx Technologies Inc.) at a resolution of 1920 x 1080 pixels and a refresh rate of
+120 Hz. The distance between the subject’s eyes and the screen will vary across the labs (CHBH:
+119 cm, PKU: 85) in order to archive in both setups a field of view of 36.6 x 21.2 degrees. In Exp.
+2, sounds will be delivered through a set of MEG-compatible earplugs (provided by MEGIN)
+connected to the audio interface of the MEG system. Participants will respond with both hands
+using two 5-button response boxes (CHBH: NAtA, PKU: SINORAD).
+
+Electrocorticography (ECoG)
+Participants
+Electrocorticographic (ECoG) recordings will be obtained from patients with pharmacologically
+resistant epilepsy undergoing invasive electrophysiological monitoring at the Comprehensive
+Epilepsy Center at New York University Langone Health Center, Brigham and Women's Hospital,
+Children's Hospital Boston, and Johns Hopkins Medical School. Participants’ age will range from
+10 to 65 years old.
+
+Electrophysiological Data acquisition
+Brain activity will be recorded from intracranially implanted subdural platinum-iridium electrodes
+embedded in SILASTIC sheets (2.3 mm diameter contacts, Ad-Tech Medical Instrument and PMT
+Corporation). The decision to implant, electrode targeting, and the duration of invasive
+monitoring will be solely determined on clinical grounds and without reference to this or any
+other study. Macroelectrodes will be arranged as grid arrays (8 × 8 contacts, 10 or 5 mm center-
+to-center spacing), linear strips (1 × 8/12 contacts), or depth electrodes (1 × 8/12 contacts), or a
+combination thereof. Subdural electrodes will cover extensive portions of lateral and medial
+frontal, parietal, occipital, and temporal cortex of the left and/or right hemisphere. Recordings
+
+
+                                                                                                 40
+    Accelerating Research on Consciousness – Version 3.3                             May 13, 2021
+
+
+from grid, strip and depth electrode arrays will be made using a Natus Quantum (Pleasonton,
+CA), Xltek (San Carlos, CA) or a Blackrock system (Salt Lake City, UT) amplifier. Recordings are
+obtained continuously during the patients’ stay in the hospital. All data will be stored with
+stimulus and timing markers permitting offline synchronization.
+
+Surface reconstruction and electrode localization
+Pre-surgical T1-weighted MRIs (no electrodes) and post-surgical CT scan (with electrodes) will be
+acquired for each patient and used to determine electrode locations, following the general
+methodology of Yang et al. (2012) or Dale et al. (1999) using the Freesurfer package (HU).
+For NYU, skull-stripped post-surgical CT images will be linearly co-registered to the pre-surgical
+MRI. Electrode locations will be extracted using the co-registered CT images, and projected to
+the reconstructed brain surface, generally following the procedure described by Yang and
+colleagues. MRI images will be nonlinearly registered to an MNI-152 template. The same
+transformation will be applied to the co-registered CT image in order to map the extracted
+electrode coordinates in Montreal Neurological Institute (MNI) space. A three-dimensional
+reconstruction of each patient’s brain will be computed using FreeSurfer
+(http://surfer.nmr.mgh.harvard.edu).
+
+At Harvard, the pial surface of each subject will be reconstructed using Freesurfer from the pre-
+surgical MRI. The Freesurfer function “recon-all” will be used, following the fully-automated
+directive (“-autorecon-all” flag). The CT images of the implanted electrodes will be localized to
+the MRI reconstruction using the iELVis package (Groppe et al., 2017). CT gantry tilt will be
+corrected using the dcm2niix package from www.nitrc.org. Electrode grid and strip orientation
+will be identified in the CT scan based on pre-surgical sketches and platinum marker guides (Ad-
+Tech, Racine, WI, USA). The electrode locations will then be summarized by mapping them onto
+one of 36 brain areas based on the parcellation of the Desikan-Killiany atlas (Desikan et al., 2006)
+using the “recon-all” function in Freesurfer.
+
+Behavioral setup
+Both at NYU and Harvard university, the experiment will be controlled and the stimuli will be
+presented on a Dell Precision 5540 laptop, with 15.6" Ultrasharp screen (screen size 357.27 x
+235.47 mm2; resolution 3840x2160) running on Windows 10. The laptop will be positioned at 55-
+65 cm from the patient. Audio will be presented through loudspeakers.
+
+Eye tracker
+Eye-tracking data will be collected throughout the duration of the experiment using a Tobii-4C
+eye-tracker (New York University) and EyeLink 1000 Plus Camera (Harvard University). Nine-point
+calibration will be performed several times during the experiment. The calibration will be
+performed at the beginning of the experiment at both locations. Pupil size and corneal reflection
+data will be collected at a sampling rate of 90Hz at New York University and at a sampling rate of
+500Hz at Harvard university and will be analyzed after the experiment to assess the fixation of
+the participant. Only one eye will be recorded as determined by ocular dominance. The
+experiment will not be influenced by the Eye-tracking recording.
+
+
+
+                                                                                                 41
+    Accelerating Research on Consciousness – Version 3.3                                 May 13, 2021
+
+
+                                            References
+Aru, J., Bachmann, T., Singer, W., & Melloni, L. (2012). Distilling the neural correlates of
+        consciousness. Neuroscience & Biobehavioral Reviews, 36(2), 737-746
+Baars, B. J. (1989). A cognitive theory of consciousness Cambridge: Cambridge University Press
+Boly, M., Massimini, M., Tsuchiya, N., Postle, B. R., Koch, C., & Tononi, G. (2017). Are the neural
+        correlates of consciousness in the front or in the back of the cerebral cortex? Clinical and
+        neuroimaging evidence. Journal of Neuroscience, 37(40), 9603-9613
+Brodeur, M. B., Dionne-Dostie, E., Montreuil, T., & Lepage, M. (2010). The Bank of Standardized
+        Stimuli (BOSS), a new set of 480 normative photos of objects to be used as visual stimuli
+        in cognitive research. PLoS ONE, 5(5)
+Buzsáki, G., Anastassiou, C. A., & Koch, C. (2012). The origin of extracellular fields and currents—
+        EEG, ECoG, LFP and spikes. Nature Reviews Neuroscience, 13(6), 407
+Chalmers, D. J. (1998). The problems of consciousness. Adv Neurol, 77, 7-16; discussion 16-18
+Crick, F. (1994). The astonishing hypothesis: the scientific search for the soul New York: C.
+        Scribner
+Crick, F., & Koch, C. (2003). A framework for consciousness. Nature neuroscience, 6(2), 119-126
+Dale, A. M., Fischl, B., & Sereno, M. I. (1999). Cortical surface-based analysis: I. Segmentation and
+        surface reconstruction. Neuroimage, 9(2), 179-194
+Dehaene, S., & Changeux, J. P. (2011). Experimental and theoretical approaches to conscious
+        processing. Neuron, 70(2), 200-227
+Dehaene, S., Charles, L., King, J. R., & Marti, S. (2014). Toward a computational theory of
+        conscious processing. Current opinion in neurobiology, 25, 76-84
+Dehaene, S., & Naccache, L. (2001). Towards a cognitive neuroscience of consciousness: basic
+        evidence and a workspace framework. Cognition, 79(1-2), 1-37
+Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain Dynamics Underlying the Nonlinear Threshold
+        for Access to Consciousness. PLoS Biol, 5(10), e260
+Desikan, R. S., Ségonne, F., Fischl, B., Quinn, B. T., Dickerson, B. C., Blacker, D., . . . Hyman, B. T.
+        (2006). An automated labeling system for subdividing the human cerebral cortex on MRI
+        scans into gyral based regions of interest. Neuroimage, 31(3), 968-980
+Farooqui, A. A., & Manly, T. (2018). When attended and conscious perception deactivates fronto-
+        parietal regions. Cortex, 107, 166-179
+Frässle, S., Sommer, J., Jansen, A., Naber, M., & Einhäuser, W. (2014). Binocular rivalry: frontal
+        activity relates to introspection and action but not to perception. The Journal of
+        Neuroscience, 34(5), 1738-1747
+Freeman, J., & Simoncelli, E. P. (2011). Metamers of the ventral stream. Nature neuroscience,
+        14(9), 1195
+Gerber, E. M., Golan, T., Knight, R. T., & Deouell, L. Y. (2017). Cortical representation of persistent
+        visual stimuli. Neuroimage, 161, 67-79
+Glover, G. H. (1999). Deconvolution of impulse response in event-related BOLD fMRI1.
+        Neuroimage, 9(4), 416-429
+Groppe, D. M., Bickel, S., Dykstra, A. R., Wang, X., Mégevand, P., Mercier, M. R., . . . Honey, C. J.
+        (2017). iELVis: An open source MATLAB toolbox for localizing and visualizing human
+        intracranial electrode data. Journal of neuroscience methods, 281, 40-48
+
+
+                                                                                                     42
+    Accelerating Research on Consciousness – Version 3.3                               May 13, 2021
+
+
+King, J. R., & Dehaene, S. (2014). Characterizing the dynamics of mental representations: the
+         temporal generalization method. Trends in cognitive sciences, 18(4), 203-210
+Koch, C., Massimini, M., Boly, M., & Tononi, G. (2016a). Neural correlates of consciousness:
+         progress and problems. Nature Reviews Neuroscience, 17(5), 307
+Koch, C., Massimini, M., Boly, M., & Tononi, G. (2016b). Posterior and anterior cortex—where is
+         the difference that makes the difference? Nature Reviews Neuroscience, 17(10), 666
+Kriegeskorte, N., Mur, M., & Bandettini, P. A. (2008). Representational similarity analysis-
+         connecting the branches of systems neuroscience. Frontiers in systems neuroscience, 2, 4
+Lundqvist, M., Rose, J., Herman, P., Brincat, S. L., Buschman, T. J., & Miller, E. K. (2016). Gamma
+         and beta bursts underlie working memory. Neuron, 90(1), 152-164
+Mumford, J. A., Davis, T., & Poldrack, R. A. (2014). The impact of study design on pattern
+         estimation for single-trial multivariate pattern analysis. Neuroimage, 103, 130-138
+Myerson, J., Miezin, F. M., & Allman, J. (1981). Binocular rivalry in macaque monkeys and
+         humans: a comparative study in perception. Behav. Anal. Lett, 1, 149-159
+Odegaard, B., Knight, R. T., & Lau, H. (2017). Should a few null findings falsify prefrontal theories
+         of conscious perception? Journal of Neuroscience, 37(40), 9593-9602
+Pitts, M. A., Padwal, J., Fennelly, D., Martínez, A., & Hillyard, S. A. (2014). Gamma band activity
+         and the P3 reflect post-perceptual processes, not visual awareness. Neuroimage, 101,
+         337-350
+Sligte, I. G., Scholte, H. S., & Lamme, V. A. F. (2008). Are there multiple visual short-term memory
+         stores? PLoS ONE, 3(2), e1699
+Sligte, I. G., Scholte, H. S., & Lamme, V. A. F. (2009). V4 activity predicts the strength of visual
+         short-term memory representations. Journal of Neuroscience, 29(23), 7432-7438
+Stokes, M. G. (2015). ‘Activity-silent’working memory in prefrontal cortex: a dynamic coding
+         framework. Trends in cognitive sciences, 19(7), 394-405
+Tarr, M. J. (1996). The Object Databank. Carnegie Mellon University,
+         http://wiki.cnbc.cmu.edu/Objects
+Tononi, G. (2004). An information integration theory of consciousness. BMC Neurosci, 5(1), 42
+Tononi, G. (2008). Consciousness as integrated information: a provisional manifesto. The
+         Biological Bulletin, 215(3), 216-242
+Tononi, G. (2013). Integrated information theory of consciousness: an updated account. Archives
+         Italiennes de Biologie, 150(2-3), 290-326
+Tononi, G., Boly, M., Massimini, M., & Koch, C. (2016). Integrated information theory: from
+         consciousness to its physical substrate. Nature Reviews Neuroscience, 17(7), 450-461
+Vandenbroucke, A. R. E., Sligte, I. G., Fahrenfort, J. J., Ambroziak, K. B., & Lamme, V. A. F. (2012).
+         Non-attended representations are perceptual rather than unconscious in nature. PLoS
+         ONE, 7(11), e50042
+Vandenbroucke, A. R. E., Sligte, I. G., & Lamme, V. A. F. (2011). Manipulations of attention
+         dissociate fragile visual short-term memory from visual working memory.
+         Neuropsychologia, 49(6), 1559-1568
+Willenbockel, V., Sadr, J., Fiset, D., Horne, G. O., Gosselin, F., & Tanaka, J. W. (2010). Controlling
+         low-level image properties: the SHINE toolbox. Behavior research methods, 42(3), 671-
+         684
+
+
+
+                                                                                                   43
+    Accelerating Research on Consciousness – Version 3.3                                May 13, 2021
+
+
+Yang, A. I., Wang, X., Doyle, W. K., Halgren, E., Carlson, C., Belcher, T. L., . . . Thesen, T. (2012).
+       Localization of dense intracranial electrode arrays using magnetic resonance imaging.
+       Neuroimage, 63(1), 157-165
+
+
+
+
+                                                                                                    44
+
