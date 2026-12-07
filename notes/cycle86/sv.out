@@ -1,0 +1,9 @@
+SV1 threshold robustness: s* (zeros) and s*/rho (t units) per window
+ thr -0.25: s* zeros 5.54->8.49 (x1.533); t-units w1 3.93, w2-12 mean 4.357 sd 0.030 cv 0.007; all cv 0.028
+ thr -0.4: s* zeros 7.63->11.05 (x1.449); t-units w1 5.41, w2-12 mean 5.703 sd 0.043 cv 0.008; all cv 0.016
+ thr -0.55: s* zeros 9.09->12.75 (x1.403); t-units w1 6.45, w2-12 mean 6.589 sd 0.021 cv 0.003; all cv 0.007
+
+SV2 prime-sum model sampled at zeros; first local min of F (t units, >=8) and corr(logF) over 10-200 t
+ window 1 t~43999: zeros min 21.29 | X=10: min 21.29 (closed-form 21.29), corr 1.000 (cf 0.945), model/zeros F at <4t 0.76, sd M 0.257 vs 0.313 | X=100: min 21.29 (closed-form 21.29), corr 1.000 (cf 0.955), model/zeros F at <4t 1.00, sd M 0.314 vs 0.313 | X=10000: min 21.29 (closed-form 21.29), corr 1.000 (cf 0.957), model/zeros F at <4t 1.08, sd M 0.335 vs 0.313
+ window 7 t~650465: zeros min 20.68 | X=10: min 20.68 (closed-form 15.24), corr 0.999 (cf 0.997), model/zeros F at <4t 0.80, sd M 0.256 vs 0.335 | X=100: min 20.68 (closed-form 15.24), corr 1.000 (cf 1.000), model/zeros F at <4t 0.98, sd M 0.314 vs 0.335 | X=10000: min 20.68 (closed-form 15.24), corr 1.000 (cf 1.000), model/zeros F at <4t 1.05, sd M 0.360 vs 0.335
+ window 12 t~1109107: zeros min 20.80 | X=10: min 20.80 (closed-form 20.80), corr 0.998 (cf 0.997), model/zeros F at <4t 0.77, sd M 0.256 vs 0.338 | X=100: min 20.80 (closed-form 20.80), corr 1.000 (cf 1.000), model/zeros F at <4t 0.98, sd M 0.314 vs 0.338 | X=10000: min 20.80 (closed-form 20.80), corr 1.000 (cf 1.000), model/zeros F at <4t 1.04, sd M 0.361 vs 0.338

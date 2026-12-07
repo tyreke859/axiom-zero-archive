@@ -1092,7 +1092,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** tos_full.py (HL integrals); notes under notes/cycle*? see paths.
 - **Open / unexplained:** Beyond 1e9 (E058); phase-transition preprint arXiv 2605.23014.
-- **Related:** E058; same thread: E058; cited by: E058
+- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124)
 
 ### E044 | 2026-11-05 | T05, T10, T06, T08
 - **Subject:** T05 Benford: which datasets conform
@@ -1212,7 +1212,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle20/wsieve.c. Verified present: `notes/cycle20/`: wsieve.c
 - **Open / unexplained:** Spot-check near 1e18.
-- **Related:** E043; same thread: E043; cited by: E043
+- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124)
 
 ### E059 | 2026-11-10 | T12
 - **Subject:** T12 Kopparapu coefficients and error-bar MC
@@ -1620,7 +1620,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle71/h282.py. Verified present: `notes/cycle71/`: bblm.txt, h282.py
 - **Open / unexplained:** none recorded
-- **Related:** E108,E110; same thread: E108, E110, E111; cited by: E108, E110, E123 (added E123)
+- **Related:** E108,E110; same thread: E108, E110, E111; cited by: E108, E110, E123 (added E123), E124 (added E124)
 
 ### E110 | 2026-12-01 | T28
 - **Subject:** T28 height dependence of block suppression
@@ -1628,7 +1628,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE LONGMEM
 - **Methods / data on box:** notes/cycle72/h283.py. Verified present: `notes/cycle70/`: zeros6.gz; `notes/cycle72/`: h283.py
 - **Open / unexplained:** none recorded
-- **Related:** E109,E111; same thread: E108, E109, E111; cited by: E109, E111, E123 (added E123)
+- **Related:** E109,E111; same thread: E108, E109, E111; cited by: E109, E111, E123 (added E123), E124 (added E124)
 
 ### E111 | 2026-12-01 | T28
 - **Subject:** T28 trend not marginal drift
@@ -1636,7 +1636,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE LONGMEM
 - **Methods / data on box:** notes/cycle73/h284_marginal.py. Verified present: `notes/cycle72/`: zeros6.gz; `notes/cycle73/`: h284_marginal.py
 - **Open / unexplained:** Stationary high-t sample.
-- **Related:** E110; same thread: E108, E109, E110; cited by: E108, E110, E123 (added E123)
+- **Related:** E110; same thread: E108, E109, E110; cited by: E108, E110, E123 (added E123), E124 (added E124)
 
 ### E112 | 2026-12-02 | T29, T13, T05, T28
 - **Subject:** T29 Zipf exponent for US cities depends on unit
@@ -1644,7 +1644,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE
 - **Methods / data on box:** notes/cycle74/zipf_cities.py. Verified present: `notes/cycle74/`: zipf_cities.py
 - **Open / unexplained:** Eeckhout sample; historical delineations.
-- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113
+- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124)
 
 ### E113 | 2026-12-03 | T29
 - **Subject:** T29 Urban Areas and range-matching
@@ -1652,7 +1652,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE WINDOW
 - **Methods / data on box:** notes/cycle75: ua.py, ua_fix.py, curv.py. Verified present: `notes/cycle74/`: xs.npy; `notes/cycle75/`: curv.py, ua.py, ua_fix.py, xlsx2csv.py
 - **Open / unexplained:** Rozenfeld data year.
-- **Related:** E112; same thread: E112; cited by: E112
+- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124)
 
 ### E114 | 2026-12-04 | T30, T29
 - **Subject:** T30 Atlantic tropical-storm counts by duration (HURDAT2 1851-2025)
@@ -1726,7 +1726,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Open / unexplained:** Monthly τc for sea ice and storms; longer LOD series.
 - **Correction (E123):** GMST H_above 0.53 does not discriminate acceleration from linear trend + long memory.
 - **Related (added E123):** E123
-- **Related:** E081,E088,E090,E100,E106,E114,E119,E121; cited by: E081, E088, E090, E095, E100, E106, E114, E116, E119, E120, E121
+- **Related:** E081,E088,E090,E100,E106,E114,E119,E121; cited by: E081, E088, E090, E095, E100, E106, E114, E116, E119, E120, E121, E124 (added E124)
 
 ### E123 | 2026-12-06 | T34, T28, T18, T32
 - **Subject:** T34 survivor follow-up (GMST Haar exponent vs long memory); Haar fluctuation of Riemann zeros' counting residual; LOD forecast-error growth
@@ -1734,4 +1734,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE LONGMEM NULL UNITS
 - **Methods / data on box:** notes/cycle85: prereg.md, s1_fgn.py, lsa_zeros.py, lsa2.py, lsb_lod.py; zeros cycle72/zeros6.gz; E122 loaders notes/cycle84/load.py, haar.py
 - **Open / unexplained:** prime-sum Haar (H34.3); t-unit rescaling of E110 (H34.4); lowest-window s* offset; LOD Haar vs plateau tension; H_above fragility.
-- **Related:** E122,E109,E110,E111,E108,E119,E120,E090; same thread: E122
+- **Related:** E122,E109,E110,E111,E108,E119,E120,E090; same thread: E122, E124 (added E124)
+
+### E124 | 2026-12-07 | T34, T28, T10, T29
+- **Subject:** survivor follow-up H34.3 (prime sum vs zeros' Haar curve; threshold robustness of t-unit crossover); long shots: H34.4 t-unit blocks for E110 trend; ψ residual in log x (explicit-formula dual); Census-region boundary elasticity vs places Zipf; H34.5 small-prime removal
+- **Key findings (final):** s*_t windows 2–12: 4.357/5.703/6.589 at thresholds −0.25/−0.40/−0.55 (cv ≤ 0.008; window 1 low 3.93/5.41/6.45); zeros' first Haar min 20.75 (t 4.4e4), 20.87 (t 1.1e6) t-units; M_100 / zeros F over 10–200 t 0.99–1.04, ×1.03 frequencies detrended corr 0.25–0.40; corr²(δ, M_X) 0.634/0.555 (X 10), 0.872/0.800 (100), 0.949/0.934 (1e4); E110 s²@~1000 with t-unit blocks Spearman +0.89 (unchanged); ψ dual: E2 sd 0.215, Haar slope −0.87, minima 1.042, 1.845, 2.573 u (explicit formula 1.043, 1.854, 2.570), primes/formula F ≈1.00 after √2 bug fix; min/null ratio 1.15 (zeros side) vs 1.18 (primes side) explained by two-tone family (0.89–1.17 for freq ratio 1.3–1.5); places Hill ζ ≥100k NE+MW 1.351±0.154 (n 77) vs S+W 1.437±0.092 (n 245); UA regional diffs |d| ≤ 0.08; H34.5 removal inflates ratio 3–28× (ill-posed); var(nn spacing) 0.16 → 0.04 after removing M_100 at t 4.4e4.
+- **Structures:** SCALE UNITS DUALITY QUASIPERIODIC NULL
+- **Methods / data on box:** notes/cycle86: prereg.md, sv.py (importable: haarF, primepowers, zeros windows), sv2b.py, sv3.py, ls1.py, sieve.c (segmented sieve; θ at grid e^u) → theta.txt (u 2–23 step 0.001), ls2.py, ls2b.py (closed-form Haar for sinusoid sums; two-tone family), ls3.py (regional Hill), h345.py, h345_x10.py
+- **Open / unexplained:** window-1 s* offset; E110 height trend driver (H34.5 needs rigidity-preserving design); derivation of the small-prime share of spacing variance; H29.5 suburban fragmentation.
+- **Related:** E123,E122,E109,E110,E111,E043,E058,E112,E113; same thread: E122,E123

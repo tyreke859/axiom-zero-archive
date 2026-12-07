@@ -1,0 +1,8 @@
+Bref 300: B range 232-316 | fixed-B ratio 0.0133->0.0300 spearman +0.96 | fixed-t ratio 0.0158->0.0277 spearman +0.93 | fixed-t B*ratio spearman +0.96
+Bref 1000: B range 772-1053 | fixed-B ratio 0.0065->0.0159 spearman +0.89 | fixed-t ratio 0.0071->0.0155 spearman +0.89 | fixed-t B*ratio spearman +0.94
+Bref 3000: B range 2317-3160 | fixed-B ratio 0.0077->0.0083 spearman +0.56 | fixed-t ratio 0.0069->0.0081 spearman +0.53 | fixed-t B*ratio spearman +0.70
+  B 500: low-window ratio 0.0090  high-window 0.0245
+  B 1000: low-window ratio 0.0065  high-window 0.0159
+  B 1360: low-window ratio 0.0063  high-window 0.0129
+  B 2000: low-window ratio 0.0067  high-window 0.0108
+  B 4000: low-window ratio 0.0088  high-window 0.0068

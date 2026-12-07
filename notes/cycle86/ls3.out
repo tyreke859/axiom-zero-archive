@@ -1,0 +1,6 @@
+places      xmin  50000: NE+MW zeta 1.533±0.098 (n 246) | S+W 1.250±0.053 (n 550) | diff +0.282, boot 90% [+0.110,+0.476]
+places      xmin 100000: NE+MW zeta 1.351±0.154 (n 77) | S+W 1.437±0.092 (n 245) | diff -0.086, boot 90% [-0.369,+0.274]
+places      xmin 200000: NE+MW zeta 1.165±0.220 (n 28) | S+W 1.481±0.154 (n 93) | diff -0.317, boot 90% [-0.704,+0.220]
+urban areas xmin  50000: NE+MW zeta 0.783±0.060 (n 168) | S+W 0.762±0.042 (n 330) | diff +0.021, boot 90% [-0.085,+0.134]
+urban areas xmin 100000: NE+MW zeta 0.765±0.078 (n 96) | S+W 0.843±0.058 (n 211) | diff -0.078, boot 90% [-0.202,+0.058]
+urban areas xmin 200000: NE+MW zeta 0.879±0.112 (n 62) | S+W 0.943±0.084 (n 127) | diff -0.064, boot 90% [-0.265,+0.147]

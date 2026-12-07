@@ -1,0 +1,5 @@
+s^2@1000 original                w1 0.0065 hi-mean 0.0122 diff +0.0057 spearman +0.89
+s^2@1000 small-primes removed    w1 0.0828 hi-mean 0.0189 diff -0.0639 spearman +0.44
+s^2@100 original                 w1 0.0307 hi-mean 0.0491 diff +0.0184 spearman +0.82
+s^2@100 removed                  w1 0.0465 hi-mean 0.0557 diff +0.0093 spearman +0.88
+var(s) w1 0.1615 -> 0.1113 removed; high-mean 0.1670 -> 0.1361

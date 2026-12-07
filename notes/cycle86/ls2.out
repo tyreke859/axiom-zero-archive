@@ -1,0 +1,8 @@
+check: x=1.00049e+06 psi=1000125.412170 psi-x=-364.150
+check: x=9.99734e+08 psi=999737210.252862 psi-x=3011.868
+E(u) u 5-23: mean -0.0172 sd 0.2174  (n 18001)
+u 5-23: n 18001 sd 0.2174; Haar slope 1.5-6 u -0.15; local minima (u) [np.float64(1.041), np.float64(1.845), np.float64(2.573), np.float64(3.572), np.float64(4.442)]
+u 5-14: n 9000 sd 0.2188; Haar slope 1.5-6 u +0.21; local minima (u) [np.float64(1.04), np.float64(1.838), np.float64(2.564), np.float64(3.533), np.float64(4.263)]
+u 14-23: n 9001 sd 0.2148; Haar slope 1.5-6 u -0.87; local minima (u) [np.float64(1.044), np.float64(1.853), np.float64(2.57), np.float64(3.602), np.float64(4.477)]
+explicit-formula closed form (1e5 zeros, uniform u): slope -0.87; minima [np.float64(1.043), np.float64(1.854), np.float64(2.57), np.float64(3.602), np.float64(4.473)]; 2*2pi/gamma1=0.8890, prereg target 1.15x = 1.022
+primes F / closed-form F over 0.3-6 u: median 1.465 range 1.417-4.933

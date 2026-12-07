@@ -1,0 +1,16 @@
+independent psi(e^14)=1203057.9799 vs pipeline 1203057.9799
+E2 mean -0.0004 sd 0.2151
+u 5-23: slope 1.5-6 u -0.87; first min 1.042; F/closed-form median 1.419 range 1.403-1.445
+u 5-14: slope 1.5-6 u -0.86; first min 1.042; F/closed-form median 1.421 range 1.392-1.464
+u 14-23: slope 1.5-6 u -0.87; first min 1.043; F/closed-form median 1.422 range 1.405-1.460
+zeros-side, first 1 prime-power terms: min/null 1.000   | primes-side first 1 zeros: 1.000
+zeros-side, first 2 prime-power terms: min/null 1.141   | primes-side first 2 zeros: 1.163
+zeros-side, first 3 prime-power terms: min/null 1.135   | primes-side first 3 zeros: 1.162
+zeros-side, first 5 prime-power terms: min/null 1.151   | primes-side first 5 zeros: 1.179
+zeros-side, first 23 prime-power terms: min/null 1.151   | primes-side first 23 zeros: 1.179
+primes-side 1e5 zeros: 1.178
+two tones freq ratio 1.585 amp ratio 0.816: min/null 1.141
+two tones freq ratio 1.487 amp ratio 0.673: min/null 1.163
+two tones freq ratio 1.500 amp ratio 0.800: min/null 1.173
+two tones freq ratio 2.000 amp ratio 0.800: min/null 1.000
+two tones freq ratio 1.300 amp ratio 0.800: min/null 0.888
