@@ -1,0 +1,13 @@
+annual 1880 2025 n 146 coarse grid [2, 4, 6, 8, 10, 14, 18, 24, 32, 42, 54, 72] tau_c 8
+annual fine tau_c 8  F near min: {2: 0.1126, 4: 0.1138, 6: 0.1057, 8: 0.1031, 10: 0.1057, 12: 0.1123, 14: 0.1203, 16: 0.1279, 18: 0.1361, 20: 0.1432, 22: 0.1504, 24: 0.1576}
+monthly n 1762
+monthly fine tau_c 100 months = 8.333333333333334 yr
+monthly local minima 1-30 yr: [8.33]
+monthly coarse grid (months) [2, 4, 8, 12, 20, 32, 52, 84, 134, 216, 344, 552, 880] tau_c 7.0 yr
+  F annual s=4y 0.1138  monthly s=48m 0.1160
+  F annual s=6y 0.1057  monthly s=72m 0.1085
+  F annual s=8y 0.1031  monthly s=96m 0.1051
+  F annual s=10y 0.1057  monthly s=120m 0.1070
+  F annual s=12y 0.1123  monthly s=144m 0.1131
+  F annual s=16y 0.1279  monthly s=192m 0.1293
+  F annual s=20y 0.1432  monthly s=240m 0.1446

@@ -1,0 +1,8 @@
+xmin 50000.0 non-core (np.float64(1.782), np.float64(0.078), 521) core (np.float64(0.892), np.float64(0.054), 275)
+xmin 100000.0 non-core (np.float64(2.305), np.float64(0.182), 161) core (np.float64(1.022), np.float64(0.081), 161)
+xmin 200000.0 non-core (np.float64(2.666), np.float64(0.457), 34) core (np.float64(1.18), np.float64(0.126), 87)
+bin 1e+05-2e+05: non-core 127, core 74, non-core share 0.63
+bin 2e+05-4e+05: non-core 30, core 43, non-core share 0.41
+bin 4e+05-8e+05: non-core 3, core 28, non-core share 0.10
+bin 8e+05-1e+07: non-core 1, core 16, non-core share 0.06
+largest non-core [(918907, 'Fort Worth city, Texas'), (504296, 'Mesa city, Arizona'), (466772, 'Long Beach city, California'), (440669, 'Oakland city, California'), (394265, 'Arlington city, Texas'), (386325, 'Aurora city, Colorado')]

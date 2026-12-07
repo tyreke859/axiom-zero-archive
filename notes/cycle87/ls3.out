@@ -1,0 +1,23 @@
+window_start  t_median  s*_t zeros  s*_t M100  s*_t M1e4
+    10000      43999     5.414     5.407     5.231
+    34688      61181     5.511     5.529     5.257
+    59377      77845     5.572     5.587       nan
+    84066      94135     5.622     5.626       nan
+   108755     110136     5.666     5.650       nan
+   133444     125901     5.689     5.674       nan
+   158133     141468     5.675     5.665       nan
+   182822     156866     5.664     5.658     5.404
+   355645     261258     5.638     5.660       nan
+   528468     361738     5.648     5.683       nan
+   701291     459694     5.666     5.703       nan
+   874114     555803     5.684     5.722       nan
+  1046936     650465     5.705     5.736       nan
+  1219759     743945     5.723     5.748       nan
+  1392582     836427     5.739     5.761       nan
+  1565405     928048     5.757     5.767       nan
+  1738228    1018913     5.759     5.763       nan
+  1911051    1109107     5.749     5.758     5.676
+Traceback (most recent call last):
+  File "/workspace/axiom-zero/notes/cycle87/ls3.py", line 26, in <module>
+    from scipy.stats import spearmanr
+ModuleNotFoundError: No module named 'scipy'

@@ -1,0 +1,28 @@
+places 19484 in metro MSAs 9585 MSAs 387 MSAs with >=1 place 386
+P1a log share vs log P_MSA (all 386 metros): slope -0.153 +/- 0.027 -> beta 0.153 (95% 0.101..0.205)
+   MSAs >= 2e+05 (n 192): slope -0.126 +/- 0.046
+   MSAs >= 1e+06 (n 56): slope -0.203 +/- 0.107
+   bootstrap beta 95% [0.102 0.209]
+xmin 5e+04: cores zeta 0.892+/-0.054 (n 275); all places 1.327+/-0.047 (n 796); MSA same-rank (top 275, xmin 154160) 0.847+/-0.051; MSA xmin 5e+04 0.531 (n 386)
+    predicted cores zeta_M/(1-beta) = 1.000;  all - cores = +0.435
+    all-cores bootstrap 90% [0.328 0.532]
+xmin 1e+05: cores zeta 1.022+/-0.081 (n 161); all places 1.421+/-0.079 (n 322); MSA same-rank (top 161, xmin 328887) 0.972+/-0.077; MSA xmin 1e+05 0.779 (n 361)
+    predicted cores zeta_M/(1-beta) = 1.147;  all - cores = +0.399
+    all-cores bootstrap 90% [0.233 0.576]
+xmin 2e+05: cores zeta 1.180+/-0.126 (n 87); all places 1.407+/-0.128 (n 121); MSA same-rank (top 87, xmin 668909) 1.068+/-0.115; MSA xmin 2e+05 0.876 (n 228)
+    predicted cores zeta_M/(1-beta) = 1.262;  all - cores = +0.227
+    all-cores bootstrap 90% [-0.047  0.497]
+places >=100k: 322 cores >=100k: 161 non-core in metro >=100k: 161
+   New York-Newark-Jersey City, NY-NJ     MSA 20.08M core share 0.438 n>=50k 20
+   Los Angeles-Long Beach-Anaheim, CA     MSA 13.20M core share 0.295 n>=50k 61
+   Chicago-Naperville-Elgin, IL-IN        MSA 9.45M core share 0.291 n>=50k 25
+   Dallas-Fort Worth-Arlington, TX        MSA 7.64M core share 0.171 n>=50k 23
+   Houston-Pasadena-The Woodlands, TX     MSA 7.15M core share 0.322 n>=50k 10
+   Washington-Arlington-Alexandria, DC-VA MSA 6.28M core share 0.110 n>=50k 6
+   Philadelphia-Camden-Wilmington, PA-NJ- MSA 6.25M core share 0.257 n>=50k 3
+   Miami-Fort Lauderdale-West Palm Beach, MSA 6.14M core share 0.072 n>=50k 29
+   Atlanta-Sandy Springs-Roswell, GA      MSA 6.11M core share 0.082 n>=50k 11
+   Boston-Cambridge-Newton, MA-NH         MSA 4.94M core share 0.137 n>=50k 18
+   Phoenix-Mesa-Chandler, AZ              MSA 4.85M core share 0.332 n>=50k 15
+   San Francisco-Oakland-Fremont, CA      MSA 4.75M core share 0.184 n>=50k 24
+log n(>=50k places) vs log P_MSA (MSAs with >=1): slope 0.603+/-0.028
