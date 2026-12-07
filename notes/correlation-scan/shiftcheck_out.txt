@@ -1,0 +1,91 @@
+    res           a             b family                                                            known  q_family    n  n_shifts  p_shift
+ annual     GISTEMP    HadCRUT_NH     pw                                          overlapping data (+, 0)    0.0023  142       122   0.0081
+ annual     GISTEMP    HadCRUT_NH   detr                                          overlapping data (+, 0)    0.0025  146       126   0.0079
+ annual     GISTEMP    HadCRUT_NH     mi                                          overlapping data (+, 0)    0.0126  142       122   0.0081
+ annual     GISTEMP           PDO     pw                                Pacific SST mode <-> global T (+)    0.0243  142       122   0.0081
+ annual     GISTEMP           AMO     pw      Atlantic SST <-> global T (+; AMO is a detrended N Atl SST)    0.0023  140       120   0.0083
+ annual     GISTEMP           AMO   detr      Atlantic SST <-> global T (+; AMO is a detrended N Atl SST)    0.0025  143       123   0.0081
+ annual     GISTEMP           AMO     mi      Atlantic SST <-> global T (+; AMO is a detrended N Atl SST)    0.0201  140       120   0.0083
+ annual     GISTEMP     CO2growth     pw                                         T/ENSO -> CO2 growth (+)    0.0128   61        41   0.0238
+ annual     GISTEMP     CO2growth   detr                                         T/ENSO -> CO2 growth (+)    0.0050   66        46   0.0213
+ annual  HadCRUT_NH   Europe_BEST   detr                                             overlapping data (+)    0.0151  171       151   0.0066
+ annual  HadCRUT_NH           AMO     pw                                        Atlantic SST <-> NH T (+)    0.0023  163       143   0.0069
+ annual  HadCRUT_NH           AMO   detr                                        Atlantic SST <-> NH T (+)    0.0025  167       147   0.0068
+ annual  HadCRUT_NH           AMO     mi                                        Atlantic SST <-> NH T (+)    0.0126  163       143   0.0069
+ annual         CET   Europe_BEST     pw                                       overlapping regions (+, 0)    0.0023  247       227   0.0044
+ annual         CET   Europe_BEST   detr                                       overlapping regions (+, 0)    0.0025  249       229   0.0043
+ annual         CET   Europe_BEST     mi                                       overlapping regions (+, 0)    0.0126  247       227   0.0044
+ annual     Sunspot   SunspotArea     pw                                       same solar activity (+, 0)    0.0023  147       127   0.0078
+ annual     Sunspot   SunspotArea   detr                                       same solar activity (+, 0)    0.0025  151       131   0.0076
+ annual     Sunspot   SunspotArea     mi                                       same solar activity (+, 0)    0.0126  147       127   0.0078
+ annual     Sunspot           LOD     mi                                                                     0.0335   60        40   0.0244
+ annual      Nino34           PDO     pw                                                   ENSO<->PDO (+)    0.0023   74        54   0.0182
+ annual      Nino34           PDO   detr                                                   ENSO<->PDO (+)    0.0043   76        56   0.0175
+ annual      Nino34           AMO     pw ENSO teleconnection to tropical Atlantic (+, Nino leads ~4-5 mo)    0.0119   71        51   0.0192
+ annual      Nino34           AMO   detr ENSO teleconnection to tropical Atlantic (+, Nino leads ~4-5 mo)    0.0327   73        53   0.0185
+ annual      Nino34     CO2growth     pw  ENSO->CO2 growth (+, ~5 mo; 12-mo diff adds ~6 mo apparent lag)    0.0023   64        44   0.0222
+ annual      Nino34     CO2growth   detr  ENSO->CO2 growth (+, ~5 mo; 12-mo diff adds ~6 mo apparent lag)    0.0050   66        46   0.0213
+ annual         PDO     AtlStorms   detr                                                                     0.0178  172       152   0.0065
+ annual         AMO     CO2growth     pw                                                                     0.0346   61        41   0.0238
+ annual         AMO     AtlStorms     pw                                         Atlantic SST->storms (+)    0.0171  162       142   0.0070
+ annual         AMO     AtlStorms   detr                                         Atlantic SST->storms (+)    0.0025  167       147   0.0068
+monthly     GISTEMP           CET     pw                                             overlapping data (+)    0.0119 1756      1636   0.0006
+monthly     GISTEMP           CET   detr                                             overlapping data (+)    0.0009 1762      1642   0.0006
+monthly     GISTEMP           CET     hp                                             overlapping data (+)    0.0041 1642      1522   0.0007
+monthly     GISTEMP   Europe_BEST     pw                                             overlapping data (+)    0.0023 1688      1568   0.0006
+monthly     GISTEMP   Europe_BEST   detr                                             overlapping data (+)    0.0009 1692      1572   0.0006
+monthly     GISTEMP   Europe_BEST     hp                                             overlapping data (+)    0.0013 1572      1452   0.0007
+monthly     GISTEMP   SunspotArea     mi                                                                     0.0175 1737      1617   0.2812
+monthly     GISTEMP        Nino34     pw                                                   ENSO->global T    0.0107  904       784   0.0013
+monthly     GISTEMP        Nino34   detr                                                   ENSO->global T    0.0009  918       798   0.0013
+monthly     GISTEMP        Nino34     hp                                                   ENSO->global T    0.0013  798       678   0.0015
+monthly     GISTEMP        Nino34     mi                                                   ENSO->global T    0.0175  904       784   0.1822
+monthly     GISTEMP           PDO     hp                                Pacific SST mode <-> global T (+)    0.0239 1642      1522   0.0007
+monthly     GISTEMP           PDO     mi                                Pacific SST mode <-> global T (+)    0.0075 1756      1636   0.1973
+monthly     GISTEMP           AMO   detr      Atlantic SST <-> global T (+; AMO is a detrended N Atl SST)    0.0009 1717      1597   0.0006
+monthly     GISTEMP           AMO     hp      Atlantic SST <-> global T (+; AMO is a detrended N Atl SST)    0.0013 1597      1477   0.0007
+monthly     GISTEMP           AMO     mi      Atlantic SST <-> global T (+; AMO is a detrended N Atl SST)    0.0075 1695      1575   0.0006
+monthly     GISTEMP       VolcAOD   detr                            volcanic aerosol->cooling (-, months)    0.0145 1593      1473   0.0007
+monthly     GISTEMP       VolcAOD     hp                            volcanic aerosol->cooling (-, months)    0.0239 1473      1353   0.0007
+monthly     GISTEMP       VolcAOD     mi                            volcanic aerosol->cooling (-, months)    0.0075 1571      1451   0.0152
+monthly     GISTEMP     CO2growth   detr                                         T/ENSO -> CO2 growth (+)    0.0009  812       692   0.0014
+monthly     GISTEMP     CO2growth     hp                                         T/ENSO -> CO2 growth (+)    0.0021  692       572   0.0017
+monthly     GISTEMP          GMSL   detr                                    warming/ENSO -> sea level (+)    0.0256  387       267   0.0037
+monthly     GISTEMP          GMSL     hp                                    warming/ENSO -> sea level (+)    0.0021  267       147   0.0068
+monthly     GISTEMP   Quakes_M5.5     mi                                                                     0.0175  632       512   0.4288
+monthly         CET   Europe_BEST     pw                                       overlapping regions (+, 0)    0.0023 2978      2858   0.0003
+monthly         CET   Europe_BEST   detr                                       overlapping regions (+, 0)    0.0009 2988      2868   0.0003
+monthly         CET   Europe_BEST     hp                                       overlapping regions (+, 0)    0.0013 2868      2748   0.0004
+monthly         CET   Europe_BEST     mi                                       overlapping regions (+, 0)    0.0075 2978      2858   0.0003
+monthly         CET          GMSL   detr                                                                     0.0187  387       267   0.0037
+monthly Europe_BEST   Quakes_M5.5     pw                                                                     0.0353  572       452   0.0243
+monthly Europe_BEST   Quakes_M5.5   detr                                                                     0.0224  576       456   0.0022
+monthly Europe_BEST   Quakes_M5.5     hp                                                                     0.0091  456       336   0.1484
+monthly     Sunspot   SunspotArea     pw                                       same solar activity (+, 0)    0.0023 1805      1685   0.0006
+monthly     Sunspot   SunspotArea   detr                                       same solar activity (+, 0)    0.0009 1829      1709   0.0006
+monthly     Sunspot   SunspotArea     hp                                       same solar activity (+, 0)    0.0013 1709      1589   0.0006
+monthly     Sunspot   SunspotArea     mi                                       same solar activity (+, 0)    0.0075 1805      1685   0.0006
+monthly     Sunspot        Nino34     mi                                                                     0.0225  895       775   0.7294
+monthly SunspotArea        Nino34     mi                                                                     0.0202  894       774   0.0942
+monthly SunspotArea           AMO     mi                                                                     0.0075 1761      1641   0.2065
+monthly SunspotArea       VolcAOD     mi                                                                     0.0175 1637      1517   0.8781
+monthly      Nino34           PDO   detr                                                   ENSO<->PDO (+)    0.0009  918       798   0.0013
+monthly      Nino34           PDO     hp                                                   ENSO<->PDO (+)    0.0013  798       678   0.0015
+monthly      Nino34           PDO     mi                                                   ENSO<->PDO (+)    0.0175  904       784   0.2535
+monthly      Nino34           AMO   detr ENSO teleconnection to tropical Atlantic (+, Nino leads ~4-5 mo)    0.0009  877       757   0.0013
+monthly      Nino34           AMO     hp ENSO teleconnection to tropical Atlantic (+, Nino leads ~4-5 mo)    0.0041  757       637   0.0016
+monthly      Nino34           LOD     pw                                           ENSO->LOD (+, ~0-2 mo)    0.0118  760       640   0.0016
+monthly      Nino34           LOD     hp                                           ENSO->LOD (+, ~0-2 mo)    0.0028  654       534   0.0019
+monthly      Nino34     CO2growth   detr  ENSO->CO2 growth (+, ~5 mo; 12-mo diff adds ~6 mo apparent lag)    0.0009  808       688   0.0015
+monthly      Nino34     CO2growth     hp  ENSO->CO2 growth (+, ~5 mo; 12-mo diff adds ~6 mo apparent lag)    0.0013  688       568   0.0018
+monthly      Nino34          GMSL     hp                                           ENSO->GMSL (+, months)    0.0041  267       147   0.0068
+monthly         PDO       VolcAOD     pw                                                                     0.0151 1883      1763   0.0006
+monthly         PDO     CO2growth     hp                                                     via ENSO (+)    0.0071  692       572   0.0017
+monthly         AMO     CO2growth     hp                                                                     0.0041  647       527   0.0019
+monthly         AMO          GMSL   detr                                                                     0.0340  362       242   0.0041
+monthly     VolcAOD      USBirths   detr                                                                     0.0009  225       105   0.0094
+monthly   CO2growth          GMSL     hp                                                                     0.0278  267       147   0.0068
+monthly Quakes_M5.5 Quakes_M7decl     pw                                              same catalog (+, 0)    0.0023  633       513   0.0019
+monthly Quakes_M5.5 Quakes_M7decl   detr                                              same catalog (+, 0)    0.0009  636       516   0.0019
+monthly Quakes_M5.5 Quakes_M7decl     hp                                              same catalog (+, 0)    0.0013  516       396   0.0025
+monthly Quakes_M5.5 Quakes_M7decl     mi                                              same catalog (+, 0)    0.0075  633       513   0.0019

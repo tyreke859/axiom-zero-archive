@@ -1,0 +1,16 @@
+fine grid s=2..60 step 2; s* = interpolated scale where local log-slope first < -0.25; min location of F
+t~    43999 density 1.409/unit-t  s*= 5.54 spacings =  3.93 t-units; first local min of F at s=30 (21.29 t-units); 2*2pi/ln2=18.13
+t~   156866 density 1.611/unit-t  s*= 6.99 spacings =  4.34 t-units; first local min of F at s=34 (21.10 t-units); 2*2pi/ln2=18.13
+t~   261258 density 1.693/unit-t  s*= 7.32 spacings =  4.32 t-units; first local min of F at s=36 (21.27 t-units); 2*2pi/ln2=18.13
+t~   361738 density 1.744/unit-t  s*= 7.54 spacings =  4.32 t-units; first local min of F at s=36 (20.64 t-units); 2*2pi/ln2=18.13
+t~   459694 density 1.783/unit-t  s*= 7.72 spacings =  4.33 t-units; first local min of F at s=38 (21.32 t-units); 2*2pi/ln2=18.13
+t~   555803 density 1.813/unit-t  s*= 7.86 spacings =  4.34 t-units; first local min of F at s=38 (20.96 t-units); 2*2pi/ln2=18.13
+t~   650465 density 1.838/unit-t  s*= 7.99 spacings =  4.35 t-units; first local min of F at s=38 (20.68 t-units); 2*2pi/ln2=18.13
+t~   743945 density 1.859/unit-t  s*= 8.10 spacings =  4.36 t-units; first local min of F at s=38 (20.44 t-units); 2*2pi/ln2=18.13
+t~   836427 density 1.878/unit-t  s*= 8.21 spacings =  4.37 t-units; first local min of F at s=40 (21.30 t-units); 2*2pi/ln2=18.13
+t~   928048 density 1.894/unit-t  s*= 8.31 spacings =  4.39 t-units; first local min of F at s=40 (21.11 t-units); 2*2pi/ln2=18.13
+t~  1018913 density 1.909/unit-t  s*= 8.40 spacings =  4.40 t-units; first local min of F at s=40 (20.95 t-units); 2*2pi/ln2=18.13
+t~  1109107 density 1.923/unit-t  s*= 8.49 spacings =  4.41 t-units; first local min of F at s=40 (20.80 t-units); 2*2pi/ln2=18.13
+s* ratio last/first 1.533  density ratio 1.364
+s* in t-units: mean 4.322 sd 0.122  corr(s*_t, t) 0.88
+shuffled-spacings control local slopes [0.29, 0.42, 0.46, 0.47, 0.48, 0.49, 0.49, 0.5, 0.5, 0.5]

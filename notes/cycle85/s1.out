@@ -1,0 +1,8 @@
+observed H_above 0.529 n 146 scales [2, 4, 6, 8, 10, 14, 18, 24, 32, 42, 54, 72]
+deg 1 + ARFIMA d=0.2: H_above median 0.58 5-95% [0.34 0.8 ]; frac>=obs 0.608; nan 0.000
+deg 1 + ARFIMA d=0.3: H_above median 0.51 5-95% [0.27 0.77]; frac>=obs 0.457; nan 0.000
+deg 1 + ARFIMA d=0.36: H_above median 0.47 5-95% [0.22 0.76]; frac>=obs 0.378; nan 0.000
+deg 1 + ARFIMA d=0.45: H_above median 0.41 5-95% [0.18 0.74]; frac>=obs 0.272; nan 0.000
+deg 2 + ARFIMA d=0.36: H_above median 0.55 5-95% [0.4  0.71]; frac>=obs 0.570; nan 0.000
+no trend ARFIMA d=0.45: median 0.20, frac>=obs 0.036, nan 0.52
+no trend ARFIMA d=0.49: median 0.19, frac>=obs 0.024, nan 0.52

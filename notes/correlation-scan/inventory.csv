@@ -1,0 +1,20 @@
+name,source,description,aggregation,annual_span,annual_n,monthly_span,monthly_n
+GISTEMP,E (cycle81) gis.txt,NASA GISTEMP v4 global land-ocean anomaly,mean,1880-2025,146,1880-01..2026-10,1762
+HadCRUT_NH,cycle63 hadcrut_nh.csv,HadCRUT5 NH annual anomaly,mean,1850-2025,176,,0
+CET,cycle63 cet_daily.txt,Hadley Central England daily mean T,mean,1772-2025,254,1772-01..2026-10,3058
+Europe_BEST,cycle64 europe-TAVG-Trend.txt,Berkeley Earth Europe land anomaly,mean,1750-2020,270,1750-01..2020-12,3251
+Sunspot,cycle82 SN_m_tot_V2.0,SILSO monthly sunspot number v2,mean,1749-2025,277,1749-01..2026-11,3335
+SunspotArea,cycle40 sunspot_area.txt,monthly total sunspot area (MSFC/RGO),mean,1875-2025,151,1874-05..2026-09,1829
+Nino34,cycle47 nino.txt,Nino3.4 SST anomaly (ERSST),mean,1950-2025,76,1950-01..2026-06,918
+PDO,cycle58 pdo.txt,ERSST PDO index,mean,1854-2025,172,1854-01..2026-10,2074
+AMO,cycle77 amo.txt,Kaplan AMO unsmoothed,mean,1856-2022,167,1856-01..2023-01,2005
+VolcAOD,cycle81 aod.txt,GISS stratospheric aerosol optical depth 550nm (global),mean,1850-2011,162,1850-01..2012-09,1953
+LOD,cycle43 eop.npz (eopc04),"IERS excess length of day, ms",mean,1962-2025,64,1962-01..2026-09,777
+CO2growth,cycle58 co2_mm_mlo.txt,"MLO deseasonalized CO2, 12-month difference (ppm/yr)",mean,1960-2025,66,1959-03..2026-10,812
+GMSL,cycle48 slr_sla_gbl_free_all_66.csv,NOAA altimetry global mean sea level (missions averaged),mean,1993-2024,32,1992-12..2025-02,387
+USBirths,cycle42 US_births CDC+SSA,"US births per day, monthly",mean,1994-2014,21,1994-01..2014-12,252
+Quakes_M5.5,cycle57 usgs_m55_1973_2025.csv,"USGS M>=5.5 counts, not declustered",sum,1973-2025,53,1973-01..2025-12,636
+Quakes_M7decl,cycle83 usgs_m7 + keepAS.npy,"USGS M>=7 counts, E121 declustered",sum,1900-2025,126,1900-01..2025-12,1512
+SeaIce_Sep,cycle51 N_09_v4.0.csv,NSIDC September Arctic extent,mean,1979-2026,48,,0
+AtlStorms,cycle77 storms2.json,HURDAT2 Atlantic storms lasting >2 d per year,sum,1851-2025,175,,0
+CO2amp,cycle58 amp.csv,MLO seasonal-cycle amplitude (E-cycle58 derived),mean,1960-2025,66,,0

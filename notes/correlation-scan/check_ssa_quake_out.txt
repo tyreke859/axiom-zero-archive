@@ -1,0 +1,9 @@
+AR orders 24 0  distinct quake residual values: 1483
+mean |sunspot-area residual| 23 months before months with >=1 quake vs none: 304.8 297.8
+mean sunspot-area residual (signed) same split: 30.8 -24.2
+ 1900-1961: |res| quake vs none 338.9 306.9  quake months 284
+ 1963-2025: |res| quake vs none 274.2 290.1  quake months 326
+ 1900-1961 MI max over lags: obs 0.0960 at lag 0; shift-null p=0.554; lag23 pointwise p=0.057
+ 1963-2025 MI max over lags: obs 0.1063 at lag 24; shift-null p=0.030; lag23 pointwise p=0.020
+residual-binned (as in scan): best lag 23, excess MI 0.0264, phase-surrogate p(max over lags)=0.0005
+raw-count-binned, random ties: best lag -12, excess MI 0.0141, phase-surrogate p(max over lags)=0.1844

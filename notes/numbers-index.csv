@@ -1,0 +1,262 @@
+entry,thread,entry_date,quantity,value,uncertainty_or_range,units,type,dimensionless,final_status_after_corrections,unit_free_value,unit_free_conversion_note,range_lo,range_hi
+E002,T02,2026-10-31,Cs-Rb disagreement in alpha,5.5,,sigma,other,no,final,,,5.5,5.5
+E002,T02,2026-10-31,g-2 vs Rb tension,2.5,,sigma,other,no,final (E015; E002 had 2.2),,,2.5,2.5
+E002,T02,2026-10-31,g-2 vs Cs tension,3.7,,sigma,other,no,final (E015; E002 had 3.9),,,3.7,3.7
+E016,T02,2026-10-31,Cs-Rb gap in alpha (fractional),1.17e-09,,dimensionless,fraction,yes,final,,,1.17e-09,1.17e-09
+E016,T02,2026-10-31,Cs-Rb gap Δα^-1,1.6e-07,,absolute,other,no,final (corrects E002 1.6e-10),,,1.6e-07,1.6e-07
+E016,T02,2026-10-31,"largest correction, Cs beam (Gouy/wavefront)",2.6e-09,,fraction of alpha,fraction,yes,final,,,2.6e-09,2.6e-09
+E016,T02,2026-10-31,"largest correction, Rb beam",1.08e-09,,fraction of alpha,fraction,yes,final,,,1.08e-09,1.08e-09
+E016,T02,2026-10-31,LKB 2011->2020 h/m shift,3e-09,~,fraction,fraction,yes,"final (authors: no clear explanation, E018)",,,3e-09,3e-09
+E015,T02,2026-10-31,alpha^-1 from g-2,137.035999159,0.000000015,dimensionless,other,yes,final,,,137.035999144,137.035999174
+E019,T02,2026-10-31,Parker Fig S6 two-beam check f,0.21,0.27,dimensionless,other,yes,final,,,-0.060000000000000026,0.48
+E019,T02,2026-10-31,error needed to close gap via one correction (x quoted sigma),30,range 22–39,ratio,ratio,yes,final,,,22.0,39.0
+E063,T02,2026-11-12,survival-weighting term (beta 0.05),-6e-11,,fraction of alpha,fraction,yes,final,,,-6e-11,-6e-11
+E020,T08,2026-11-01,"p standard code, PR weighted",3e-06,,p,p,no,final,,,3e-06,3e-06
+E020,T08,2026-11-01,"p standard code, PR unweighted",0.0001,,p,p,no,final,,,0.0001,0.0001
+E020,T08,2026-11-01,"p standard code, KD unweighted",0.01,,p,p,no,final,,,0.01,0.01
+E020,T08,2026-11-01,fraction of way from random to best code,0.65,range 0.50–0.80,fraction,fraction,yes,final,,,0.5,0.8
+E021,T08,2026-11-01,"random-founder codes reaching SGC level, FH-w PR",0.01,range 0–0.02,fraction,fraction,yes,final,,,0.0,0.02
+E022,T08,2026-11-01,"SGC-founder growth, KD-sim, FH-w PR success",0.29,,fraction,fraction,yes,final,,,0.29,0.29
+E025,T08,2026-11-01,"success, most polar founder in A column (PR-sim)",0.048,vs 0.0065,fraction,fraction,yes,final,,,0.048,0.048
+E025,T08,2026-11-01,"success ratio with polar founder in A, PR-sim",7.5,,ratio,ratio,yes,final,,,7.5,7.5
+E025,T08,2026-11-01,"success ratio with polar founder in A, KD-sim",24,,ratio,ratio,yes,final,,,24,24
+E026,T08,2026-11-01,blocks contributing less than chance,18,of 20,count,other,no,final,,,18,18
+E039,T08,2026-11-01,aptamer codons reassigned,0.2,2/10 vs 6/14,fraction,fraction,yes,final,,,0.2,0.2
+E029,T06,2026-11-01,Kleiber exponent OLS,0.709,range 0.65–0.83 across choices,dimensionless,exponent,yes,final,,,0.65,0.83
+E029,T06,2026-11-01,naive SE of exponent,0.007,,dimensionless,other,yes,final,,,0.007,0.007
+E029,T06,2026-11-01,b2 curvature OLS,0.034,,dimensionless,other,yes,superseded: PGLS 0.017 (E032),,,0.034,0.034
+E029,T06,2026-11-01,slope below 10 kg,0.675,,dimensionless,exponent,yes,final,,,0.675,0.675
+E029,T06,2026-11-01,slope above 10 kg,0.841,,dimensionless,exponent,yes,final,,,0.841,0.841
+E030,T06,2026-11-01,exponent range under taxonomic controls,0.7,range 0.693–0.711,dimensionless,exponent,yes,final,,,0.693,0.711
+E030,T06,2026-11-01,honest SE mixed model,0.022,,dimensionless,other,yes,final,,,0.022,0.022
+E032,T06,2026-11-01,linear PGLS exponent,0.713,0.010,dimensionless,exponent,yes,final,,,0.703,0.723
+E032,T06,2026-11-01,b2 PGLS,0.017,0.006,dimensionless,other,yes,final,,,0.011000000000000001,0.023
+E032,T06,2026-11-01,temperature effect PGLS,0.487,,eV,other,no,final,,,0.487,0.487
+E032,T06,2026-11-01,Pagel lambda,0.85,~,dimensionless,other,yes,final,,,0.85,0.85
+E035,T06,2026-11-01,common within-order exponent,0.725,range 0.72–0.73,dimensionless,exponent,yes,final,,,0.72,0.73
+E038,T06,2026-11-01,"common within-order exponent, 95% CI",0.725,range 0.70–0.75,dimensionless,exponent,yes,final,,,0.7,0.75
+E037,T06,2026-11-01,Carnivora exponent,0.788,0.035,dimensionless,exponent,yes,final,,,0.753,0.8230000000000001
+E036,T06,2026-11-01,Soricinae vs Crocidurinae level difference,0.24,+0.11 vs -0.13,log10 BMR,other,no,final,,,0.24,0.24
+E042,T06,2026-11-01,small-minus-big orders exponent difference (PGLS),-0.065,0.036,dimensionless,other,yes,final,,,-0.101,-0.029000000000000005
+E043,T10,2026-11-02,HL residual sd / sqrt(N),0.9,range 0.8–1.0,dimensionless,ratio,yes,final,,,0.8,1.0
+E043,T10,2026-11-02,ORW one-term obs/pred at g<=40,1.165,range 1.10–1.23,ratio,ratio,yes,final,,,1.1,1.23
+E043,T10,2026-11-02,CSG max ratio,0.9206,,dimensionless,ratio,yes,final,,,0.9206,0.9206
+E058,T10,2026-11-10,HL residual sd/sqrt(obs) at 1e12,0.96,,dimensionless,ratio,yes,final,,,0.96,0.96
+E058,T10,2026-11-10,HL residual sd/sqrt(obs) at 1e15,0.95,,dimensionless,ratio,yes,final,,,0.95,0.95
+E058,T10,2026-11-10,HL residual sd/sqrt(obs) to 4e18,0.94,,dimensionless,ratio,yes,final,,,0.94,0.94
+E044,T05,2026-11-05,"Benford MAD, USGS energies",0.089,,dimensionless,other,yes,final,,,0.089,0.089
+E044,T05,2026-11-05,"Benford MAD, continuous GR alpha=5/3",0.032,,dimensionless,other,yes,final,,,0.032,0.032
+E044,T05,2026-11-05,"Benford MAD, CODATA 2022",0.0172,,dimensionless,other,yes,final,,,0.0172,0.0172
+E045,T05,2026-11-06,GR energy power-law exponent used,1.6667,=5/3,dimensionless,exponent,yes,final,,,1.6667,1.6667
+E045,T05,2026-11-06,CODATA bootstrap tail probability,0.1,,p,p,no,final,,,0.1,0.1
+E062,T05,2026-11-11,lognormal Benford rate coefficient exp(-2π²s²),19.739,=2π²,dimensionless,other,yes,final,,,19.739,19.739
+E062,T05,2026-11-11,Berger-Hill bound ratio at mu=0,0.955,,ratio,ratio,yes,final,,,0.955,0.955
+E062,T05,2026-11-11,Berger-Hill scaled bound max ratio,1.91,=6/π,ratio,ratio,yes,final,,,1.91,1.91
+E046,T04,2026-11-06,Lagarias sigma_T / ln n constant,6.95212,(=2/ln(4/3)),steps per ln n,other,no,final,,,6.95212,6.95212
+E046,T04,2026-11-06,sigma_C constant,10.428,,C-steps per ln n,other,no,final,,,10.428,10.428
+E046,T04,2026-11-06,fraction sigma_T >= average heuristic,0.46,,fraction,fraction,yes,final,,,0.46,0.46
+E046,T04,2026-11-06,sigma_C / sigma_T mean ratio,1.497,,ratio,ratio,yes,final,,,1.497,1.497
+E051,T04,2026-11-08,offset in sigma_T = 6.952 ln n + C,-1.39,0.02,steps,other,no,final (C≈-1.41 in E060),,,-1.41,-1.3699999999999999
+E051,T04,2026-11-08,leading coefficient agreement,0.0002,,fraction,fraction,yes,final,,,0.0002,0.0002
+E051,T04,2026-11-08,variance slope,101.1,BRW 101.4-101.9,steps² per ln n,other,no,final,,,101.1,101.1
+E060,T04,2026-11-11,drift of dev per ln n,-0.0013,0.0003,steps per ln n,rate,no,final,,no natural base stated in journal; not converted,-0.0015999999999999999,-0.001
+E061,T04,2026-11-11,dominant harmonic of frac(log2 n) profile,53,,harmonic number,other,no,final (E060 12 retracted),,,53,53
+E061,T04,2026-11-11,profile amplitude at harmonic 53,1.5,range 1.39–1.63,steps,other,no,final,,,1.39,1.63
+E061,T04,2026-11-11,measured/predicted amplitude (model),3.3,IQR 1.6–9.4,ratio,ratio,yes,final,,,3.3,3.3
+E047,T09,2026-11-06,Landauer energy at 300 K,0.693147,=ln 2,kT,other,no,final,,,0.693147,0.693147
+E047,T09,2026-11-06,Jun 2014 asymptotic work,0.71,0.03,kT,other,no,final,,,0.6799999999999999,0.74
+E047,T09,2026-11-06,Hong 2016 sigma above bound,1.5,range 1.5–2.3,sigma,other,no,final,,,1.5,2.3
+E056,T09,2026-11-09,Jun measured a (1/tau coefficient),1.39,,kT·tau units,other,no,final,,,1.39,1.39
+E057,T09,2026-11-10,modelled a for Jun protocol,2.07,range 2.0–2.15,same,other,no,final (supersedes E056 1.75–1.99),,,2.0,2.15
+E057,T09,2026-11-10,tau*(W-ln2) at tau=16,2.044,0.06,same,other,no,final,,,1.984,2.104
+E048,T11,2026-11-07,"log-log slope sigma=0.95, s<=50",-1.51,range -1.49…-1.52,dimensionless,exponent,yes,final,,,-1.52,-1.49
+E048,T11,2026-11-07,Beggs-Plenz slope,-1.5,0.008,dimensionless,exponent,yes,final,,,-1.508,-1.492
+E048,T11,2026-11-07,critical GW exponent alpha_hat,1.49,,dimensionless,exponent,yes,final,,,1.49,1.49
+E048,T11,2026-11-07,Beggs branching parameter,1.04,0.19,dimensionless,other,yes,final,,,0.8500000000000001,1.23
+E054,T11,2026-11-09,"lifetime exponent short window, critical",1.58,range 1.5–1.66,dimensionless,exponent,yes,final,,,1.5,1.66
+E054,T11,2026-11-09,gamma (crackling) short window,1.6,range 1.5–1.7,dimensionless,exponent,yes,final,,,1.5,1.7
+E055,T11,2026-11-09,lifetime slope k=1,-1.5,,dimensionless,exponent,yes,final,,,-1.5,-1.5
+E055,T11,2026-11-09,lifetime slope k=2,-2.0,,dimensionless,exponent,yes,final,,,-2.0,-2.0
+E049,T03,2026-11-07,H0 shift from CCHP subset,-1.1,range -1.1…-1.3,km/s/Mpc,other,no,final,-0.015,-1.1/~73 per fraction of H0,-1.3,-1.1
+E049,T03,2026-11-07,M_B-distance slope (mine),0.02,<=0.023,mag/Mpc-scale,other,no,final,,,0.02,0.02
+E049,T03,2026-11-07,Freedman M_B-distance slope,0.082,,as published,other,no,not reproduced,,,0.082,0.082
+E070,T03,2026-11-14,near-far M_B slope,0.017,0.018,same,other,no,final,,,-0.0009999999999999974,0.035
+E050,T12,2026-11-07,conservative-HZ Earth-size planets (final),16,range 13–19 (E059),count,other,no,final (E059),,,13.0,19.0
+E050,T12,2026-11-07,Bryson 2021 eta_earth conservative,0.37,+0.48/-0.21 to 0.60,per star,other,no,final,,,0.37,0.37
+E064,T12,2026-11-12,measured-radius conservative-HZ count,7,5–10,count,other,no,final,,,7,7
+E065,T13,2026-11-12,English mid-rank Zipf slope,-1.1,,dimensionless,exponent,yes,final,,,-1.1,-1.1
+E065,T13,2026-11-12,monkey mid-rank slope,-1.11,,dimensionless,exponent,yes,final,,,-1.11,-1.11
+E065,T13,2026-11-12,monkey hapax share,0.92,real 0.39–0.44,fraction,fraction,yes,final,,,0.92,0.92
+E066,T13,2026-11-13,Simon hapax share,0.52,,fraction,fraction,yes,final,,,0.52,0.52
+E066,T13,2026-11-13,Heaps exponent (real),0.55,range 0.5–0.6,dimensionless,exponent,yes,final,,,0.5,0.6
+E067,T13,2026-11-13,mid-rank slope with stopwords removed,-0.72,range -0.62…-0.82,dimensionless,exponent,yes,final,,,-0.82,-0.62
+E067,T13,2026-11-13,splice slope,-0.95,range -0.90…-1.00,dimensionless,exponent,yes,final,,,-1.0,-0.9
+E068,T13,2026-11-13,i.i.d. lexicon slope,-1.13,range -1.12…-1.15,dimensionless,exponent,yes,final,,,-1.15,-1.12
+E068,T13,2026-11-13,real gap-CV>1.5 share,0.15,range 0.10–0.20,fraction,fraction,yes,final,,,0.1,0.2
+E069,T13,2026-11-14,cache median gap CV,1.15,range 1.14–1.16 vs real 1.06–1.15,dimensionless,other,yes,final,,,1.14,1.16
+E072,T14,2026-11-15,corrected hot-hand effect k=3,12.5,null sd 4.7,pp,other,no,final,,,12.5,12.5
+E072,T14,2026-11-15,raw streak difference k=3,3.4,,pp,other,no,final,,,3.4,3.4
+E072,T14,2026-11-15,null expectation,-9.1,,pp,other,no,final,,,-9.1,-9.1
+E073,T14,2026-11-15,k=4 effect,10.4,p≈0.075,pp,other,no,final,,,10.4,10.4
+E073,T14,2026-11-15,"k2/k3 effect ratio, data",0.42,regime models 0.7–0.9,ratio,ratio,yes,final,,,0.42,0.42
+E074,T15,2026-11-15,"Bath gap, 2L/365 d window",1.26,0.03; range 1.12–1.61,magnitude units,other,no,final,,,1.12,1.61
+E074,T15,2026-11-15,Aki-Utsu b,1.12,0.01,dimensionless,exponent,yes,final,,,1.11,1.1300000000000001
+E074,T15,2026-11-15,slope of gap vs mainshock M,0.02,,dimensionless,other,yes,final,,,0.02,0.02
+E075,T15,2026-11-16,productivity exponent alpha (NB),0.865,range 0.75–0.97,dimensionless,exponent,yes,final,,,0.75,0.97
+E075,T15,2026-11-16,productivity alpha (Poisson GLM),0.93,range 0.920–0.938,dimensionless,exponent,yes,final,,,0.92,0.938
+E075,T15,2026-11-16,predicted slope 1-alpha/b,0.2,range 0.1–0.3,dimensionless,other,yes,final,,,0.1,0.3
+E075,T15,2026-11-16,day-1 b for M>=8,0.99,vs later 1.18,dimensionless,exponent,yes,final,,,0.99,0.99
+E076,T15,2026-11-16,M>=8 obs-pred deficit,-0.19,range -0.09…-0.19,magnitude units,other,no,final (E076: incompleteness ≤0.04),,,-0.19,-0.09
+E076,T15,2026-11-16,Mw-only b,0.87,range 0.81–0.94,dimensionless,exponent,yes,final,,,0.81,0.94
+E076,T15,2026-11-16,mb-only b,1.78,range 1.69–1.88,dimensionless,exponent,yes,final,,,1.69,1.88
+E077,T16,2026-11-16,"Waldmeier r(T,A) cycles 1-25",-0.751,,correlation,corr,yes,final,,,-0.751,-0.751
+E077,T16,2026-11-16,Waldmeier r cycles 10-25,-0.603,,correlation,corr,yes,final,,,-0.603,-0.603
+E077,T16,2026-11-16,Waldmeier r cycles 12-25,-0.567,,correlation,corr,yes,final,,,-0.567,-0.567
+E077,T16,2026-11-16,Waldmeier r range with smoothing,-0.66,range -0.540…-0.782,correlation,corr,yes,final,,,-0.782,-0.54
+E077,T16,2026-11-16,rise time range,4.9,range 2.92–6.83,yr,timescale,no,final,,,2.92,6.83
+E078,T16,2026-11-17,area Waldmeier r (13-mo),-0.28,p 0.33,correlation,corr,yes,final,,,-0.28,-0.28
+E078,T16,2026-11-17,area threshold-profile r,-0.4,range -0.38…-0.49,correlation,corr,yes,final,,,-0.49,-0.38
+E079,T16,2026-11-19,N-S peak offset mean,1.48,,yr,timescale,no,final,,,1.48,1.48
+E079,T16,2026-11-19,|N-S| vs |area-SN| peak offset r,0.51,Spearman 0.57,correlation,corr,yes,final,,,0.51,0.51
+E080,T17,2026-11-20,lunar first-harmonic amplitude,0.00086,,fraction,fraction,yes,final,,,0.00086,0.00086
+E080,T17,2026-11-20,births in analysis,84000000.0,,count,other,no,final,,,84000000.0,84000000.0
+E081,T18,2026-11-20,365-day mean LOD minimum,-0.3,,ms,other,no,final,,,-0.3,-0.3
+E081,T18,2026-11-20,"365-day mean LOD, Oct 2026",0.37,,ms,other,no,final,1.8e-09,0.67 ms over 4.2 yr / 8.64e7 ms per day per yr; derived by this index,0.37,0.37
+E081,T18,2026-11-20,UT1-UTC peak,0.095,,s,other,no,final,,,0.095,0.095
+E082,T18,2026-11-20,2026 rise in 365-d mean LOD,0.478,,ms per yr,rate,no,final,5.5e-09,0.478 ms /yr / 8.64e7 ms (day); derived,0.478,0.478
+E082,T18,2026-11-20,fraction explained by surface fluids,0.38,,fraction,fraction,yes,final,,,0.38,0.38
+E082,T18,2026-11-20,zonal-tide amplitude,0.1495,,ms,other,no,final,,,0.1495,0.1495
+E083,T18,2026-11-21,AAM-ONI slope,0.12,r 0.70–0.73,ms/K,other,no,final,,,0.12,0.12
+E083,T18,2026-11-21,ONI lead time,1,,month,timescale,no,final,,,1,1
+E083,T18,2026-11-21,ENSO-linear share of 2026 rise,0.425,range 0.40–0.45,fraction,fraction,yes,final (E084: 0.31–0.56),,,0.4,0.45
+E084,T18,2026-11-21,quadratic AAM-ONI term,0.009,CI includes 0,ms/K²,other,no,final,,,0.009,0.009
+E084,T18,2026-11-21,peak AAM per unit ONI 2026,0.21,1982-83 0.26,ms/K,other,no,final,,,0.21,0.21
+E085,T18,2026-11-21,N_CT index 2026,3.23,"1997 2.75, 1982 2.43",K,other,no,final,,,3.23,3.23
+E085,T18,2026-11-21,AAM residual after flavour,0.24,range 0.22–0.26,ms,other,no,final,,,0.22,0.26
+E086,T19,2026-11-22,sea-level acceleration (NOAA),0.078,0.007–0.013,mm/yr²,rate,no,final (E087 comparator raw 0.097),0.039,acceleration / rate(~2 mm/yr) per yr -> fractional rate growth/yr; derived,0.078,0.078
+E086,T19,2026-11-22,sea-level rate change,2.5,~2 -> ~4.5,mm/yr,rate,no,final,2.25,ratio post/pre rate,2.5,2.5
+E087,T19,2026-11-22,hinge/quadratic RSS ratio,0.802,,ratio,ratio,yes,final,,,0.802,0.802
+E087,T19,2026-11-22,Nerem raw acceleration,0.097,final 0.084,mm/yr²,rate,no,final,,no natural base stated in journal; not converted,0.097,0.097
+E088,T20,2026-11-22,Sept extent trend 2005-2024,-0.356,p≈0.08,Mkm²/decade,rate,no,final,,no natural base stated in journal; not converted,-0.356,-0.356
+E088,T20,2026-11-22,Sept extent trend 2007-2026,-0.034,p≈0.84,Mkm²/decade,rate,no,final,,no natural base stated in journal; not converted,-0.034,-0.034
+E089,T20,2026-11-23,forced-response expected slope 2007-2026,-0.95,range -0.92…-0.99; linear -0.74,Mkm²/decade,rate,no,final,,no natural base stated in journal; not converted,-0.99,-0.92
+E090,T20,2026-11-23,low-frequency AR(1) timescale needed,25,range 10–40,yr,timescale,no,final,,,10.0,40.0
+E090,T20,2026-11-23,low-frequency share of residual variance needed,0.9,,fraction,fraction,yes,final,,,0.9,0.9
+E090,T20,2026-11-23,England 2025 pause frequency,0.2,,fraction,fraction,yes,final,,,0.2,0.2
+E091,T21,2026-11-23,dipole 1900-2025 total change,-0.076,,fraction,fraction,yes,final,-0.00061,-7.6%/125 yr per yr; derived,-0.076,-0.076
+E091,T21,2026-11-23,dipole LS decay,-0.063,,per century,rate,no,final,-0.00063,-6.3%/century = -6.3e-4 per yr relative,-0.063,-0.063
+E091,T21,2026-11-23,dipole recent decay (since 2005),-0.0485,range -4.2…-5.5,per century,rate,no,final,-0.000485,per yr relative,-5.5,-4.2
+E091,T21,2026-11-23,dipole 5-yr rates range,-0.06,range -2.6…-9.7,per century,rate,no,final,-0.0006,per yr relative (midpoint),-9.7,-2.6
+E091,T21,2026-11-23,non-dipole power share,0.071,1900: 0.033,fraction,fraction,yes,final,,,0.071,0.071
+E092,T21,2026-11-24,modern century decline (gufm1 1890-1990),-0.06,,fraction/century,rate,no,final,-0.0006,per yr relative,-0.06,-0.06
+E093,T21,2026-11-24,fraction of pre-1590 centuries as fast as modern,0.066,1000-1500: 0.035,fraction,fraction,yes,final (E094: ≈ prior 0.070),,,0.066,0.066
+E094,T21,2026-11-24,prior alone fraction,0.07,range 0.077–0.107 at era fields,fraction,fraction,yes,final,,,0.077,0.107
+E094,T21,2026-11-24,tau_dip,171.34,,yr,timescale,no,final,,,171.34,171.34
+E094,T21,2026-11-24,tau_DP (paper Table 2),183.22,,yr,timescale,no,final,,,183.22,183.22
+E095,T22,2026-11-25,Schuster p fortnightly (declustered),0.88,,p,p,no,final,,,0.88,0.88
+E095,T22,2026-11-25,cosine amplitude upper bound,0.035,range 0.03–0.04,fraction of mean rate,fraction,yes,final,,,0.03,0.04
+E096,T23,2026-11-26,MLO amplitude growth 1960-2025,0.16,range 0.13–0.17,fraction,fraction,yes,final,0.0024,0.16/65 yr per yr; derived,0.13,0.17
+E096,T23,2026-11-26,MLO growth rate,0.15,0.03,ppm/decade,rate,no,final,0.0023,15%/65 yr per yr relative (stated % and span),0.12,0.18
+E096,T23,2026-11-26,MLO growth pre-1985,0.3,0.08,ppm/decade,rate,no,final,,no natural base stated in journal; not converted,0.21999999999999997,0.38
+E096,T23,2026-11-26,MLO growth post-1985,0.13,0.07,ppm/decade,rate,no,final (E097: PDO-adjusted post>=pre),,no natural base stated in journal; not converted,0.06,0.2
+E097,T23,2026-11-27,BRW amplitude growth 1975-2025,0.34,,fraction,fraction,yes,final,0.0068,0.34/50 yr per yr; derived,0.34,0.34
+E097,T23,2026-11-27,BRW growth rate,0.96,,ppm/decade,rate,no,final,,no natural base stated in journal; not converted,0.96,0.96
+E097,T23,2026-11-27,BRW/MLO relative growth ratio,2.6,,ratio,ratio,yes,final,,,2.6,2.6
+E097,T23,2026-11-27,MLO-PDO correlation,0.53,,correlation,corr,yes,final,,,0.53,0.53
+E098,T24,2026-11-27,adjacent log-radius correlation,0.573,Weiss 0.65,correlation,corr,yes,final,,,0.573,0.573
+E098,T24,2026-11-27,non-adjacent pair correlation,0.561,,correlation,corr,yes,final,,,0.561,0.561
+E098,T24,2026-11-27,hard-cut detection-null r,0.135,range 0.07–0.20,correlation,corr,yes,superseded E099 (0.24–0.39 soft),,,0.07,0.2
+E099,T24,2026-11-27,soft-ramp detection-null r,0.315,range 0.24–0.39,correlation,corr,yes,final,,,0.24,0.39
+E099,T24,2026-11-27,size-diff slope with period ratio,0.172,halved to 0.087 excl. valley pairs,dex per dex,exponent,yes,final,,,0.172,0.172
+E100,T25,2026-11-28,CET record highs 1990-2025 / iid,3.23,,ratio,ratio,yes,final,,,3.23,3.23
+E100,T25,2026-11-28,CET record lows 1990-2025 / iid,0.18,,ratio,ratio,yes,final,,,0.18,0.18
+E100,T25,2026-11-28,CET record highs 2016-2025 / iid,4.45,,ratio,ratio,yes,final,,,4.45,4.45
+E100,T25,2026-11-28,CET record lows 2016-2025 / iid,0.07,,ratio,ratio,yes,final,,,0.07,0.07
+E100,T25,2026-11-28,whole-series highs / iid,1.098,2450.6/2232.5,ratio,ratio,yes,final,,,1.098,1.098
+E101,T25,2026-11-28,empirical/Gaussian drift record highs,1.236,169.6/137.2,ratio,ratio,yes,final,,,1.236,1.236
+E101,T25,2026-11-28,local warming observed vs NH-predicted,0.91,predicted 0.58–0.67,°C,other,no,final,,,0.91,0.91
+E101,T25,2026-11-28,GPD xi winter,-0.26,vs -0.13,dimensionless,exponent,yes,final,,,-0.26,-0.26
+E102,T25,2026-11-28,regional predicted shift,0.75,range 0.65–0.85 vs obs 0.82,°C,other,no,final,,,0.65,0.85
+E103,T26,2026-11-29,tau UCN storage,878.3,0.4,s,timescale,no,final,,,877.9,878.6999999999999
+E103,T26,2026-11-29,tau proton beam,888.0,2.0,s,timescale,no,final,,,886.0,890.0
+E103,T26,2026-11-29,tau J-PARC electron beam,877.2,4.2,s,timescale,no,final,,,873.0,881.4000000000001
+E103,T26,2026-11-29,beam-bottle gap,9.6,2.1 (4.6σ),s,other,no,final,,,9.6,9.6
+E103,T26,2026-11-29,"beam-bottle gap, fractional",0.0109,,fraction,fraction,yes,final,0.0109,9.6/878.3; dimensionless,0.0109,0.0109
+E103,T26,2026-11-29,neutron decay rate 1/tau (UCN),0.0011386,,1/s,rate,no,final,,no natural base stated in journal; not converted,0.0011386,0.0011386
+E104,T26,2026-11-29,tau(1+3λ²) constant,5172.3,3.1,s,timescale,no,final (E103 ±1.1 corrected),,,5169.2,5175.400000000001
+E105,T26,2026-11-29,aCORN lambda shift,0.0084,~11 s tau-equivalent,dimensionless,other,yes,final,,,0.0084,0.0084
+E106,T27,2026-11-30,Dicke ratio maxima,1.09,"clock 0.46, RW 1.65–1.72",dimensionless,ratio,yes,final,,,1.09,1.09
+E106,T27,2026-11-30,Dicke ratio minima,2.22,,dimensionless,ratio,yes,final,,,2.22,2.22
+E106,T27,2026-11-30,jitter sd (walk+jitter fit),0.6,~,yr,timescale,no,final,,,0.6,0.6
+E106,T27,2026-11-30,walk sd per cycle,0.6,range 0.5–0.7,yr,timescale,no,final,,,0.5,0.7
+E107,T27,2026-11-30,AR(1) rho minima,0.92,bound ≳0.6,dimensionless,other,yes,final,,,0.92,0.92
+E107,T27,2026-11-30,AR(1) rho maxima,0.66,bound ≳0.3,dimensionless,other,yes,final,,,0.66,0.66
+E108,T28,2026-11-30,Lambda (BBLM),1.573151,,dimensionless,other,yes,final,,,1.573151,1.573151
+E108,T28,2026-11-30,C (BBLM),1.47211,,dimensionless,other,yes,final,,,1.47211,1.47211
+E108,T28,2026-11-30,BBLM amplitude fit,0.67,range 0.61–0.73,dimensionless,ratio,yes,final,,,0.61,0.73
+E108,T28,2026-11-30,spacing variance low,0.1609,GUE ≈0.180,dimensionless,other,yes,final,,,0.1609,0.1609
+E108,T28,2026-11-30,spacing variance high,0.1671,,dimensionless,other,yes,final,,,0.1671,0.1671
+E109,T28,2026-12-01,Sigma^2(L) plateau,0.4,range 0.36–0.44; Berry 0.392,dimensionless,other,yes,final,,,0.36,0.44
+E110,T28,2026-12-01,s² block-variance ratio B=1000 low,0.0065,,ratio,ratio,yes,final,,,0.0065,0.0065
+E110,T28,2026-12-01,s² block-variance ratio B=1000 high,0.0122,0.0017,ratio,ratio,yes,final,,,0.0105,0.013900000000000001
+E110,T28,2026-12-01,adjacent-spacing correlation zeros,-0.35,range -0.356…-0.347,correlation,corr,yes,final,,,-0.356,-0.347
+E110,T28,2026-12-01,adjacent-spacing correlation GUE/CUE,-0.31,,correlation,corr,yes,final,,,-0.31,-0.31
+E110,T28,2026-12-01,Spearman ratio vs L_max,0.89,,correlation,corr,yes,final,,,0.89,0.89
+E111,T28,2026-12-01,B*ratio growth per 3x B (zeros),1.4,GUE 2.4,ratio,ratio,yes,final,,,1.4,1.4
+E112,T29,2026-12-02,Zipf exponent MSA top-135 (GI),1.11,0.14,dimensionless,exponent,yes,final,,,0.9700000000000001,1.25
+E112,T29,2026-12-02,Zipf exponent MSA top-135 (Hill),0.99,0.09,dimensionless,exponent,yes,final,,,0.9,1.08
+E112,T29,2026-12-02,Zipf exponent places top-135 (GI),1.44,0.18,dimensionless,exponent,yes,final,,,1.26,1.6199999999999999
+E113,T29,2026-12-03,UA Hill zeta above 402k,0.994,0.098,dimensionless,exponent,yes,final,,,0.896,1.092
+E113,T29,2026-12-03,places Hill zeta above 402k,1.499,0.216,dimensionless,exponent,yes,final,,,1.2830000000000001,1.715
+E113,T29,2026-12-03,UA Hill zeta above 100k,0.823,0.047,dimensionless,exponent,yes,final,,,0.7759999999999999,0.87
+E113,T29,2026-12-03,UA Hill zeta above 5k,0.704,,dimensionless,exponent,yes,final,,,0.704,0.704
+E113,T29,2026-12-03,Rozenfeld CCA zeta,0.97,0.06,dimensionless,exponent,yes,final,,,0.9099999999999999,1.03
+E114,T30,2026-12-04,short-lived storm trend 1878-2008,2.89,p<0.001,storms/yr per century,rate,no,final,,relative to mean? mean not stated; see era means,2.89,2.89
+E114,T30,2026-12-04,longer-lived trend 1878-2025,2.57,p 0.002,storms/yr per century,rate,no,final,,no natural base stated in journal; not converted,2.57,2.57
+E114,T30,2026-12-04,short-lived era mean 1878-99,0.59,,storms/yr,rate,no,final,,no natural base stated in journal; not converted,0.59,0.59
+E114,T30,2026-12-04,short-lived era mean 2005-25,4.81,,storms/yr,rate,no,final,8.15,ratio 2005-25/1878-99; dimensionless,4.81,4.81
+E114,T30,2026-12-04,>2d era mean 1878-99,8.09,,storms/yr,rate,no,final,,no natural base stated in journal; not converted,8.09,8.09
+E114,T30,2026-12-04,>2d era mean 2005-25,11.81,,storms/yr,rate,no,final,1.46,ratio 2005-25/1878-99; dimensionless,11.81,11.81
+E115,T30,2026-12-04,>2d rise 2005-25 vs 1966-2004,3.27,,storms/yr,rate,no,final,,no natural base stated in journal; not converted,3.27,3.27
+E116,T30,2026-12-04,storm-count ratio per duration bin,1.4,range 1.24–1.72,ratio,ratio,yes,final,,,1.24,1.72
+E116,T30,2026-12-04,>2/>3/>4/>6 d exceedance ratios,1.36,range 1.30–1.43,ratio,ratio,yes,final,,,1.3,1.43
+E116,T30,2026-12-04,<=1 d bin ratio,2.46,CI 1.53–3.88,ratio,ratio,yes,final,,,2.46,2.46
+E117,T31,2026-12-05,closed-door home goal difference change,-0.11,0.03,goals/match,other,no,final,,,-0.14,-0.08
+E117,T31,2026-12-05,closed-door home goal diff baseline,0.33,,goals/match,other,no,final,,,0.33,0.33
+E117,T31,2026-12-05,home yellows ratio per foul pre,1.115,,ratio,ratio,yes,final,,,1.115,1.115
+E117,T31,2026-12-05,home yellows ratio per foul ghost,1.026,,ratio,ratio,yes,final,,,1.026,1.026
+E117,T31,2026-12-05,away-home yellows pre,0.295,,cards/match,other,no,final,,,0.295,0.295
+E117,T31,2026-12-05,away-home yellows ghost,0.012,,cards/match,other,no,final,,,0.012,0.012
+E118,T31,2026-12-05,RE goal effect,-0.116,0.034,goals/match,other,no,final,,,-0.15000000000000002,-0.082
+E118,T31,2026-12-05,I² goal effect,0.4,,fraction,fraction,yes,final,,,0.4,0.4
+E119,T32,2026-12-05,GMST slope before hinge,0.16,,°C/decade,rate,no,final,,anomaly series: no meaningful base for fractional rate; use ratio,0.16,0.16
+E119,T32,2026-12-05,GMST slope after hinge,0.39,range 0.37–0.40,°C/decade,rate,no,final,2.44,ratio post/pre slope; dimensionless,0.37,0.4
+E119,T32,2026-12-05,hinge year,2013.5,range 2013–2014,yr,other,no,final,,,2013.0,2014.0
+E119,T32,2026-12-05,trend 1970-2026 (covariates),0.19,,°C/decade,rate,no,final,,no natural base stated in journal; not converted,0.19,0.19
+E120,T32,2026-12-06,fractional d,0.36,,dimensionless,exponent,yes,final,,,0.36,0.36
+E120,T32,2026-12-06,AR(1) phi annual adjusted,0.47,,dimensionless,other,yes,final,,,0.47,0.47
+E120,T32,2026-12-06,post-2013 slope with solar term,0.366,vs 0.372,°C/decade,rate,no,final,,no natural base stated in journal; not converted,0.366,0.366
+E121,T33,2026-12-06,M>=8 declustered rate 1900-2011.6,0.744,,events/yr,rate,no,final,,"baseline rate; recurrence interval 1.34 yr (1/rate), not a unit-free comparison",0.744,0.744
+E121,T33,2026-12-06,M>=8 rate 2011.6-2026.9,0.784,,events/yr,rate,no,final,1.054,ratio post/pre; dimensionless,0.784,0.784
+E121,T33,2026-12-06,M>=8 burst rate 2004.97-2011.2,1.445,,events/yr,rate,no,final,1.94,ratio to long-run 0.744; dimensionless,1.445,1.445
+E121,T33,2026-12-06,M>=7 rate pre -> post,1.18,6.61 -> 7.77 /yr,ratio,ratio,yes,final,,,1.18,1.18
+E121,T33,2026-12-06,M>=7.5 rate ratio,1.29,3.03 -> 3.92 /yr,ratio,ratio,yes,final,,,1.29,1.29
+E121,T33,2026-12-06,M>=7 ratio vs 1990 baseline,1.06,,ratio,ratio,yes,final,,,1.06,1.06
+E121,T33,2026-12-06,M>=8 multinomial p to 2011,0.026,0.38 to 2026,p,p,no,final,,,0.026,0.026
+E121,T33,2026-12-06,M>=8.5 rate,0.125,->0.131,events/yr,rate,no,final,,no natural base stated in journal; not converted,0.125,0.125
+E121,T33,2026-12-06,Poisson dispersion index (E122),0.97,,dimensionless,ratio,yes,final,,,0.97,0.97
+E122,T34,2026-12-06,tau_c GMST,8,,yr,timescale,no,final,,,8,8
+E122,T34,2026-12-06,tau_c Arctic sea ice (Sept),6,,yr,timescale,no,final,,,6,6
+E122,T34,2026-12-06,GMST Haar exponent above tau_c,0.53,90% 0.22–0.80,dimensionless,exponent,yes,final,,,0.53,0.53
+E122,T34,2026-12-06,sea-ice Haar exponent above tau_c,0.76,,dimensionless,exponent,yes,final,,,0.76,0.76
+E122,T34,2026-12-06,LOD Haar exponent,0.42,,dimensionless,exponent,yes,final,,,0.42,0.42
+E122,T34,2026-12-06,sea-ice Haar exponent below,-0.41,,dimensionless,exponent,yes,final,,,-0.41,-0.41
+E122,T34,2026-12-06,GMST Haar exponent below,-0.07,,dimensionless,exponent,yes,final,,,-0.07,-0.07
+E122,T34,2026-12-06,CET Haar exponent below,-0.28,,dimensionless,exponent,yes,final,,,-0.28,-0.28
+E122,T34,2026-12-06,Nino3.4 Haar exponent below,-0.56,,dimensionless,exponent,yes,final,,,-0.56,-0.56
+E122,T34,2026-12-06,quake-count Haar exponent,-0.55,white noise -0.5,dimensionless,exponent,yes,final,,,-0.55,-0.55
+E122,T34,2026-12-06,L/tau_c GMST,18,,ratio,ratio,yes,final,,,18,18
+E122,T34,2026-12-06,sea-ice window / tau_c,3.3,range 2.5–3.3,ratio,ratio,yes,final,,,2.5,3.3
+E122,T34,2026-12-06,best coupling correlation (LOD->quakes lag 0),0.28,p 0.12,correlation,corr,yes,final,,,0.28,0.28
+E122,T34,2026-12-06,Lovejoy tau_c industrial,20,range 10–30,yr,timescale,no,final,,,10.0,30.0
+E122,T34,2026-12-06,Lovejoy tau_c CET,400,,yr,timescale,no,final,,,400,400
