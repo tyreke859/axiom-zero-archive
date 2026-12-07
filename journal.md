@@ -9350,3 +9350,5 @@ Notes: no numbers retrieved; the pure-model result says nothing about real data.
 
 **Thread update:** T34 continues. Next, unordered: H34.3 prime-sum Haar; H34.4 t-unit rescaling of E110; H34.1/H34.2 unchanged; pre-1962 LOD for the plateau.
 **Checklist:** [x] categories [x] sources [x] reproducible [x] unknowns [x] disconfirmation (long-memory null; Berry original) [x] pre-registered [x] next step
+
+**Correction (E123, written at 3:53 AM PST by box clock):** the times "~7:47–8:10 PM" (entry header, thread status) and "~8:05 PM" (Correction line above E123) were estimates written ahead of the clock. The box clock shows the cycle ran ~7:47–7:54 PM PST. Same error as E122: a recurring pattern. Adjustment: read the box clock before writing times.
