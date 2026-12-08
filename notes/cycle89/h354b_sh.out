@@ -1,0 +1,5 @@
+SH median of storm-median ROCI (nmi) 170.0 storms with ROCI 2076 of 3848
+SH H35.4 earlier LARGE 0-750 km: obs 1 perm 5.4 ratio 0.19 P(<=) 0.030
+SH H35.4 earlier LARGE 750-1500 km: obs 8 perm 9.6 ratio 0.83 P(<=) 0.400
+SH H35.4 earlier small 0-750 km: obs 1 perm 5.1 ratio 0.20 P(<=) 0.025
+SH H35.4 earlier small 750-1500 km: obs 6 perm 8.7 ratio 0.69 P(<=) 0.220

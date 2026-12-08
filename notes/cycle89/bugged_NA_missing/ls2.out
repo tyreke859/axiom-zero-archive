@@ -1,0 +1,13 @@
+LS2 cells <750/<3d, <750/<1d, 750-1500/<3d, 1500-3000/<3d ; basins WP+NA+EP
+LS2 usa[0] obs 36 perm 86.0 ratio 0.42 P(<=) 0.0000 P(>=) 1.0000
+LS2 usa[1] obs 3 perm 27.3 ratio 0.11 P(<=) 0.0000 P(>=) 1.0000
+LS2 usa[2] obs 109 perm 118.5 ratio 0.92 P(<=) 0.1603 P(>=) 0.8603
+LS2 usa[3] obs 194 perm 154.1 ratio 1.26 P(<=) 1.0000 P(>=) 0.0000
+LS2 td[0] obs 54 perm 119.4 ratio 0.45 P(<=) 0.0000 P(>=) 1.0000
+LS2 td[1] obs 4 perm 35.2 ratio 0.11 P(<=) 0.0000 P(>=) 1.0000
+LS2 td[2] obs 140 perm 152.9 ratio 0.92 P(<=) 0.1137 P(>=) 0.9063
+LS2 td[3] obs 258 perm 212.6 ratio 1.21 P(<=) 1.0000 P(>=) 0.0000
+LS2 any[0] obs 64 perm 124.2 ratio 0.52 P(<=) 0.0000 P(>=) 1.0000
+LS2 any[1] obs 6 perm 35.1 ratio 0.17 P(<=) 0.0000 P(>=) 1.0000
+LS2 any[2] obs 145 perm 164.3 ratio 0.88 P(<=) 0.0380 P(>=) 0.9693
+LS2 any[3] obs 286 perm 235.3 ratio 1.22 P(<=) 1.0000 P(>=) 0.0000

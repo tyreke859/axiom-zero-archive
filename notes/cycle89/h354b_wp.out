@@ -1,0 +1,5 @@
+WP median of storm-median ROCI (nmi) 170.0 storms with ROCI 2076 of 3848
+WP H35.4 earlier LARGE 0-750 km: obs 0 perm 9.8 ratio 0.00 P(<=) 0.000
+WP H35.4 earlier LARGE 750-1500 km: obs 9 perm 18.9 ratio 0.48 P(<=) 0.005
+WP H35.4 earlier small 0-750 km: obs 2 perm 7.5 ratio 0.27 P(<=) 0.025
+WP H35.4 earlier small 750-1500 km: obs 9 perm 16.7 ratio 0.54 P(<=) 0.010

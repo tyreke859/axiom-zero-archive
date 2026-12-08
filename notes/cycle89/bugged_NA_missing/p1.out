@@ -1,0 +1,31 @@
+cells: <750/<3d, 750-1500/<3d, 1500-3000/<3d, >3000/<3d, <750/<1d, <750/3-7d
+WP usa[0] obs 16 perm 37.1 ratio 0.43 P(<=) 0.0000 P(>=) 1.0000
+WP usa[1] obs 51 perm 70.1 ratio 0.73 P(<=) 0.0032 P(>=) 0.9982
+WP usa[2] obs 143 perm 114.6 ratio 1.25 P(<=) 0.9992 P(>=) 0.0010
+WP usa[3] obs 82 perm 70.2 ratio 1.17 P(<=) 0.9553 P(>=) 0.0587
+WP usa[4] obs 3 perm 12.8 ratio 0.23 P(<=) 0.0010 P(>=) 1.0000
+WP usa[5] obs 75 perm 55.1 ratio 1.36 P(<=) 0.9985 P(>=) 0.0025
+WP tok[0] obs 12 perm 37.1 ratio 0.32 P(<=) 0.0000 P(>=) 1.0000
+WP tok[1] obs 51 perm 68.9 ratio 0.74 P(<=) 0.0032 P(>=) 0.9975
+WP tok[2] obs 140 perm 109.9 ratio 1.27 P(<=) 1.0000 P(>=) 0.0000
+WP tok[3] obs 74 perm 61.1 ratio 1.21 P(<=) 0.9792 P(>=) 0.0318
+WP tok[4] obs 0 perm 11.9 ratio 0.00 P(<=) 0.0000 P(>=) 1.0000
+WP tok[5] obs 79 perm 59.3 ratio 1.33 P(<=) 0.9970 P(>=) 0.0047
+SH usa[0] obs 10 perm 29.6 ratio 0.34 P(<=) 0.0000 P(>=) 1.0000
+SH usa[1] obs 36 perm 41.4 ratio 0.87 P(<=) 0.1995 P(>=) 0.8495
+SH usa[2] obs 83 perm 66.8 ratio 1.24 P(<=) 0.9950 P(>=) 0.0085
+SH usa[3] obs 111 perm 102.2 ratio 1.09 P(<=) 0.8905 P(>=) 0.1365
+SH usa[4] obs 3 perm 10.3 ratio 0.29 P(<=) 0.0065 P(>=) 0.9995
+SH usa[5] obs 24 perm 29.1 ratio 0.82 P(<=) 0.1790 P(>=) 0.8708
+NI usa[0] obs 1 perm 3.0 ratio 0.33 P(<=) 0.1225 P(>=) 0.9830
+NI usa[1] obs 1 perm 2.0 ratio 0.51 P(<=) 0.3777 P(>=) 0.9055
+NI usa[2] obs 8 perm 4.6 ratio 1.75 P(<=) 0.9968 P(>=) 0.0175
+NI usa[3] obs 1 perm 1.4 ratio 0.70 P(<=) 0.5597 P(>=) 0.8203
+NI usa[4] obs 0 perm 0.3 ratio 0.00 P(<=) 0.7183 P(>=) 1.0000
+NI usa[5] obs 3 perm 4.0 ratio 0.76 P(<=) 0.4078 P(>=) 0.8070
+NA+EP usa (IBTrACS, 1981-2025; overlaps E126)[0] obs 20 perm 48.9 ratio 0.41 P(<=) 0.0000 P(>=) 1.0000
+NA+EP usa (IBTrACS, 1981-2025; overlaps E126)[1] obs 58 perm 48.6 ratio 1.19 P(<=) 0.9587 P(>=) 0.0580
+NA+EP usa (IBTrACS, 1981-2025; overlaps E126)[2] obs 51 perm 39.2 ratio 1.30 P(<=) 0.9892 P(>=) 0.0187
+NA+EP usa (IBTrACS, 1981-2025; overlaps E126)[3] obs 40 perm 32.3 ratio 1.24 P(<=) 0.9650 P(>=) 0.0595
+NA+EP usa (IBTrACS, 1981-2025; overlaps E126)[4] obs 0 perm 14.5 ratio 0.00 P(<=) 0.0000 P(>=) 1.0000
+NA+EP usa (IBTrACS, 1981-2025; overlaps E126)[5] obs 112 perm 90.8 ratio 1.23 P(<=) 0.9972 P(>=) 0.0043

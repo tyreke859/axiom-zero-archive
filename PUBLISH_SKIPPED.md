@@ -10,4 +10,6 @@ following classes of files are omitted:
 Personal details (legal name, address, phone, birth date, emails)
 are redacted in text files. That can be turned off in the publisher.
 
-On this build, no individual files were omitted beyond `.venv` / caches.
+Omitted on this build:
+
+- `notes/cycle89/ib80.csv` — over GitHub 100 MiB limit (145435006 bytes)
