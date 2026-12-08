@@ -1,0 +1,9 @@
+R2 mean on [0,0.5): 0.2042
+R2 mean on [1.0,2.0): 0.9802
+R2 mean on [0.5,1.0): 0.8745
+R2 mean on [1.0,1.5): 0.9662
+R2 mean on [1.5,2.0): 0.9942
+R2 mean on [2.0,3.0): 0.9925
+GUE mean on [0,0.5): 0.2263
+GUE mean on [1.0,2.0): 0.9764
+max binned R2 (0.1 bins): 1.0177 at 0.9

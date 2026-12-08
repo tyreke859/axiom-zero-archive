@@ -1,0 +1,11 @@
+basin median counts {'EP': 17.0, 'NA': 14.0, 'SI': 16.0, 'SP': 9.0, 'WP': 25.0}
+BUSY season-groups 98
+BUSY[0] obs 31 perm 74.2 ratio 0.42 P(<=) 0.0000 P(>=) 1.0000
+BUSY[1] obs 94 perm 108.1 ratio 0.87 P(<=) 0.0577 P(>=) 0.9540
+BUSY[2] obs 179 perm 161.8 ratio 1.11 P(<=) 0.9553 P(>=) 0.0573
+BUSY[3] obs 217 perm 176.9 ratio 1.23 P(<=) 1.0000 P(>=) 0.0000
+QUIET season-groups 124
+QUIET[0] obs 19 perm 53.5 ratio 0.36 P(<=) 0.0000 P(>=) 1.0000
+QUIET[1] obs 70 perm 76.0 ratio 0.92 P(<=) 0.2307 P(>=) 0.8127
+QUIET[2] obs 141 perm 111.0 ratio 1.27 P(<=) 1.0000 P(>=) 0.0000
+QUIET[3] obs 106 perm 95.5 ratio 1.11 P(<=) 0.9253 P(>=) 0.0937

@@ -1,0 +1,33 @@
+WP median concurrent ROCI km 333
+  WP L<750: obs 0 perm 8.3 ratio 0.00 P(<=) 0.000
+  WP L750-1500: obs 9 perm 17.1 ratio 0.53 P(<=) 0.013
+  WP L1500-3000: obs 37 perm 26.8 ratio 1.38 P(<=) 0.993
+  WP S<750: obs 2 perm 7.6 ratio 0.26 P(<=) 0.020
+  WP S750-1500: obs 7 perm 16.1 ratio 0.44 P(<=) 0.010
+  WP S1500-3000: obs 38 perm 26.8 ratio 1.42 P(<=) 0.993
+  WP x<2: obs 0 perm 14.2 ratio 0.00 P(<=) 0.000
+  WP x2-4: obs 16 perm 28.5 ratio 0.56 P(<=) 0.007
+  WP x4-8: obs 59 perm 46.1 ratio 1.28 P(<=) 0.987
+NA+EP median concurrent ROCI km 306
+  NA+EP L<750: obs 0 perm 13.4 ratio 0.00 P(<=) 0.000
+  NA+EP L750-1500: obs 14 perm 19.3 ratio 0.72 P(<=) 0.140
+  NA+EP L1500-3000: obs 28 perm 25.4 ratio 1.10 P(<=) 0.753
+  NA+EP S<750: obs 3 perm 15.8 ratio 0.19 P(<=) 0.000
+  NA+EP S750-1500: obs 26 perm 22.1 ratio 1.18 P(<=) 0.853
+  NA+EP S1500-3000: obs 43 perm 32.3 ratio 1.33 P(<=) 0.973
+  NA+EP x<2: obs 1 perm 22.3 ratio 0.04 P(<=) 0.000
+  NA+EP x2-4: obs 22 perm 34.8 ratio 0.63 P(<=) 0.003
+  NA+EP x4-8: obs 70 perm 52.0 ratio 1.35 P(<=) 1.000
+SH median concurrent ROCI km 324
+  SH L<750: obs 1 perm 5.0 ratio 0.20 P(<=) 0.027
+  SH L750-1500: obs 5 perm 9.6 ratio 0.52 P(<=) 0.057
+  SH L1500-3000: obs 24 perm 15.1 ratio 1.59 P(<=) 0.997
+  SH S<750: obs 1 perm 4.6 ratio 0.22 P(<=) 0.060
+  SH S750-1500: obs 9 perm 7.8 ratio 1.16 P(<=) 0.753
+  SH S1500-3000: obs 14 perm 11.7 ratio 1.19 P(<=) 0.813
+  SH x<2: obs 1 perm 7.8 ratio 0.13 P(<=) 0.000
+  SH x2-4: obs 11 perm 14.9 ratio 0.74 P(<=) 0.217
+  SH x4-8: obs 33 perm 24.6 ratio 1.34 P(<=) 0.980
+POOLED x<2: obs 2 perm 44.3 ratio 0.05 P(<=) 0.000
+POOLED x2-4: obs 49 perm 78.2 ratio 0.63 P(<=) 0.000
+POOLED x4-8: obs 162 perm 122.6 ratio 1.32 P(<=) 1.000
