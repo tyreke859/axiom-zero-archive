@@ -1,0 +1,4 @@
+AT 1966-2025 null=pooled: obs close(<3d) pairs near(<1500km) 7 far 44 succ<3d 0.143 | null mean near 19.4 far 53.9 succ 0.194 | P(null<=obs) near 0.000 far 0.103 succ 0.005
+AT 1966-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 7 far 44 succ<3d 0.143 | null mean near 19.4 far 54.1 succ 0.194 | P(null<=obs) near 0.002 far 0.091 succ 0.010
+EP 1971-2025 null=pooled: obs close(<3d) pairs near(<1500km) 27 far 35 succ<3d 0.131 | null mean near 57.7 far 39.6 succ 0.191 | P(null<=obs) near 0.000 far 0.261 succ 0.001
+EP 1971-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 27 far 35 succ<3d 0.131 | null mean near 57.7 far 39.6 succ 0.192 | P(null<=obs) near 0.000 far 0.281 succ 0.000

@@ -1,0 +1,9 @@
+== gap 3 6 d
+AT 1966-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 15 far 50 succ<3d 0.143 | null mean near 18.9 far 52.9 succ 0.194 | P(null<=obs) near 0.210 far 0.378 succ 0.009
+EP 1971-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 55 far 37 succ<3d 0.131 | null mean near 56.5 far 38.8 succ 0.192 | P(null<=obs) near 0.465 far 0.436 succ 0.000
+== gap 6 10 d
+AT 1966-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 26 far 62 succ<3d 0.143 | null mean near 24.5 far 68.5 succ 0.194 | P(null<=obs) near 0.670 far 0.250 succ 0.009
+EP 1971-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 77 far 30 succ<3d 0.131 | null mean near 73.1 far 50.6 succ 0.192 | P(null<=obs) near 0.698 far 0.001 succ 0.000
+== gap 10 20 d
+AT 1966-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 59 far 141 succ<3d 0.143 | null mean near 58.2 far 161.1 succ 0.194 | P(null<=obs) near 0.583 far 0.066 succ 0.009
+EP 1971-2025 null=year-shifted: obs close(<3d) pairs near(<1500km) 171 far 103 succ<3d 0.131 | null mean near 180.9 far 123.6 succ 0.192 | P(null<=obs) near 0.263 far 0.029 succ 0.000

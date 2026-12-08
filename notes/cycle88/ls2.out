@@ -1,0 +1,9 @@
+places 19484 in metro MSAs 9585 MSAs 387 MSAs with >=1 place 386
+MSAs >= 1e+06 (n 55): largest non-core vs MSA slope 0.682 +/- 0.131 (95% 0.43..0.94); core slope 0.804 +/- 0.110
+MSAs >= 5e+05 (n 106): largest non-core vs MSA slope 0.687 +/- 0.075 (95% 0.54..0.83); core slope 0.920 +/- 0.070
+MSAs >= 2e+05 (n 191): largest non-core vs MSA slope 0.749 +/- 0.052 (95% 0.65..0.85); core slope 0.873 +/- 0.046
+top MSAs largest non-core (k): [('New York-New', 311), ('Los Angeles-', 466), ('Chicago-Nape', 180), ('Dallas-Fort ', 918), ('Houston-Pasa', 151), ('Washington-A', 159), ('Philadelphia', 71), ('Miami-Fort L', 223), ('Atlanta-Sand', 108), ('Boston-Cambr', 118)]
+ratio largest non-core / core, median by MSA size class:
+  2e+05-1e+06 n 136 median ratio 0.327 median noncore 32k
+  1e+06-3e+06 n 37 median ratio 0.205 median noncore 91k
+  3e+06-3e+07 n 18 median ratio 0.225 median noncore 223k

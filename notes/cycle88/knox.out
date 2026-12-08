@@ -1,0 +1,16 @@
+AT 1966-2025 hu Knox R<750km T<3d: obs 1 perm mean 3.8 P(perm<=obs) 0.0897
+EP 1971-2025 hu Knox R<750km T<3d: obs 7 perm mean 17.2 P(perm<=obs) 0.0003
+AT 1966-2025 hu Knox R<1500km T<3d: obs 7 perm mean 13.0 P(perm<=obs) 0.0270
+EP 1971-2025 hu Knox R<1500km T<3d: obs 27 perm mean 34.3 P(perm<=obs) 0.0345
+AT 1966-2025 hu Knox R<750km T<7d: obs 10 perm mean 12.3 P(perm<=obs) 0.2903
+EP 1971-2025 hu Knox R<750km T<7d: obs 50 perm mean 54.9 P(perm<=obs) 0.2283
+AT 1966-2025 hu Knox R<750km T<14d: obs 28 perm mean 24.6 P(perm<=obs) 0.8255
+EP 1971-2025 hu Knox R<750km T<14d: obs 117 perm mean 112.4 P(perm<=obs) 0.7340
+AT 1966-2025 ts Knox R<750km T<3d: obs 5 perm mean 13.5 P(perm<=obs) 0.0065
+EP 1971-2025 ts Knox R<750km T<3d: obs 26 perm mean 58.6 P(perm<=obs) 0.0000
+AT 1966-2025 ts Knox R<1500km T<3d: obs 28 perm mean 40.3 P(perm<=obs) 0.0120
+EP 1971-2025 ts Knox R<1500km T<3d: obs 99 perm mean 117.6 P(perm<=obs) 0.0035
+AT 1966-2025 ts Knox R<750km T<7d: obs 43 perm mean 40.7 P(perm<=obs) 0.6917
+EP 1971-2025 ts Knox R<750km T<7d: obs 160 perm mean 166.7 P(perm<=obs) 0.2692
+AT 1966-2025 ts Knox R<750km T<14d: obs 89 perm mean 78.7 P(perm<=obs) 0.9095
+EP 1971-2025 ts Knox R<750km T<14d: obs 375 perm mean 354.5 P(perm<=obs) 0.9325

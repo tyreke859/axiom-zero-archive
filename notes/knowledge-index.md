@@ -1300,7 +1300,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER POWER
 - **Methods / data on box:** notes/cycle30/lexicon.py. Verified present: `notes/cycle30/`: lexicon.py
 - **Open / unexplained:** Heterogeneous per-word cache.
-- **Related:** E068,E095; same thread: E065, E066, E067, E068; cited by: E065, E068
+- **Related:** E068,E095; same thread: E065, E066, E067, E068; cited by: E065, E068, E126 (added E126)
 
 ### E070 | 2026-11-14 | T03
 - **Subject:** T03 CCHP subset matched on host distance
@@ -1340,7 +1340,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** WINDOW SPEC CLUSTER POWER
 - **Methods / data on box:** notes/cycle36/bath.py. Verified present: `notes/cycle36/`: bath.py
 - **Open / unexplained:** none recorded
-- **Related:** E075,E076,E121; same thread: E075, E076; cited by: E075, E121
+- **Related:** E075,E076,E121; same thread: E075, E076; cited by: E075, E121, E126 (added E126)
 
 ### E075 | 2026-11-16 | T15
 - **Subject:** T15 GR+productivity prediction vs Båth gap
@@ -1508,7 +1508,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD CLUSTER
 - **Methods / data on box:** (inline cluster bootstrap). Verified present: `notes/cycle57/`: bvalue.py, cluster_null.py, fetch.py, phase.py, validate.py
 - **Open / unexplained:** M≥5.0 power; tidal stress per event.
-- **Related:** E080,E121,E122; cited by: E069, E080, E121
+- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126)
 
 ### E096 | 2026-11-26 | T23, T22, T18, T21, T20
 - **Subject:** T23 Mauna Loa CO2 seasonal amplitude
@@ -1644,7 +1644,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE
 - **Methods / data on box:** notes/cycle74/zipf_cities.py. Verified present: `notes/cycle74/`: zipf_cities.py
 - **Open / unexplained:** Eeckhout sample; historical delineations.
-- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125)
+- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126)
 
 ### E113 | 2026-12-03 | T29
 - **Subject:** T29 Urban Areas and range-matching
@@ -1652,7 +1652,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE WINDOW
 - **Methods / data on box:** notes/cycle75: ua.py, ua_fix.py, curv.py. Verified present: `notes/cycle74/`: xs.npy; `notes/cycle75/`: curv.py, ua.py, ua_fix.py, xlsx2csv.py
 - **Open / unexplained:** Rozenfeld data year.
-- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125)
+- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126)
 
 ### E114 | 2026-12-04 | T30, T29
 - **Subject:** T30 Atlantic tropical-storm counts by duration (HURDAT2 1851-2025)
@@ -1660,7 +1660,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** WINDOW SELECT CHANGE
 - **Methods / data on box:** notes/cycle76/dur.py, trend.py, hu.py, scan.py; data/hurdat/. Verified present: `notes/cycle76/`: dur.py, hu.py, scan.py, trend.py
 - **Open / unexplained:** Adjusted >2-day series past 2008.
-- **Related:** E115,E116,E122; same thread: E115, E116; cited by: E115, E122, E125 (added E125)
+- **Related:** E115,E116,E122; same thread: E115, E116; cited by: E115, E122, E125 (added E125), E126 (added E126)
 
 ### E115 | 2026-12-04 | T30
 - **Subject:** T30 where the post-2005 rise lives
@@ -1668,7 +1668,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE LONGMEM WINDOW SELECT
 - **Methods / data on box:** notes/cycle77: split.py, amv.py, sens.py, k90.py. Verified present: `notes/cycle77/`: amv.py, k90.py, sens.py, split.py
 - **Open / unexplained:** Detection-adjusted >2d series.
-- **Related:** E114,E116; same thread: E114, E116; cited by: E114, E116, E125 (added E125)
+- **Related:** E114,E116; same thread: E114, E116; cited by: E114, E116, E125 (added E125), E126 (added E126)
 
 ### E116 | 2026-12-04 | T30
 - **Subject:** T30 threshold-crossing test
@@ -1676,7 +1676,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SCALE
 - **Methods / data on box:** notes/cycle78/h303.py, share.py. Verified present: `notes/cycle77/`: storms2.json; `notes/cycle78/`: h303.py
 - **Open / unexplained:** Scatterometry revisions.
-- **Related:** E115,E122; same thread: E114, E115; cited by: E114, E115, E125 (added E125)
+- **Related:** E115,E122; same thread: E114, E115; cited by: E114, E115, E125 (added E125), E126 (added E126)
 
 ### E117 | 2026-12-05 | T31, T30
 - **Subject:** T31 football home advantage without crowds
@@ -1716,7 +1716,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER WINDOW SELECT NULL CHANGE
 - **Methods / data on box:** notes/cycle83: usgs_m7_1900_2026.csv, poisson_tests.py, rates.py, baseline.py. Verified present: `notes/cycle83/`: baseline.py, poisson_tests.py, rates.py, usgs_m7_1900_2026.csv
 - **Open / unexplained:** Power; magType audit (H33.1).
-- **Related:** E074,E095,E122; cited by: E074, E076, E095, E122, E125 (added E125)
+- **Related:** E074,E095,E122; cited by: E074, E076, E095, E122, E125 (added E125), E126 (added E126)
 
 ### E122 | 2026-12-06 | T34, T18, T20, T25, T27, T30, T32, T33
 - **Subject:** T34 cross-archive 'window-position' (Haar τc) and coupling long shots
@@ -1734,7 +1734,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE LONGMEM NULL UNITS
 - **Methods / data on box:** notes/cycle85: prereg.md, s1_fgn.py, lsa_zeros.py, lsa2.py, lsb_lod.py; zeros cycle72/zeros6.gz; E122 loaders notes/cycle84/load.py, haar.py
 - **Open / unexplained:** prime-sum Haar (H34.3); t-unit rescaling of E110 (H34.4); lowest-window s* offset; LOD Haar vs plateau tension; H_above fragility.
-- **Related:** E122,E109,E110,E111,E108,E119,E120,E090; same thread: E122, E124 (added E124), E125 (added E125)
+- **Related:** E122,E109,E110,E111,E108,E119,E120,E090; same thread: E122, E124 (added E124), E125 (added E125), E126 (added E126)
 
 ### E124 | 2026-12-07 | T34, T28, T10, T29
 - **Subject:** survivor follow-up H34.3 (prime sum vs zeros' Haar curve; threshold robustness of t-unit crossover); long shots: H34.4 t-unit blocks for E110 trend; ψ residual in log x (explicit-formula dual); Census-region boundary elasticity vs places Zipf; H34.5 small-prime removal
@@ -1742,7 +1742,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE UNITS DUALITY QUASIPERIODIC NULL
 - **Methods / data on box:** notes/cycle86: prereg.md, sv.py (importable: haarF, primepowers, zeros windows), sv2b.py, sv3.py, ls1.py, sieve.c (segmented sieve; θ at grid e^u) → theta.txt (u 2–23 step 0.001), ls2.py, ls2b.py (closed-form Haar for sinusoid sums; two-tone family), ls3.py (regional Hill), h345.py, h345_x10.py
 - **Open / unexplained:** window-1 s* offset; E110 height trend driver (H34.5 needs rigidity-preserving design); derivation of the small-prime share of spacing variance; H29.5 suburban fragmentation.
-- **Related:** E123,E122,E109,E110,E111,E043,E058,E112,E113; same thread: E122,E123, E125 (added E125)
+- **Related:** E123,E122,E109,E110,E111,E043,E058,E112,E113; same thread: E122,E123, E125 (added E125), E126 (added E126)
 
 ### E125 | 2026-12-07 | T29, T34, T30, T28, T33
 - **Subject:** H29.5 core share vs suburbs in places Zipf; long shots: Atlantic storm-count dispersion after AMO+ENSO; zeros' window-1 crossover offset; GMST Haar τc resolution dependence
@@ -1750,4 +1750,13 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** MIXTURE UNITS SCALE SAMPLING NULL
 - **Methods / data on box:** notes/cycle87: prereg.md, ls1.py (place→county→CBSA join; Hill + bootstrap; cbsa.csv STCOU needs zfill(5)), ls1b.py, ls1_diag.py (join coverage), ls2.py (Poisson GLM IRLS + simulated dispersion; AMO/Niño readers), ls3.py/ls3b.py/ls3c.py (s* for sampled vs fixed-grid prime sum; imports cycle86/sv.py), ls4.py (fine-grid and monthly Haar for GISTEMP)
 - **Open / unexplained:** why non-core places cap at ~300–400k (H29.6); hurricane underdispersion lead (H30.6); dip in sampled s*_t near t 2.6e5 (sampling × prime-sum, not derived); core-share decline vs extra-counties definition artefact.
-- **Related:** E112,E113,E124,E123,E122,E114,E115,E116,E121; same thread: E112,E113 (T29), E122–E124 (T34)
+- **Related:** E112,E113,E124,E123,E122,E114,E115,E116,E121; same thread: E112,E113 (T29), E122–E124 (T34), E126 (added E126)
+
+### E126 | 2026-12-07 | T30, T35, T29, T33, T15, T28
+- **Subject:** held-out tests of H30.6 (hurricane-count underdispersion, "basin capacity"); within-season spacing and Knox space–time test of TC genesis (Atlantic, NE Pacific); H29.6 suburban size cap
+- **Key findings (final):** NE Pacific hurricanes 1971–2025 (9.31/yr) trend+Niño D 1.102 (P 0.71); TS-only 0.872 (0.26); Atlantic hurricanes 1900–1965 trend+AMO D 0.991 (0.50); E125 Atlantic 1966–2022 D 0.754 reproduced. Successive hurricane-formation gaps <3 d: AT 0.143 vs null 0.193 (P 0.003), EP 0.131 vs 0.190 (P<0.001). Knox within-season permutation, TS genesis <750 km/<3 d: AT 5 vs 13.5 (P 0.0065), EP 26 vs 58.6 (P<0.0003); hurricanes 1 vs 3.8, 7 vs 17.2; <1,500 km/3 d 28 vs 40.3, 99 vs 117.6; <750 km/7 d no deficit (P 0.23–0.69). Largest non-core place ∝ MSA^0.682±0.131 (≥1M, n 55), 0.687±0.075 (≥500k).
+- **Structures:** CLUSTER NULL SELECT SCALE (anti-clustering / short-range exclusion)
+- **Methods / data on box:** notes/cycle88: prereg.md, nepac.txt (HURDAT2 NE Pacific 1949–2025), ls1.py (HURDAT2 parser with first-HU time; Poisson GLM dispersion; within-season spacing null), ls3.py (near/far pairs, pooled and year-shifted nulls, haversine), ls3b.py (lag ranges via argv), ls4.py (distance bins; argv hu|ts), knox.py (Knox test with within-season permutation), ls2.py (largest non-core vs MSA; reuses cycle87 join)
+- **Open / unexplained:** physical vs best-track origin of the genesis exclusion; direction dependence; NE Pacific far-pair deficit at 6–20 d under pooled null; multi-core metros in LS2.
+- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069
+- **Addendum (E126, 7:58 PM):** knox_lags.py: zero TS-genesis pairs <750 km within 1 d in both basins (expected 4.0 AT, 18.6 EP); deficit 0–2 d, excess 3–7 d (EP 5–7 d 76 vs 57.8); same-day absence raises weight of best-track/definitional explanation.
