@@ -1,0 +1,6 @@
+EP pre 1966-1987 n=345 R<750 T<3: obs 15 exp 22.6 ratio 0.66 P<= 0.0243
+EP post 1988-2025 n=598 R<750 T<3: obs 15 exp 37.4 ratio 0.40 P<= 0.0000
+  diff pre-post ratio 0.262
+EP pre 1966-1987 n=345 R<750 T<1: obs 1 exp 5.6 ratio 0.18 P<= 0.0073
+EP post 1988-2025 n=598 R<750 T<1: obs 0 exp 12.5 ratio 0.00 P<= 0.0000
+  diff pre-post ratio 0.178
