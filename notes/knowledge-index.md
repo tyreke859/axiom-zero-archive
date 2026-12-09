@@ -1692,7 +1692,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** HETERO WINDOW
 - **Methods / data on box:** notes/cycle80/h313.py, h312_windows.py. Verified present: `notes/cycle79/`: matches.json; `notes/cycle80/`: h313.py, h314_control.py
 - **Open / unexplained:** Attendance.
-- **Related:** E117; same thread: E117; cited by: E117
+- **Related:** E117; same thread: E117; cited by: E117, E130 (added E130)
 
 ### E119 | 2026-12-05 | T32, T20
 - **Subject:** T32 recent acceleration in global surface warming (GISTEMP)
@@ -1716,7 +1716,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER WINDOW SELECT NULL CHANGE
 - **Methods / data on box:** notes/cycle83: usgs_m7_1900_2026.csv, poisson_tests.py, rates.py, baseline.py. Verified present: `notes/cycle83/`: baseline.py, poisson_tests.py, rates.py, usgs_m7_1900_2026.csv
 - **Open / unexplained:** Power; magType audit (H33.1).
-- **Related:** E074,E095,E122; cited by: E074, E076, E095, E122, E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129)
+- **Related:** E074,E095,E122; cited by: E074, E076, E095, E122, E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130)
 
 ### E122 | 2026-12-06 | T34, T18, T20, T25, T27, T30, T32, T33
 - **Subject:** T34 cross-archive 'window-position' (Haar τc) and coupling long shots
@@ -1750,7 +1750,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** MIXTURE UNITS SCALE SAMPLING NULL
 - **Methods / data on box:** notes/cycle87: prereg.md, ls1.py (place→county→CBSA join; Hill + bootstrap; cbsa.csv STCOU needs zfill(5)), ls1b.py, ls1_diag.py (join coverage), ls2.py (Poisson GLM IRLS + simulated dispersion; AMO/Niño readers), ls3.py/ls3b.py/ls3c.py (s* for sampled vs fixed-grid prime sum; imports cycle86/sv.py), ls4.py (fine-grid and monthly Haar for GISTEMP)
 - **Open / unexplained:** why non-core places cap at ~300–400k (H29.6); hurricane underdispersion lead (H30.6); dip in sampled s*_t near t 2.6e5 (sampling × prime-sum, not derived); core-share decline vs extra-counties definition artefact.
-- **Related:** E112,E113,E124,E123,E122,E114,E115,E116,E121; same thread: E112,E113 (T29), E122–E124 (T34), E126 (added E126), E127 (added E127), E129 (added E129)
+- **Related:** E112,E113,E124,E123,E122,E114,E115,E116,E121; same thread: E112,E113 (T29), E122–E124 (T34), E126 (added E126), E127 (added E127), E129 (added E129), E130 (added E130)
 
 ### E126 | 2026-12-07 | T30, T35, T29, T33, T15, T28
 - **Subject:** held-out tests of H30.6 (hurricane-count underdispersion, "basin capacity"); within-season spacing and Knox space–time test of TC genesis (Atlantic, NE Pacific); H29.6 suburban size cap
@@ -1758,7 +1758,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE (anti-clustering / short-range exclusion)
 - **Methods / data on box:** notes/cycle88: prereg.md, nepac.txt (HURDAT2 NE Pacific 1949–2025), ls1.py (HURDAT2 parser with first-HU time; Poisson GLM dispersion; within-season spacing null), ls3.py (near/far pairs, pooled and year-shifted nulls, haversine), ls3b.py (lag ranges via argv), ls4.py (distance bins; argv hu|ts), knox.py (Knox test with within-season permutation), ls2.py (largest non-core vs MSA; reuses cycle87 join)
 - **Open / unexplained:** physical vs best-track origin of the genesis exclusion; direction dependence; NE Pacific far-pair deficit at 6–20 d under pooled null; multi-core metros in LS2.
-- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129)
+- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130)
 - **Addendum (E126, 7:58 PM):** knox_lags.py: zero TS-genesis pairs <750 km within 1 d in both basins (expected 4.0 AT, 18.6 EP); deficit 0–2 d, excess 3–7 d (EP 5–7 d 76 vs 57.8); same-day absence raises weight of best-track/definitional explanation.
 
 ### E127 | 2026-12-08 | T35, T35.a, T33, T15, T28, T24, T30
@@ -1767,7 +1767,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE SPEC (anti-clustering core + first shell; definition/agency check)
 - **Methods / data on box:** notes/cycle89: ib80.csv (IBTrACS v04r01 since1980, 145 MB), gen.py → genesis.csv (defs usa/tok/td/any), knox2.py (Knox engine; groups by basin-season; cell/multi helpers), p1.py, p2.py (agency pair sets), ls.py (latitude, direction), ls2.py, ls3b.py, ls3c.py (poleward split), ls4.py (rigid track shift, concurrent-position distances); bugged_NA_missing/ (outputs before the 'NA' pandas fix)
 - **Open / unexplained:** designation vs physics (H35.5); core vs storm size (H35.4); WP/SH depletion to 1,500 km vs NA+EP not; shell = interaction or common forcing (MJO); SP direction vs Schenkel's 66%.
-- **Related:** E126,E114,E115,E116,E125,E121,E074,E075,E076,E123,E124,E098,E099,E069,E095, E128 (added E128), E129 (added E129)
+- **Related:** E126,E114,E115,E116,E125,E121,E074,E075,E076,E123,E124,E098,E099,E069,E095, E128 (added E128), E129 (added E129), E130 (added E130)
 - **Addendum (E127, 8:00 AM):** h354.py/h354b.py: H35.4 core vs earlier storm median USA_ROCI (split 170 nmi; 2,076/3,848 storms with ROCI): pooled 750–1,500 km large 0.57 vs small 0.96 (passes as registered); per region WP 0.48/0.54, NA+EP 0.51/1.31, SH 0.83/0.69 → basin composition confound; evidence insufficient.
 
 ### E128 | 2026-12-08 | T35, T35.a, T28, T34, T33, T15
@@ -1776,7 +1776,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SCALE UNITS SPEC (size-scaled exclusion; beyond-RMT overshoot)
 - **Methods / data on box:** notes/cycle90: prereg.md, s1.py (concurrent ROCI arrays per track; ROCI-unit distance bins; reuses cycle89 ib80.csv/genesis.csv/knox2.py), lsa.py/lsa_prereg.py (season density split), lsb.py (M≥7 declustering + time-permutation Knox), lsc.py/lsc2.py (zeros R2 binned, multi-lag separations k≤7), lsd.py (height quartiles + CUE_Neff curve)
 - **Open / unexplained:** WP size reversal; 2–4 ROCI depletion origin; busy-season shift of excess to >3,000 km; zeros overshoot vs Bogomolny–Keating; overshoot oscillation period ~0.9 (shorter than GUE's 1).
-- **Related:** E127,E126,E108,E109,E110,E111,E123,E124,E121,E074,E075,E076,E098,E099, E129 (added E129)
+- **Related:** E127,E126,E108,E109,E110,E111,E123,E124,E121,E074,E075,E076,E098,E099, E129 (added E129), E130 (added E130)
 
 ### E129 | 2026-12-08 | T28, T35, T33, T35.a, T10, T34
 - **Subject:** full Bogomolny–Keating R2 vs zeros' binned R2 (follow-up of E128 overshoot); long shots: overshoot carried by p=2 in Φ_off; cross-basin TC co-genesis (common driver); M≥7 global short-lag repulsion
@@ -1784,4 +1784,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** DUALITY NULL SPEC SELECT CLUSTER (arithmetic correction explains overshoot; degenerate permutation nulls; designation-vs-physics)
 - **Methods / data on box:** notes/cycle91: prereg.md (2 addenda), s1.py (BK R2: ζ via mpmath, primes ≤2e6, grid-interpolated ε²-scaled parts; s1.npz), chi2.out, ls2.py (season-swap cross-basin null), ls2b.py (distance × lag cells; ±10–40 d shift null), ls2c.py (lag profile ≥1,500 km), ls3.py (reuses cycle90/lsb.py), agency.out
 - **Open / unexplained:** BK residual alternation (unfolding/binning?); full-BK spacings vs E108 amplitude; cross-basin 0–1 d deficit: designation vs physics (H35.7); whether E126's same-day zero is the same effect.
-- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076
+- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130)
+
+### E130 | 2026-12-09 | T35, T33, T34, T28
+- **Subject:** full follow-up of H35.7 (cross-basin 0–1 d TC genesis deficit) via the EPHC→NHC 1988 office change and SH regional-agency genesis; long shots: weekly cycle in TC genesis and M≥7 catalog; deficit vs office load
+- **Key findings (final):** grid bias: geneses on 6-h grid, continuous re-dating null → |dt|<1 d ratio ×0.875 (|dt|<3 d ×0.958); expected counts 101.9→88.3, 45.1→39.1, 65.5→56.4 when fixed. Fixed null ≥1,500 km 0–1/1–3/3–7 d: NA–EP 1988–2025 0.82 (P 0.046)/0.83 (0.013)/1.00; 1966–1987 1.00/0.79 (0.024)/0.82 (0.011); lag-shape R pre 1.22 [0.88,1.62], post 0.82 [0.63,1.04]. NA–CP 0–1 d 1/3.3, 3/7.2. SH 1981–2025: JTWC 0.89 (P 0.22); regional different-office 38/56.4=0.67 (P 0.010; all ≥4,000 km), same office 8/7.5. Load: busy 0.72 vs quiet 0.86. Weekend share: NHC 0.280 (n 1,156), JTWC WP 0.291, JTWC SH 0.271, Tokyo 0.292, M≥7 0.292 (n 1,621) / 0.298 (n 729); all p ≥ 0.27.
+- **Structures:** NULL UNITS SELECT SPEC (resolution-mismatched null; designation-vs-physics; definition dependence)
+- **Methods / data on box:** notes/cycle92: prereg.md (2 addenda + LS-3), s1c.py (HURDAT2 parser → na_gen.csv/ep_gen.csv; on-grid season-swap null), s2c.py (season-block bootstrap of lag shape), s3.py (IBTrACS SH regional-agency genesis → sh_gen.csv), s3c.py (office-pair split, distance split), ls3.py; biased versions s1.py/s2.py/s3b.py kept for the record
+- **Open / unexplained:** SH regional vs JTWC disagreement for the same storms; pre-1988 timing quality; 1–3 d deficit in both NA–EP eras (H35.8); older threads not audited for continuous-shift nulls on gridded data.
+- **Related:** E129,E126,E127,E128,E125,E121,E118

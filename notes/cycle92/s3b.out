@@ -1,0 +1,5 @@
+reg diff-office 0-1d 38/65.5=0.58 P<=0.000 | 3-7d 231/259.3=0.89
+reg same-office 0-1d 8/8.7=0.92 P<=0.492 | 3-7d 39/40.3=0.97
+reg all 0-1d 46/75.2=0.61 P<=0.002 | 3-7d 270/299.0=0.90
+usa(JTWC) all 0-1d 59/75.2=0.79 P<=0.050 | 3-7d 289/294.9=0.98
+usa restricted to reg diff-office storm pairs 0-1d 41/55.0=0.75 P<=0.059 | 3-7d 202/216.6=0.93

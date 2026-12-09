@@ -1,0 +1,29 @@
+def  basin  off       
+reg  SI     BOM           281
+            REUNION       377
+     SP     BOM           155
+            NADI          148
+            WELLINGTON    141
+usa  SI     JTWC          691
+     SP     JTWC          434
+dtype: int64
+Traceback (most recent call last):
+  File "/workspace/axiom-zero/notes/cycle92/s3.py", line 48, in <module>
+    obs=cnt(A,B,{y:y for y in Y},mode,off,off)
+  File "/workspace/axiom-zero/notes/cycle92/s3.py", line 36, in cnt
+    same=(offA[a.sid.values][:,None]==offB[b.sid.values][None,:]) if offmode!='all' else np.ones(dist.shape,bool)
+          ~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/workspace/axiom-zero/.venv/lib/python3.13/site-packages/pandas/core/series.py", line 1134, in __getitem__
+    return self._get_with(key)
+           ~~~~~~~~~~~~~~^^^^^
+  File "/workspace/axiom-zero/.venv/lib/python3.13/site-packages/pandas/core/series.py", line 1144, in _get_with
+    return self._get_values_tuple(key)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/axiom-zero/.venv/lib/python3.13/site-packages/pandas/core/series.py", line 1155, in _get_values_tuple
+    disallow_ndim_indexing(result)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/workspace/axiom-zero/.venv/lib/python3.13/site-packages/pandas/core/indexers/utils.py", line 344, in disallow_ndim_indexing
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Multi-dimensional indexing (e.g. `obj[:, None]`) is no longer supported. Convert to a numpy array before indexing instead.

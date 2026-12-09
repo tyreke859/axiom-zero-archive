@@ -1,0 +1,15 @@
+pre R=1.06 95% [0.76, 1.40] P(R>=1)=0.635
+post R=0.71 95% [0.55, 0.91] P(R>=1)=0.003
+/workspace/axiom-zero/notes/cycle92/s2.py:29: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  dow=pd.to_datetime(s).dt.dayofweek.values; n=len(dow); wk=np.sum(dow>=5); c=np.bincount(dow,minlength=7)
+/workspace/axiom-zero/notes/cycle92/s2.py:29: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  dow=pd.to_datetime(s).dt.dayofweek.values; n=len(dow); wk=np.sum(dow>=5); c=np.bincount(dow,minlength=7)
+/workspace/axiom-zero/notes/cycle92/s2.py:29: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  dow=pd.to_datetime(s).dt.dayofweek.values; n=len(dow); wk=np.sum(dow>=5); c=np.bincount(dow,minlength=7)
+/workspace/axiom-zero/notes/cycle92/s2.py:29: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  dow=pd.to_datetime(s).dt.dayofweek.values; n=len(dow); wk=np.sum(dow>=5); c=np.bincount(dow,minlength=7)
+post-pre diff 95% [-0.72, 0.02], P(diff>=0)=0.031
+LS1 NHC NA+EP 1988-2025: n=1156 weekend share 0.280 (rel -1.9%) p=0.696; Mon..Sun [179, 190, 165, 151, 147, 160, 164] chi2 p=0.219
+LS1 JTWC WP usa 1981-2025: n=1116 weekend share 0.291 (rel +1.9%) p=0.691; Mon..Sun [173, 147, 141, 176, 154, 166, 159] chi2 p=0.376
+LS1 JTWC SH usa 1981-2025: n=1105 weekend share 0.271 (rel -5.3%) p=0.272; Mon..Sun [142, 166, 166, 176, 156, 151, 148] chi2 p=0.487
+LS1 Tokyo WP tok 1981-2025: n=1091 weekend share 0.292 (rel +2.3%) p=0.639; Mon..Sun [153, 156, 138, 157, 168, 168, 151] chi2 p=0.656
