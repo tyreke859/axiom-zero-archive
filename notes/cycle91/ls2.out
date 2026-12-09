@@ -1,0 +1,5 @@
+NA-EP |dt|<3 d: obs 325 null 395.6 ratio 0.821 P(>=) 0.9990 P(<=) 0.0010
+WP-NA |dt|<3 d: obs 467 null 495.3 ratio 0.943 P(>=) 0.8030 P(<=) 0.2040
+WP-EP |dt|<3 d: obs 566 null 600.1 ratio 0.943 P(>=) 0.8790 P(<=) 0.1265
+NI-WP |dt|<3 d: obs 89 null 96.1 ratio 0.926 P(>=) 0.7845 P(<=) 0.2535
+SI-SP |dt|<3 d: obs 180 null 224.7 ratio 0.801 P(>=) 0.9880 P(<=) 0.0130

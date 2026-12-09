@@ -1,0 +1,5 @@
+M>=7 1973-2025: 729
+declustered kept 494
+LS-3 declustered 1000-1000000000.0 km |dt|<3 d: obs 33 perm 31.81 ratio 1.04 P(>=) 0.2960 P(<=) 1.0000
+declustered (aux) 1000-1000000000.0 km |dt|<1 d: obs 11 perm 10.62 ratio 1.04 P(>=) 0.6848 P(<=) 1.0000
+declustered (aux) 1000-1000000000.0 km |dt|<10 d: obs 118 perm 113.87 ratio 1.04 P(>=) 0.0154 P(<=) 1.0000
