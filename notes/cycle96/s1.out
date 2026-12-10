@@ -1,0 +1,11 @@
+G0 nTrig=185 nEP=598 | after 1-7d 59/96.8=0.61 P<=0.0000 | before 110/100.7=1.09 P<=0.857 | Knox NA 4/11.3=0.36 P 0.0125 | EP 15/37.5=0.40 P 0.0000
+G1 nTrig=206 nEP=703 | after 1-7d 87/125.5=0.69 P<=0.0000 | before 146/129.0=1.13 P<=0.958 | Knox NA 5/15.3=0.33 P 0.0010 | EP 23/51.6=0.45 P 0.0000
+G2 nTrig=204 nEP=696 | after 1-7d 84/123.7=0.68 P<=0.0000 | before 139/126.7=1.10 P<=0.895 | Knox NA 5/16.0=0.31 P 0.0015 | EP 26/52.5=0.50 P 0.0000
+G3 nTrig=186 nEP=598 | after 1-7d 59/98.2=0.60 P<=0.0005 | before 108/101.2=1.07 P<=0.780 | Knox NA 3/11.3=0.27 P 0.0030 | EP 15/37.4=0.40 P 0.0000
+G4 nTrig=89 nEP=326 | after 1-7d 12/26.7=0.45 P<=0.0010 | before 23/28.5=0.81 P<=0.170 | Knox NA 1/2.7=0.37 P 0.2230 | EP 3/10.7=0.28 P 0.0020
+NA G1 G0 minus G1 days: mean 0.94 median 0.75 share 0 0.14 n 558
+NA G2 G0 minus G2 days: mean 0.54 median 0.5 share 0 0.11 n 558
+NA G3 G0 minus G3 days: mean -0.17 median 0.0 share 0 0.9 n 555
+EP G1 G0 minus G1 days: mean 0.95 median 0.75 share 0 0.04 n 641
+EP G2 G0 minus G2 days: mean 0.68 median 0.5 share 0 0.05 n 641
+EP G3 G0 minus G3 days: mean -0.01 median 0.0 share 0 1.0 n 641

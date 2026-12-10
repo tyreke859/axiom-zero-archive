@@ -1,0 +1,6 @@
+NA 1966-2025 raw-day gaps: CV obs 1.402 null 1.388 P<= 0.5550 | gaps<2d obs 120 null 134.0 ratio 0.90 P<= 0.0725 | median gap 7.00 vs 7.00
+NA 1988-2025 raw-day gaps: CV obs 1.338 null 1.420 P<= 0.2840 | gaps<2d obs 96 null 101.8 ratio 0.94 P<= 0.2640 | median gap 6.25 vs 6.25
+NA 1966-1987 raw-day gaps: CV obs 1.451 null 1.274 P<= 0.8535 | gaps<2d obs 24 null 32.0 ratio 0.75 P<= 0.0665 | median gap 8.75 vs 8.50
+EP 1966-2025 raw-day gaps: CV obs 0.848 null 0.994 P<= 0.0000 | gaps<2d obs 101 null 155.7 ratio 0.65 P<= 0.0000 | median gap 7.50 vs 6.75
+EP 1988-2025 raw-day gaps: CV obs 0.864 null 0.995 P<= 0.0005 | gaps<2d obs 66 null 98.9 ratio 0.67 P<= 0.0005 | median gap 7.50 vs 6.75
+EP 1966-1987 raw-day gaps: CV obs 0.820 null 0.990 P<= 0.0000 | gaps<2d obs 35 null 56.6 ratio 0.62 P<= 0.0010 | median gap 7.75 vs 6.75

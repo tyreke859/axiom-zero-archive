@@ -1,0 +1,7 @@
+LS1 NA 1966-2025 n=796 mean top-2 gap obs 18.33 kt perm 19.97 P(>=) 0.8045 P(<=) 0.2070
+LS1 EP 1971-2025 n=867 mean top-2 gap obs 11.36 kt perm 12.24 P(>=) 0.7692 P(<=) 0.2530
+LS2 NA 1966-2025 n=796 CV obs 0.884 sim 0.933 P(<=) 0.0452
+LS2 EP 1966-2025 n=943 CV obs 0.782 sim 0.942 P(<=) 0.0000
+LS3 dwell median 9.0 range 0 29
+LS3 high n=86 after 25/44.5=0.56 P<=0.0000 before 0.88
+LS3 low n=99 after 34/52.3=0.65 P<=0.0020 before 1.27
