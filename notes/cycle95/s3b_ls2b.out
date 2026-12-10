@@ -1,0 +1,15 @@
+POST HOC: Kelvin state lagged by s days (state on day t-s) vs EP genesis on day t, 1979-2022
+ s=0: LR 3.2 P 0.785; Jun-Oct obs/exp(MJO model) active 0.98 suppressed 0.98
+ s=1: LR 3.4 P 0.763; Jun-Oct obs/exp(MJO model) active 1.06 suppressed 0.98
+ s=2: LR 4.4 P 0.625; Jun-Oct obs/exp(MJO model) active 0.92 suppressed 0.92
+ s=3: LR 1.8 P 0.939; Jun-Oct obs/exp(MJO model) active 1.01 suppressed 0.96
+ s=4: LR 7.6 P 0.272; Jun-Oct obs/exp(MJO model) active 1.18 suppressed 0.91
+ s=5: LR 3.3 P 0.768; Jun-Oct obs/exp(MJO model) active 1.05 suppressed 0.90
+ s=6: LR 7.1 P 0.309; Jun-Oct obs/exp(MJO model) active 1.04 suppressed 1.04
+best lag 4
+S3b W75 MJO+Kelvin(lag 4) 1979-2022 trig n=194 EP n=704 noMJO: after 82/117.3=0.70 P<= 0.0003 | before 132/118.8=1.11 P>= 0.143
+S3b W75 MJO+Kelvin(lag 4) 1979-2022 trig n=194 EP n=704 MJO: after 82/113.9=0.72 P<= 0.0013 | before 132/121.3=1.09 P>= 0.178
+LS2b SI100-135 after Coral noMJO: after 31/40.1=0.77 P<= 0.1085 | before 53/40.1=1.32
+LS2b SI100-135 after Coral MJO: after 31/37.4=0.83 P<= 0.1995 | before 53/43.7=1.21
+LS2b Coral after SI100-135 noMJO: after 53/39.9=1.33 P<= 0.9732 | before 31/39.4=0.79
+LS2b Coral after SI100-135 MJO: after 53/43.3=1.22 P<= 0.9205 | before 31/36.3=0.85

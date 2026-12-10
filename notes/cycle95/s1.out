@@ -1,0 +1,35 @@
+  days['doy']=days.date.dt.dayofyear
+d check 18058 18058
+== index check 1991-2023 (OMI-ERA5)
+W75 1991-2023 trig n=161 EP n=509 noMJO: after 61/93.9=0.65 P<= 0.0005 | before 113/95.3=1.19 P>= 0.052
+W75 1991-2023 trig n=161 EP n=509 MJO: after 61/89.9=0.68 P<= 0.0018 | before 113/98.4=1.15 P>= 0.100
+  days['doy']=days.date.dt.dayofyear
+== S1 held-out 1966-1987
+W75 1966-1987 trig n=78 EP n=345 noMJO: after 42/50.0=0.84 P<= 0.1517 | before 37/50.1=0.74 P>= 0.975
+W75 1966-1987 trig n=78 EP n=345 MJO: after 42/50.3=0.84 P<= 0.1475 | before 37/52.2=0.71 P>= 0.986
+  days['doy']=days.date.dt.dayofyear
+W75 (satellite-era subset, not registered) 1971-1987 trig n=54 EP n=269 noMJO: after 30/34.9=0.86 P<= 0.2303 | before 24/35.2=0.68 P>= 0.979
+W75 (satellite-era subset, not registered) 1971-1987 trig n=54 EP n=269 MJO: after 30/35.7=0.84 P<= 0.1990 | before 24/35.3=0.68 P>= 0.984
+  days['doy']=days.date.dt.dayofyear
+allNA 1966-1987 trig n=238 EP n=345 noMJO: after 131/154.9=0.85 P<= 0.0620 | before 130/160.8=0.81 P>= 0.981
+allNA 1966-1987 trig n=238 EP n=345 MJO: after 131/152.3=0.86 P<= 0.0935 | before 130/166.1=0.78 P>= 0.991
+  days['doy']=days.date.dt.dayofyear
+E75 1966-1987 trig n=160 EP n=345 noMJO: after 89/104.9=0.85 P<= 0.0955 | before 93/110.7=0.84 P>= 0.922
+E75 1966-1987 trig n=160 EP n=345 MJO: after 89/102.0=0.87 P<= 0.1645 | before 93/113.9=0.82 P>= 0.959
+  days['doy']=days.date.dt.dayofyear
+== S2 weak vs active (1966-1987)
+W75 weak 1966-1987 trig n=26 EP n=345 noMJO: after 14/17.5=0.80 P<= 0.2577 | before 12/17.5=0.69 P>= 0.930
+W75 weak 1966-1987 trig n=26 EP n=345 MJO: after 14/18.4=0.76 P<= 0.2013 | before 12/18.0=0.67 P>= 0.932
+  days['doy']=days.date.dt.dayofyear
+W75 active 1966-1987 trig n=52 EP n=345 noMJO: after 28/32.6=0.86 P<= 0.2485 | before 25/32.6=0.77 P>= 0.923
+W75 active 1966-1987 trig n=52 EP n=345 MJO: after 28/31.9=0.88 P<= 0.2928 | before 25/34.3=0.73 P>= 0.950
+  days['doy']=days.date.dt.dayofyear
+== S4 removal vs delay 1966-2023
+W75 L1-7 1966-2023 trig n=251 EP n=904 noMJO: after 105/151.6=0.69 P<= 0.0000 | before 156/153.4=1.02 P>= 0.462
+W75 L1-7 1966-2023 trig n=251 EP n=904 MJO: after 105/147.3=0.71 P<= 0.0000 | before 156/156.1=1.00 P>= 0.510
+  days['doy']=days.date.dt.dayofyear
+W75 L8-21 1966-2023 trig n=251 EP n=904 noMJO: after 273/290.1=0.94 P<= 0.1700 | before 156/153.4=1.02 P>= 0.462
+W75 L8-21 1966-2023 trig n=251 EP n=904 MJO: after 273/281.8=0.97 P<= 0.3280 | before 156/156.1=1.00 P>= 0.510
+  days['doy']=days.date.dt.dayofyear
+W75 L22-35 (extra) 1966-2023 trig n=251 EP n=904 noMJO: after 262/266.2=0.98 P<= 0.4200 | before 156/153.4=1.02 P>= 0.462
+W75 L22-35 (extra) 1966-2023 trig n=251 EP n=904 MJO: after 262/272.0=0.96 P<= 0.2930 | before 156/156.1=1.00 P>= 0.510

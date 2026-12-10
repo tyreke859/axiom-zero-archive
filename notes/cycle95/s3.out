@@ -1,0 +1,22 @@
+['lon', 'lat', 'info', 'time', 'nmiss', 'olr']
+(17746, 73, 144) b'W/m^2' {'missing_value': array([-9.96921e+36], dtype=float32)}
+time units b'hours since 1800-01-01 00:00:0.0' [1528872. 1528896.]
+subset (16071, 13, 144) lat 15.0 -15.0 dates 1979-01-01 2022-12-31 range 64.75 343.0
+box lats [10.   7.5  5.   2.5  0. ] lons [260.  262.5 265.  267.5 270. ]
+kelvin series sd (W/m2) 5.23
+corr(120W at t, 90W at t+lag): {0: np.float64(-0.09), 1: np.float64(0.32), 2: np.float64(0.61), 3: np.float64(0.47), 4: np.float64(0.12)}
+d check 18058 18058
+S3 W75 MJO+Kelvin 1979-2023 trig n=198 EP n=704 noMJO: after 82/117.3=0.70 P<= 0.0005 | before 132/118.8=1.11 P>= 0.142
+S3 W75 MJO+Kelvin 1979-2023 trig n=198 EP n=704 MJO: after 82/113.6=0.72 P<= 0.0015 | before 132/121.2=1.09 P>= 0.194
+S3 ref W75 MJO only 1979-2023 trig n=198 EP n=704 noMJO: after 82/117.3=0.70 P<= 0.0005 | before 132/118.8=1.11 P>= 0.142
+S3 ref W75 MJO only 1979-2023 trig n=198 EP n=704 MJO: after 82/113.8=0.72 P<= 0.0015 | before 132/121.1=1.09 P>= 0.181
+Kelvin sanity (Jun-Oct obs/exp under year+season model) by state 0 neutral 1 active 2 suppressed:
+      obs     exp     r    days
+kw                             
+0   490.0  491.77  1.00  4998.0
+1    82.0   84.22  0.97   885.0
+2    79.0   81.24  0.97   849.0
+LR Kelvin given MJO 3.2 df 6 P 0.78473055991447
+mean Kelvin OLR anomaly at 100-90W after 1-7 -0.0 n 1358
+mean Kelvin OLR anomaly at 100-90W before 1-7 -0.0 n 1358
+mean Kelvin OLR anomaly at 100-90W day 0 0.24 n 194
