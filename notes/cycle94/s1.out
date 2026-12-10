@@ -1,0 +1,25 @@
+  days['doy']=days.date.dt.dayofyear
+EP geneses 548 of 548 NA 521
+noMJO deviance 2685.5 df 40
+MJO deviance 2627.2 df 64
+LR 58.3 df 24 P 0.00011011843280800029
+      obs    exp0   ndays  ratio
+st                              
+0   262.0  258.86  2695.0   1.01
+1    47.0   32.05   341.0   1.47
+2    22.0   20.27   223.0   1.09
+3    42.0   24.40   252.0   1.72
+4    47.0   48.61   478.0   0.97
+5    27.0   30.75   364.0   0.88
+6     7.0   15.25   184.0   0.46
+7    18.0   34.03   341.0   0.53
+8    31.0   44.50   477.0   0.70
+NA west of 75W n=173 obs after 68 before 119
+  noMJO: after 68/101.5=0.67 P<= 0.0008 | before 119/102.8=1.16 P<= 0.940 P>= 0.071
+  MJO: after 68/97.7=0.70 P<= 0.0025 | before 119/107.0=1.11 P<= 0.872 P>= 0.146
+all NA n=521 obs after 282 before 376
+  noMJO: after 282/332.1=0.85 P<= 0.0185 | before 376/344.2=1.09 P<= 0.899 P>= 0.107
+  MJO: after 282/325.9=0.87 P<= 0.0365 | before 376/352.5=1.07 P<= 0.835 P>= 0.177
+NA east of 75W n=348 obs after 214 before 257
+  noMJO: after 214/230.6=0.93 P<= 0.1940 | before 257/241.5=1.06 P<= 0.796 P>= 0.217
+  MJO: after 214/228.1=0.94 P<= 0.2395 | before 257/245.5=1.05 P<= 0.724 P>= 0.291
