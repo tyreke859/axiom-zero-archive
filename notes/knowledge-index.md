@@ -1380,7 +1380,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SPEC
 - **Methods / data on box:** notes/cycle41: splice.py, humps.py. Verified present: `notes/cycle41/`: async.py, flip.py, hemi.py, humpresample.py, humps.py, splice.py
 - **Open / unexplained:** 1976 splice.
-- **Related:** E078; same thread: E077, E078; cited by: E078
+- **Related:** E078; same thread: E077, E078; cited by: E078, E135 (added E135)
 
 ### E080 | 2026-11-20 | T17
 - **Subject:** T17 lunar phase vs US daily births
@@ -1767,7 +1767,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE SPEC (anti-clustering core + first shell; definition/agency check)
 - **Methods / data on box:** notes/cycle89: ib80.csv (IBTrACS v04r01 since1980, 145 MB), gen.py → genesis.csv (defs usa/tok/td/any), knox2.py (Knox engine; groups by basin-season; cell/multi helpers), p1.py, p2.py (agency pair sets), ls.py (latitude, direction), ls2.py, ls3b.py, ls3c.py (poleward split), ls4.py (rigid track shift, concurrent-position distances); bugged_NA_missing/ (outputs before the 'NA' pandas fix)
 - **Open / unexplained:** designation vs physics (H35.5); core vs storm size (H35.4); WP/SH depletion to 1,500 km vs NA+EP not; shell = interaction or common forcing (MJO); SP direction vs Schenkel's 66%.
-- **Related:** E126,E114,E115,E116,E125,E121,E074,E075,E076,E123,E124,E098,E099,E069,E095, E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134)
+- **Related:** E126,E114,E115,E116,E125,E121,E074,E075,E076,E123,E124,E098,E099,E069,E095, E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E135 (added E135)
 - **Addendum (E127, 8:00 AM):** h354.py/h354b.py: H35.4 core vs earlier storm median USA_ROCI (split 170 nmi; 2,076/3,848 storms with ROCI): pooled 750–1,500 km large 0.57 vs small 0.96 (passes as registered); per region WP 0.48/0.54, NA+EP 0.51/1.31, SH 0.83/0.69 → basin composition confound; evidence insufficient.
 
 ### E128 | 2026-12-08 | T35, T35.a, T28, T34, T33, T15
@@ -1776,7 +1776,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SCALE UNITS SPEC (size-scaled exclusion; beyond-RMT overshoot)
 - **Methods / data on box:** notes/cycle90: prereg.md, s1.py (concurrent ROCI arrays per track; ROCI-unit distance bins; reuses cycle89 ib80.csv/genesis.csv/knox2.py), lsa.py/lsa_prereg.py (season density split), lsb.py (M≥7 declustering + time-permutation Knox), lsc.py/lsc2.py (zeros R2 binned, multi-lag separations k≤7), lsd.py (height quartiles + CUE_Neff curve)
 - **Open / unexplained:** WP size reversal; 2–4 ROCI depletion origin; busy-season shift of excess to >3,000 km; zeros overshoot vs Bogomolny–Keating; overshoot oscillation period ~0.9 (shorter than GUE's 1).
-- **Related:** E127,E126,E108,E109,E110,E111,E123,E124,E121,E074,E075,E076,E098,E099, E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134)
+- **Related:** E127,E126,E108,E109,E110,E111,E123,E124,E121,E074,E075,E076,E098,E099, E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E135 (added E135)
 
 ### E129 | 2026-12-08 | T28, T35, T33, T35.a, T10, T34
 - **Subject:** full Bogomolny–Keating R2 vs zeros' binned R2 (follow-up of E128 overshoot); long shots: overshoot carried by p=2 in Φ_off; cross-basin TC co-genesis (common driver); M≥7 global short-lag repulsion
@@ -1800,7 +1800,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL UNITS CLUSTER (directional lagged anti-coupling; common-driver vs coupling; resolution-mismatched nulls)
 - **Methods / data on box:** notes/cycle93: prereg.md (+addendum 1), a_audit.py (runs cycle88/ls3.py with cont|grid jitter), b_h358.py (WP Tokyo vs NA/EP, whole-day re-dating), c_relay.py (signed-lag cells after/before), c2_relay.py (longitude filters, halves, bands), d_knoxera.py (EP Knox by era)
 - **Open / unexplained:** MJO conditioning (RMM data blocked); E-of-60W 1–3 d 0.69; pre-era weak asymmetry; gap-fraction shift in audit not fully explained; other gridded threads not audited.
-- **Related:** E130,E129,E126,E127,E128,E125,E100,E101,E102,E085,E122, E132 (added E132), E133 (added E133), E134 (added E134)
+- **Related:** E130,E129,E126,E127,E128,E125,E100,E101,E102,E085,E122, E132 (added E132), E133 (added E133), E134 (added E134), E135 (added E135)
 
 ### E132 | 2026-12-09 | T35.b, T35, T33, T27
 - **Subject:** survivor follow-up of H35.9 (directional NA→EP genesis deficit) with an MJO-conditioned null; long shots: MJO state vs global M≥7 timing; solar activity vs MJO amplitude; active MJO vs within-basin genesis exclusion
@@ -1824,4 +1824,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL SPEC CLUSTER DUALITY (definition-robustness; conditional vs unconditional nulls; core+shell on time axis; method transfer from Bath)
 - **Methods / data on box:** notes/cycle96: prereg.md (+addendum 1), s1.py (HURDAT2 full-track parser with status codes; gen() definitions; directional(); knox()), s2.py (LS1–LS3), s3_posthoc.py (distance-split pair counts, within-season perm), s4_posthoc.py (other-years climatology null for gaps), s5_posthoc.py (gap histograms), s6_follow.py (F1/F2; s6_follow.out has the masked-year bug for F1 1988–2025, fixed output in s6_follow_F1fixed.out)
 - **Open / unexplained:** independent (non-NHC) genesis source; H35.12 EP 4–6 d gap shell (pacing?); H35.13 pooled two-basin 2 d exclusion; why NA lacks time-only regularity; Knox depth under unconditional nulls at matched windows.
-- **Related:** E133,E132,E131,E130,E126,E127,E128,E108,E074,E075,E076,E125
+- **Related:** E133,E132,E131,E130,E126,E127,E128,E108,E074,E075,E076,E125, E135 (added E135)
+
+### E135 | 2026-12-10 | T36, T35.a, T35
+- **Subject:** short-range exclusion of new sunspot groups near live groups in the RGO (1874–1976) and USAF/NOAA (1977–2016) catalogs; office change 1977 as natural experiment; long shots: nest shell, sympathetic cross-hemisphere emergence, same-day birth clustering, size-scaled core; DPD test attempted
+- **Key findings (final):** 24,033 visible-disk emergences (|CMD|<=60). Shell ratios 0–3/3–6/6–10/10–20/20–40°: all 0.21 (127/615)/0.72/1.13/1.07/0.99; RGO 0.12/0.82/1.21/1.08/1.00 (1874–1925 0.12/0.87/1.27; 1926–1976 0.11/0.79/1.18); NOAA 0.43/0.49/0.96/1.04/0.97; RGO rounded to integer deg 0.16/0.80/1.20. Live >=300 MSH 0.04/0.51; <50 MSH 0.36/0.82. Within 4 spot radii: 50–300 MSH 0.30, >=300 0.62. Cross-hemisphere after/before 0.98 (0.93–1.03). Same-day birth fraction ratio N 1.00, S 0.99. Literature (E3): flux emergence >10x more likely inside existing ARs.
+- **Structures:** NULL SPEC SELECT DUALITY (designation/merge-rule core; office natural experiment; core+shell shape; sublinear size scaling of exclusion)
+- **Methods / data on box:** notes/cycle97: g1874–g2016.txt (MSFC Hathaway reformat; fixed columns: group id cols 13–20, last 9 numeric fields), parse.py → groups.npz (R: day since 1874-01-01, area, Carrington lon, lat, CMD; ep episode ids, 30 d gap), lsabc.py (run(sel, live_filter) shell ratios with same-date/latitude CMD-redraw null; LS-B; LS-C), follow.py (era split, rounding, size-scaled), prereg.md (+3 addenda)
+- **Open / unexplained:** DPD (H36.1) data access; HMI objective patches (H36.2); actual grouping rules; RGO shell nests vs displaced merges; whether 1977 change is office rules vs SOON instrument resolution vs solar era.
+- **Related:** E131,E130,E133,E127,E128,E129,E134,E125,E112,E113,E079,E106,E107
