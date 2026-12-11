@@ -1,0 +1,10 @@
+sg [('1', 70022)]
+tornadoes 69986
+(1950, 1972) incl ties: core 906/285.6=3.17 shell 2.77 core/shell 1.15 | dt=0 & <3km obs 826 exp 175.3
+(1973, 1989) incl ties: core 600/178.6=3.36 shell 2.70 core/shell 1.24 | dt=0 & <3km obs 361 exp 62.8
+(1990, 2006) incl ties: core 1071/320.6=3.34 shell 2.77 core/shell 1.20 | dt=0 & <3km obs 271 exp 38.9
+(2007, 2023) incl ties: core 1154/321.1=3.59 shell 3.31 core/shell 1.08 | dt=0 & <3km obs 100 exp 12.5
+(1950, 1972) share on :00 0.32 on :x0/:x5 0.92
+(1973, 1989) share on :00 0.17 on :x0/:x5 0.82
+(1990, 2006) share on :00 0.07 on :x0/:x5 0.61
+(2007, 2023) share on :00 0.03 on :x0/:x5 0.33

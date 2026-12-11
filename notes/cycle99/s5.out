@@ -1,0 +1,19 @@
+1955-2025_hail.csv
+rows 414481 ['om', 'yr', 'mo', 'dy', 'date', 'time', 'tz', 'st', 'stf', 'stn', 'mag', 'inj', 'fat', 'loss', 'closs', 'slat', 'slon', 'elat', 'elon', 'len', 'wid', 'ns', 'sn', 'sg', 'f1', 'f2', 'f3', 'f4', 'edat', 'etime']
+(1955, 1985) core(d<16,dt<15) 712/736.5=0.97  ctl(d<16,15-30) 863/829.0=1.04  far(16-30,dt<15) 1.07  core/ctl 0.93  exactdup 48  reports 10132
+(1986, 1994) core(d<16,dt<15) 254/438.9=0.58  ctl(d<16,15-30) 2307/1953.8=1.18  far(16-30,dt<15) 1.21  core/ctl 0.49  exactdup 9  reports 17904
+(1995, 2023) core(d<16,dt<15) 121122/98725.8=1.23  ctl(d<16,15-30) 44171/44992.9=0.98  far(16-30,dt<15) 0.58  core/ctl 1.25  exactdup 1331  reports 209271
+(1955, 1959) core(d<16,dt<15) 19/17.5=1.09  ctl(d<16,15-30) 17/17.3=0.98  far(16-30,dt<15) 1.04  core/ctl 1.11  exactdup 3  reports 254
+(1960, 1964) core(d<16,dt<15) 66/65.4=1.01  ctl(d<16,15-30) 27/30.2=0.89  far(16-30,dt<15) 1.00  core/ctl 1.13  exactdup 5  reports 556
+(1965, 1969) core(d<16,dt<15) 98/98.7=0.99  ctl(d<16,15-30) 61/59.9=1.02  far(16-30,dt<15) 1.04  core/ctl 0.98  exactdup 9  reports 836
+(1970, 1974) core(d<16,dt<15) 69/67.5=1.02  ctl(d<16,15-30) 45/45.9=0.98  far(16-30,dt<15) 1.01  core/ctl 1.04  exactdup 2  reports 976
+(1975, 1979) core(d<16,dt<15) 95/94.2=1.01  ctl(d<16,15-30) 48/45.2=1.06  far(16-30,dt<15) 1.02  core/ctl 0.95  exactdup 7  reports 1277
+(1980, 1984) core(d<16,dt<15) 360/366.8=0.98  ctl(d<16,15-30) 451/431.3=1.05  far(16-30,dt<15) 1.06  core/ctl 0.94  exactdup 22  reports 4532
+(1985, 1989) core(d<16,dt<15) 23/140.4=0.16  ctl(d<16,15-30) 895/782.0=1.14  far(16-30,dt<15) 1.21  core/ctl 0.14  exactdup 2  reports 7105
+(1990, 1994) core(d<16,dt<15) 236/324.9=0.73  ctl(d<16,15-30) 1626/1370.9=1.19  far(16-30,dt<15) 1.21  core/ctl 0.61  exactdup 7  reports 12500
+(1995, 1999) core(d<16,dt<15) 3161/2663.7=1.19  ctl(d<16,15-30) 3119/2835.4=1.10  far(16-30,dt<15) 0.91  core/ctl 1.08  exactdup 51  reports 23210
+(2000, 2004) core(d<16,dt<15) 14961/11818.3=1.27  ctl(d<16,15-30) 7077/6860.2=1.03  far(16-30,dt<15) 0.64  core/ctl 1.23  exactdup 281  reports 39860
+(2005, 2009) core(d<16,dt<15) 24919/20119.3=1.24  ctl(d<16,15-30) 9585/9720.1=0.99  far(16-30,dt<15) 0.63  core/ctl 1.26  exactdup 385  reports 48656
+(2010, 2014) core(d<16,dt<15) 31219/25603.5=1.22  ctl(d<16,15-30) 10325/10697.2=0.97  far(16-30,dt<15) 0.55  core/ctl 1.26  exactdup 315  reports 42778
+(2015, 2019) core(d<16,dt<15) 23217/18973.4=1.22  ctl(d<16,15-30) 7440/7748.7=0.96  far(16-30,dt<15) 0.49  core/ctl 1.27  exactdup 203  reports 31570
+(2020, 2024) core(d<16,dt<15) 23645/19547.7=1.21  ctl(d<16,15-30) 6625/7131.3=0.93  far(16-30,dt<15) 0.47  core/ctl 1.30  exactdup 96  reports 23197

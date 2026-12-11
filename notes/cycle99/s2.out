@@ -1,0 +1,8 @@
+LS-B step (np.float64(38.82206939287319), 1991, np.float64(1.1068702290076335), np.float64(0.23140495867768596)) trend 43.052633622042705 (np.float64(0.7000000000000002), np.float64(-0.4099999999999999)) dlogL -4.2305642291695165
+LS-C core<3 n 77 absent from DPD 0.221
+LS-C 0-1 n 24 absent from DPD 0.167
+LS-C 6-10 n 938 absent from DPD 0.109
+sample [np.str_('1000'), np.str_('10000'), np.str_('10002')] ['', '1000', '10001']
+N77 0-1deg n 23 cont 0.17391304347826086 live ends<=1d 0.21739130434782608 live ends<=0d 0.13043478260869565
+years [(1978, 1), (1979, 3), (1981, 1), (1984, 1), (1985, 2), (1988, 3), (1989, 2), (1990, 5), (1991, 5)]
+pairs [(np.str_('1318'), np.str_('1314'), np.int64(6)), (np.str_('1541'), np.str_('1536'), np.int64(9)), (np.str_('1863'), np.str_('1858'), np.int64(6)), (np.str_('1984'), np.str_('1977'), np.int64(3)), (np.str_('3343'), np.str_('3341'), np.int64(8)), (np.str_('4607'), np.str_('4604'), np.int64(0)), (np.str_('4621'), np.str_('4624'), np.int64(14)), (np.str_('4683'), np.str_('4677'), np.int64(0)), (np.str_('5091'), np.str_('5080'), np.int64(1)), (np.str_('5227'), np.str_('5236'), np.int64(6)), (np.str_('5294'), np.str_('5278'), np.int64(2)), (np.str_('5607'), np.str_('5606'), np.int64(6)), (np.str_('5707'), np.str_('5701'), np.int64(0)), (np.str_('5991'), np.str_('5982'), np.int64(3)), (np.str_('6150'), np.str_('6146'), np.int64(9)), (np.str_('6250'), np.str_('6237'), np.int64(3)), (np.str_('6320'), np.str_('6301'), np.int64(8)), (np.str_('6363'), np.str_('6349'), np.int64(6)), (np.str_('6525'), np.str_('6518'), np.int64(5)), (np.str_('6572'), np.str_('6571'), np.int64(4)), (np.str_('6584'), np.str_('6575'), np.int64(1)), (np.str_('6668'), np.str_('6664'), np.int64(7)), (np.str_('6689'), np.str_('6684'), np.int64(6))]

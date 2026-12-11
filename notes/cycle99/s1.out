@@ -1,0 +1,16 @@
+RGO n 16533 crossing 5.0 0.04 0.03 0.18 0.55 0.80 1.01 1.18 1.16 1.26 1.22 1.17 1.12 1.12 1.07 1.10 1.08 1.04 1.07 1.01 1.06
+N77 n 3629 crossing 7.0 2.18 0.55 0.32 0.32 0.54 0.72 0.88 1.04 1.00 1.09 1.12 0.97 1.14 0.85 1.18 1.10 1.06 1.02 0.98 1.07
+N97 n 2637 crossing 10.0 0.21 0.16 0.12 0.09 0.49 0.46 0.59 0.79 0.98 0.96 1.09 1.17 1.02 1.00 0.93 1.02 1.03 0.93 0.95 1.01
+NOAAm n 6262 crossing 9.0 1.59 0.44 0.25 0.24 0.52 0.64 0.77 0.96 0.99 1.04 1.11 1.05 1.10 0.90 1.11 1.07 1.05 1.00 0.97 1.05
+DPDm n 12729 crossing 9.0 0.00 0.01 0.07 0.16 0.37 0.52 0.72 0.92 0.99 1.07 1.15 1.09 1.07 1.17 1.08 1.08 1.08 1.12 1.04 1.06
+/workspace/axiom-zero/notes/cycle99/s1.py:83: RuntimeWarning: divide by zero encountered in log
+  def ll(rate): return np.sum(Ob*np.log(rate*Eb)-rate*Eb)
+/workspace/axiom-zero/notes/cycle99/s1.py:83: RuntimeWarning: invalid value encountered in multiply
+  def ll(rate): return np.sum(Ob*np.log(rate*Eb)-rate*Eb)
+H36.3 core n 69 cont 0.17391304347826086 | 6-10 n 652 cont 0.003067484662576687
+  core lend<=1 share 0.34782608695652173
+LS-B blocks 1985:5/1.0=5.03 1987:5/6.8=0.74 1989:19/18.4=1.03 1991:8/17.4=0.46 1993:0/4.0=0.00 1995:0/0.6=0.00 1997:3/3.7=0.81 1999:3/12.9=0.23 2001:0/15.4=0.00 2003:0/5.0=0.00 2005:0/1.2=0.00 2007:0/0.3=0.00
+Traceback (most recent call last):
+  File "/workspace/axiom-zero/notes/cycle99/s1.py", line 88, in <module>
+    from scipy.optimize import minimize
+ModuleNotFoundError: No module named 'scipy'
