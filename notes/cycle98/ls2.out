@@ -1,0 +1,6 @@
+AT geneses 1752
+AT 1900-1965 ts Knox R<750km T<3d: obs 4 perm mean 11.8 P(perm<=obs) 0.0035
+AT 1900-1943 ts Knox R<750km T<3d: obs 2 perm mean 6.6 P(perm<=obs) 0.0307
+AT 1944-1965 ts (recon era) Knox R<750km T<3d: obs 2 perm mean 5.1 P(perm<=obs) 0.0968
+AT 1966-2025 ts Knox R<750km T<3d: obs 5 perm mean 13.7 P(perm<=obs) 0.0045
+AT 1900-1965 ts 1500 Knox R<1500km T<3d: obs 19 perm mean 33.4 P(perm<=obs) 0.0005
