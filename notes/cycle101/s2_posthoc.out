@@ -1,0 +1,15 @@
+1975-1999 NEAR cross 1980-05-25T16:52:28 us 4.5 ci 4.6 dt 0.7 d 3.2
+1975-1999 shell 23 ak-involved 8 ak-involved d bins 100-200/10: [np.int64(3), np.int64(1), np.int64(2), np.int64(1), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(1), np.int64(0)]  non-ak: [np.int64(0), np.int64(1), np.int64(7), np.int64(1), np.int64(1), np.int64(3), np.int64(1), np.int64(0), np.int64(1), np.int64(0)]
+  ak-involved lat range [50.3 51.6 55.5]  median dt shell 5.3
+2000-2025 NEAR cross 2004-09-05T14:57:18 us 7.4 iscgem 6.51 dt 13.7 d 3.4
+2000-2025 NEAR cross 2006-06-14T08:17:49 ak 4.9 us 4.6 dt 12.1 d 2.5
+2000-2025 NEAR cross 2007-10-02T20:57:33 us 5.4 ak 5.1 dt 5.8 d 39.6
+2000-2025 NEAR cross 2009-12-24T00:23:31 us 6.3 iscgem 5.67 dt 0.1 d 27.2
+2000-2025 NEAR cross 2014-12-15T23:18:05 us 4.6 ak 4.6 dt 0.6 d 0.0
+2000-2025 NEAR cross 2020-08-19T19:45:58 ak 5.1 us 5.1 dt 0.4 d 6.5
+2000-2025 NEAR cross 2020-10-19T21:45:23 ak 5.9 us 5.9 dt 1.5 d 27.4
+2000-2025 NEAR cross 2021-07-11T02:11:34 ak 5.4 us 5.4 dt 2.5 d 2.7
+2000-2025 NEAR cross 2025-09-03T20:57:47 us 5.9 ak 5.8 dt 3.8 d 4.0
+2000-2025 NEAR cross 2025-09-04T00:29:42 us 4.6 ak 4.5 dt 4.0 d 42.8
+2000-2025 shell 42 ak-involved 15 ak-involved d bins 100-200/10: [np.int64(1), np.int64(4), np.int64(4), np.int64(1), np.int64(2), np.int64(1), np.int64(1), np.int64(1), np.int64(0), np.int64(0)]  non-ak: [np.int64(4), np.int64(2), np.int64(8), np.int64(4), np.int64(4), np.int64(1), np.int64(2), np.int64(0), np.int64(1), np.int64(1)]
+  ak-involved lat range [49.9 51.1 55.5]  median dt shell 5.9
