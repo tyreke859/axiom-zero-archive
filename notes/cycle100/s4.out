@@ -1,0 +1,46 @@
+== 100-200 km, dt<8 s 43
+{'same:us': 15, 'diff:us/ak': 7, 'diff:iscgem/us': 4, 'diff:ak/us': 4, 'diff:us/gcmt': 5, 'diff:gcmt/us': 1, 'diff:iscgem/gcmt': 2, 'diff:us/iscgem': 5}
+2000-11-16 06:25:31 dt   6.6s d  127.6km  M5.0/5.2 us/us usp000a3rs usp000a3rt
+2002-03-02 03:14:48 dt   6.4s d  137.8km  M4.8/5.9 us/us usp000azef usp000azeg
+2002-11-08 03:47:11 dt   4.8s d  146.3km  M4.8/4.8 us/ak usp000bh1s ak002ec1qot5
+2002-11-12 07:12:40 dt   0.0s d  106.2km  M5.31/5.4 iscgem/us iscgem6131360 usp000bhh0
+2003-03-17 19:37:46 dt   7.2s d  106.6km  M5.1/5.1 ak/us ak0033i0dn3h usp000bswj
+2003-03-17 20:55:04 dt   6.2s d  125.6km  M4.9/4.9 ak/us ak0033i12ucz usp000bswu
+2003-03-18 10:55:28 dt   7.1s d  129.0km  M4.6/4.6 ak/us ak0033jinwn4 usp000bsyj
+2003-11-18 02:28:56 dt   4.5s d  112.5km  M4.8/4.8 us/ak usp000cd87 ak003eskeu3h
+2003-12-27 23:17:54 dt   2.6s d  158.2km  M4.7/4.6 us/us usp000cgam usp000cgan
+2004-08-02 06:22:58 dt   0.8s d  114.2km  M4.7/4.7 us/ak usp000d1a9 ak0049vo925g
+2004-12-26 22:39:20 dt   5.2s d  121.4km  M4.6/4.6 us/us usp000dbqm usp000dbqn
+2005-03-28 17:38:55 dt   0.2s d  131.2km  M4.8/4.6 us/us usp000dk8z usp000dk90
+2006-04-25 04:26:49 dt   4.4s d  150.6km  M4.8/4.8 ak/us ak0065a9cbm4 usp000effq
+2006-12-30 17:39:14 dt   5.7s d  148.0km  M5.2/5.2 us/gcmt usp000f1bm gcmtc200612301739a
+2007-01-06 05:39:44 dt   7.9s d  186.6km  M5.0/5.0 us/gcmt usp000f1t1 gcmtc200701060539a
+2007-09-17 05:55:44 dt   0.8s d  127.5km  M5.4/5.4 us/ak usp000fngx ak007by31ab8
+2008-04-16 20:28:41 dt   5.4s d  132.1km  M5.01/5.0 iscgem/us iscgem11341307 usp000g43s
+2009-06-26 16:49:20 dt   2.2s d  124.0km  M5.0/5.0 gcmt/us gcmtc200906261649a usp000gymx
+2009-07-09 03:27:53 dt   0.6s d  177.3km  M4.5/4.5 us/ak usp000gz28 ak0098qa256o
+2009-07-19 07:16:45 dt   2.7s d  102.0km  M5.2/5.2 us/gcmt usp000gzee gcmtc200907190716a
+2009-07-31 03:19:07 dt   5.3s d  114.6km  M4.8/4.8 us/ak usp000gzuf ak0099qntz2z
+2009-08-18 04:32:59 dt   2.4s d  119.1km  M4.7/4.7 us/ak usp000h0jq ak009akg6mrr
+2010-05-21 15:56:30 dt   1.5s d  122.4km  M5.0/5.0 us/gcmt usp000hd0m gcmtc201005211556a
+2010-06-06 18:33:41 dt   2.9s d  116.7km  M5.31/5.3 iscgem/gcmt iscgem14757613 gcmtc201006061833a
+2010-07-03 00:37:25 dt   2.7s d  130.4km  M5.1/5.1 us/gcmt usp000heue gcmtc201007030037a
+2010-09-10 02:40:19 dt   4.2s d  125.0km  M5.0/5.0 iscgem/gcmt iscgem15188514 gcmtc201009100240a
+2010-12-26 00:12:34 dt   3.0s d  175.4km  M5.0/5.1 us/us usp000hrza usp000hrzb
+2011-03-11 07:02:57 dt   2.7s d  198.1km  M5.8/5.6 us/us usp000hvq6 usp000hvq7
+2011-03-11 10:21:55 dt   7.0s d  148.2km  M5.1/5.7 us/us usp000hvth usp000hvtj
+2011-03-11 23:26:14 dt   5.3s d  190.2km  M4.5/4.5 us/us usp000hw5c usp000hw5d
+2011-03-11 23:26:20 dt   7.6s d  141.9km  M4.5/4.6 us/us usp000hw5d usp000hw5e
+2011-03-13 10:03:53 dt   7.2s d  188.6km  M4.8/4.8 us/us usp000hwuq usp000hwur
+2011-03-13 13:01:06 dt   4.6s d  181.0km  M4.5/4.7 us/us usp000hww3 usp000hww4
+2012-10-10 09:04:39 dt   7.7s d  159.1km  M4.7/4.7 us/us usp000jttf usp000jttg
+2012-12-21 04:30:37 dt   7.2s d  116.6km  M4.5/4.98 us/iscgem usp000jx7b iscgem602391775
+2014-12-13 16:59:47 dt   5.7s d  124.2km  M4.7/5.34 us/iscgem usc000tcik iscgem606350861
+2015-09-17 00:50:05 dt   7.7s d  114.7km  M4.8/5.0 us/us us20003kap us10003j4b
+2015-11-19 03:47:31 dt   7.7s d  125.9km  M5.1/4.99 us/iscgem us10003zfk iscgem608082999
+2018-05-21 10:40:20 dt   2.9s d  161.7km  M5.03/5.1 iscgem/us iscgem611941842 us1000e993
+2018-09-06 16:08:59 dt   4.2s d  130.1km  M5.2/4.7 us/us us2000hgkj us2000hgm1
+== <100 km, dt<8 s 66
+{'same:us': 53, 'same:ci': 2, 'diff:us/ak': 4, 'diff:us/iscgem': 1, 'same:ak': 3, 'diff:ak/us': 3}
+== 100-200 km, 16-32 s 70
+{'same:us': 65, 'diff:ak/us': 2, 'diff:gcmt/ak': 1, 'diff:us/ak': 1, 'diff:nn/ci': 1}

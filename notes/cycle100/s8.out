@@ -1,0 +1,8 @@
+== glob_*.csv
+<5.5 0-8s smaller-first 22/33 | 8-16s smaller-first 84/122 | 16-32s smaller-first 211/273 | 32-64s smaller-first 409/651
+5.5-6.49 0-8s smaller-first 7/9 | 8-16s smaller-first 28/31 | 16-32s smaller-first 59/68 | 32-64s smaller-first 78/115
+>=6.5 0-8s smaller-first 7/7 | 8-16s smaller-first 7/7 | 16-32s smaller-first 6/6 | 32-64s smaller-first 9/14
+== old_*.csv
+<5.5 0-8s smaller-first 5/6 | 8-16s smaller-first 11/11 | 16-32s smaller-first 37/47 | 32-64s smaller-first 61/90
+5.5-6.49 0-8s smaller-first 5/6 | 8-16s smaller-first 7/7 | 16-32s smaller-first 9/13 | 32-64s smaller-first 28/41
+>=6.5 0-8s smaller-first 8/8 | 8-16s smaller-first 6/6 | 16-32s smaller-first 4/5 | 32-64s smaller-first 4/6

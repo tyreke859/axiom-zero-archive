@@ -1,0 +1,55 @@
+wind.zip rows 562088 groups 346121
+1975 core 42/42.6  ctl 29/26.5  core/ctl 0.90   min%5 0.87 min==0 0.22 n 2639
+1976 core 53/52.3  ctl 14/13.3  core/ctl 0.96   min%5 0.84 min==0 0.23 n 1739
+1977 core 38/37.0  ctl 9/9.7  core/ctl 1.10   min%5 0.83 min==0 0.23 n 1722
+1978 core 70/65.9  ctl 19/21.1  core/ctl 1.18   min%5 0.83 min==0 0.24 n 1758
+1979 core 39/36.5  ctl 18/21.0  core/ctl 1.24   min%5 0.88 min==0 0.27 n 2042
+1980 core 68/69.5  ctl 51/45.5  core/ctl 0.87   min%5 0.85 min==0 0.22 n 3180
+1981 core 33/30.1  ctl 17/17.1  core/ctl 1.10   min%5 0.86 min==0 0.24 n 2193
+1982 core 129/123.8  ctl 157/152.5  core/ctl 1.01   min%5 0.87 min==0 0.23 n 3570
+1983 core 147/162.7  ctl 229/222.0  core/ctl 0.88   min%5 0.89 min==0 0.25 n 4991
+1984 core 29/36.2  ctl 119/108.4  core/ctl 0.73   min%5 0.83 min==0 0.19 n 3566
+1985 core 2/14.5  ctl 159/151.3  core/ctl 0.13   min%5 0.83 min==0 0.16 n 3827
+1986 core 6/32.0  ctl 190/170.8  core/ctl 0.17   min%5 0.84 min==0 0.18 n 4365
+1987 core 9/18.0  ctl 112/100.5  core/ctl 0.45   min%5 0.83 min==0 0.19 n 4255
+1988 core 3/16.4  ctl 100/89.1  core/ctl 0.16   min%5 0.83 min==0 0.17 n 3947
+1989 core 13/38.5  ctl 175/154.8  core/ctl 0.30   min%5 0.84 min==0 0.16 n 5710
+1990 core 14/40.8  ctl 195/172.2  core/ctl 0.30   min%5 0.84 min==0 0.17 n 6064
+1991 core 11/43.0  ctl 233/207.9  core/ctl 0.23   min%5 0.83 min==0 0.15 n 6504
+1992 core 14/40.3  ctl 261/234.1  core/ctl 0.31   min%5 0.80 min==0 0.13 n 6443
+1993 core 28/53.0  ctl 252/224.9  core/ctl 0.47   min%5 0.80 min==0 0.14 n 6924
+1994 core 43/74.8  ctl 335/298.1  core/ctl 0.51   min%5 0.80 min==0 0.14 n 7953
+1995 core 44/86.2  ctl 357/329.0  core/ctl 0.47   min%5 0.82 min==0 0.15 n 9973
+1996 core 344/309.2  ctl 302/293.1  core/ctl 1.08   min%5 0.81 min==0 0.13 n 9131
+1997 core 466/402.0  ctl 316/329.4  core/ctl 1.21   min%5 0.80 min==0 0.12 n 9005
+1998 core 476/481.5  ctl 361/337.8  core/ctl 0.93   min%5 0.78 min==0 0.12 n 12016
+1999 core 935/840.9  ctl 358/394.2  core/ctl 1.22   min%5 0.79 min==0 0.12 n 10315
+2000 core 1647/1468.6  ctl 557/641.0  core/ctl 1.29   min%5 0.80 min==0 0.12 n 12153
+2001 core 1431/1225.8  ctl 515/586.5  core/ctl 1.33   min%5 0.78 min==0 0.11 n 11733
+2002 core 1259/1121.6  ctl 496/515.6  core/ctl 1.17   min%5 0.79 min==0 0.12 n 11806
+2003 core 1275/1143.0  ctl 470/533.5  core/ctl 1.27   min%5 0.77 min==0 0.12 n 11908
+2004 core 1665/1449.4  ctl 579/651.8  core/ctl 1.29   min%5 0.73 min==0 0.10 n 11848
+2005 core 1949/1642.9  ctl 550/683.5  core/ctl 1.47   min%5 0.72 min==0 0.10 n 12071
+2006 core 2318/2036.2  ctl 765/854.9  core/ctl 1.27   min%5 0.69 min==0 0.09 n 13736
+2007 core 2666/2359.5  ctl 703/825.6  core/ctl 1.33   min%5 0.67 min==0 0.09 n 13015
+2008 core 5561/4942.2  ctl 1227/1548.5  core/ctl 1.42   min%5 0.61 min==0 0.08 n 17160
+2009 core 4280/3764.8  ctl 909/1161.0  core/ctl 1.45   min%5 0.61 min==0 0.07 n 13379
+2010 core 6715/5910.3  ctl 1198/1609.2  core/ctl 1.53   min%5 0.60 min==0 0.07 n 15812
+2011 core 8576/7557.1  ctl 1806/2248.1  core/ctl 1.41   min%5 0.57 min==0 0.06 n 21282
+2012 core 6697/5844.4  ctl 1291/1738.5  core/ctl 1.54   min%5 0.58 min==0 0.06 n 16235
+2013 core 5719/4967.8  ctl 1127/1510.4  core/ctl 1.54   min%5 0.58 min==0 0.07 n 14355
+2014 core 6458/5685.8  ctl 1051/1432.7  core/ctl 1.55   min%5 0.56 min==0 0.07 n 13829
+2015 core 6963/6022.7  ctl 1079/1517.9  core/ctl 1.63   min%5 0.56 min==0 0.06 n 14399
+2016 core 7376/6320.5  ctl 1432/1917.0  core/ctl 1.56   min%5 0.54 min==0 0.06 n 15649
+2017 core 9716/8595.9  ctl 1288/1886.9  core/ctl 1.66   min%5 0.49 min==0 0.06 n 16454
+2018 core 6402/5460.9  ctl 1172/1581.9  core/ctl 1.58   min%5 0.50 min==0 0.06 n 14611
+2019 core 10074/8640.7  ctl 1767/2521.0  core/ctl 1.66   min%5 0.46 min==0 0.05 n 18618
+2020 core 14299/12188.6  ctl 1960/3149.9  core/ctl 1.89   min%5 0.45 min==0 0.05 n 19308
+2021 core 8957/7237.3  ctl 1649/2498.0  core/ctl 1.87   min%5 0.45 min==0 0.05 n 15523
+2022 core 10074/8497.0  ctl 1524/2391.3  core/ctl 1.86   min%5 0.45 min==0 0.05 n 17590
+2023 core 15117/13075.2  ctl 2561/3642.0  core/ctl 1.64   min%5 0.45 min==0 0.04 n 21207
+POOLED 1980-83 core 377/386.1 ctl 454/437.1 core/ctl 0.94
+POOLED 1985-88 core 20/80.9 ctl 561/511.7 core/ctl 0.23
+POOLED 1997-2000 core 3524/3193.0 ctl 1592/1702.5 core/ctl 1.18
+POOLED 1989-95 core 167/376.6 ctl 1808/1621.1 core/ctl 0.40
+POOLED 2001-23 core 145547/125689.7 ctl 27119/37005.7 core/ctl 1.58
