@@ -1,0 +1,12 @@
+# Cycle 102 pre-registration (written 2026-12-12 11:49:49 AM PST (box clock showed 7:49:49 PM UTC), before any count on the fireball data)
+Data: NASA/JPL CNEOS Fireball API (https://ssd-api.jpl.nasa.gov/fireball.api), fetched this cycle. Only the API header (count 1074; 360 with loc+alt+vel) and the first 600 characters were seen. Known prior result read before registering: scipython.com blog finds local-time 2nd harmonic peaks ~11.5 h (A2 0.29) and weak 1st harmonic (A1 0.06, t1 22 h) for 888 located events; arXiv 2311.02776 notes USG data lacks the 6 h peak seen in GLM.
+
+LS1 (orbital-geometry velocity split): among events with speed, split into speed tertiles. Slow tertile should enter on the antapex (dusk) side: first-harmonic peak t1 in [12,21] h local mean solar time with Rayleigh p<0.05; fast tertile on the apex (dawn) side: t1 in [2,10] h with p<0.05. PASS if both; FAIL if either shows a p<0.05 peak on the opposite side (slow t1 in [0,9], fast t1 in [15,24]); otherwise INCONCLUSIVE.
+
+LS2 (catalog geometric integrity): for events with vx,vy,vz, radiant elevation e = asin(-v̂·û) at the reported location (ECEF, spherical Earth). PASS (catalog self-consistent) if ≤2% have e<0; FAIL if >5%; else INCONCLUSIVE. LS2b: isotropic flux predicts entry elevation density ∝ sin2e, median 45°. PASS if median in [40,50]°, FAIL if outside [35,55]°, else INCONCLUSIVE.
+
+LS3 (dated formula drift): impact energy (kt) vs radiated energy (1e10 J). Bold prediction: no single power law holds; >5% of entries deviate from the best single power-law fit by more than their rounding allows (half-unit of last reported digit in both fields, propagated), and the deviants cluster in time. FAIL if ≤1% deviate; INCONCLUSIVE between.
+
+## Addendum 1 (written 11:51:37 AM PST, after LS1–LS3 results and after reading the arXiv 2508.01454 abstract: CNEOS fidelity improved from late 2017; before any era-split count)
+LS4 (physics vs sensor fingerprint of the noon/midnight 2nd harmonic): split located events at 2018-01-01. Physics (helion/antihelion sources) predicts a stable 2nd harmonic: |A2(pre) − A2(post)| ≤ 0.15 and t2 within 2 h of each other, both p<0.05 → PASS (physics reading). FAIL if |ΔA2| > 0.25 or one era has A2 p>0.2 while the other has p<0.01. Else INCONCLUSIVE.
+LS5 (LS1 on better velocities): repeating LS1 on post-2018 events with speed only (tertiles recomputed in that subset), the fast tertile shows t1 in [2,10] h with p<0.05 → PASS; opposite-side p<0.05 → FAIL; else INCONCLUSIVE.

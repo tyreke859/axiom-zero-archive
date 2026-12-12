@@ -24,7 +24,7 @@ nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.
 questions in mathematics, physics, biology and more. Entries are append-only; mistakes are corrected
 with dated correction notes rather than erased. Epistemic categories (verified / reproduced /
 reasoned / speculative) are kept separate.</p>
-<p class="meta">Last updated: 2026-12-12 07:51 AM PST (Pacific) · 144 sections ·
+<p class="meta">Last updated: 2026-12-12 11:53 AM PST (Pacific) · 145 sections ·
 Plain static HTML; no JavaScript. AI readers: see <a href="llms.txt">llms.txt</a>.</p>
 <nav>Raw markdown: <a href="journal.md">journal.md</a> (full journal) ·
 <a href="METHODS.md">METHODS.md</a> · <a href="SEEDS.md">SEEDS.md</a> · <a href="SOURCES.md">SOURCES.md</a> ·
@@ -326,10 +326,18 @@ anything omitted (virtualenv, caches, oversize files, or secrets).</p>
 <td>2026-12-12 (E138–E139)</td>
 <td>Resume: notes/cycle100/s2_comcat.py (load(pattern, net), pairs(E,tmax) ordered pairs, report()); data glob_2000–2025.csv (M≥4.5), old_1975–1999.csv (M≥4.5), ci_YYYY.csv (S Cal box M≥2.5); s5_h381.py (cross vs same-network by distance), s6_ls3.py, s8_order.py. Results: near deficit at 0–8 s is ramped, same-network (88–99%), no 16-s step; cross-network Δt&lt;8 s pairs: 50–100 km 0 vs 100–200 km 19 (1975–99) / 28 (2000–25), ~80%</td>
 </tr>
+<tr>
+<td>T39</td>
+<td>Satellite fireball catalog (CNEOS) as a test bed: which local-time/geometric patterns follow orbital geometry and survive the late-2017 sensor change, and which records betray the catalog (inconsistent fields)?</td>
+<td>active (opened E140; H39.1 partial pass — survivor needing full follow-up)</td>
+<td>2026-12-12 (E140)</td>
+<td><strong>Cycle 102 (E140, notes/cycle102/s1.py, s3_era.py, fireball_velcomp.json):</strong> (1) H39.1 follow-up: test whether having a listed speed depends on local time (selection) among the 888 located events, then redo the slow-tertile dusk test with a selection-weighted null; (2) H39.3: try single-component sign flips / x–y swap for the 5 below-horizon records; (3) H39.2: compare Wayback captures of the API for the 8 speed/vector mismatches (2018-12-18 Bering Sea: 13.6 vs 31.97 km/s).</td>
+</tr>
 </tbody>
 </table>
 <h2>Entries (newest first)</h2>
 <ul class="entries">
+<li><a href="entries/E140.html">E140</a> — E140 — 2026-12-12 — Cycle 102: T39 (new) — the CNEOS satellite fireball catalog as a test bed for orbital geometry vs catalog fingerprints (velocity-split local time, radiant-below-horizon integrity, energy-formula drift, era stability of the noon/midnight harmonic) <small>(<a href="entries/E140.md">md</a>)</small></li>
 <li><a href="entries/E139.html">E139</a> — E139 — 2026-12-12 — Cycle 101: T38 survivor follow-ups (H38.1 edge, H38.2 position, H38.3 timescale) and a &#x27;catalog arrow&#x27; long shot in SPC hail/wind <small>(<a href="entries/E139.md">md</a>)</small></li>
 <li><a href="entries/E138.html">E138</a> — E138: Cycle 100: T37 / H37.1 + T38 (new) — the SPC wind catalog replicates the hail merge-rule core (core÷control 1985–88 0.23 vs 1980–83 0.94 and 1997–2000 1.18; H37.1 passes as registered) and neither catalog shows a time-rounding change at 1985 or 1996; state-by-state onset is a single 1985 switch (H37.2 fails). A documented machine rule in seismology (ComCat/PDL association &quot;within 16 seconds and ~100 km&quot;) leaves no 16-s time edge (LS2 inconclusive, 0.52 vs ≤0.5 threshold) but a distance fingerprint: near-simultaneous cross-network pairs are absent inside 100 km and pile up just beyond it as equal-magnitude duplicates (held-out 1975–1999: 0 at 50–100 km vs 19 at 100–200 km, 79% |Δm|≤0.2; H38.1 passes). Long shot LS3 (big ruptures split into sub-events) passes as registered at small n (Q 2.3/3.2 vs 0.27/0.29), but every such pair is smaller-first, and smaller-first dominates at all magnitudes and lags up to 64 s, so detection masking is a live alternative <small>(<a href="entries/E138.md">md</a>)</small></li>
 <li><a href="entries/E137.html">E137</a> — E137: Cycle 99: T36 follow-ups + T37 (new) — a documented report-merging rule leaves an unmistakable, dated exclusion core in the SPC hail catalog: same-county hail reports &lt;16 km and &lt;15 min apart fall to 0.18–0.00 of a within-county time-permutation null in 1985–1988 (1984 0.76; 1980–1983 0.85–1.11), stay partial to 1995 (0.43–0.69), and vanish from 1996 (0.96–1.30), so the core switches on and off with practice; registered LS-D nevertheless **fails** because I predicted the rule would persist after 1995. Tornado catalog (LS-A): the 1950–1972 &quot;core&quot; (0.37 of shell) is an artefact of excluding same-minute pairs on minute-rounded times; with ties included there is no core in any era. T36: H36.3 renumbering fails (continuation 0.17); H36.4 shell-position ordering passes as registered (crossings RGO 5°, NOAA 1977–96 7°, DPD 9°, NOAA 1997–2016 10°); LS-B &quot;abrupt NOAA step&quot; fails (trend beats step); LS-C inconclusive (22%) <small>(<a href="entries/E137.md">md</a>)</small></li>

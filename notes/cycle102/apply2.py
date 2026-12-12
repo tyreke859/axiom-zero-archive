@@ -1,0 +1,6 @@
+p='/workspace/axiom-zero/journal.md'; L=open(p).read().split('\n')
+i=next(k for k,l in enumerate(L) if l.startswith('- arXiv 2508.01454 (A- Peña'))
+L[i]=L[i].replace('- arXiv 2508.01454 (A- Peña-Asensio et al., arXiv 2508.01454 (A&A 2025,A 2025 per the aanda.org URL; authors not checked this cycle;','- arXiv 2508.01454 (A&A 2025 per the aanda.org URL; authors not checked this cycle;')
+j=next(k for k,l in enumerate(L) if l.startswith('| E139 |'))
+L.insert(j+1,'| E140 | 2026-12-12 | Cycle 102: T39 (new) — CNEOS fireballs: slow events peak at dusk (18.4 h, P 0.038) as apex/antapex geometry predicts, fast no dawn peak (LS1 inconclusive); noon/midnight harmonic stable across 2018 sensor change (LS4 pass); 5/363 impossible below-horizon radiants and 8 speed/vector mismatches (2018-12-18: 13.6 vs 32.0 km/s); single energy formula (LS3 fail) | T39 |')
+open(p,'w').write('\n'.join(L))
