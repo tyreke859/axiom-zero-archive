@@ -1,0 +1,9 @@
+LS-D <2018 v<19.6: n 121 real +0.222 null +0.095 sd 0.037 excess +0.126 z +3.4
+LS-D 2018+ v<19.6: n 119 real +0.248 null +0.103 sd 0.037 excess +0.145 z +4.0
+<2018 fast: n 42 real -0.084 null -0.082 sd 0.070 excess -0.002 z -0.0
+2018+ fast: n 81 real -0.084 null -0.037 sd 0.049 excess -0.047 z -0.9
+posthoc v 0-13: n 48 real +0.135 null +0.075 excess +0.059 z +0.9
+posthoc v 13-16: n 89 real +0.320 null +0.118 excess +0.202 z +5.0
+posthoc v 16-20: n 117 real +0.199 null +0.081 excess +0.118 z +3.1
+posthoc v 20-25: n 66 real -0.014 null -0.047 excess +0.033 z +0.7
+posthoc v 25-80: n 43 real -0.263 null -0.080 excess -0.183 z -2.8

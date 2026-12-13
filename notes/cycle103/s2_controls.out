@@ -1,0 +1,4 @@
+real [np.float64(0.27), np.float64(0.199), np.float64(-0.084)]
+wrong rotation sign [np.float64(0.06), np.float64(-0.043), np.float64(-0.033)]
+date-shuffled null mean [-0.002 -0.003  0.004] sd [0.051 0.056 0.054] max slow 0.116
+season-rotated (+91/182/273 d, same UT time) null mean [ 0.219  0.186 -0.056] sd [0.015 0.013 0.013]

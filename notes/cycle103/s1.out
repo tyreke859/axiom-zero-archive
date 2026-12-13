@@ -1,0 +1,36 @@
+n 1074
+loc 888 V 363
+cuts [15.36666667 19.6       ]
+F1/F2 apex cosine (direction of motion vs Earth apex):
+  slow n=121 mean c +0.270 z +6.57 P 5e-11 frac c>0 0.73
+  mid n=119 mean c +0.199 z +5.67 P 1.4e-08 frac c>0 0.74
+  fast n=123 mean c -0.084 z -3.15 P 0.0016 frac c>0 0.44
+  v 0-13: n=48 mean c +0.135
+  v 13-16: n=89 mean c +0.320
+  v 16-20: n=117 mean c +0.199
+  v 20-25: n=66 mean c -0.014
+  v 25-80: n=43 mean c -0.263
+F3 located 888 with speed 363 overall frac 0.409 by bin [np.float64(0.333), np.float64(0.379), np.float64(0.493), np.float64(0.429)] chi2(3df) 12.16
+   pre2018 frac by bin [np.float64(0.197), np.float64(0.29), np.float64(0.339), np.float64(0.311)] n [137, 145, 124, 167]
+   post frac by bin [np.float64(0.589), np.float64(0.554), np.float64(0.728), np.float64(0.655)] n [73, 74, 81, 87]
+LS-A bad 5
+  flipx: bad->[-33.5, -64.2, 30.9, -47.5, 36.0] fixed(10-80) 2/5; good below horizon 0.34
+  flipy: bad->[-4.9, -39.4, -1.5, -52.8, -18.4] fixed(10-80) 0/5; good below horizon 0.35
+  flipz: bad->[36.7, 62.0, -54.0, 35.5, -37.8] fixed(10-80) 3/5; good below horizon 0.31
+  perm(0, 2, 1): bad->[-7.6, -2.8, -24.1, 22.6, -77.9] fixed(10-80) 1/5; good below horizon 0.33
+  perm(1, 0, 2): bad->[-73.2, -48.5, -21.5, -33.4, 40.9] fixed(10-80) 1/5; good below horizon 0.37
+  perm(1, 2, 0): bad->[-26.5, -13.6, 18.6, 11.5, 79.6] fixed(10-80) 3/5; good below horizon 0.47
+  perm(2, 0, 1): bad->[-65.4, 30.8, -26.5, -7.5, -39.7] fixed(10-80) 1/5; good below horizon 0.52
+  perm(2, 1, 0): bad->[-17.8, 25.0, 18.9, -45.7, 19.1] fixed(10-80) 3/5; good below horizon 0.30
+  flipall: bad->[2.3, 40.6, 18.8, 72.3, 19.9] fixed(10-80) 4/5; good below horizon 1.00
+   latflip [36.7, 62.0, -54.0, 35.5, -37.8]
+   lonflip [-4.9, -39.4, -1.5, -52.8, -18.4]
+   bad 2022-12-13 17:26:00 32.8 -2.1 20.0 18.7 -5.7 14.0 11.0 c 0.22
+   bad 2020-07-20 21:25:09 -51.8 -11.2 31.6 14.1 -2.9 -1.0 -13.8 c -0.12
+   bad 2020-05-09 02:56:11 44.8 -131.0 31.2 14.5 -13.0 -4.0 -5.0 c -0.67
+   bad 2019-05-26 10:07:54 56.6 -25.3 24.4 17.5 3.8 -5.8 16.1 c 0.23
+   bad 2018-04-30 13:17:57 -45.5 -1.4 34.0 13.1 8.7 -9.5 2.5 c 0.44
+LS-B low n=441 A2 0.27 t2 11.4 P 0.0004
+LS-B high n=447 A2 0.32 t2 11.6 P 1.3e-05
+  noon n 245 min 1.98 p10 2.7 median 7.47 | midnight n 275 min 1.99 p10 2.5 median 6.1
+LS-C alt median slow 32.5 (n119) mid 32.5 fast 35.3 (n123) diff 2.8 z 2.14 P 0.032

@@ -1388,7 +1388,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD
 - **Methods / data on box:** notes/cycle42/prep.py. Verified present: `notes/cycle42/`: prep.py
 - **Open / unexplained:** Spontaneous-labor data.
-- **Related:** E095; cited by: E095, E140 (added E140)
+- **Related:** E095; cited by: E095, E140 (added E140), E141 (added E141)
 
 ### E081 | 2026-11-20 | T18
 - **Subject:** T18 Earth's rotation and negative leap second
@@ -1508,7 +1508,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD CLUSTER
 - **Methods / data on box:** (inline cluster bootstrap). Verified present: `notes/cycle57/`: bvalue.py, cluster_null.py, fetch.py, phase.py, validate.py
 - **Open / unexplained:** M≥5.0 power; tidal stress per event.
-- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126), E127 (added E127), E140 (added E140)
+- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126), E127 (added E127), E140 (added E140), E141 (added E141)
 
 ### E096 | 2026-11-26 | T23, T22, T18, T21, T20
 - **Subject:** T23 Mauna Loa CO2 seasonal amplitude
@@ -1824,7 +1824,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL SPEC CLUSTER DUALITY (definition-robustness; conditional vs unconditional nulls; core+shell on time axis; method transfer from Bath)
 - **Methods / data on box:** notes/cycle96: prereg.md (+addendum 1), s1.py (HURDAT2 full-track parser with status codes; gen() definitions; directional(); knox()), s2.py (LS1–LS3), s3_posthoc.py (distance-split pair counts, within-season perm), s4_posthoc.py (other-years climatology null for gaps), s5_posthoc.py (gap histograms), s6_follow.py (F1/F2; s6_follow.out has the masked-year bug for F1 1988–2025, fixed output in s6_follow_F1fixed.out)
 - **Open / unexplained:** independent (non-NHC) genesis source; H35.12 EP 4–6 d gap shell (pacing?); H35.13 pooled two-basin 2 d exclusion; why NA lacks time-only regularity; Knox depth under unconditional nulls at matched windows.
-- **Related:** E133,E132,E131,E130,E126,E127,E128,E108,E074,E075,E076,E125, E135 (added E135), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139)
+- **Related:** E133,E132,E131,E130,E126,E127,E128,E108,E074,E075,E076,E125, E135 (added E135), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139), E141 (added E141)
 
 ### E135 | 2026-12-10 | T36, T35.a, T35
 - **Subject:** short-range exclusion of new sunspot groups near live groups in the RGO (1874–1976) and USAF/NOAA (1977–2016) catalogs; office change 1977 as natural experiment; long shots: nest shell, sympathetic cross-hemisphere emergence, same-day birth clustering, size-scaled core; DPD test attempted
@@ -1832,7 +1832,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL SPEC SELECT DUALITY (designation/merge-rule core; office natural experiment; core+shell shape; sublinear size scaling of exclusion)
 - **Methods / data on box:** notes/cycle97: g1874–g2016.txt (MSFC Hathaway reformat; fixed columns: group id cols 13–20, last 9 numeric fields), parse.py → groups.npz (R: day since 1874-01-01, area, Carrington lon, lat, CMD; ep episode ids, 30 d gap), lsabc.py (run(sel, live_filter) shell ratios with same-date/latitude CMD-redraw null; LS-B; LS-C), follow.py (era split, rounding, size-scaled), prereg.md (+3 addenda)
 - **Open / unexplained:** DPD (H36.1) data access; HMI objective patches (H36.2); actual grouping rules; RGO shell nests vs displaced merges; whether 1977 change is office rules vs SOON instrument resolution vs solar era.
-- **Related:** E131,E130,E133,E127,E128,E129,E134,E125,E112,E113,E079,E106,E107, E136 (added E136), E137 (added E137), E138 (added E138), E140 (added E140)
+- **Related:** E131,E130,E133,E127,E128,E129,E134,E125,E112,E113,E079,E106,E107, E136 (added E136), E137 (added E137), E138 (added E138), E140 (added E140), E141 (added E141)
 
 ### E136 | 2026-12-11 | T36, T35, T35.a
 - **Subject:** H36.1 test: Debrecen DPD vs USAF/NOAA new-sunspot-group exclusion core on identical days (1977–2016); suffix-stripped control; era halves; renumbering diagnostic; long shots: Atlantic TC genesis core pre-satellite (1900–1965) vs satellite era; RGO 6–10° shell as nest births
@@ -1840,7 +1840,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL SELECT (catalog-set core on identical days; renumbering; raw-vs-conditional null)
 - **Methods / data on box:** notes/cycle98: gDPD1977–2016.txt (group lines: id, Up, Wp, U, W, B, L, LCM), dpd.py (prep/analyse engine for any catalog arrays; matched days; suffix strip), diag.py (core-birth timing/id diagnostics), ls2.py (reuses cycle88 knox()), ls3.py (recent-decay proximity with same-date null), prereg.md. Fetch: httpFetch with Range header in 250,000-byte chunks (new host honours Range).
 - **Open / unexplained:** NOAA practice change ~1997; DPD merge rule vs NOAA-number dependence; shell position vs merge radius (H36.4); instrument vs rules.
-- **Related:** E135,E131,E130,E126,E127,E133,E134,E128,E129, E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140)
+- **Related:** E135,E131,E130,E126,E127,E133,E134,E128,E129, E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141)
 
 ### E137 | 2026-12-11 | T36, T37, T35, T35.a, T33
 - **Subject:** documented report-merging rule (SPC hail, 16 km/15 min within county, Grenier & Halmstead 1986) as a test of "core = designation fingerprint"; tornado catalog core audit; T36 follow-ups H36.3 (renumbering), H36.4 (1° shell position), LS-B (abrupt NOAA step), LS-C (DPD absorption)
@@ -1848,7 +1848,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL UNITS (documented designation rule -> dated core; resolution/tie artefact; exact permutation expectation)
 - **Methods / data on box:** notes/cycle99: prereg.md (+addendum 1), s1.py (1° bin sunspot engine for RGO/NOAA/DPD, per-birth records in s1.pkl), s2.py (LS-B fits, LS-C, 0–1° diagnostics), torn.csv + s3_tornado.py (ordered pair end->start, within-date time permutation), s4_ties.py, hail.zip + s5_hail.py (date+state+county groups, exact expectation), s6_hail_yearly.py
 - **Open / unexplained:** what ended the hail rule ~1996; wind catalog replication; staggered onset; 1950–72 tornado same-minute duplicates; NOAA 0–1° double listings (H36.5).
-- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140)
+- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141)
 
 ### E138 | 2026-12-11 | T37, T38, T33, T15, T36, T35.b
 - **Subject:** H37.1 wind-catalog replication of the SPC 16 km/15 min merge-rule core; minute-rounding check; H37.2 state onset; ComCat/PDL association rule (16 s, ~100 km, cross-source only) as a designation fingerprint (LS2); held-out duplicate-shell test H38.1 (1975–1999); LS3 near-simultaneous big-event pairs; order (smaller-first) control
@@ -1856,7 +1856,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL CLUSTER (documented merge rule replicated in second catalog; duplicate shell outside association radius; ramped vs stepped edges; detection-order asymmetry)
 - **Methods / data on box:** notes/cycle100: prereg.md (+2 addenda), wind.zip, s1_wind.py (generic SPC engine; argv zip [ls1]), s2_comcat.py (ComCat pair engine), fetch_comcat.sh, glob_/old_/ci_YYYY.csv, s3–s8 post hoc/held-out scripts with .out files, s2.pkl
 - **Open / unexplained:** 1996 end of SPC rule; partial 1989–95; exact edge position of duplicate shell (10-km bins); sub-event vs masking for big-event pairs; order asymmetry vs lag and Δm; impact on E121/E074–E076 (expected negligible).
-- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140)
+- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141)
 
 ### E139 | 2026-12-12 | T38, T37, T33, T15, T35.b
 - **Subject:** full follow-up of E138 survivors: H38.1 edge position of ComCat cross-network duplicate shell (10-km bins, 1975–2025), H38.2(b) position of small first events relative to Wells–Coppersmith rupture length, H38.3 magnitude scaling of the smaller-first (masking) timescale out to 1 h incl. S California; long shots LS-B/LS-C 'catalog arrow' (smaller-first) in SPC hail and wind 1996–2023
@@ -1864,7 +1864,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL CLUSTER SPEC (association radius hole vs offset-set peak; opposing order processes masking vs triggering; underspecified registration)
 - **Methods / data on box:** notes/cycle101: prereg.md (+addendum 1), s1.py (vectorised ComCat loader with depth/net and pairs(E,tmax) via k-offset loop; modes P1 P2 P3 LSB), s2_posthoc.py (leaks, ak split), s3_wind.py (LSB on wind), *.out, entry.md; data reused from notes/cycle100 (ComCat CSVs, wind.zip) and notes/cycle99/hail.zip
 - **Open / unexplained:** offsets of associated origins (H38.1′); masking timescale separated from triggering (H38.3′); nature of small first events (H38.2); leak review status (H38.5); hail-specific order asymmetry (H37.4).
-- **Related:** E138,E137,E121,E074,E075,E076,E130,E136,E131,E132,E133,E134, E140 (added E140)
+- **Related:** E138,E137,E121,E074,E075,E076,E130,E136,E131,E132,E133,E134, E140 (added E140), E141 (added E141)
 
 ### E140 | 2026-12-12 | T39 (new), T37, T38, T36, T05, T22
 - **Subject:** NASA/JPL CNEOS fireball catalog (1,074 events; 888 located; 363 with speed + ECEF velocity vector): velocity-split local mean solar time (apex/antapex geometry), radiant-elevation integrity, entry-elevation distribution vs isotropic, impact-energy formula drift, stability of the noon/midnight 2nd harmonic across the late-2017 sensor change; post hoc speed vs vector-norm consistency
@@ -1872,4 +1872,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL SELECT (geometric prediction vs catalog fingerprint; documented sensor change as natural experiment; redundant fields as audit channel; circular harmonics)
 - **Methods / data on box:** notes/cycle102: prereg.md (+addendum 1), fireball_all.json, fireball_velcomp.json (API with vel-comp=true), s1.py (local-time harmonics/Rayleigh, radiant elevation from ECEF, energy-law rounding audit), s2_posthoc.py (speed vs vector norm), s3_era.py (era split, post-2018 tertiles), *.out
 - **Open / unexplained:** does having a listed speed depend on local time (selection, H39.1 follow-up); sign/frame errors in 5 below-horizon records (H39.3); partial revisions behind 8 speed/vector mismatches (H39.2); fast-tertile dawn peak at larger n; Brown 2002 coefficients from memory.
-- **Related:** E137,E138,E139,E135,E136,E130,E131,E095,E080,E044,E053
+- **Related:** E137,E138,E139,E135,E136,E130,E131,E095,E080,E044,E053, E141 (added E141)
+
+### E141 | 2026-12-12 | T39, T35.b, T37, T38, T22, T17
+- **Subject:** full follow-up of H39.1 via CNEOS velocity directions vs Earth's apex (ECEF→ECI by GMST); geometry-preserving azimuth-randomized null; local-time selection of speed-bearing events; long shots: single-component repair of 5 impossible radiants, energy-threshold origin of the noon/midnight harmonic, apex-driven peak altitude, era dependence of apex excess
+- **Key findings (final):** mean cos(motion, apex) slow +0.270, mid +0.199, fast −0.084 (date-shuffle null 0 ± 0.05; wrong GMST sign kills it; season-rotation is NOT a null, keeps +0.219). Azimuth null (site, time, elevation kept): slow +0.109 → excess +0.162 z 4.3; mid +0.113 z 3.1; fast −0.031 z −0.8. Bins 0–13/13–16/16–20/20–25/25+ excess +0.06/+0.20/+0.12/+0.03/−0.18. Eras v<19.6: pre-2018 +0.126, 2018+ +0.145. Speed fraction by local time 0.33/0.38/0.49/0.43 (χ² 12.2). No single flip/permutation repairs ≥4/5 bad radiants. A2 low/high energy 0.27/0.32. Peak alt slow 32.5, fast 35.3 km (P 0.03). Verdicts: F1, F2 inconclusive; F3 criterion not met; LS-A fail; LS-B fail; LS-C, LS-D inconclusive.
+- **Structures:** NULL SELECT SPEC (confound-preserving null; geometric coupling between site/time and direction; frame rotations that cancel; focusing)
+- **Methods / data on box:** notes/cycle103: prereg.md (+addendum 1), s1.py (apex cosine, GMST, Sun longitude, F3, LS-A op search, LS-B, LS-C), s2_controls.py (wrong-sign, date-shuffle, season-rotation), s3_aznull.py (local ENU frame, azimuth-randomized null — reusable for any direction test), s4_era_bins.py, derived.json, *.out, entry.md; data fireball_*.json copied from cycle102
+- **Open / unexplained:** held-out test of H39.1/H39.4; afternoon over-representation of speed solutions (H39.5); uniform-azimuth null assumption; H39.2 archive access; 5 impossible radiants unexplained.
+- **Related:** E140,E134,E137,E138,E139,E135,E136,E095,E080

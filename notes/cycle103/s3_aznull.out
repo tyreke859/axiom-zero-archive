@@ -1,0 +1,6 @@
+slow: real +0.270 | azimuth-randomized null (same place, time, elevation) mean +0.109 sd 0.037 | excess +0.162 z +4.3
+    mean apex downward component at event sites +0.143
+mid: real +0.199 | azimuth-randomized null (same place, time, elevation) mean +0.085 sd 0.036 | excess +0.113 z +3.1
+    mean apex downward component at event sites +0.130
+fast: real -0.084 | azimuth-randomized null (same place, time, elevation) mean -0.053 sd 0.040 | excess -0.031 z -0.8
+    mean apex downward component at event sites -0.075
