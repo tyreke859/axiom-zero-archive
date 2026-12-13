@@ -1,0 +1,6 @@
+SD sin(apex alt) total 0.527, within 6h LT bins (pooled) 0.298, within 2h 0.212
+speed ~ apex (no LT): slope 2.03 km/s per unit sin
+speed ~ LT6 + apex: slope 2.44 SE 1.24
+speed ~ LT2 + apex: slope 1.92 SE 1.65
+N n 439 AM frac 0.393 PM frac 0.467
+S n 449 AM frac 0.315 PM frac 0.450

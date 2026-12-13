@@ -1,0 +1,11 @@
+sanity sun alt>0 share 0.486 | mean sin(apex alt) by 6h LT [np.float64(0.431), np.float64(0.429), np.float64(-0.432), np.float64(-0.446)]
+F1a apex coef -0.391 LR 7.34 P 0.0068
+F1c apex coef at fixed LT bins +0.157 LR 0.37 P 0.54
+  post hoc 2h LT bins: apex coef +0.451 LR 1.54 P 0.22
+F1b PM coef without apex +0.561 (LR 13.13) | with apex +0.753, apex coef +0.217; LR apex|PM 0.71 P 0.4; LR PM|apex 7.47
+F2 twilight speed: AM n 24 median 19.80 | PM n 59 median 16.50 | diff -3.30 MW P 0.00469
+LS-S observed matches 1 [('2023-10-26', 'STA', 30.2)]
+  null mean 1.181, P(null>=obs) 0.6050, n speed-vector events 363
+LS-D located pairs dt<1h (any distance): [(datetime.datetime(2018, 4, 19, 14, 2, 27), datetime.datetime(2018, 4, 19, 13, 39, 39), 1368, 8202), (datetime.datetime(2010, 3, 8, 22, 44, 41), datetime.datetime(2010, 3, 8, 22, 2, 7), 2554, 13919), (datetime.datetime(2009, 11, 7, 11, 31, 59), datetime.datetime(2009, 11, 7, 10, 41, 38), 3021, 11207)] | <1000 km: 0
+LS-E |dt|<24h: obs 114 null mean 99.2 ratio 1.15 P(null<=obs) 0.944
+LS-E |dt|<6h: obs 24 null mean 24.6 ratio 0.98 P(null<=obs) 0.514
