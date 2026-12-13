@@ -1,0 +1,16 @@
+# Cycle 104 pre-registration — written 2026-12-13T15:48:16Z (UTC) = 2026-12-13 7:48:16 AM PST (from TZ=America/Los_Angeles date), before any count below.
+
+Subject: catalog-side selection in CNEOS fireballs (H39.5: why speed-bearing events favour afternoon) plus a held-out check of H39.1.
+Data: notes/cycle103/fireball_velcomp.json (fetched 2026-12-12) + a fresh API fetch this cycle (held-out = events dated after 2026-10-04 03:14:45, the newest in the old file, or not present in it).
+Seen before registering: only the first ~5 rows of the JSON while inspecting the format (they include alt values 26.9, 37.0, 70.0, 38.0, 33.6, 37.0, 30.0) — relevant to LS4, noted for honesty.
+
+- HO (held-out H39.1/H39.4): if >= 5 new events with velocity vectors in 13–20 km/s exist, mean azimuth excess over s3_aznull-type null > 0. With fewer, report "insufficient".
+- LS1 ("office hours", bold, probably wrong): having a listed speed depends on the event's UT clock or weekday (an analyst schedule), not local solar time. Model: logistic, has_speed ~ era(2018 split) + 8 longitude sectors; add UT harmonics k=1,2 (4 df). PASS if LR P < 0.01 for UT terms AND weekday-minus-weekend speed fraction >= 0.05 with P < 0.05; FAIL if UT LR P > 0.2 and weekday effect < 0.03; else INCONCLUSIVE.
+- LS2 (geometry/coverage reading of H39.5): the local-time effect is explained by longitude (sensor coverage). Model: has_speed ~ era + 8 lon sectors, then add 4 local-time bins (3 df). PASS if LR P > 0.05; FAIL if LR P < 0.01; else INCONCLUSIVE.
+- LS3 (moonlight, bold): if optical background limits the sensors at night, for night events (Sun altitude < -12 deg at site): (a) speed fraction at lunar illumination > 0.75 is lower than at < 0.25 by >= 0.08; (b) median radiated energy higher at >0.75 than <0.25 by >= 20%; (c) count of night events with illum > 0.75 is >= 15% lower than with illum < 0.25. PASS if at least 2 of 3 hold with day events (Sun alt > +12) showing no such (a)/(b) difference (|diff| < half); FAIL if none hold; else INCONCLUSIVE.
+- LS4 (default-value fingerprint, bold): altitudes of events lacking a speed are more often whole kilometres ('x.0') than altitudes of speed-bearing events. PASS if share x.0 (no-speed, altitude listed) >= 2x share (speed) and Fisher P < 0.01; FAIL if ratio <= 1.2; else INCONCLUSIVE. Uniform-digit expectation 0.10.
+
+## Addendum 1 — written 15:50:06Z UTC = 7:50:06 AM PST (Dec 13), after HO, LS1–LS4 results (s1.out), before the tests below
+Seen: LS2 failed (local time survives longitude; UT adds nothing given LT); 6-h LT fractions 0.33/0.38/0.50/0.43 (PM > AM both in day and night halves).
+- LS5 (orbit-driven selection, a reading that makes H39.5 a consequence of H39.1): if speed solutions favour slow/long-lasting events and slow events arrive on the afternoon/evening (antapex-facing... trailing) side, then at matched Sun altitude the PM-side speed fraction exceeds the AM side. Test: 4 Sun-altitude bands (< -30, -30..0, 0..30, > 30 deg); PASS if PM−AM > 0 in >= 3/4 bands AND a stratified logistic (band + era + lon sector + log10 energy) gives PM coefficient > 0 with LR P < 0.05; FAIL if PM−AM <= 0 in >= 2 bands or LR P > 0.3; else INCONCLUSIVE.
+- Post hoc (not registered): log energy as a predictor of having a speed; altitude decimal-digit distribution and the '37.0' value by year.

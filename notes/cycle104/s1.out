@@ -1,0 +1,37 @@
+HO: records in fresh fetch not in 2026-12-12 file: 0 | count 1074 | newest 2026-10-04 03:14:45
+LS1 UT harmonics LR 1.22 df4 P 0.8752
+LS2 local-time bins after lon+era LR 14.7 df3 P 0.0021
+  UT given LT bins LR 1.49 P 0.8282 | LT given UT LR 14.98 P 0.0018
+  lon sectors given era LR 34.6 df7 P 1e-05
+   sector -180 n 110 frac 0.364
+   sector -135 n 106 frac 0.321
+   sector -90 n 109 frac 0.275
+   sector -45 n 118 frac 0.424
+   sector 0 n 105 frac 0.505
+   sector 45 n 105 frac 0.514
+   sector 90 n 120 frac 0.475
+   sector 135 n 115 frac 0.391
+   LT bin 0 n 210 frac 0.333
+   LT bin 6 n 219 frac 0.379
+   LT bin 12 n 206 frac 0.495
+   LT bin 18 n 253 frac 0.427
+LS1 weekday frac 0.392 n 653 weekend 0.455 n 235 diff -0.063 Fisher P 0.104
+   UT bin 0 n 231 frac 0.407
+   UT bin 6 n 221 frac 0.385
+   UT bin 12 n 225 frac 0.444
+   UT bin 18 n 211 frac 0.398
+sanity: illum mean all events 0.504 (expect ~0.5); sunalt>0 share 0.486
+LS3 night: n hi 148 lo 137 ratio 1.080 | speed frac hi 0.338 lo 0.372 diff -0.034 | median E hi 5.62 lo 4.90 ratio 1.15 MW P 0.874
+LS3 day: n hi 129 lo 121 ratio 1.066 | speed frac hi 0.457 lo 0.380 diff +0.077 | median E hi 7.68 lo 6.80 ratio 1.13 MW P 0.189
+   time share illum>0.75 0.333 <0.25 0.334
+   all 1074: hi 365 lo 374
+LS4 no-speed: alt listed 242 x.0 131 share 0.541
+LS4 speed: alt listed 360 x.0 125 share 0.347
+   Fisher P 3.4739729885962747e-06
+   alt missing among located: no-speed 283 speed 3
+   era (1988, 2018) speed=False n 155 x.0 share 0.497
+   era (1988, 2018) speed=True n 161 x.0 share 0.292
+   era (2018, 2030) speed=False n 87 x.0 share 0.621
+   era (2018, 2030) speed=True n 199 x.0 share 0.392
+   top no-speed alt values [('37.0', 23), ('32.0', 9), ('40.7', 8), ('31.5', 7), ('50.0', 7), ('33.0', 6), ('35.2', 6), ('33.3', 6)]
+   top speed alt values [('37.0', 15), ('31.5', 10), ('38.0', 9), ('33.3', 9), ('36.0', 7), ('26.0', 7), ('35.0', 6), ('29.6', 6)]
