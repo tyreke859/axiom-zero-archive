@@ -1,0 +1,16 @@
+W marginal PM diff median 0.0492
+   none    z_obs med +7.33 z_inj med +7.36 r med +0.99 IQR +0.97..+1.02 frac r>=0.5 1.00
+   coarse  z_obs med +7.62 z_inj med +7.58 r med +0.99 IQR +0.96..+1.04 frac r>=0.5 1.00
+   medium  z_obs med +7.72 z_inj med +7.72 r med +1.00 IQR +0.94..+1.07 frac r>=0.5 1.00
+   fine    z_obs med +7.30 z_inj med +7.39 r med +1.00 IQR +0.90..+1.12 frac r>=0.5 1.00
+C1 marginal PM diff median 0.1099
+   none    z_obs med +17.12 z_inj med +17.04 r med +1.00 IQR +0.99..+1.01 frac r>=0.5 1.00
+   coarse  z_obs med +12.91 z_inj med +17.08 r med +0.77 IQR +0.66..+0.86 frac r>=0.5 0.95
+   medium  z_obs med +6.41 z_inj med +16.81 r med +0.38 IQR +0.33..+0.44 frac r>=0.5 0.11
+   fine    z_obs med +0.18 z_inj med +16.79 r med +0.01 IQR -0.03..+0.04 frac r>=0.5 0.00
+C2 marginal PM diff median 0.0711
+   none    z_obs med +11.09 z_inj med +11.07 r med +1.00 IQR +0.98..+1.02 frac r>=0.5 1.00
+   coarse  z_obs med +11.21 z_inj med +11.24 r med +1.01 IQR +0.97..+1.04 frac r>=0.5 1.00
+   medium  z_obs med +10.31 z_inj med +11.36 r med +0.92 IQR +0.88..+0.97 frac r>=0.5 1.00
+   fine    z_obs med +0.06 z_inj med +10.72 r med +0.01 IQR -0.07..+0.07 frac r>=0.5 0.00
+F1 verdict input: W frac r_fine>=0.5 1.0 | C1 frac r_fine<0.5 1.0 | C2 1.0

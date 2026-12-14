@@ -1,0 +1,12 @@
+LS4 n species matched 638 of 638 | orders 24 families 103 genera 377
+   pooled OLS slope 0.7087
+   within-order  (range>=0.0) slope 0.6988 ± 0.0094  n 634 strata 20
+   within-order  (range>=0.3) slope 0.6988 ± 0.0094  n 631 strata 19
+   within-family (range>=0.0) slope 0.7109 ± 0.0128  n 600 strata 65
+   within-family (range>=0.3) slope 0.7108 ± 0.0129  n 578 strata 56
+   within-genus  (range>=0.0) slope 0.7015 ± 0.0312  n 366 strata 105
+   within-genus  (range>=0.3) slope 0.7051 ± 0.0357  n 222 strata 49
+   genera with log-mass range 0.3-0.6: slope 0.7210 ± 0.0476 n 122 genera 30
+   genera with log-mass range 0.6-9: slope 0.6964 ± 0.0532 n 100 genera 19
+   genus-resampled bootstrap within-genus slope 2.5/50/97.5% [0.587 0.71  0.805]
+F2 stratified/marginal ratio (finest) 1.018 event-bootstrap 2.5/50/97.5% [0.617 1.095 2.12 ]

@@ -1012,7 +1012,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC HETERO
 - **Methods / data on box:** pgls4.py. Verified present: `notes/session_kleiber/`: pgls4.py
 - **Open / unexplained:** none recorded
-- **Related:** E034; same thread: E029, E030, E031, E032, E034, E035, E036, E037, E038, E041, E042; cited by: E031, E034
+- **Related:** E034; same thread: E029, E030, E031, E032, E034, E035, E036, E037, E038, E041, E042; cited by: E031, E034, E146 (added E146)
 
 ### E034 | 2026-11-01 | T06
 - **Subject:** T06 joint PGLS test
@@ -1020,7 +1020,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC HETERO
 - **Methods / data on box:** (none stored).
 - **Open / unexplained:** none recorded
-- **Related:** E033,E035; same thread: E029, E030, E031, E032, E033, E035, E036, E037, E038, E041, E042; cited by: E033, E035
+- **Related:** E033,E035; same thread: E029, E030, E031, E032, E033, E035, E036, E037, E038, E041, E042; cited by: E033, E035, E146 (added E146)
 
 ### E035 | 2026-11-01 | T06
 - **Subject:** T06 order-specific λ,σ²
@@ -1028,7 +1028,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC HETERO
 - **Methods / data on box:** (none stored).
 - **Open / unexplained:** Other variance models (OU).
-- **Related:** E034,E038; same thread: E029, E030, E031, E032, E033, E034, E036, E037, E038, E041, E042; cited by: E034, E036, E038
+- **Related:** E034,E038; same thread: E029, E030, E031, E032, E033, E034, E036, E037, E038, E041, E042; cited by: E034, E036, E038, E146 (added E146)
 
 ### E036 | 2026-11-01 | T06
 - **Subject:** T06 Eulipotyphla audit
@@ -1052,7 +1052,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** HETERO SPEC
 - **Methods / data on box:** (none).
 - **Open / unexplained:** none recorded
-- **Related:** E035; same thread: E029, E030, E031, E032, E033, E034, E035, E036, E037, E041, E042; cited by: E029, E035
+- **Related:** E035; same thread: E029, E030, E031, E032, E033, E034, E035, E036, E037, E041, E042; cited by: E029, E035, E146 (added E146)
 
 ### E039 | 2026-11-01 | T08, T01, T02, T06
 - **Subject:** T08 aptamer codons vs reassignment in NCBI variant codes
@@ -1076,7 +1076,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL HETERO
 - **Methods / data on box:** bas_mammals_used.csv; session_yarus/t06_small_orders.py. Verified present: `notes/session_kleiber/`: bas_mammals_used.csv; `notes/session_yarus/`: t06_small_orders.py
 - **Open / unexplained:** none recorded
-- **Related:** E042; same thread: E029, E030, E031, E032, E033, E034, E035, E036, E037, E038, E042; cited by: E042
+- **Related:** E042; same thread: E029, E030, E031, E032, E033, E034, E035, E036, E037, E038, E042; cited by: E042, E146 (added E146)
 
 ### E042 | 2026-11-01 | T06
 - **Subject:** T06 small orders under shared-λ PGLS
@@ -1084,7 +1084,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** HETERO SPEC
 - **Methods / data on box:** pgls6.py, pgls_small.py. Verified present: `notes/session_kleiber/`: pgls6.py; `notes/session_yarus/`: pgls_small.py
 - **Open / unexplained:** Afrosoricida measurement conditions (H6.10).
-- **Related:** E041; same thread: E029, E030, E031, E032, E033, E034, E035, E036, E037, E038, E041; cited by: E041
+- **Related:** E041; same thread: E029, E030, E031, E032, E033, E034, E035, E036, E037, E038, E041; cited by: E041, E146 (added E146)
 
 ### E043 | 2026-11-02 | T10, T01, T02, T06, T08
 - **Subject:** T10 prime gaps up to 1e9: Cramér vs Hardy-Littlewood
@@ -1792,7 +1792,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL UNITS SELECT SPEC (resolution-mismatched null; designation-vs-physics; definition dependence)
 - **Methods / data on box:** notes/cycle92: prereg.md (2 addenda + LS-3), s1c.py (HURDAT2 parser → na_gen.csv/ep_gen.csv; on-grid season-swap null), s2c.py (season-block bootstrap of lag shape), s3.py (IBTrACS SH regional-agency genesis → sh_gen.csv), s3c.py (office-pair split, distance split), ls3.py; biased versions s1.py/s2.py/s3b.py kept for the record
 - **Open / unexplained:** SH regional vs JTWC disagreement for the same storms; pre-1988 timing quality; 1–3 d deficit in both NA–EP eras (H35.8); older threads not audited for continuous-shift nulls on gridded data.
-- **Related:** E129,E126,E127,E128,E125,E121,E118, E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E143 (added E143), E144 (added E144), E145 (added E145)
+- **Related:** E129,E126,E127,E128,E125,E121,E118, E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E143 (added E143), E144 (added E144), E145 (added E145), E146 (added E146)
 
 ### E131 | 2026-12-09 | T35, T35.b, T25, T34
 - **Subject:** H35.8 replication (Tokyo WP vs NHC NA/EP 1–3 d cross-basin deficit); long shot 'tropical-wave relay' (signed NA→EP lag); wave-exhaustion vs suppression (C2); era halves (C3); pre-1988 EP timing quality via within-basin Knox; audit of continuous nulls on gridded data across archive
@@ -1880,7 +1880,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL SELECT SPEC (confound-preserving null; geometric coupling between site/time and direction; frame rotations that cancel; focusing)
 - **Methods / data on box:** notes/cycle103: prereg.md (+addendum 1), s1.py (apex cosine, GMST, Sun longitude, F3, LS-A op search, LS-B, LS-C), s2_controls.py (wrong-sign, date-shuffle, season-rotation), s3_aznull.py (local ENU frame, azimuth-randomized null — reusable for any direction test), s4_era_bins.py, derived.json, *.out, entry.md; data fireball_*.json copied from cycle102
 - **Open / unexplained:** held-out test of H39.1/H39.4; afternoon over-representation of speed solutions (H39.5); uniform-azimuth null assumption; H39.2 archive access; 5 impossible radiants unexplained.
-- **Related:** E140,E134,E137,E138,E139,E135,E136,E095,E080, E142 (added E142), E143 (added E143), E144 (added E144)
+- **Related:** E140,E134,E137,E138,E139,E135,E136,E095,E080, E142 (added E142), E143 (added E143), E144 (added E144), E146 (added E146)
 
 
 ### E142 | 2026-12-13 | T39, T36, T37, T38, T35.b
@@ -1889,7 +1889,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL UNITS (selection tied to event property; maker-fingerprint test negative; value heaping)
 - **Methods / data on box:** notes/cycle104: prereg.md (+addendum 1), fireball_velcomp_new.json, s1.py (IRLS logistic LR tests, Sun altitude, lunar illumination, altitude digit audit), s2_ls5.py (Sun-altitude-stratified AM/PM), *.out; venv /workspace/axiom-zero/.venv (numpy, scipy) recreated
 - **Open / unexplained:** mechanism of PM excess (duration vs viewing geometry); evening vs morning twilight 0.62 vs 0.32; sensor longitudes; two-decimal altitudes (H39.6); held-out H39.1/H39.4.
-- **Related:** E141,E140,E135,E136,E137,E138,E139,E134, E143 (added E143), E144 (added E144), E145 (added E145)
+- **Related:** E141,E140,E135,E136,E137,E138,E139,E134, E143 (added E143), E144 (added E144), E145 (added E145), E146 (added E146)
 
 
 ### E143 | 2026-12-13 | T39, T38, T37, T36
@@ -1898,7 +1898,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (mediation test; confound-preserving Sun-centred null; transferred designation tests negative)
 - **Methods / data on box:** notes/cycle105: prereg.md, fireball_velcomp.json, cal2026.pdf/.txt (IMO Table 5), s1.py (apex altitude, logistic LR, twilight speeds, shower matcher with Sun-centred null, duplicate pairs, Δt pair null), s2_posthoc.py (power check), *.out
 - **Open / unexplained:** cause of PM selection (H39.7 terminator viewing geometry); A&A 2025 CNEOS error-dependency paper unread; 2023-10-26 STA candidate.
-- **Related:** E142,E141,E140,E138,E139,E135,E136,E137,E134,E130, E144 (added E144), E145 (added E145)
+- **Related:** E142,E141,E140,E138,E139,E135,E136,E137,E134,E130, E144 (added E144), E145 (added E145), E146 (added E146)
 
 
 ### E144 | 2026-12-13 | T39, T40 (new), T38, T36, T37, T22
@@ -1907,7 +1907,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL UNITS (era/format confound = Simpson structure; staged reporting history; geometric anisotropy of ECEF components; local-time vs office-time discrimination)
 - **Methods / data on box:** notes/cycle106: prereg.md (+addenda 1–2), fireball_velcomp.json, arxiv2508.01454.pdf + paper.txt, s1.py (LS1–LS5; reuses cycle104 loader), s2_posthoc.py, s3_digits.out, s4_changepoint.py (single-step binomial change-point, reusable for any catalog field), s5_era2012.py, s6_comcat.py (ComCat magType vs UT/LT harmonics), s7_comcat_posthoc.py (per-year signs, crude declustering), s8_ls5_posthoc.py (radiant dec and ecliptic latitude), *.out; global-land-mask installed in .venv
 - **Open / unexplained:** mechanism of CNEOS PM excess (H39.7 terminator, H39.8 duration); why fields changed in 2005/2009/2012; ComCat LT effect vs clustering (T40, cf. E095); third catalog for H40.1.
-- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145)
+- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146)
 
 ### E145 | 2026-12-14 | T40, T41 (new), T39, T38, T33, T22, T37
 - **Subject:** T40 survivor follow-up: ComCat local-time dependence of Mw assignment with GK declustering and fine controls; mechanism long shots (detection artefact, land/ocean station noise, GCMT inclusion, Denver office clock); bold long shot on solar-time modulation of focal-mechanism mix (GCMT 1976–2020)
@@ -1915,4 +1915,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL CLUSTER (composition/Simpson; clustering inflation of periodic signals; provenance overlap between catalogs)
 - **Methods / data on box:** notes/cycle107: prereg.md (+addendum 1), load.py (GK on cycle100 ComCat files), arrays.npz, s2_models.py (cell-FE logistic LR tests), s3_gcmt.py (ComCat–GCMT matching), gcmt_hit.npy, jan76_dec20.ndk (GCMT 1976–2020), s4_posthoc.py (magSource), s5_era.py, s6_concentration.py, s7_strata.py (within-strata permutation), s9_power.py / s9b_power_scaled.py (injected-pattern power check), s8_ls5_mech.py (GCMT ndk parser incl. T/N/P plunges, Mw, GK on GCMT), *.out
 - **Open / unexplained:** why the 2007–13 and 2021–23 morning deficits; residual aftershocks vs processing (H40.4/H40.5); possible LT bias of mb; third catalog outside moment-tensor chain.
-- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080
+- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080, E146 (added E146)
+
+### E146 | 2026-12-14 | T41, T39, T06, T40
+- **Subject:** validation of the T41 strata-fineness diagnostic (observed within-stratum z ÷ z under injected marginal effect) in simulated nested-strata catalogs; application to the CNEOS PM excess of velocity solutions; long shots: peak altitude as mediator of the PM excess (H39.8), compositional fall of the mammal BMR exponent at finer taxonomic strata
+- **Key findings (final):** F1 sim (N 20,000; 5/50/500 strata; 100 worlds each): finest r W 1.00 (IQR 0.90–1.12), C1 0.01, C2 0.01 (C1 coarse 0.77, medium 0.38; C2 medium 0.92); small-N (888/60 strata) W 0.99, C 0.01. CNEOS (888 located; PM 0.458/AM 0.357, z 3.05): r era 1.06, ×sector 1.07, ×E tertile 1.18, ×|lat| 1.14 (power 0.82); stratified/marginal ratio 1.02, bootstrap 95% 0.62–2.12. LS3 (578, 2005+ with alt): alt coef −0.0447 ± 0.0092/km (P≈3e-7), speed share <25/25–32/32–40/≥40 km 0.804/0.724/0.612/0.447; PM coef 0.809 → 0.727 (10% shrink); heaped-alt PM +1.04 ± 0.32 vs non-heaped +0.35 ± 0.33 (post hoc). LS4 (638 spp., 24 orders/103 families/377 genera): pooled 0.7087, within-order 0.6988 ± 0.0094, family 0.7109 ± 0.0128, genus 0.7015 ± 0.0312 (bootstrap 0.587–0.805); dilution check 0.721 (range 0.3–0.6) vs 0.696 (≥0.6). Verdicts: F1 pass, F2 pass (point estimate), LS3 fail, LS4 fail (weak).
+- **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
+- **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
+- **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080

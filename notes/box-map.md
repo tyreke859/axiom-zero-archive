@@ -15,3 +15,4 @@ Default assumptions (each a possible lever: drop it and see what the data look l
 
 Known cracks (examples, not proofs): quantum mechanics strains 1, 6, 7; heavy-tailed systems (earthquakes, markets, city sizes) strain 5.
 Open: this list was itself produced with human-derived concepts, so it maps only the box that can be seen from inside it.
+- notes/cycle108/ (E146, 2026-12-14): s1_sim.py T41 strata-fineness diagnostic (zstat/zinj, nested-strata worlds); s2_cneos.py CNEOS F2/LS3; s3_kleiber_boot.py taxonomic FE slopes + ratio bootstrap; s4_alt_posthoc.py; fireball_velcomp.json (2026-12-14 fetch).

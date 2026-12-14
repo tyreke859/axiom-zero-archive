@@ -1,0 +1,16 @@
+located 888
+marginal PM-AM speed frac 0.1009 PM 0.458 AM 0.357
+F2 none                     strata    1 informative    1 z_obs +3.05 z_inj med +3.05 power 0.85 r +1.00  r-band(10-90% of inj) +0.70..+1.71
+F2 era                      strata    4 informative    4 z_obs +3.57 z_inj med +3.35 power 0.93 r +1.06  r-band(10-90% of inj) +0.77..+1.68
+F2 era x sector             strata   32 informative   26 z_obs +3.55 z_inj med +3.32 power 0.91 r +1.07  r-band(10-90% of inj) +0.78..+1.71
+F2 era x sector x Etert     strata   96 informative   53 z_obs +3.66 z_inj med +3.10 power 0.85 r +1.18  r-band(10-90% of inj) +0.85..+2.16
+F2 era x sec x Et x |lat|   strata  182 informative   73 z_obs +3.25 z_inj med +2.84 power 0.82 r +1.14  r-band(10-90% of inj) +0.80..+2.05
+posthoc small-N sim W: marginal z med 3.43, r med +0.99, frac r>=0.5 1.00, frac r>=0.7 1.00, frac r<=0.3 0.00
+posthoc small-N sim C: marginal z med 4.19, r med +0.01, frac r>=0.5 0.00, frac r>=0.7 0.00, frac r<=0.3 0.91
+LS3 n with altitude 2005+ 578 speed frac 0.611
+LS3 PM coef without alt +0.809±0.191; with alt +0.727±0.196; shrink 10%; alt coef -0.0447/km ±0.0092, LR 26.04 P 0.0000
+   alt 0-25 km n 46 speed frac 0.804 PM share 0.478
+   alt 25-32 km n 152 speed frac 0.724 PM share 0.671
+   alt 32-40 km n 219 speed frac 0.612 PM share 0.484
+   alt 40-100 km n 161 speed frac 0.447 PM share 0.429
+   median alt PM 33.3 AM 36.3
