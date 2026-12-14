@@ -1,0 +1,13 @@
+  ut=np.array([(x%86400)/3600 for x in TS]); lt=(ut+LO/15)%24; yr=np.array([dt.datetime.utcfromtimestamp(x).year for x in TS])
+parsed 56794 Mw range 4.30-9.08
+selected 13369 thrust 0.392 normal 0.144 strike-slip 0.325
+LT: LR(h1+h2) 2.5 P 0.644 | 12-h share of LR 0.17
+UT (control): LR(h1+h2) 1.7 P 0.798 | 12-h share of LR 0.48
+   LT  0h n  1677 thrust 0.391
+   LT  3h n  1705 thrust 0.390
+   LT  6h n  1627 thrust 0.382
+   LT  9h n  1685 thrust 0.387
+   LT 12h n  1708 thrust 0.404
+   LT 15h n  1691 thrust 0.386
+   LT 18h n  1633 thrust 0.402
+   LT 21h n  1643 thrust 0.397

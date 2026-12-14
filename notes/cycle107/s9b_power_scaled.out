@@ -1,0 +1,5 @@
+cell x block x mag   injected F1-size pattern: median z -1.28, frac z<-1.96 0.23
+cell x block         injected F1-size pattern: median z -2.14, frac z<-1.96 0.57
+cell                 injected F1-size pattern: median z -2.55, frac z<-1.96 0.72
+cell x year          injected F1-size pattern: median z -1.72, frac z<-1.96 0.37
+block only           injected F1-size pattern: median z -2.59, frac z<-1.96 0.82

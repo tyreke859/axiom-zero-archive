@@ -1,0 +1,20 @@
+  print('GCMT events parsed',len(G), 'first',dt.datetime.utcfromtimestamp(G[0,0]),'last',dt.datetime.utcfromtimestamp(G[-1,0]))
+GCMT events parsed 56796 first 1976-01-01 01:29:39 last 2020-12-31 23:12:35
+registered: us M5.0-5.5 2000-2020: n 26140 matched 0.7168 | LT|UT LR 8.3 P 0.0805 | UT|LT LR 8.5 P 0.0755 | PM 0.7244 AM 0.7095
+    LT  0h n  3191 match 0.7211
+    LT  3h n  3439 match 0.6993
+    LT  6h n  3316 match 0.7039
+    LT  9h n  3322 match 0.7143
+    LT 12h n  3257 match 0.7255
+    LT 15h n  3151 match 0.7255
+    LT 18h n  3216 match 0.7239
+    LT 21h n  3248 match 0.7226
+secondary: GK declustered: n 11948 matched 0.8031 | LT|UT LR 6.5 P 0.166 | UT|LT LR 7.3 P 0.12 | PM 0.8097 AM 0.7966
+    LT  0h n  1473 match 0.7970
+    LT  3h n  1564 match 0.7890
+    LT  6h n  1488 match 0.7930
+    LT  9h n  1507 match 0.8076
+    LT 12h n  1481 match 0.8184
+    LT 15h n  1421 match 0.8079
+    LT 18h n  1525 match 0.8157
+    LT 21h n  1489 match 0.7965

@@ -1388,7 +1388,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD
 - **Methods / data on box:** notes/cycle42/prep.py. Verified present: `notes/cycle42/`: prep.py
 - **Open / unexplained:** Spontaneous-labor data.
-- **Related:** E095; cited by: E095, E140 (added E140), E141 (added E141), E144 (added E144)
+- **Related:** E095; cited by: E095, E140 (added E140), E141 (added E141), E144 (added E144), E145 (added E145)
 
 ### E081 | 2026-11-20 | T18
 - **Subject:** T18 Earth's rotation and negative leap second
@@ -1508,7 +1508,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD CLUSTER
 - **Methods / data on box:** (inline cluster bootstrap). Verified present: `notes/cycle57/`: bvalue.py, cluster_null.py, fetch.py, phase.py, validate.py
 - **Open / unexplained:** M≥5.0 power; tidal stress per event.
-- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126), E127 (added E127), E140 (added E140), E141 (added E141), E144 (added E144)
+- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126), E127 (added E127), E140 (added E140), E141 (added E141), E144 (added E144), E145 (added E145)
 
 ### E096 | 2026-11-26 | T23, T22, T18, T21, T20
 - **Subject:** T23 Mauna Loa CO2 seasonal amplitude
@@ -1716,7 +1716,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER WINDOW SELECT NULL CHANGE
 - **Methods / data on box:** notes/cycle83: usgs_m7_1900_2026.csv, poisson_tests.py, rates.py, baseline.py. Verified present: `notes/cycle83/`: baseline.py, poisson_tests.py, rates.py, usgs_m7_1900_2026.csv
 - **Open / unexplained:** Power; magType audit (H33.1).
-- **Related:** E074,E095,E122; cited by: E074, E076, E095, E122, E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E132 (added E132), E137 (added E137), E138 (added E138), E139 (added E139)
+- **Related:** E074,E095,E122; cited by: E074, E076, E095, E122, E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E132 (added E132), E137 (added E137), E138 (added E138), E139 (added E139), E145 (added E145)
 
 ### E122 | 2026-12-06 | T34, T18, T20, T25, T27, T30, T32, T33
 - **Subject:** T34 cross-archive 'window-position' (Haar τc) and coupling long shots
@@ -1792,7 +1792,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL UNITS SELECT SPEC (resolution-mismatched null; designation-vs-physics; definition dependence)
 - **Methods / data on box:** notes/cycle92: prereg.md (2 addenda + LS-3), s1c.py (HURDAT2 parser → na_gen.csv/ep_gen.csv; on-grid season-swap null), s2c.py (season-block bootstrap of lag shape), s3.py (IBTrACS SH regional-agency genesis → sh_gen.csv), s3c.py (office-pair split, distance split), ls3.py; biased versions s1.py/s2.py/s3b.py kept for the record
 - **Open / unexplained:** SH regional vs JTWC disagreement for the same storms; pre-1988 timing quality; 1–3 d deficit in both NA–EP eras (H35.8); older threads not audited for continuous-shift nulls on gridded data.
-- **Related:** E129,E126,E127,E128,E125,E121,E118, E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E143 (added E143), E144 (added E144)
+- **Related:** E129,E126,E127,E128,E125,E121,E118, E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E143 (added E143), E144 (added E144), E145 (added E145)
 
 ### E131 | 2026-12-09 | T35, T35.b, T25, T34
 - **Subject:** H35.8 replication (Tokyo WP vs NHC NA/EP 1–3 d cross-basin deficit); long shot 'tropical-wave relay' (signed NA→EP lag); wave-exhaustion vs suppression (C2); era halves (C3); pre-1988 EP timing quality via within-basin Knox; audit of continuous nulls on gridded data across archive
@@ -1848,7 +1848,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL UNITS (documented designation rule -> dated core; resolution/tie artefact; exact permutation expectation)
 - **Methods / data on box:** notes/cycle99: prereg.md (+addendum 1), s1.py (1° bin sunspot engine for RGO/NOAA/DPD, per-birth records in s1.pkl), s2.py (LS-B fits, LS-C, 0–1° diagnostics), torn.csv + s3_tornado.py (ordered pair end->start, within-date time permutation), s4_ties.py, hail.zip + s5_hail.py (date+state+county groups, exact expectation), s6_hail_yearly.py
 - **Open / unexplained:** what ended the hail rule ~1996; wind catalog replication; staggered onset; 1950–72 tornado same-minute duplicates; NOAA 0–1° double listings (H36.5).
-- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144)
+- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145)
 
 ### E138 | 2026-12-11 | T37, T38, T33, T15, T36, T35.b
 - **Subject:** H37.1 wind-catalog replication of the SPC 16 km/15 min merge-rule core; minute-rounding check; H37.2 state onset; ComCat/PDL association rule (16 s, ~100 km, cross-source only) as a designation fingerprint (LS2); held-out duplicate-shell test H38.1 (1975–1999); LS3 near-simultaneous big-event pairs; order (smaller-first) control
@@ -1856,7 +1856,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL CLUSTER (documented merge rule replicated in second catalog; duplicate shell outside association radius; ramped vs stepped edges; detection-order asymmetry)
 - **Methods / data on box:** notes/cycle100: prereg.md (+2 addenda), wind.zip, s1_wind.py (generic SPC engine; argv zip [ls1]), s2_comcat.py (ComCat pair engine), fetch_comcat.sh, glob_/old_/ci_YYYY.csv, s3–s8 post hoc/held-out scripts with .out files, s2.pkl
 - **Open / unexplained:** 1996 end of SPC rule; partial 1989–95; exact edge position of duplicate shell (10-km bins); sub-event vs masking for big-event pairs; order asymmetry vs lag and Δm; impact on E121/E074–E076 (expected negligible).
-- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144)
+- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145)
 
 ### E139 | 2026-12-12 | T38, T37, T33, T15, T35.b
 - **Subject:** full follow-up of E138 survivors: H38.1 edge position of ComCat cross-network duplicate shell (10-km bins, 1975–2025), H38.2(b) position of small first events relative to Wells–Coppersmith rupture length, H38.3 magnitude scaling of the smaller-first (masking) timescale out to 1 h incl. S California; long shots LS-B/LS-C 'catalog arrow' (smaller-first) in SPC hail and wind 1996–2023
@@ -1889,7 +1889,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL UNITS (selection tied to event property; maker-fingerprint test negative; value heaping)
 - **Methods / data on box:** notes/cycle104: prereg.md (+addendum 1), fireball_velcomp_new.json, s1.py (IRLS logistic LR tests, Sun altitude, lunar illumination, altitude digit audit), s2_ls5.py (Sun-altitude-stratified AM/PM), *.out; venv /workspace/axiom-zero/.venv (numpy, scipy) recreated
 - **Open / unexplained:** mechanism of PM excess (duration vs viewing geometry); evening vs morning twilight 0.62 vs 0.32; sensor longitudes; two-decimal altitudes (H39.6); held-out H39.1/H39.4.
-- **Related:** E141,E140,E135,E136,E137,E138,E139,E134, E143 (added E143), E144 (added E144)
+- **Related:** E141,E140,E135,E136,E137,E138,E139,E134, E143 (added E143), E144 (added E144), E145 (added E145)
 
 
 ### E143 | 2026-12-13 | T39, T38, T37, T36
@@ -1898,7 +1898,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (mediation test; confound-preserving Sun-centred null; transferred designation tests negative)
 - **Methods / data on box:** notes/cycle105: prereg.md, fireball_velcomp.json, cal2026.pdf/.txt (IMO Table 5), s1.py (apex altitude, logistic LR, twilight speeds, shower matcher with Sun-centred null, duplicate pairs, Δt pair null), s2_posthoc.py (power check), *.out
 - **Open / unexplained:** cause of PM selection (H39.7 terminator viewing geometry); A&A 2025 CNEOS error-dependency paper unread; 2023-10-26 STA candidate.
-- **Related:** E142,E141,E140,E138,E139,E135,E136,E137,E134,E130, E144 (added E144)
+- **Related:** E142,E141,E140,E138,E139,E135,E136,E137,E134,E130, E144 (added E144), E145 (added E145)
 
 
 ### E144 | 2026-12-13 | T39, T40 (new), T38, T36, T37, T22
@@ -1907,4 +1907,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL UNITS (era/format confound = Simpson structure; staged reporting history; geometric anisotropy of ECEF components; local-time vs office-time discrimination)
 - **Methods / data on box:** notes/cycle106: prereg.md (+addenda 1–2), fireball_velcomp.json, arxiv2508.01454.pdf + paper.txt, s1.py (LS1–LS5; reuses cycle104 loader), s2_posthoc.py, s3_digits.out, s4_changepoint.py (single-step binomial change-point, reusable for any catalog field), s5_era2012.py, s6_comcat.py (ComCat magType vs UT/LT harmonics), s7_comcat_posthoc.py (per-year signs, crude declustering), s8_ls5_posthoc.py (radiant dec and ecliptic latitude), *.out; global-land-mask installed in .venv
 - **Open / unexplained:** mechanism of CNEOS PM excess (H39.7 terminator, H39.8 duration); why fields changed in 2005/2009/2012; ComCat LT effect vs clustering (T40, cf. E095); third catalog for H40.1.
-- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080
+- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145)
+
+### E145 | 2026-12-14 | T40, T41 (new), T39, T38, T33, T22, T37
+- **Subject:** T40 survivor follow-up: ComCat local-time dependence of Mw assignment with GK declustering and fine controls; mechanism long shots (detection artefact, land/ocean station noise, GCMT inclusion, Denver office clock); bold long shot on solar-time modulation of focal-mechanism mix (GCMT 1976–2020)
+- **Key findings (final):** ComCat 181,601 events → GK mainshocks 75,510; analysis us 4.5–5.5 n 167,056 (decl 66,487). F1 decl LT|UT LR 13.7 P 0.0084, UT|LT P 0.038, PM−AM +0.0083; 3-h bins 0.179/0.182/0.169/0.182/0.191/0.184/0.186/0.185. Count chi2/df by M band 4.24/2.28/1.05/0.39. M≥5.0 decl P 0.035 (PM−AM +0.022); M<5.0 P 0.12. Land LR 8.9 P 0.063, ocean LR 5.2 P 0.27 (ocean PM−AM +0.016 > land +0.003). GCMT match 0.717, LT|UT P 0.081 (PM 0.724/AM 0.710); us Mw at M5–5.5 sources mwc/gcmt 5,926, mww/us 5,883, mwc/hrv 4,688. Denver|UT P 0.43. Era morning z (decl M5–5.5) +0.15/−2.53/+0.15/−1.87. Strata permutation z (03–09 h): −0.21 (cell×block×mag), −0.81, −1.54 (cell), −0.59, −1.79 (block); scaled-injection expectation −1.28/−2.14/−2.55/−1.72/−2.59. GCMT shallow Mw≥5.3 decl n 13,369, thrust 0.392; LT P 0.64, UT P 0.80. Verdicts: F1 pass; LS-A fail; LS-B fail; LS-C fail (and not independent); LS-D fail; LS-E fail.
+- **Structures:** SELECT NULL CLUSTER (composition/Simpson; clustering inflation of periodic signals; provenance overlap between catalogs)
+- **Methods / data on box:** notes/cycle107: prereg.md (+addendum 1), load.py (GK on cycle100 ComCat files), arrays.npz, s2_models.py (cell-FE logistic LR tests), s3_gcmt.py (ComCat–GCMT matching), gcmt_hit.npy, jan76_dec20.ndk (GCMT 1976–2020), s4_posthoc.py (magSource), s5_era.py, s6_concentration.py, s7_strata.py (within-strata permutation), s9_power.py / s9b_power_scaled.py (injected-pattern power check), s8_ls5_mech.py (GCMT ndk parser incl. T/N/P plunges, Mw, GK on GCMT), *.out
+- **Open / unexplained:** why the 2007–13 and 2021–23 morning deficits; residual aftershocks vs processing (H40.4/H40.5); possible LT bias of mb; third catalog outside moment-tensor chain.
+- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080

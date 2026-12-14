@@ -1,0 +1,24 @@
+== F1
+all (undeclustered, fine controls) n 167056 mw 0.146 cols 229 | LT|UT LR  31.1 P 2.91e-06 | UT|LT LR   7.6 P 0.108 | PM-AM +0.0056
+GK declustered, fine controls      n  66487 mw 0.182 cols 208 | LT|UT LR  13.7 P 0.00838 | UT|LT LR  10.2 P 0.0375 | PM-AM +0.0083
+   LT  0- 3h n  8518 mw 0.1793
+   LT  3- 6h n  8623 mw 0.1816
+   LT  6- 9h n  8369 mw 0.1688
+   LT  9-12h n  8335 mw 0.1820
+   LT 12-15h n  8148 mw 0.1908
+   LT 15-18h n  8019 mw 0.1841
+   LT 18-21h n  8297 mw 0.1855
+   LT 21-24h n  8178 mw 0.1846
+== LS-A
+   M 4.5-4.7: n  28278 LT counts chi2/df 4.24  counts [3711, 3608, 3632, 3559, 3424, 3323, 3517, 3504]
+   M 4.7-5.0: n  23249 LT counts chi2/df 2.28  counts [2948, 3086, 2890, 2868, 2877, 2858, 2902, 2820]
+   M 5.0-5.2: n   8072 LT counts chi2/df 1.05  counts [1021, 1061, 1009, 1045, 961, 990, 997, 988]
+   M 5.2-5.5: n   6888 LT counts chi2/df 0.39  counts [838, 868, 838, 863, 886, 848, 881, 866]
+declustered M>=5.0                 n  14960 mw 0.606 cols 115 | LT|UT LR  10.4 P 0.0346 | UT|LT LR   5.8 P 0.211 | PM-AM +0.0221
+declustered M<5.0                  n  51527 mw 0.059 cols 184 | LT|UT LR   7.3 P 0.122 | UT|LT LR   9.6 P 0.047 | PM-AM +0.0012
+== LS-B
+declustered near land (<=2 deg)    n  42606 mw 0.190 cols 124 | LT|UT LR   8.9 P 0.063 | UT|LT LR  10.2 P 0.0374 | PM-AM +0.0033
+declustered open ocean (>2 deg)    n  23881 mw 0.167 cols 124 | LT|UT LR   5.2 P 0.266 | UT|LT LR   8.6 P 0.0721 | PM-AM +0.0163
+   ratio land/ocean LR 1.71
+== LS-D Denver civil clock vs UT (DST)
+   Denver|UT LR 3.8 P 0.432 | UT|Denver LR 2.4 P 0.667

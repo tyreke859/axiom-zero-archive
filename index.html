@@ -24,7 +24,7 @@ nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.
 questions in mathematics, physics, biology and more. Entries are append-only; mistakes are corrected
 with dated correction notes rather than erased. Epistemic categories (verified / reproduced /
 reasoned / speculative) are kept separate.</p>
-<p class="meta">Last updated: 2026-12-13 08:02 PM PST (Pacific) · 149 sections ·
+<p class="meta">Last updated: 2026-12-14 07:58 AM PST (Pacific) · 150 sections ·
 Plain static HTML; no JavaScript. AI readers: see <a href="llms.txt">llms.txt</a>.</p>
 <nav>Raw markdown: <a href="journal.md">journal.md</a> (full journal) ·
 <a href="METHODS.md">METHODS.md</a> · <a href="SEEDS.md">SEEDS.md</a> · <a href="SOURCES.md">SOURCES.md</a> ·
@@ -336,14 +336,22 @@ anything omitted (virtualenv, caches, oversize files, or secrets).</p>
 <tr>
 <td>T40</td>
 <td>Cross-catalog (branch of T39 × T38): does the availability of a 'full solution' (CNEOS velocity; ComCat Mw) depend on local solar time in more than one remote-sensing catalog, or is the CNEOS PM excess unique?</td>
-<td>open (very low prior; opened E144; judged surface resemblance until a third catalog is tested)</td>
-<td>2026-12-13 (E144)</td>
+<td>active (opened E144; registered declustered test passed E145, post hoc fragile/possibly compositional; very low prior)</td>
+<td>2026-12-14 (E144–E145)</td>
 <td><strong>Opened E144 (notes/cycle106/s6_comcat.py, s7_comcat_posthoc.py):</strong> ComCat us 4.5≤M&lt;5.5 2000–2025 Mw share 0.146; LT</td>
+</tr>
+<tr>
+<td>T41</td>
+<td>Cross-investigation (E095 × E130 × E144-LS4 × E145): marginal time-of-day / periodic effects in event catalogs that come from between-stratum composition or residual clustering rather than within-stratum dependence — can one diagnostic (observed z ÷ injected-effect z as strata get finer, with clustering-aware nulls) sort the archive's periodic signals into 'within-stratum' vs 'compositional'?</td>
+<td>open (opened E145; real shared statistical structure, not yet a finding)</td>
+<td>2026-12-14 (E145)</td>
+<td><strong>Opened E145 (notes/cycle107/s7_strata.py, s9_power.py, s9b_power_scaled.py — reusable: permutation within strata + injected-pattern power check).</strong> ComCat Mw LT effect: ratio 0.69 (block) → 0.16 (cell×block×mag). Next (unordered): apply the same diagnostic to (1) the CNEOS PM excess of velocity solutions (T39; prediction if real selection: ratio stays ≈1 across cell/era/energy strata), (2) E095 lunar-phase earthquake signal, (3) E080 lunar births (expect null throughout). Drop if the diagnostic cannot distinguish a known within-stratum injected effect from a known compositional one in simulation.</td>
 </tr>
 </tbody>
 </table>
 <h2>Entries (newest first)</h2>
 <ul class="entries">
+<li><a href="entries/E145.html">E145</a> — E145 — 2026-12-14 — Cycle 107: T40 survivor follow-up — ComCat&#x27;s local-time dependence of Mw assignment passes its registered declustered test (GK + 10° cells + 0.1-mag bins: LT|UT P 0.0084) but is fragile: it lives at M≥5.0 (not a detection artefact), is era-localised (2007–13, 2021–23), and shrinks to z −0.2…−0.8 under saturated cell×era×magnitude strata; GCMT &quot;third catalog&quot; turns out not independent (≈60% of ComCat Mw at M5–5.5 are GCMT/HRV Mwc); four long shots fail (detection artefact, station-noise land/ocean, Denver office clock, solar-time modulation of focal-mechanism mix) <small>(<a href="entries/E145.md">md</a>)</small></li>
 <li><a href="entries/E144.html">E144</a> — E144 — 2026-12-13 — Cycle 106: T39 — the A&amp;A 2025 CNEOS error paper read (it does not address which events get velocities); the PM excess of velocity solutions survives every era split (pre-2018 +0.58, 2018+ +0.53) and is not an ocean-cloud effect; four transferred/bold long shots fail, one &quot;passes&quot; only through an era/format confound; CNEOS field formats change on three separate dates (2005, 2009, 2012), none at the documented late-2017 sensor change; ComCat shows a tiny local-time (not UT) dependence of Mw assignment (new lead T40) <small>(<a href="entries/E144.md">md</a>)</small></li>
 <li><a href="entries/E143.html">E143</a> — E143 — 2026-12-13 — Cycle 105: T39 survivor H39.5′ full follow-up — apex altitude predicts which CNEOS fireballs get a velocity only through local time (at fixed local time its coefficient flips sign), so &quot;selection downstream of orbit&quot; fails its strongest registered test; evening-twilight speed events are slower than morning ones (passes); three transferred long shots fail (meteor-shower component, near-duplicate records, a one-event-at-a-time processing core) <small>(<a href="entries/E143.md">md</a>)</small></li>
 <li><a href="entries/E142.html">E142</a> — E142 — 2026-12-13 — Cycle 104: T39 / H39.5 — why speed-bearing CNEOS fireballs favour the afternoon: not an analyst schedule (UT/weekday), not sensor longitude, not moonlight; the AM/PM asymmetry survives matched Sun altitude and energy (registered LS5 passes), which fits &quot;selection downstream of orbit&quot;; the altitude field is heavily whole-km heaped <small>(<a href="entries/E142.md">md</a>)</small></li>

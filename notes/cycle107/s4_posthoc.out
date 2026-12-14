@@ -1,0 +1,8 @@
+Mw magType/magSource M5.0-5.5 us (2000-2025): [(('mwc', 'gcmt'), 5926), (('mww', 'us'), 5883), (('mwc', 'hrv'), 4688), (('mwb', 'us'), 690), (('mwr', 'us'), 216), (('mwr', 'nied'), 59), (('mwr', 'guc'), 39), (('mwr', 'pgc'), 37)]
+Mw share | GCMT matched 0.747  unmatched 0.026
+  matched: n 18737 Mw PM 0.7574 AM 0.7371
+  unmatched: n 7403 Mw PM 0.0265 AM 0.0257
+  2000-2006: n 7274 Mw morning(3-9) 0.712 rest 0.710 gcmt morning 0.711 rest 0.708
+  2007-2013: n 10727 Mw morning(3-9) 0.525 rest 0.580 gcmt morning 0.652 rest 0.699
+  2014-2020: n 8139 Mw morning(3-9) 0.359 rest 0.365 gcmt morning 0.757 rest 0.765
+  2021-2025: n 6907 Mw morning(3-9) 0.488 rest 0.491

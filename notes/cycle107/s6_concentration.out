@@ -1,0 +1,11 @@
+observed total morning residual -5.6 events; share from 5 most-negative cells 4.85
+   cell lat -30..-20 lon -180..-170: -10.4
+   cell lat -50..-40 lon -80..-70: -4.4
+   cell lat 50..60 lon 160..170: -4.1
+   cell lat -20..-10 lon 160..170: -4.1
+   cell lat 50..60 lon -180..-170: -4.1
+   cell lat 0..10 lon -90..-80: -4.0
+   cell lat -30..-20 lon -70..-60: -4.0
+   cell lat -10..0 lon 150..160: -3.4
+null total: mean +2.2 sd 25.4; observed z -0.31; P(null<=obs) 0.403
+top5 share under null when null total<0 (n 140): median 1.70
