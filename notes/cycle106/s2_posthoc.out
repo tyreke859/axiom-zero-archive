@@ -1,0 +1,15 @@
+post hoc LS3b binomial P(>=10/13 PM | p=0.579) = 0.1321
+post hoc LS5 actual-elevation azimuth null: mean 0.502 sd 0.040; obs 0.417; z -2.13
+LS4 1988-2004 speed=False n 166 .0 share 0.277
+LS4 1988-2004 speed=True n 7 .0 share 0.286
+LS4 2005-2011 speed=False n 149 .0 share 0.114
+LS4 2005-2011 speed=True n 57 .0 share 0.158
+LS4 2012-2017 speed=False n 95 .0 share 0.042
+LS4 2012-2017 speed=True n 99 .0 share 0.040
+LS4 2018-2026 speed=False n 115 .0 share 0.043
+LS4 2018-2026 speed=True n 200 .0 share 0.040
+no-speed with alt: n 242; P(E.0 | alt x.0) 0.088 (n 113) vs P(E.0 | alt not x.0) 0.101 (n 129); Fisher P 0.828
+no-speed without alt: n 283 E.0 share 0.173
+E.0 events energy median 13.0 vs others 5.5 (no-speed)
+E>=10 share among no-speed .0: 0.556, among no-speed not .0: 0.309
+examples no-speed .0: ['17.0', '3.0', '4.0', '3.0', '2.0', '3.0', '2.0', '2.0', '16.0', '22.0', '2.0', '3.0', '5.0', '18.0', '2.0', '8.0', '2.0', '2.0', '34.0', '9.0', '102.0', '240.0', '119.0', '2.0', '4.0', '10.0', '3.0', '726.0', '144.0', '3.0']

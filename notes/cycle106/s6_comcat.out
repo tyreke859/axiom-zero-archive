@@ -1,0 +1,13 @@
+n 167056
+mw share 0.146
+UT given LT: LR 8.8 P 6.53e-02 | LT given UT: LR 26.8 P 2.23e-05
+UT alone LR 3.4 | LT alone LR 21.3
+  3h bin  0: UT n 20545 mw 0.153 | LT n 21427 mw 0.144
+  3h bin  3: UT n 20156 mw 0.147 | LT n 21658 mw 0.143
+  3h bin  6: UT n 19883 mw 0.150 | LT n 21044 mw 0.139
+  3h bin  9: UT n 20341 mw 0.149 | LT n 20819 mw 0.146
+  3h bin 12: UT n 21383 mw 0.142 | LT n 20634 mw 0.148
+  3h bin 15: UT n 22410 mw 0.139 | LT n 20086 mw 0.148
+  3h bin 18: UT n 22053 mw 0.139 | LT n 20589 mw 0.149
+  3h bin 21: UT n 20285 mw 0.149 | LT n 20799 mw 0.149
+weekday mw 0.146 weekend 0.144

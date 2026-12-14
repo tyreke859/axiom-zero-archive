@@ -1,0 +1,1112 @@
+                                               Astronomy & Astrophysics manuscript no. aa54224-25                                                                                     ©ESO 2025
+                                               September 4, 2025
+
+
+
+
+                                                   Error dependencies in the space-based CNEOS fireball database
+                                                                                  E. Peña-Asensio1 , H. Socas-Navarro2, 3 , and D. Z. Seligman4, 5
+
+                                                     1
+                                                       Department of Aerospace Science and Technology, Politecnico di Milano, Via La Masa 34, 20156 Milano, Italy
+                                                       e-mail: [email redacted], [email redacted]
+                                                     2
+                                                       Instituto de Astrofísica de Canarias, Vía Láctea S/N, 38205 La Laguna, Tenerife, Spain
+                                                     3
+                                                       Departamento de Astrofísica, Universidad de La Laguna, 38205 La Laguna, Tenerife, Spain
+                                                     4
+                                                       NSF Astronomy and Astrophysics Postdoctoral Fellow
+                                                     5
+                                                       Department of Physics and Astronomy, Michigan State University, East Lansing, MI 48824, USA
+arXiv:2508.01454v3 [astro-ph.EP] 27 Aug 2025
+
+
+
+
+                                                     September 4, 2025
+
+                                                                                                                   ABSTRACT
+
+                                                     Context. The CNEOS database offers near-global coverage of fireball events based on U.S. Government sensor detections. The
+                                                     database contributes to investigations of meteoroid impact fluxes. However, the accuracy of these data is not reported.
+                                                     Aims. We aim to evaluate the reliability of CNEOS-derived ephemerides of fireball events given the absence of the underlying data. In
+                                                     particular, we identify conditions leading to larger or smaller orbital uncertainties and analyze the self-consistency of velocity vectors
+                                                     as a proxy for errors.
+                                                     Methods. We analyzed 18 events that have both (i) sufficient satellite information to derive orbits and (ii) ground-based observational
+                                                     counterparts. Specifically, we quantified the uncertainties on these “calibrated events” using the orbital similarity metric, DD . We
+                                                     also examined the geocentric velocity components imbalance at the population level and identified discriminants that can indicate the
+                                                     accuracy of a given event.
+                                                     Results. We identified two distinct groups in the CNEOS database. CNEOS data produces ephemeris determinations with DD < 0.1
+                                                     for fireballs reported either (i) after late 2017 or (ii) with impact energies above 0.45 kt, with 74-78% of events having DD = 0.03±0.02
+                                                     and ∼11% showing DD < 0.008. Our statistical test confirms these two parameters as the only reliable discriminants that, when
+                                                     combined, explain the two accuracy groups. Daylight, the z-velocity component, low altitude, duration, and latitude might also indicate
+                                                     errors, although the limited dataset may obscure correlations. No clear discriminants are identified for more restrictive DD cutoffs. We
+                                                     provide estimates of orbital uncertainties for calibrated events. The hyperbolic fireball subset in the CNEOS database appears as an
+                                                     outlier in the velocity imbalance test.
+                                                     Conclusions. Our results confirm that the fidelity of CNEOS fireball data improved significantly from 2018, likely due to the de-
+                                                     ployment of next-generation space sensors, and show a growing number of high-velocity events. Hyperbolic candidates should be
+                                                     interpreted with caution, as their velocities and inclinations likely reflect measurement errors. Accuracy constraints remain limited by
+                                                     the dataset size, as is evidenced by the lack of statistically significant dependence on duration, preventing strong conclusions from
+                                                     being drawn.
+                                                     Key words. meteoroids – fireballs – space sensors – uncertainties – hyperbolics
+
+
+
+                                               1. Introduction                                                             the CNEOS dataset is invaluable for providing broad statis-
+                                                                                                                           tical insights into the frequency and characteristics of meter-
+                                               The database of bright fireball events hosted by the Center                 sized impactors (Brown et al. 2002; Borovička & Charvát 2009;
+                                               for Near-Earth Object Studies (CNEOS)1 is derived from ob-                  Brown et al. 2013; Farnocchia et al. 2017; Palotai et al. 2019;
+                                               servations made by U.S. Goverment (USG) space-based sen-                    Peña-Asensio et al. 2022; Chow & Brown 2025), the lack of
+                                               sors. These sensors include classified spy satellites originally            transparency regarding the instrumentation and data calibration
+                                               developed under the framework of the Treaty on the Non-                     inhibits its utility for high-precision analyses of individual tar-
+                                               Proliferation (Tagliaferri et al. 1994). These satellites were de-          gets.
+                                               signed to monitor nuclear explosions and therefore provide near-
+                                                                                                                               The first step in studying fireballs is to determine their ap-
+                                               global coverage of the Earth (60-80%) (Brown et al. 2002). As
+                                                                                                                           parent radiant and velocity at the beginning of the atmospheric
+                                               a byproduct of their operations, the USG sensors detect fire-
+                                                                                                                           flight, which are then used to compute the heliocentric or-
+                                               balls in the silicon bandpass. This is in stark contrast to typi-
+                                                                                                                           bit. The apparent radiant is defined as the unit vector paral-
+                                               cal ground-based, fireball-monitoring networks, which are lim-
+                                                                                                                           lel to the fireball’s trajectory as it enters Earth’s atmosphere,
+                                               ited to surveying small atmospheric volumes. For instance, the
+                                                                                                                           but with the opposite sign. An accurate assessment of the ra-
+                                               European Fireball Network (EN) monitors only 0.14% of the
+                                                                                                                           diant and initial velocity has been repeatedly demonstrated to
+                                               Earth’s surface (Borovička et al. 2022b). However, the specifics
+                                                                                                                           be critical for understanding the origin of any given impactor
+                                               of the USG space-based instruments, including their sensitiv-
+                                                                                                                           (Egal et al. 2017; Hajduková et al. 2019; Hajduková & Kornoš
+                                               ity, data processing pipelines, and measurement uncertainties,
+                                                                                                                           2020; Hajdukova et al. 2020; Vida et al. 2020).
+                                               are not publicly disclosed by CNEOS. Consequently, while
+                                                                                                                               Several studies have examined the reliability of the CNEOS
+                                               1
+                                                   https://cneos.jpl.nasa.gov/                                             fireball data, yielding mixed conclusions. Devillepoix et al.
+                                                                                                                                                                             Article number, page 1
+                                                 A&A proofs: manuscript no. aa54224-25
+
+(2019) compared ten fireballs in the CNEOS database that had          component balance analysis. The velocity vectors of Earth im-
+independent measurements and state that they are generally un-        pactors are typically described in a geocentric reference coordi-
+reliable for orbit calculations. Devillepoix et al. (2019) identi-    nate system. The distribution of approach directions of fireballs
+fied extreme deviations in USG estimates compared to ground-          is random and therefore geocentric fireball velocity components
+based values: 28% in velocity for the Romania and Buzzard             should exhibit a Gaussian distribution. Therefore, there should
+Coulee events, and up to 90 degrees in radiant for the Buzzard        not be a preferred direction in geocentric fireball velocity com-
+Coulee and Crawford Bay events. Peña-Asensio et al. (2022)            ponents. The orbit of an impactor with one velocity component
+later identified a typographical error in the 2008 TC3 fireball       significantly higher than its other two would have to align pre-
+data, the correction of which led to a substantial improvement        cisely with that randomly chosen axis (Hajduková et al. 2024).
+in the agreement for that specific event. Peña-Asensio et al.         While such alignments can occur by chance for isolated events, it
+(2024b) concluded, after comparing 17 events with indepen-            is suspicious if they appear repeatedly within a particular group
+dent ground-based measurements, that approximately 65% of             of measurements. For this reason, consistent imbalances in the
+CNEOS fireball measurements are in relative agreement with            velocity components along different axes indicate potential mea-
+ground-based observations. Brown & Borovička (2023) reported         surement errors.
+that radiant position errors frequently exceeded 10◦ for the same          This paper is organized as follows. In Section 2 we outline
+17 events. They also extrapolated velocity uncertainties of up to     the methodology for determining heliocentric orbits using data
+10–15 km/s for high-speed events, based on the assumption that        from the CNEOS database, and introduce the DD criterion as
+velocity uncertainty positively correlates with speed. Finally, us-   a measure of orbital similarity and describe its application to
+ing a statistical approach, CNEOS data were found to be insuf-        CNEOS data. In Section 3 we present our comparative analy-
+ficiently accurate for Hajduková et al. (2024) to determine the       sis of calibrated fireballs and determine effective discriminants
+fireball’s origin. USG energy measurements of fireballs align         to distinguish between low- and high-DD events. In Section 4
+within a factor of two for well-documented events observed by         we introduce a statistical test to analyze the self-consistency of
+GOES satellites (Wisniewski et al. 2024).                             the velocity vectors. In Section 5, we assess the reliability of hy-
+     In this work, we present a comparative analysis of the orbital   perbolic fireballs in the CNEOS database. Finally, in Section 6
+elements for the 18 CNEOS events with independent ground-             we summarize our findings and discuss their implications for the
+based measurements to better constrain the associated uncertain-      study of fireballs and potential interstellar impactors.
+ties. These are the only 18 fireball events to date that have inde-
+pendently determined orbits among the 329 fireballs with veloc-
+ity vector information in the CNEOS database (1007 in total).         2. Orbit determination and error quantification
+We adopt the well-established and standard ecliptic J2000 ref-
+erence frame in order to ensure consistency in our comparisons.       We are primarily motivated to identify conditions under which
+This choice reduces potential errors as the literature exhibits in-   the observations reported in the CNEOS database exhibit reli-
+consistencies in parameter conventions, with multiple definitions     able uncertainties. It appears that CNEOS events fall into two
+often used for the same quantities. For example, some authors         distinct subsets: fireballs with larger and smaller uncertainties.
+do not define azimuth with zero to the north. Velocity may be         In order to quantify the orbital errors, we determine the orbits
+reported as the corrected pre-atmospheric value, at the onset of      (§2.1) and implement an objective criterion that is commonly
+the luminous phase, at the fireball’s energy peak, or as an aver-     used to determine meteor associations or, equivalently, orbit sim-
+age over its atmospheric flight. Similarly, the atmospheric entry     ilarities (§2.2).
+angle is referenced to both the local horizontal and the zenith.
+     The subset of CNEOS calibrated events has been observed          2.1. Computing ephemerides of fireballs from CNEOS data
+in prior work to comprise two distinct populations based on
+their errors. Around three quarters of the events exhibit lower       In this subsection, we describe our methodology to determine
+DD values, while the remaining group has significantly larger         heliocentric orbital elements based on the data provided by
+DD . We performed statistical tests on this set to identify condi-    CNEOS. We first calculate the apparent radiant using the impact
+tions associated with better or worse measurements; we refer to       velocity vector, V. This vector is defined in the Earth-centered,
+these conditions as discriminants for the remainder of this paper.    Earth-fixed (ECEF) coordinate system by CNEOS. In this co-
+For example, impact velocity has been widely regarded in the          ordinate system, the z axis aligns with the Earth’s rotation axis
+literature as a discriminant because higher-velocity events tend      toward the celestial north pole, the x axis lies in the equatorial
+to have larger measurement errors (Brown & Borovička 2023;           plane toward the prime meridian, and the y axis completes the
+Desch & Jackson 2023; Fernando et al. 2024; Hajduková et al.          right-handed system. This frame is amenable to the straightfor-
+2024). Although this assumption is valid for ground-based             ward calculation of parameters that characterize an impactor’s
+observations and likely applicable to space-based systems, it         motion relative to the surface of the Earth. Examples of these
+seems not to be supported by the current CNEOS database               parameters are the atmospheric entry angle (relative to the local
+(Socas-Navarro 2024). To refine these insights, we systemati-         horizontal) and azimuth (measured clockwise from true north).
+cally tested all parameters reported in the CNEOS database to               The apparent atmospheric entry direction was calculated
+identify relationships that explain discrepancies between low-        with two successive linear transformations applied to V =
+and high-DD measurements. Hereinafter, we use the terms               [V x , Vy , Vz ]T , which allowed us to compute the local azimuth
+low-DD and high-DD purely for comparison between the two              and elevation (often called slope). The initial transformation is
+groups—equivalent to referring to lower and higher DD values.         a clockwise (negative) rotation within the xy plane by an angle,
+This approach aims to help researchers assess the reliability of      λe , defining the longitude at maximal fireball energy2 . The next
+events in the database, particularly in cases in which ground-        linear transformation is a clockwise (negative) rotation in the xz
+based observations are unavailable.                                   plane by the colatitude, defined as θe = 90◦ − ϕe , where ϕe is
+     Additionally, we investigate the reliability of hyperbolic
+                                                                      2
+events reported in the CNEOS database based on a velocity                 The longitude of maximal fireball energy is reported by CNEOS.
+
+Article number, page 2
+                                             E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+the energy peak latitude. These two transformations in the above                      Janches et al. 2020; Sergienko et al. 2020b,a; Andrade et al.
+order provide the velocity vector in local coordinates:                               2023; Koten et al. 2023; Peña-Asensio et al. 2023, 2024b,a;
+                                                                                      Humpage & Christou 2024; Shober & Vaubaillon 2024). The
+                                                                            DD involves selecting a threshold or cutoff to balance the
+         cos(−θe ) 0 sin(−θe )  cos(−λe ) − sin(−λe ) 0 V x  certainty of accepting or rejecting association hypotheses, min-
+                                      
+Ve =        0         1       0 · sin(−λe ) cos(−λe ) 0·Vy  . imizing both false positives and missed detections. Drummond
+           − sin(−θe ) 0 cos(−θe )                0          0          1 Vz (1981) originally proposed a threshold of DD = 0.105 to
+                                                                           (1) determine whether two orbits are sufficiently similar to suggest
+                                                                                      a common origin. However, various authors have employed
+     In Eq. 1, the first and second matrices denote the standard different thresholds over time that we itemize in Table 1. We
+rotation matrices about the z axis and y axis by angles θe and λe , emphasize that these thresholds were not designed for pairwise
+respectively. We next calculate the heliocentric orbit of the im- orbit comparison (as we are doing here), but rather for evaluat-
+pactor using the CNEOS provided pre-atmospheric velocity vec- ing the statistical likelihood of association against a background
+tor, which is then corrected for Earth’s rotation and gravitational population.
+effects through the zenith attraction method (Whipple & Jacchia
+1957; Ceplecha 1987). The implementation of this methodol- Table 1: DD thresholds applied in various literature studies to
+ogy is similar to Peña-Asensio et al. (2022) and is described assess the similarity of meteoroid stream member orbits.
+with more details in Peña-Asensio et al. (2021). We calculated
+the ecliptic osculating heliocentric orbital elements by consider-                           Reference                                   cutoff
+ing the Earth’s precise position and distance relative to the Sun.                           Jopek & Bronikowska (2017)                  0.008
+Specifically we calculated the inclination (i), eccentricity (e),                            Brown et al. (2016)                         0.05
+longitude of the ascending node (Ω), perihelion distance (q), and                            Bischoff et al. (2024)                      0.05
+argument of perihelion (ω). These parameters provide utility be-                             Matlovič et al. (2020)                     0.06∗
+cause they (i) characterize individual trajectories and (ii) enable                          Peña-Asensio & Sánchez-Lozano (2024) 0.083
+comparative analyses and specifically identification of potential                            Brown et al. (2010)                         0.1
+relationships between individual trajectories.                                               Le Pichon et al. (2008)                     0.1
+                                                                                             Fu et al. (2005)                            0.1
+                                                                                             Drummond (1981)                             0.105
+2.2. Orbital dissimilarity as a proposed criterion for error
+                                                                                             Wu & Williams (1992)                        0.105
+      quantification
+                                                                                             Williams & Wu (1993)                        0.105
+In this section, we describe the methodology used to quantify                                Ďurišová et al. (2024)                     0.105
+the uncertainties in the CNEOS database. Specifically, we exam-                              Halliday et al. (1990)                      0.105
+ine fireballs that have been independently observed by ground-                               Koten et al. (2006)                         0.105∗
+based cameras. The orbits provided by these measurements are                                 Drummond (2000)                             0.115
+assumed to be the ground truth.                                                              Sokolova et al. (2013)                      <0.2
+     We implemented an orbital similarity metric to assess the ac-                           ∗
+curacy of the CNEOS data. Early efforts to quantify the similar- Notes. Cases where DD was used alongside additional criteria.
+ity between heliocentric paths of fireball trajectories introduced
+what is now known as the D-criterion. The first of these metrics
+— introduced by Southworth & Hawkins (1963) — is the DS H                                 In this study, we use the DD criterion to quantify uncertain-
+criterion which measures orbital dissimilarity. Subsequent ad- ties in orbital determinations derived from CNEOS data. The
+vancements refined these criteria to enhance their discriminative CNEOS-derived orbits are compared with independently calcu-
+power. For instance, Drummond (1981) introduced the DD cri- lated ground-based orbits, the latter of which are assumed to be
+terion as a modification to the DS H metric. DD incorporates nor- accurate. In the remainder of this manuscript we refer to these
+malized weights for eccentricity and perihelion distance in order 18 events with ground-based counterparts as calibrated fireballs.
+to ensure that all terms contribute proportionally to the overall The DD values for each calibrated fireball enable determination
+measure. This formulation also incorporates the angle between of whether the discrepancy between CNEOS and ground-based
+perihelion points (θBA ), defined as the combined contribution of data falls below established statistical cutoffs, offering an indica-
+ecliptic longitude and latitude, and the angle between the incli- tor of the goodness of the observation.
+nations of the orbits (IAB ). The metric is defined as                                    The determination of appropriate DD thresholds has been ex-
+                                                                                      tensively refined to account for factors beyond a fixed value.
+                     !2             !2                                               Neslušan et al. (1995) introduced the importance of adjusting
+            e B − eA       q B − qA         IAB 2  eB + eA 2  θBA 2              this threshold based on the background distribution in the
+DD =
+  2
+                        +             +            +                     . (2) specific phase space of each meteoroid stream. For instance,
+            e B + eA       q B + qA           π         2          π
+                                                                                      Jopek & Froeschle (1997) emphasized that appropriate thresh-
+In Equation 2, subscripts A and B denote the two orbits that are olds should depend on the size of the dataset considered; for ex-
+being compared.                                                                       ample, larger datasets may necessitate stricter orbital-similarity
+     The DD metric has been widely used to evaluate or- criteria to reduce false positives. Galligan (2001) proposed
+bital similarity, particularly in studies linking meteors to (i) inclination-dependent thresholds: specifically DD = 0.06 for
+meteor showers or (ii) their parent bodies (McIntosh 1990; i < 10◦ , DD = 0.11 for 10◦ < i < 90◦ , and DD = 0.18 for
+Spurný et al. 2003; Williams et al. 2004; Wiegert & Brown i > 90◦ (retrograde). Near-ecliptic orbits, due to their higher
+2005; Rożek et al. 2011; Abedin et al. 2015; Olech et al. meteoroid density and reduced differentiation by inclination, re-
+2016; de la Fuente Marcos & de la Fuente Marcos 2018b,a; quire lower thresholds to limit contamination by sporadic me-
+Moskovitz et al. 2019; Di Mare et al. 2019; Spurný et al. 2020; teors. Additionally, Moorhead (2016) argued that the threshold
+                                                                                                                                Article number, page 3
+                                                 A&A proofs: manuscript no. aa54224-25
+
+should be adapted based on the relative meteor shower and spo-
+radic background magnitudes in order to (i) ensure sensitivity
+and (ii) minimize contamination.
+     Jopek & Bronikowska (2017) proposed a statistical approach
+to define similarity thresholds between orbits based on a proof-
+of-concept implementation on synthetic data. Their Eq. 16 yields
+a cutoff value of ∼0.008 for a sample size of 800, indicating that
+two orbits below this threshold can be considered members of
+the same meteor shower with 99% confidence. We aim to use
+the DD criterion as a metric to assess the observational quality
+of a fireball, which is distinct from their methodology. Apply-
+ing their Eq. 16 to a sample size of 2 would yield a cutoff of
+0.092. However, this value lies well outside the empirical range
+for which the formula was calibrated.
+     We use a cutoff value of 0.1 as a qualitative boundary proxy
+between low- and high-DD fireballs. Indeed, our discriminant
+analysis (§3.2) shows that, 0.1 is the only threshold that yields
+statistically significant separation between orbits, while also pro-   Fig. 1: Total impact energy provided by CNEOS as a function
+ducing physically meaningful groupings. We note that 0.1 is            fireball year. Hyperbolic and calibrated (with independently de-
+adopted only for the uncertainty-matching experiment and is not        termined orbits from ground-based observations) events are in-
+proposed as a general search limit. Furthermore, our approach          dicated with diamonds and crosses, respectively. The color of
+does not aim to classify orbits as “good" or “bad" in an absolute      calibrated event markers corresponds to the DD value between
+sense. Instead, we quantify the typical dissimilarity with respect     CNEOS-derived and ground-based orbits. Selected DD thresh-
+to independently measured reference events using the DD met-           olds are indicated by a dotted line on the colorbar, delimiting
+ric. The thresholds applied (0.008, 0.05, and 0.1) serve only as       each sub-colormap segment. The gray area highlights the param-
+heuristic values to assess how the dataset partitions into subsets     eter space that results in high-DD orbits for the calibrated events
+of lower and higher dissimilarity, with the latter reflecting larger   (based on the criteria DD < 0.1). Two vertical and two hori-
+uncertainties in the derived orbits.                                   zontal dashed lines define the possible boundaries of the high-
+                                                                       DD orbit region. 2008 TC3 has been sign-corrected following
+                                                                       Peña-Asensio et al. (2022).
+3. Ground-based sensor measurements versus
+   USG ones
+In this section, we evaluate the consistency between ground-           boundaries, with the first value corresponding to the last event
+based observations and USG sensor measurements, focusing on            meeting the conditions and the second to the first event that does
+orbital elements (§3.1), while in Section 3.2, we statistically        not.
+identify discriminants that can indicate the accuracy of a given           Motivated by this stronger dependence of DD on time and
+event. We compare the orbits of 18 calibrated fireballs using          impact energy, we systematically identify energies and fireball
+data from the CNEOS database alongside corresponding ground-           occurrence years that produce low- or high-DD . In Figure 1 we
+based measurements. We aim to (i) evaluate the consistency be-         highlight regions of impact energy-year parameter space where
+tween these two sources and (ii) identify thresholds that distin-      high-DD orbits occur. This region is defined by two possible
+guish between higher and lower reliability in orbit determina-         boundaries for both year and energy, resulting in four possible
+tion.                                                                  combinations. These boundaries correspond to: (i) the last event
+                                                                       satisfying the DD < 0.1 and (ii) the first event that does not sat-
+                                                                       isfy this condition. Based on these thresholds, high-DD orbits are
+3.1. Comparing orbits                                                  observed for fireballs recorded (i) before mid-2015 or mid-2017
+In Table 2 we summarize data from the CNEOS database for the           and (ii) with total impact energies below 0.41 or 0.44 kt.
+18 orbit-calibrated fireballs. In Table 3 we show the orbital ele-         Events with DD between these two thresholds (0.05 < DD <
+ments for each fireball both (i) calculated here with CNEOS data       0.1) are defined as “doubtful.” In other words, the classification
+(using the methodology outlined in Section 2.1) and (ii) derived       of these intermediate events as low- or high-DD is sensitive to the
+from ground-based measurements with the corresponding ref-             cutoff choice. The most doubtful event is 2022 EB5 (DD =0.072),
+erences. The Crawford Bay fireball (2017-09-05 05:11:27) was           exhibiting the highest energy peak latitude value (70.0◦ ) among
+excluded from the analysis due to insufficient data, as its infor-     all fireballs analyzed (Table 2). 2019 MO is also classified as
+mation is limited to a conference abstract and lacks a determined      doubtful with a DD = 0.060. However, its proximity to the lower
+orbit (Hildebrand et al. 2018).                                        end of established thresholds (see Table 1) implies it may still
+    We also report the DD value between CNEOS-derived and              represent a reasonably reliable orbit determination. It is worth
+ground-based orbits for each calibrated fireball calculated using      noting the ∼ 168◦ and ∼ 180◦ differences in the argument of
+Equation 2 in Table 3. High-DD orbits are observed for fireballs       perihelion and the longitude of the ascending node, respectively,
+recorded (i) before mid-2015 or mid-2017 and (ii) with total           for the event 2019 MO (see Table 3). Due to the orbit’s low in-
+impact energies below 0.41–0.44 kt (see Figure A.1 in the ap-          clination, these angular shifts combine geometrically in a way
+pendix). In the remainder of this paper we use these cutoffs and       that preserves the spatial orientation of the orbit, thus having a
+the DD = 0.1 threshold to refer to high-DD versus low-DD as a          limited effect on the DD value.
+proxy of the measurement errors (see below for numerical val-              The Crawford Bay event (not in the calibrated subset) oc-
+ues). The energy and year thresholds are defined by the transition     curred in September 2017 with a total impact energy of 0.13 kt;
+Article number, page 4
+                                            E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+                     Table 2: Physical properties of 18 orbit-calibrated fireballs reported in the CNEOS database.
+
+  Event                  Date (UTC)          Lat. [º]   Lon. [º]   Alt. [km]   Ei [kt]   V x [km/s]   Vy [km/s]   Vz [km/s]    Slope [º]   Dur. [s]
+  2008 TC3           2008-10-07 02:45:45       20.9       31.4       38.9         1          -9.0         9.0       -3.8∗        20.8        7.5
+  Buzzard Coulee     2008-11-21 00:26:44       53.1     -109.9       28.2       0.41          3.9        -4.1       -11.6        66.7        5.0
+  Košice             2010-02-28 22:24:50       48.7       21.0       37.0       0.44        -11.7         2.7        -9.1        59.8        4.5
+  Chelyabinsk        2013-02-15 03:20:33       54.8       61.1       23.3       440          12.8       -13.3        -2.4        18.6       17.0
+  Kalabity           2015-01-02 13:39:19      -31.1      140.0       38.1      0.073          4.5       -14.4       -10.0        20.0       10.54
+  Romania            2015-01-07 01:05:59       45.7       26.9       45.5       0.4         -35.4         1.8        -4.4        43.0        3.2
+  Sariçiçek          2015-09-02 20:10:30       39.1       40.2       39.8       0.13         10.3       -12.2        -18         53.4        2.5
+  Baird Bay          2017-06-30 14:26:45      -34.3      134.5       20.0       0.29        10.9         -9.7        4.2         72.0        3.3
+  2018 LA            2018-06-02 16:44:12      -21.2       23.3       28.7       0.98         0.9        -16.4        3.9         25.1       11.5
+  Ozerki             2018-06-21 01:16:20       52.8       38.1       27.2       2.8          -8.9        -4.3       -10.5        77.6        4.3
+  Viñales            2019-02-01 18:17:10       22.5      -83.8       23.7        1.4         -2.4        13.6        8.7         31.8        3.5
+  2019 MO            2019-06-22 21:25:48       14.9      -66.2       25.0         6         -13.4         6.0        2.5         27.9         -
+  Flensburg          2019-09-12 12:49:48       54.5        9.2       42.0       0.48        -18.1        -0.4        3.7         24.7       4.55
+  Novo Mesto         2020-02-28 09:30:34       45.7       15.1       34.5       0.34        -18.2       -11.3        -2.1        47.8        3.5
+  Ådalen             2020-11-07 21:27:04       59.8       16.8       22.3       0.33        -10.8         1.2       -12.7         73         4.2
+  2022 EB5           2022-03-11 21:22:46        70        -9.1       33.3         4         -11.5        -5.3       -11.7        56.6         -
+  Iberian            2024-05-18 22:46:50        41        -8.8       74.3       0.13        -26.5       -24.1       18.7         10.5       14.0
+  2024 RW1           2024-09-04 16:39:32        18       122.9       25.0        0.2         3.9        -19.1        2.6           -          -
+
+Notes. We list the date of peak brightness, geodetic latitude and longitude, altitude, total impact energy, and pre-impact velocity components
+in a geocentric Earth-fixed reference frame with axes aligned to Earth’s rotation and equatorial plane. The impact angle was derived following
+Section 2.1; the fireball duration is from references cited in Table 3. ∗ Sign corrected following Peña-Asensio et al. (2022).
+
+
+both characteristics are consistent with the thresholds for high-          centric radiant. These uncertainties can serve as reference values
+DD orbits. However, the heliocentric orbit of this event is not            for studying CNEOS fireballs when no additional information is
+documented in the literature. Its impact energy falls well be-             available, based on the year of occurrence and the total impact
+low the 0.41–0.44 kt threshold for reliable orbits, and its timing         energy. The larger uncertainty in the longitude of the ascending
+aligns with the mid-2017 cutoff. The event’s significant offset in         node for the low-DD group arises from the interplay with the ar-
+radiant position, reported as 92◦ by Brown & Borovička (2023),            gument of perihelion for the near-ecliptic 2019 MO impactor
+reinforces its classification as a high-DD measurement.                    (see Table 3). As a reference, we report the overall statistics
+    We observe small discrepancies in the reported times of sev-           of the DD values computed for the 17 CNEOS–reference orbit
+eral CNEOS calibrated events when compared to prior studies.               pairs: the median is 0.04, the mean is 0.13, and the standard de-
+For instance, the Buzzard Coulee, Košice, Chelyabinsk, and Kal-            viation is 0.24. The difference between the mean and median,
+abity fireballs show differences of 4, 3, 12, and 8 seconds, re-           along with the high dispersion, indicates a non-Gaussian distri-
+spectively, relative to the data provided by Brown & Borovička            bution and supports the presence of two distinct subsets within
+(2023); Peña-Asensio et al. (2024b). These discrepancies are               the sample.
+likely due to updates made to the CNEOS database, which ap-
+pears to have been revised in 20243 . We identified no other ty-
+pos in the sign of the velocity components in any of the CNEOS             3.2. Discriminants
+events besides from 2008 TC3 (Peña-Asensio et al. 2022).                   It is evident from the previous subsection that a correlation
+    Updates to the CNEOS database such as the one in 2024                  may exist between orbital accuracy and fireball date and energy.
+may reflect broad improvements in the accuracy of CNEOS data.              There are two straightforward physical interpretations of this: (i)
+As noted by Chow & Brown (2025), USG events measured after                 the satellite network was significantly improved after 2017 and
+2018 exhibit reduced differences in radiant and velocity mea-              (ii) brighter fireballs (higher impact energy) should be more eas-
+surements compared to earlier data. This is consistent with our            ily detected and tracked by the sensors, regardless of the (undis-
+findings: CNEOS data yield orbits with lower DD values after               closed) technology employed. In this section we apply a statis-
+late 2017 or for energies larger than 0.45 kt. With an average             tical test to quantify the fidelity with which these discriminants
+DD = 0.03 ± 0.02, 78% of the events (74% including the Craw-               provide predictive power. We then use this method to investigate
+ford Bay fireball) have orbits with DD below 0.1. Using a stricter         the utility that the remaining CNEOS parameters present as dis-
+cutoff of DD < 0.05, 67% (63% considering the Crawford Bay                 criminants.
+fireball) of CNEOS events would have low-DD orbits, with a
+mean DD value of 0.03 ± 0.01. Using a more restrictive cutoff of                The fireballs registered in the CNEOS database constitute
+DD < 0.008, 11.1% of the events would have low-DD (10.5% if                a series of independent events. Therefore, the accuracy of any
+Crawford Bay fireball is considered).                                      given event in the database should be independent of the remain-
+    Table 4 summarizes the median DD values and orbital ele-               ing events. The identification of a fireball event as low-DD or
+ment uncertainties (with standard deviations) for groups classi-           high-DD is therefore a Bernoulli experiment. A series of events
+fied as having low- and high-DD orbits, along with the impact              may be seen as a Poisson process. We investigate the hypothe-
+velocity and right ascension (αg ) and declination (δg ) of the geo-       sis that high-DD events are clustered below or above an event
+                                                                           date threshold value, T . All high-DD events occur before 2018
+ 3
+   During the publication process of this work, CNEOS updated the          as demonstrated in Figure 2 (upper left). Therefore define the
+timestamps of half of the hyperbolic events by 1 s. Energies were re-      threshold of T greater than T = 2017.49 yr as the value that sep-
+calculated to lower values (difference < 0.1 kt). The event of 8 January   arates the low-DD and high-DD groups while also maximizing
+2014 also had its reported position corrected by 0.5°.                     the number of events in the good group.
+                                                                                                                              Article number, page 5
+                                                     A&A proofs: manuscript no. aa54224-25
+
+                   Table 3: Heliocentric orbital elements in the ecliptic J2000 reference frame of calibrated fireballs.
+
+    Event                     Date (UTC)                      Reference                a [au]       e      i [º]     ω [º]      Ω [º]       DD
+    2008 TC3∗             2008-10-07 02:45:45          Jenniskens et al. (2009)         1.31      0.31    2.54      234.45     194.10      0.035
+                                                               CNEOS                    1.31      0.33     2.81     239.27     194.09
+    Buzzard Coulee        2008-11-21 00:26:44               Milley (2010)               1.25      0.23    25.00     211.30     238.94      0.330
+                                                               CNEOS                    0.79      0.25    10.05       3.13     238.94
+    Košice                2010-02-28 22:24:50          Borovička et al. (2013b)        2.71      0.65     2.00     204.20     340.07      0.007
+                                                               CNEOS                    2.71      0.65     3.28     204.27     340.08
+    Chelyabinsk           2013-02-15 03:20:33          Borovička et al. (2013a)        1.72      0.57     4.98     107.67     326.46      0.016
+                                                               CNEOS                    1.73      0.56     3.84     110.07     326.42
+    Kalabity              2015-01-02 13:39:19          Devillepoix et al. (2019)        1.80      0.50     8.73     219.80     281.62      0.290
+                                                               CNEOS                    9.03      0.90     7.93     207.67     281.62
+    Romania               2015-01-07 01:05:59          Borovička et al. (2017)         2.27      0.79    12.17      98.20     106.20      0.232
+                                                               CNEOS                    4.55      0.93    20.70     112.52     106.19
+    Sariçiçek             2015-09-02 20:10:30            Unsalan et al. (2019)          1.45      0.30    22.60     182.80     159.85      1.045
+                                                               CNEOS                    0.57      0.78    40.36     358.83     159.83
+    Baird Bay             2017-06-30 14:26:45          Devillepoix et al. (2019)        1.23      0.35     3.57     259.06      98.80      0.007
+                                                               CNEOS                    1.23      0.35     3.66     260.38      98.75
+    2018 LA               2018-06-02 16:44:12          Jenniskens et al. (2021)         1.38      0.43     4.30     256.05      71.87      0.030
+                                                               CNEOS                    1.30      0.41     4.65     260.39      71.85
+    Ozerki                2018-06-21 01:16:20          Kartashova et al. (2020)         0.84      0.20    18.44     335.29      89.66      0.032
+                                                               CNEOS                    0.85      0.21    17.29     344.93      89.40
+    Viñales               2019-02-01 18:17:10            Zuluaga et al. (2019)          1.22      0.39    11.47     276.97     132.28      0.019
+                                                               CNEOS                    1.21      0.38     9.72     277.70     132.33
+    2019 MO               2019-06-22 21:25:48           JPL-Horizons (2025a)            2.53      0.63     1.56     216.78      91.04      0.060
+                                                               CNEOS                    2.39      0.59     0.23      24.31     270.91
+    Flensburg             2019-09-12 12:49:48          Borovička et al. (2021)         2.82      0.70     6.82     307.25     349.21      0.045
+                                                               CNEOS                    2.40      0.64     7.02     308.43     349.21
+    Novo Mesto            2020-02-28 09:30:34             Vida et al. (2021)            1.45      0.61     8.76      82.65     338.99      0.024
+                                                               CNEOS                    1.45      0.59     7.88      85.02     338.98
+    Ådalen                2020-11-07 21:27:04          Kyrylenko et al. (2023)          1.90      0.53    15.22     223.91     226.19      0.047
+                                                               CNEOS                    1.73      0.48    14.08     225.07     225.65
+    2022 EB5              2022-03-11 21:22:46           JPL-Horizons (2025b)            2.83      0.69    10.42     222.42     350.99      0.072
+                                                               CNEOS                    2.22      0.60     9.42     221.84     350.98
+    Iberian               2024-05-18 22:46:50         Peña-Asensio et al. (2024)        2.43      0.95    16.36     144.64     238.13      0.019
+                                                               CNEOS                    2.29      0.95    18.20     145.39     238.13
+    2024 RW1              2024-09-04 16:39:32           JPL-Horizons (2025c)            2.51      0.71     0.53     249.62     162.46      0.040
+                                                               CNEOS                    2.15      0.65     0.67     250.17     162.29
+Notes. We show orbital elements computed using ground-based observations (first line for each fireball) and derived from CNEOS data (second line
+for each fireball). The final column shows the orbital dissimilarity calculated using the DD criterion. ∗ Sign corrected following Peña-Asensio et al.
+(2022).
+
+
+     In order to make any claim about the possibility that the event        are most likely in the low-DD group and have their parameters
+date may be considered a discriminant parameter with threshold              with sufficiently precision to provide an orbit determination with
+T , we need to quantify the probability of the null hypothesis. In          DD < 0.1.
+our case, the null hypothesis is the assumption that the series of
+                                                                                Figures 1 and 2 suggest that the impactor energy might
+consecutive, low-DD events recorded after the threshold is ob-
+                                                                            be another predictive discriminant. The statistical test described
+tained by chance. The solid blue line in Figure 2 provides an ini-
+                                                                            above provides a low pB = 0.1 probability for the correspond-
+tial indication of each variable’s effectiveness as a discriminant,
+                                                                            ing energy null hypothesis (T = 0.44 kt). Latitude and altitude
+with a higher probability corresponding to a greater number of
+                                                                            might also be valid discriminants, although the null hypothesis
+events in the light blue filled region.
+                                                                            is not so confidently rejected for these parameters (pB = 0.28
+                                                                            for T = 22.5o and pB = 0.17 for T = 27 km, respectively).
+    In a Poisson process, the probability that a series of n con-
+                                                                            While these pB values are not conclusive, there are physical rea-
+secutive, low-DD measurements occur by chance is given by
+                                                                            sons why one would expect that these correlations might exist.
+pB = (pB,low )n , where pB,low is the overall probability that a given
+                                                                            USG sensors in geostationary orbit have a favorable observing
+event belongs to the low-DD group. In our case, the expected
+                                                                            geometry for detecting events near the equator. Moreover, fire-
+value of pB,low is 14/18. Applying this formula to the series of
+                                                                            balls impacting at lower altitudes should have lower detection
+consecutive low-DD measurements after T = 2017.49 yr gives
+                                                                            errors because they typically reach further atmospheric depths
+us the resulting probability for the null hypothesis of 0.06. This
+                                                                            and have longer observable arcs.
+low value suggests that the date may be a predictive discrim-
+inant with threshold T = 2017.49 yr, although not with 95%                      For the longitude parameter, the minimum and maximum
+confidence. Fireballs registered in the database after that date            values correspond to high-DD events, so pB = 1. It is surpris-
+Article number, page 6
+                                          E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+
+
+
+Fig. 2: Discriminants identified with the statistical test. First-row panels: Date (left), energy (center), and altitude (right). Second-row
+panels: Absolute latitude (left), longitude (center), atmospheric entry angle (right). Third-row panels: Daylight (left), duration (cen-
+ter), and velocity (right). Fourth-row panels: x-velocity component (left), y-velocity component (center), and z-velocity component
+(right). The filled light blue region represents consecutive low-DD events, while the solid line depicts their cumulative percentage,
+offering a visual indication of the discriminant’s effectiveness. Fireballs flagged as low-DD (DD < 0.1) are denoted by blue squares
+and high-DD (DD > 0.1) with red circles. Fireballs with DD <0.008 have a yellow plus symbol.
+
+
+ing that velocity is clearly non-discriminant parameter with a         discriminant parameters. We find a surprising low pB value for
+pB = 0.78 for T = 40.4 km/s. While some of the highest DD val-         the Vz velocity component (pB = 0.08) with threshold T =
+ues are associated with low velocities, numerous low-velocity          −2.4 km/s. We have not identified an explanation for the cor-
+events also exhibit low DD values. Additionally, the fastest cal-      relation between DD and the sign of Vz .
+ibrated fireball— the Iberian superbolide —is well aligned with            We also considered the possibility that local daytime could
+ground-based observations (Peña-Asensio et al. 2024), consis-          be a discriminant because the orbits of daytime fireballs are pre-
+tent with the findings of Socas-Navarro (2024), although a sin-        sumably more difficult to accurately measure. The center panel
+gle case does not necessarily validate a broader trend. However,       in Figure 2 shows the distribution of events as a function of a
+the Iberian superbolide was long-lasting, with a near-grazing          daylight parameter, which varies linearly local nighttime to local
+atmospheric entry angle that likely exceptionally enhanced its         daytime. Contrary to our expectation, the high-DD group appears
+observability. The x- and y-velocity components are also non-          clustered in the local nighttime (pB = 0.13 for the threshold just
+                                                                                                                     Article number, page 7
+                                                   A&A proofs: manuscript no. aa54224-25
+
+Table 4: Median and (upper and lower) 1σ standard deviations             Table 5: pB values for different parameters tested as discrimi-
+of the DD values and orbital element, velocity, and geocentric           nants, under different significance thresholds for three different
+radiant errors for the 18 calibrated fireballs from CNEOS.               DD thresholds.
+
+                                                                           DD cutoff              0.1                   0.05           0.008
+                     High-DD                      Low-DD
+                                                                                               T         pB          T          pB    T    pB
+             (Yr. < 2018 & Ei <0.45)       (Yr. ≥ 2018 | Ei ≥0.45)         Date          2017.49 yr     0.06     2024.38       0.44   -    1
+                                                                           Ei               0.44 kt     0.10      2.64 kt      0.67   -    1
+  DD                 0.31+0.39
+                         −0.05                    0.03+0.02
+                                                      −0.01                Altitude         27 km       0.17     23.7 km       0.20   -    1
+  σa [au]            1.58+3.29                    0.04+0.30                Latitude         |22.5◦ |    0.28         -           1    -    1
+                         −0.92                        −0.04                Longitude           -          1          -           1    -    1
+  σe                 0.27+0.17
+                         −0.19                    0.02+0.04
+                                                      −0.01
+                                                                           Slope              72◦       0.37        72◦        0.20   -    1
+                                                                           Daylight       Pre-noon      0.13      Night        0.30   -    1
+  σi [º]             11.74+4.68
+                          −7.26                   1.07+0.26
+                                                      −0.86                Duration         11.5 s      0.22      11.5 s       0.30   -    1
+  σω [º]            83.07+81.44
+                         −69.90                   1.25+3.55
+                                                      −0.66
+                                                                           Velocity      40.4 km/s      0.78    40.4 km/s      0.67   -    1
+                                                                           Vx            10.9 km/s      0.60    10.9 km/s      0.44   -    1
+  σΩ [º]            0.009+0.010
+                         −0.005                  0.028+0.225
+                                                      −0.018               Vy              2.7 km/s     0.37   -16.4 km/s      0.30   -    1
+                                                                           Vz             -2.4 km/s     0.08    2.6 km/s       0.06   -    1
+  V                  6.05+1.44
+                         −2.21                    0.55+0.37
+                                                      −0.45
+  αg                67.24+69.99
+                         −56.20                   1.35+1.12
+                                                      −0.79
+                                                                         4. Analyzing self-consistency of velocity
+  δg                 11.71+8.78
+                          −4.47                   0.84+1.00
+                                                      −0.79
+                                                                            components
+Notes. Low-DD and high-DD are well separated by the cutoff value of      We implemented a methodology to quantify potential differences
+0.1, corresponding to thresholds of events recorded after late 2017 or
+with impact energies exceeding 0.45 kt.
+                                                                         between subsets of fireballs with the distribution of velocity
+                                                                         components inspired by the reasoning described in Section 4.2
+                                                                         of Hajduková et al. (2024). Impacts should occur randomly in
+                                                                         the geocentric reference frame, thereby producing Gaussian dis-
+before noon). We also tested two parameters that are not pro-            tributions of each individual velocity component. Our methodol-
+vided by CNEOS but we expect to strongly affect the quality of           ogy hinges on the fact that it is statistically unlikely for any sub-
+the observations. Neither the atmospheric entry angle relative to        set distribution to consistently exhibit events with excess in one
+the local horizon (pB = 0.37 for T = 72o ) nor the fireball dura-        velocity component. For this same reasoning Hajduková et al.
+tion (pB = 0.22 for T = 11.5 s) rejected the null hypothesis with        (2024) stated that the velocity component outlier events in the
+sufficient confidence, although the latter yielded a relatively low      CNEOS database are caused by measurement errors along one
+pB value (∼80% of confidence). This suggests that, while these           axis4 . We introduced a score metric, Score(V), which quanti-
+parameters — particularly the duration — are physically mean-            fies the deviation of the individual velocity components from the
+ingful and likely relevant, the current sample size may be insuf-        magnitude of the velocity vector, rather than assessing whether
+ficient to draw strong conclusions.                                      any individual component is extreme relative to the overall pop-
+    For completeness, we repeated the Bernoulli experiment us-           ulation. This metric should determine whether subsets of fire-
+ing stricter DD thresholds of 0.05 and 0.008, effectively redefin-       balls exhibit distinctive velocity characteristics. In other words,
+ing the criteria for high- and low-DD cases. With a cutoff at            Score(V) encapsulates how (un)balanced the velocity compo-
+DD < 0.05, none of the discriminants rejected the null hypoth-           nents are relative to the total velocity and is defined as
+esis. The most significant is Vz , with a pB = 0.06, followed by
+entry angle and altitude (the two of them with pB = 0.20). Only                         X |Vi | − ∥V∥
+two events satisfied the condition for the more restrictive cut-         Score(V) =                   .                                         (3)
+off at DD < 0.008. This precludes the identification of any dis-                       i=x,y,z
+                                                                                               ∥V∥
+criminant because neither event lies close to the other or near
+the extremes of any parameter distribution (Figure 2). Table 5                In Equation 3, V = (V x , Vy , Vz )T represents the velocity
+compiles the pB values and their corresponding threshold for the         vector and ∥V∥ represents its magnitude. Velocity vectors with
+parameter tested as discriminants.                                       high Score(V) have larger imbalances in their components. In
+    Our analysis concludes that year and energy are effective dis-       other words, any outliers in this metric will exhibit an anoma-
+criminants and, when combined, are the only factors that can ac-         lous excess difference between the values of their components.
+curately classify the low-DD group of all calibrated events. We          Hajduková et al. (2024) focused on events with extreme com-
+identified other parameters with suggestive results but lack an          ponent values relative to the overall population. Our approach
+intuitive explanation for their significance. We also note that the      is distinct and complementary; we evaluate internal imbalance
+2010 Košice and mid-2017 Baird Bay fireballs exhibit the low-            within each individual event, which does not necessarily imply
+est DD values among all calibrated events. No explanation for            globally extreme values. Our hypothesis is that this imbalance
+this anomaly is evident in the current dataset (see Figure 2). The       is caused by measurement errors. To clarify, a randomly cho-
+small sample size of calibrated events hinders our ability to pro-       sen subset of events is expected to reflect the population mean.
+vide more conclusive results. As more events are recorded simul-         There is no reason for any randomly chosen subset of vectors to
+taneously by the satellite sensors and ground-based facilities, the      all have high Score(V) relative to the overall database regardless
+number of calibrated bolides will increase and the statistical test      of their physical nature.
+will become more reliable. For now, we consider the date and
+energy as good discriminants, although altitude, latitude, Vz , and      4
+                                                                            For more information, see the discussion in the second to last para-
+daylight warrant further investigations.                                 graph in the introduction of this paper.
+
+Article number, page 8
+                                                  E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+    We next calculated the average score for the subset and com-                      values for any velocity component. However, only the Romanian
+pare it to a reference distribution generated through bootstrap-                      event is associated with a poorly measured orbit.
+ping. Bootstrapping is a statistical method that involves gen-                             It is important to note that measurement errors can cause de-
+erating multiple resampled subsets by randomly drawing data                           viations in velocity components that still align with the over-
+from the original database. This step serves to evaluate whether                      all database distribution. These errors would produce balanced
+a subset of fireballs deviates significantly from the population in                   distributions that appear as having no excess according to our
+terms of relative excess in its velocity components. The observed                     Score(V) metric (Eq. 3). A random sample of events with errors
+statistic, S obs , is defined as the mean score across all fireballs in               following a normal distribution are unlikely to produce outlier
+the subset:                                                                           imbalances because they tend to cluster around the mean. The 18
+                                                                                      calibrated fireballs are effectively a random sample. Therefore,
+             N                                                                        it is likely that they have the typical measurement errors; this is
+          1 X            
+S obs =         Score(Vn ) .                                                    (4)   well represented by the p value obtained above. Moreover, some
+          N n=1                                                                       events may deviate from the distribution without necessarily be-
+                                                                                      ing erroneous. Therefore, while the proposed test is valuable for
+     In Equation 4, N is the number of events in the subset.                          identifying trends and highlighting potential outliers based on
+The number of bootstrapping iterations of random sampling,                            velocity component balance, it should not be relied upon as the
+nboot = 10, 000, are performed to construct the reference dis-                        sole indicator of orbital accuracy for individual fireballs.
+tribution. The total number of velocity vectors, N, are sampled
+without replacement (excluding the subset being evaluated) from
+the population in each iteration. The mean score for each subset                      5. Reliability of hyperbolic fireballs in CNEOS
+is computed, which produces a distribution of bootstrap statistics
+   j                                                                                  A meteoroid bound to the Solar System typically enters Earth’s
+S boot . The p value is then calculated as the fraction of bootstrap                  atmosphere at speeds between 11.2 km/s and 72 km/s. The lower
+                                     j
+samples where the mean score, S boot    , is greater than or equal to                 limit corresponds to Earth’s escape velocity, and the upper limit
+S obs :                                                                               reflects the sum of the Solar System’s escape velocity at Earth’s
+                                                                                      orbital distance (42 km/s) and a head-on encounter with Earth’s
+              1
+                    nboot
+                    X                                                                 orbital velocity (30 km/s). If the meteoroid’s heliocentric veloc-
+p value =                   1S j      ≥S obs ,
+                                                                               (5)   ity surpasses 42 km/s, it follows a hyperbolic orbit and may have
+            nboot   j=1
+                                boot
+                                                                                      an interstellar origin.
+                                                                                           Scientists have been debating the existence and detections
+    where the indicator function 1S j                                 equals 1 if
+                                                    boot
+                                                           ≥S obs                     of interstellar meteors since the early 1900s. Fisher (1928) re-
+  j
+S boot ≥ S obs and 0 otherwise.                                                       ported that nearly 80% of meteors in Von Niessl and Hoffmeis-
+     The assumed null hypothesis is that any randomly drawn                           ter’s catalog (Von Niessl & Hoffmeister 1925) exhibited hyper-
+subset of velocity vectors should not have an abundance of indi-                      bolic trajectories. This initiated a long-standing debate regarding
+vidual velocity vectors with significant differences between the                      the existence of interstellar meteoroids. This claim was system-
+three components. In other words, a randomly drawn velocity                           atically refuted by subsequent studies (Almond et al. 1951; Opik
+vector should have a low probability of being aligned with one                        1956; Jacchia & Whipple 1961; Štohl 1970; Hajduková 1993;
+of the (arbitrary) reference coordinate directions. The p value                       Hajdukova 1994). The vast majority of these hyperbolic orbits
+calculated in Equation 5 represents the likelihood that a subset                      result from measurement errors, with only a negligible fraction
+of vectors would have such anomalous differences. A p value of                        attributable to Solar System processes such as gravitational scat-
+1 indicates that the subset’s mean score (S obs ) shows no excess                     tering by planets (Wiegert 2014).
+between velocity components. In contrast, a p value near 0 sug-                            Modern fireball databases like the EN catalog that are cu-
+gests the subset exhibits significant anomalies, enabling the null                    rated with state-of-the-art reduction techniques indicate that
+hypothesis to be rejected. Typically, a p value of p = 0.05 im-                       ∼2% of impacting meteoroids exhibit hyperbolic orbits within
+plies 95% confidence that the deviation is meaningful and cannot                      one standard deviation of their measurement uncertainties
+be attributed to random variability.                                                  (Borovička et al. 2022a). Only two fireballs among these EN
+     We analyzed the individual velocity component distributions                      hyperbolic events retain hyperbolic classifications within three-
+in order to evaluate the extent to which subsets of fireballs signif-                 sigma confidence limits. The eccentricities in these cases are
+icantly deviate from the overall database. Specifically, we con-                      only marginally above unity (the maximum excess being of
+sidered the two subsets of calibrated fireballs flagged as (i) low-                   e = 1.048).
+DD and (ii) high-DD based on their orbits. The p values of the                             Moreover, all but one EN hyperbolic meteoroid are in retro-
+two subsets (calculated using Equation 5) were (i) p value=0.54                       grade orbits. This predominance of retrograde orbits is particu-
+and (ii) p value=0.74, respectively. The p value of the high-DD                       larly significant as illustrated in Figure 3. This retrograde bias
+subset (ii) is indicative of insufficient statistical evidence to clas-               has been attributed to the larger relative velocities of retrograde
+sify them as outliers. Similarly, the p value of the low-DD subset                    trajectories impacting Earth. These more likely impact head-on,
+(i) provides no significant evidence of deviation. While the re-                      with the higher relative velocities increasing the likelihood of
+sults do not support a strong statistical imbalance, the high-DD                      measurement errors (Hajdukova et al. 2020). Interstellar objects
+subset has more velocity component excess than the group with                         should have kinematic distributions similar to stellar popula-
+low-DD orbits.                                                                        tions. The details of the expected kinematics and sky directions
+     Figure A.2 in the appendix represents the relationship be-                       of interstellar objects are complex and depend on the underly-
+tween total velocity and its velocity components in a geocen-                         ing assumptions. For example, different underlying assumptions
+tric Earth-fixed reference frame within CNEOS database, as in                         of the kinematic distributions have resulted in different expecta-
+Hajduková et al. (2024). In particular, only two events, the Ro-                      tions in terms of the expected distributions of orbital elements
+manian and Iberian fireballs, fall within the tail of the distribu-                   and numbers of detections (Engelhardt et al. 2017; Cook et al.
+tions. These two rank among the top 5% of the highest absolute                        2016; Seligman & Laughlin 2018; Hoover et al. 2022; Marčeta
+                                                                                                                                   Article number, page 9
+                                                 A&A proofs: manuscript no. aa54224-25
+
+                                                                            The discovery of 1I/’Oumuamua in 2017, 2I/Borisov
+                                                                       in 2019, and 3I/ATLAS in 2025 marked the first con-
+                                                                       firmed detections of macroscopic interstellar visitors to our
+                                                                       Solar System (Williams et al. 2017; Borisov et al. 2019;
+                                                                       Jewitt & Seligman 2023; Seligman & Moro-Martín 2022;
+                                                                       Jewitt 2024; Fitzsimmons et al. 2024; Denneau et al. 2025;
+                                                                       Seligman et al. 2025; de la Fuente Marcos et al. 2025). Space-
+                                                                       craft such as Ulysses and Galileo sampled dust particles
+                                                                       traversing our Solar System in hyperbolic orbits, indicating a
+                                                                       flux of smaller interstellar material Grün et al. (1993, 1997);
+                                                                       Grün & Landgraf (2000); Landgraf et al. (2000). Radar detec-
+                                                                       tions of faint meteors with hyperbolic orbits have also been
+                                                                       reported (Meisel et al. 2002; Weryk & Brown 2004; Baggaley
+                                                                       2000; Froncisz et al. 2020). Recently, two bright fireballs
+                                                                       identified within the CNEOS space-based database have been
+                                                                       highlighted as potential interstellar candidates (Siraj & Loeb
+                                                                       2022a,b; Peña-Asensio et al. 2022): fireballs that occurred on
+                                                                       2014-01-085 and 2017-03-09. These hyperbolic events have
+                                                                       sparked great controversy, particularly regarding claims that
+                                                                       remnants of the 2014-01-08 event were recovered from the
+                                                                       ocean floor.
+                                                                            Table A.1 in the appendix presents the six hyperbolic fire-
+                                                                       balls identified in the CNEOS database. For each event, the ta-
+                                                                       ble provides the date of peak brightness, latitude, impact energy
+                                                                       (calculated from radiated energy), and the pre-impact velocity
+                                                                       components in a geocentric Earth-fixed reference frame. The last
+                                                                       two columns present the orbital eccentricity and inclination val-
+                                                                       ues as derived in this study.
+                                                                            Figure 1 shows these hyperbolic events within the context of
+                                                                       the calibrated fireballs. 2014-01-08 17:05:34 and the event from
+                                                                       2015-02-17 13:19:50 are situated within the region identified as
+                                                                       having high DD . The first one exhibits the highest orbital eccen-
+                                                                       tricity among the hyperbolic fireballs, while the second has the
+Fig. 3: Normalized density distributions of orbital inclinations
+                                                                       lowest orbital inclination. It is worth noting that a high value of
+for all fireballs in the CNEOS (top) and EN (bottom) catalogs.
+                                                                       DD does not necessarily negate the hyperbolic orbit of a partic-
+An expected orbital inclination for an incoming interstellar pop-
+                                                                       ular event, just as a low value of DD does not confirm the hyper-
+ulation is depicted for reference, following Marčeta (2023). The
+                                                                       bolic orbit. This is particularly relevant in the case of 2014-01-08
+number of bins was calculated based on Sturges’s rule (Sturges
+                                                                       17:05:34 which would require either (i) much larger errors than
+1926).
+                                                                       those observed in the calibrated subset or (ii) very specific com-
+                                                                       binations of errors in velocity and radiant to turn its orbit into
+                                                                       a bound one (Socas-Navarro 2024). We also highlight the un-
+2023; Marčeta & Seligman 2023). However, in all of these              usually low energy of the 2021-05-06 05:54:27 event, which is
+cases the fraction of prograde to retrograde interstellar ob-          substantially lower than the lowest energy among the calibrated
+jects should be approximately ∼ 50 : 50 (see Figure 4 in               fireballs considered with low-DD orbits.
+Marčeta & Seligman (2023)). Therefore, it is safe to say that if           Any genuine sample of interstellar fireballs should exhibit
+these meteoroids were part of a genuine interstellar population,       a broad range of geocentric speeds as the relative velocities of
+their orbits would statistically show a 50:50 distribution between     nearby stars range from 15 to 40 km/s, rather than being confined
+prograde and retrograde motion. Of course, this is a general con-      to exclusively high velocities (Hajduková et al. 2019; Marčeta
+sideration about the overall population but it does not say any-       2023). Additionally, there is no physical reason for these fireballs
+thing about the possibility that any one of those events could be      to have significant disparities between their individual velocity
+a genuine hyperbolic impactor among many false positives.              components. In other words, the most probable distribution of in-
+                                                                       terstellar objects would have a broad range of speeds with more
+    Hajduková et al. (2014) investigated the occurrence of hy-         or less balanced velocity components. It is statistically unlikely
+perbolic meteoroids and concluded that only an extremely small         for an impactor’s motion to align predominantly with one of the
+fraction could credibly be of interstellar origin. They found          randomly oriented axes. By construction, such a scenario would
+that most hyperbolic orbits are better explained by inaccura-          produce an outlier with our velocity component balance metric
+cies in velocity measurements and that only a small fraction           (see Section 4). It is apparent that five out of the six hyperbolic
+are attributable to Solar System perturbations. Building on this,      events fall within the tails of the distributions of velocity com-
+Hajduková & Kornoš (2020) explored how measurement uncer-              ponents in a geocentric Earth-fixed reference frame (Figure A.2
+tainties impact the determination of meteoroid orbital parame-
+ters. Their work demonstrated that even minor errors in velocity        5
+                                                                          Dates are given in the numerical year–month–day format
+or radiant position near the parabolic limit can artificially result   (YYYY–MM–DD) and, when applicable, with hours–minutes–seconds
+in hyperbolic classifications. They emphasized the lack of robust      (hh:mm:ss), to maintain consistency with previous literature and with
+evidence for truly interstellar meteoroids in current datasets.        the format used by CNEOS.
+
+Article number, page 10
+                                         E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+and Hajduková et al. (2024)). This subset ranks among the top
+5% of the overall database for at least one velocity component.
+For comparison, ten out of fifteen hyperbolic events in the EN
+catalog rank within the top 5%, while fourteen fall within the top
+10%. However, none of these hyperbolic EN fireballs are consid-
+ered interstellar. For reference and following (Hajduková et al.
+2024), Figure A.3 in the appendix presents the corresponding
+velocity component representation for the EN catalog.
+     We calculated the Score(V) metric (Eq. 3) for this hyperbolic
+subset of CNEOS and compared it to the rest of the events. We
+performed this comparison with a bootstrap approach following
+the method described in Section 4. The hyperbolic subset ex-
+hibits a statistically unlikely imbalance in their distribution of
+velocity components, being distinct from the overall population
+with a ∼90% of confidence.
+     If the CNEOS hyperbolic subset represents an outlier, its
+measurement errors are unlikely to align with the expected val-
+ues of a normal distribution, potentially limiting the applicability   Fig. 4: Bootstrap results for the Score(V) metric (Eq. 4), derived
+of our DD -derived thresholds. The hyperbolic events 2014-01-          from geocentric velocity distributions. Light blue bars represent
+08 17:05:34 and 2015-02-17 13:19:50 lie on the high-DD orbit           the bootstrap distribution generated by randomly selecting 14
+region of Figure 1. Recall that we use the criteria established        samples from the calibrated subset flagged as low-DD orbits.
+from the calibrated fireballs to determined if derived orbits have     Darker blue bars represent the average bootstrap distribution for
+low-DD or high-DD (see Section 3.1). Additionally, we consider         the remaining CNEOS subsets: (i) calibrated flagged as high-DD
+the old event occurred on 2009-04-10 18:42:45 as high-DD de-           orbits (4 samples), (ii) CNEOS hyperbolic flagged as high-DD
+spite its energy exceeding 0.45 kt. These threshold were based         (3 samples), and (iii) CNEOS hyperbolic flagged as low-DD (3
+on the calibrated fireballs which effectively are a random subset.     samples). The solid black contour line represents a histogram of
+Therefore, the calibrated subset probably does not include out-        bootstrap results from the EN catalog, generated by randomly
+liers, implying that the calibrated fireballs probably do not have     selecting 15 samples. Sample sizes for subsets and bootstraps
+unbalanced velocities or hyperbolic orbits. For this reason, we        are in parentheses in the legend and are paired by their equal
+accept the 2009-04-10 18:42:45 fireball as an exception, a con-        values. In all cases, the bootstrap process involved randomly se-
+clusion further supported by subsequent results. For the subset        lecting samples and evaluating the score metric 10,000 times.
+of these three events flagged as potentially high-DD (2014-01-         The Score(V) quantifies the relative excess of each velocity com-
+08 17:05:34, 2015-02-17 13:19:50, and 2009-04-10 18:42:45), a          ponent compared to the vector magnitude. Subsets on the right
+p value of 0.003 was obtained, indicating strong evidence that         exhibit higher relative differences between velocity components,
+they are statistically distinct from the overall population in terms   while those on the left indicate more balanced component values.
+of the balance of their velocity components.                           The mean score is indicated for three groups: (i) calibrated fire-
+     In contrast, the subset of hyperbolic fireballs comprising        ball subsets from CNEOS (solid vertical lines), (ii) hyperbolic
+of 2017-03-09 04:16:37, 2021-05-06 05:54:27, and 2022-07-28            subsets in CNEOS (dashed lines), and (iii) hyperbolic subsets in
+01:36:08 yields a p value of 0.87, suggesting no excess between        the EN catalog (dotted line). The number of bins was calculated
+components. For comparison, the hyperbolic fireballs in the EN         based on Sturges’s rule (Sturges 1926).
+catalog have a p value of 0.93; the EN hyperbolics are not more
+imbalanced than the entire EN catalog. Figure 4 shows the boot-
+strap mean results for the calibrated and hyperbolic subsets of
+the CNEOS catalog, with reliability flagged based on our DD -          cautionary fact is that the hyperbolic events reported in CNEOS
+derived criteria. An extreme outlier is evident, corresponding to      exhibit eccentricities that exceed the maximum value recorded
+a CNEOS hyperbolic event flagged as having an high-DD or-              for the most hyperbolic fireball in the EN catalog. Moreover, a
+bit. For comparison, Figure 4 also includes the mean results for       significant number of velocity components for the CNEOS hy-
+hyperbolic events from the EN catalog. Overall, the EN catalog         perbolic fireballs fall within the tails of the distribution. This
+exhibits a slightly more balanced distribution of velocity compo-      can be readily explained if these objects are high-velocity So-
+nents, as expected given its high-quality measurements and data        lar System bodies measured with the less accuracy. This was the
+processing.                                                            adopted explanation for the hyperbolic fireballs in the EN cata-
+                                                                       log (Borovička et al. 2022a).
+     While we cannot entirely rule out the possibility that gen-
+uine interstellar fireballs may appear as outliers, or conversely,         The bold values in Table A.1 indicate the unbalanced veloc-
+that measurement errors could mimic such characteristics, a true       ity component. This excess lies in the xy plane in all three cases.
+interstellar subset should not consistently bias the velocity vector   This is expected if these hyperbolic impactors are native to our
+distribution. Such biases are more plausibly explained by errors.      Solar System. This is because they are likely aligned with the
+All p values computed in this work are summarized in Table 6.          ecliptic plane which more closely corresponds to the xy plane of
+     If the CNEOS and EN catalogs were created by the same in-         the geocentric reference frame. This trend is also reflected in the
+struments and observing conditions, we would expect them to            mean velocities of the overall population, which are 9.4, 9.7, and
+have similar overall characteristics. Specifically, if the CNEOS       8.5 km/s for V x , Vy , and Vz , respectively.
+and EN catalogs measured the same population of fireballs with             As is shown in Figure 3, the mean inclination for a real pop-
+the same precision, there should be ∼ 6 − 7 hyperbolic events in       ulation of interstellar objects is around 90◦ . This is far from the
+the CNEOS database. These numbers are calculated because the           case for the hyperbolic orbits in the CNEOS database which
+EN reported ∼2% of impacts with hyperbolics orbits. Another            are biased toward low-inclination impactors. Indeed, the hy-
+                                                                                                                   Article number, page 11
+                                                 A&A proofs: manuscript no. aa54224-25
+
+perbolic objects in CNEOS lie at the lower end of the in-              Table 6: Results of p values obtained by comparing the average
+clination range. In the CNEOS database, the only three ret-            sum of normalized absolute deviations for each subset against
+rograde orbits occur in fireballs displaying large deviations          the overall database using a bootstrap approach.
+in the Vy velocity component, leading to anomalously low-
+perihelion orbits (Hajduková et al. 2024). The bias toward pro-              Database              Subset                p value
+grade, low-inclination impactors in the CNEOS database can                   CNEOS           Calibrated low-DD         0.74±0.44
+also be explained by their velocities, which are slower on av-               CNEOS          Calibrated high-DD         0.54±0.50
+erage (18.5 km/s), typical of asteroidal fireballs. In contrast, the         CNEOS              Hyperbolics            0.12±0.32
+EN catalog has a higher average velocity (32.9 km/s). The EN                 CNEOS          Hyperbolics low-DD         0.87±0.35
+catalog is a better representation of the overall near-Earth pop-            CNEOS          Hyperbolics high-DD       0.003±0.066
+ulation because it is sensitive to a wider range of velocities,              EN catalog         Hyperbolics            0.93±0.26
+and consequently to a wider range of inclinations, as it includes
+                                                                       Notes. Mean values are accompanied by 1σ standard deviations.
+cometary fireballs. This apparent bias toward low inclination
+and velocity in the CNEOS database raises the possibility that
+USG sensors may be less effective at detecting faster events.
+This interpretation is tentatively supported by the fact that ap-      6. Conclusions
+proximately 20% of the EN catalog includes fireballs faster
+than the highest-velocity event recorded in CNEOS. Therefore,          Understanding the accuracy of fireball orbital data is essential for
+if CNEOS is systematically missing the fastest events because          assessing meteoroid impact hazards and identifying potential in-
+they are poorly measured, one would naturally expect the faster        terstellar objects. The CNEOS database, derived from U.S. Gov-
+events that are reported to exhibit larger velocity uncertainties.     ernment space-based sensors, provides near-global coverage of
+However, this trend is not evident in the currently calibrated         fireball events, yet the uncertainties in its orbital determinations
+CNEOS events, as shown in the left panel of Figure 5, and was          remain largely uncharacterized due to the classified nature of its
+first noted by Socas-Navarro (2024). This absence is likely due        instrumentation. In this study, we quantified these uncertainties
+to dataset limitations, such as selection bias or insufficient sam-    by systematically evaluating the reliability of CNEOS-derived
+ple size, particularly for the low-DD events, where the apparent       orbits. To achieve this, we applied the well-established DD cri-
+trend is strongly influenced by a single data point. Nevertheless,     terion, comparing CNEOS-derived orbital elements to indepen-
+a trend is appreciable only in the high-DD group. We note that         dent ground-based measurements. This allowed us to identify the
+CNEOS has progressively included faster events (see right panel        conditions under which CNEOS orbits have lower or higher DD
+of Figure 5) while simultaneously improving accuracy (see top          values. Additionally, we assessed the balance of geocentric ve-
+left panel of Figure 2). This evolution may complicate the identi-     locity components within the CNEOS database using a bootstrap
+fication of underlying trends, particularly given the small sample     approach to test for systematic measurement biases, particularly
+size. Nevertheless, we interpret the gradual inclusion of faster       in hyperbolic fireballs.
+events as a reflection of improvements in observational capabil-            It is possible that USG sensors correspond to the infrared
+ities and/or data reduction methods.                                   early warning satellites operated by the U.S. Space Force such
+                                                                       as the Space-Based Infrared System (SBIRS). However, nei-
+    Additionally, almost all hyperbolic fireballs in the EN cata-      ther SBIRS nor its predecessor, the Defense Support Program
+log are retrograde. Moreover, higher inclination fireballs in the      (DSP), are explicitly mentioned on the CNEOS website. Al-
+EN catalog tend to be correlated with hyperbolic orbits (Fig-          though this attribution cannot be confirmed, the fact that SBIRS
+ure 3). This likely reflects an increased probability of head-on       remains the only operational space-based infrared early warn-
+collisions with Earth at near-ecliptic retrograde orbits, which        ing system currently fielded by the United States during de-
+raises the relative velocity and the likelihood of measurement         commissioning of DSP provides at least circumstantial evi-
+inaccuracies (see the end of Section 1). Furthermore, the popula-      dence to the hypothesis. The transition from DSP to SBIRS
+tion of CNEOS hyperbolic fireballs shows an unlikely imbalance         began in 2008, with a significant upgrade in operational ca-
+in their velocity components.                                          pacity through SBIRS Block 10 in 2016. Further improve-
+                                                                       ments culminated in the operational acceptance of Block 20
+    Based on our estimated orbital uncertainties (see Table 4),        in 2019 (Director, Operational Test and Evaluation (DOT&E)
+four of the six hyperbolic events could become elliptical within       2019). This gradual transition may explain the higher
+the confidence range of the high-DD group, assuming similarity         DD observed prior to this period, as DSP’s exclusive
+to the calibrated subset. The 2014 and 2017 hyperbolic CNEOS           use of geostationary satellites limited coverage at higher
+events require specific parameter variations to become elliptical,     latitudes. In contrast, SBIRS combines geostationary and
+but these variations also fall within the range observed in the        highly elliptical orbit sensors, enabling improved spatial
+calibrated set. Therefore, the CNEOS hyperbolic subset listed          coverage and accuracy across a wider range of latitudes
+in Table A.1 is unlikely interstellar; they are more likely high-      (Space Operations Command, United States Space Force 2023).
+velocity fireballs resulting from large measurement errors. This       However, we reiterate that this hypothesis is reliant on circum-
+is further supported by the fact that all the hyperbolic orbits ex-    stantial evidence at best.
+hibit prograde motion—see Figure 3 (top).                                   We conclud that CNEOS events have DD < 0.1 orbits ei-
+                                                                       ther (i) after 2017 or (ii) for fireballs with impact energies ex-
+     This assessment of the reliability of CNEOS hyperbolic            ceeding 0.45 kt, which is observed in 74-78% of the events with
+events should be regarded as a statement about the overall pop-        an average DD = 0.03 ± 0.02. Using a more conservative cut-
+ulation observed in the database and does not refute individual        off of DD < 0.05, 63-67% of CNEOS events have low-DD or-
+events. Individual analyses would require access to raw data, de-      bits, while using DD < 0.008 only ∼11% would have low-DD .
+tailed instrument specifications or independent measurements of        Our analysis identifies year and energy as the only reliable pa-
+these events.                                                          rameters that, when combined, effectively classify the accuracy
+Article number, page 12
+                                         E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+
+
+
+Fig. 5: Left: Absolute velocity error as a function of velocity for the all calibrated CNEOS events, and for the low-DD (DD < 0.1)
+and high-DD (DD > 0.1) groups. Fireballs with DD <0.008 have a yellow plus symbol. Right: Time evolution of the maximum
+velocity and the mean velocity of faster events reported by CNEOS.
+
+
+groups of the CNEOS database for DD < 0.1. While other pa-             4. Their velocity vector components exhibit an unlikely imbal-
+rameters, such as daylight and the z-velocity component, show             ance.
+potential as reliability indicators, they lack a physical interpre-
+                                                                       5. They differ significantly from hyperbolic fireballs in other
+tation. Additionally, low altitude, duration, and latitude might
+                                                                          reliable databases.
+correlate with smaller errors. For smaller DD cutoffs, we did not
+find either any statistically significant discriminant. However, the   6. CNEOS fails to report faster fireballs, suggesting potential
+limited number of well-characterized events constrains our abil-          detection biases against high-velocity events.
+ity to robustly evaluate parameter dependencies, and likely ob-        7. >22% of CNEOS events show significant inaccuracies in a
+scures correlations that may exist in a larger sample.                    random sample, meaning that if hyperbolics form an outlier
+    We provide orbital element (along with radiant and velocity)          subset, their errors may be even larger.
+uncertainties for each group and observe a distinctive improve-
+ment in CNEOS data accuracy over time, where faster events
+have been progressively reported. We conclude that this is likely          Based on this, CNEOS hyperbolic group is more plausibly
+caused by advancements in the underlying USG sensors. These            explained as mismeasurements of fast impactors. However, with-
+advancements presumably include the transition from the geo-           out additional information (e.g., raw data, observation geometry,
+stationary DSP satellites to the SBIRS system; the latter incor-       instrument sensitivity), definitive conclusions cannot be drawn
+porates satellites on highly elliptical orbits and provides better     for individual events, and true interstellar fireballs may be hid-
+monitoring capabilities.                                               den among uncertainties.
+    There are six hyperbolic fireballs in the CNEOS database.              In summary, while the CNEOS dataset provides valu-
+We find that this hyperbolic subset differs from the overall pop-      able global insights into fireball activity, its use for pre-
+ulation with a ∼90% confidence. However, genuine interstellar          cise orbital determinations requires caution (Devillepoix et al.
+impactors should not exhibit distinct velocity vector characteris-     2019; Peña-Asensio et al. 2024b; Brown & Borovička 2023;
+tics in a geocentric reference frame. We conclude that the three       Hajduková et al. 2024; Chow & Brown 2025), particularly for
+hyperbolic events before 2018 are extremely likely outliers in         the older or less energetic impacts. Our work may help estab-
+terms of the imbalance of their velocity components, including         lish confidence limits for the events registered in the database.
+the proposed first interstellar meteor identified by Siraj & Loeb      Continued improvements in sensor systems and cross-validation
+(2022a). Therefore, the CNEOS hyperbolic fireball population is        with independent ground-based measurements are essential for
+unlikely of interstellar origin because:                               advancing our understanding of these phenomena, particularly
+                                                                       for identifying potential interstellar fireballs within the database.
+1. They display both an excess in one component of their ve-           Acknowledgements. EP-A acknowledges support from the LUMIO project
+   locity vector—lying in the tail of the overall fireball distri-     funded by the Agenzia Spaziale Italiana (2024-6-HH.0). DZS is supported by an
+   bution (Hajduková et al. 2024)—and a systematic imbalance           NSF Astronomy and Astrophysics Postdoctoral Fellowship under award AST-
+   among the three velocity components.                                2303553. This research award is partially funded by a generous gift of Charles
+                                                                       Simonyi to the NSF Division of Astronomical Sciences. The award is made in
+2. They are exclusively high-velocity impactors, yet slower in-        recognition of significant contributions to Rubin Observatory’s Legacy Survey
+   terstellar fireballs should also be present (Hajduková et al.       of Space and Time. We extend our gratitude to Marco Langbroek for his as-
+   2019; Hajdukova et al. 2020; Hajduková et al. 2024).                sistance with information regarding USG sensors. DZS thanks Lia Corrales for
+                                                                       helpful conversations. We thank T. Jopek for the clarification on the dependence
+3. They all exhibit prograde motion, but interstellar impactors        of the DD threshold on sample size and the limitations of extrapolating his cutoff
+   should have an approximately 50:50 prograde-retrograde              formula to individual pairs.
+   distribution (Hajduková et al. 2024).
+                                                                                                                             Article number, page 13
+                                                             A&A proofs: manuscript no. aa54224-25
+
+References                                                                             Hoover, D. J., Seligman, D. Z., & Payne, M. J. 2022, Planetary Science Journal,
+                                                                                          3, 71
+Abedin, A., Spurný, P., Wiegert, P., et al. 2015, Icarus, 261, 100                     Humpage, A. & Christou, A. A. 2024, MNRAS, 533, 1412
+Almond, M., Davies, J. G., & Lovell, A. C. B. 1951, MNRAS, 111, 585                    Jacchia, L. G. & Whipple, F. L. 1961, Smithsonian Contributions to Astro-
+Andrade, M., Docobo, J. Á., García-Guinea, J., et al. 2023, MNRAS, 518, 3850              physics, 4, 97
+Baggaley, W. J. 2000, J. Geophys. Res., 105, 10353
+                                                                                       Janches, D., Bruzzone, J. S., Weryk, R. J., et al. 2020, ApJ, 895, L25
+Bischoff, A., Patzek, M., Barrat, J.-A., et al. 2024, Meteoritics & Planetary Sci-
+                                                                                       Jenniskens, P., Gabadirwe, M., Yin, Q.-Z., et al. 2021, Meteoritics & Planetary
+   ence, 59, 2660
+                                                                                          Science, 56, 844
+Borisov, G., Durig, D. T., Sato, H., et al. 2019, Central Bureau Electronic Tele-
+   grams, 4666, 1                                                                      Jenniskens, P., Shaddad, M. H., Numan, D., et al. 2009, Nature, 458, 485
+Borovička, J., Bettonvil, F., Baumgarten, G., et al. 2021, Meteoritics & Planetary    Jewitt, D. 2024, Interstellar Objects in the Solar System (Cham: Springer Inter-
+   Science, 56, 425                                                                       national Publishing), 1–23
+Borovička, J. & Charvát, Z. 2009, A&A, 507, 1015                                      Jewitt, D. & Seligman, D. Z. 2023, Annual Review of Astronomy and Astro-
+Borovička, J., Spurný, P., Brown, P., et al. 2013a, Nature, 503, 235                     physics, 61, 197
+Borovička, J., Spurný, P., Grigore, V. I., & Svoreň, J. 2017, Planet. Space Sci.,    Jopek, T. J. & Bronikowska, M. 2017, Planet. Space Sci., 143, 43
+   143, 147                                                                            Jopek, T. J. & Froeschle, C. 1997, A&A, 320, 631
+Borovička, J., Spurný, P., & Shrbený, L. 2022a, Astronomy & Astrophysics, 667,        JPL-Horizons. 2025a, 2019 MO orbit parameters, https://ssd.jpl.nasa.
+   A158                                                                                   gov/tools/sbdb_lookup.html#/?sstr=2019%20MO. Accessed: 1st Jan-
+Borovička, J., Spurný, P., Shrbený, L., et al. 2022b, Astronomy & Astrophysics,          uary 2025
+   667, A157                                                                           JPL-Horizons. 2025b, 2022 EB5 orbit parameters, https://ssd.jpl.
+Borovička, J., Tóth, J., Igaz, A., et al. 2013b, Meteoritics & Planetary Science,        nasa.gov/tools/sbdb_lookup.html#/?sstr=2022%20EB5. Accessed:
+   48, 1757                                                                               1st January 2025
+Brown, P., Spalding, R. E., ReVelle, D. O., Tagliaferri, E., & Worden, S. P. 2002,     JPL-Horizons. 2025c, 2024 RW1 orbit parameters, https://ssd.jpl.
+   Nature, 420, 294                                                                       nasa.gov/tools/sbdb_lookup.html#/?sstr=2024%20RW1. Accessed:
+Brown, P., Wiegert, P., Clark, D., & Tagliaferri, E. 2016, Icarus, 266, 96                1st January 2025
+Brown, P., Wong, D. K., Weryk, R. J., & Wiegert, P. 2010, Icarus, 207, 66              Kartashova, A., Golubaev, A., Mozgova, A., et al. 2020, Planetary and Space
+Brown, P. G., Assink, J. D., Astiz, L., et al. 2013, Nature, 503, 238                     Science, 193, 105034
+Brown, P. G. & Borovička, J. 2023, ApJ, 953, 167                                      Koten, P., Borovička, J., Spurný, P., et al. 2006, MNRAS, 366, 1367
+Ceplecha, Z. 1987, Bulletin of the Astronomical Institutes of Czechoslovakia,          Koten, P., Shrbený, L., Spurný, P., et al. 2023, A&A, 675, A70
+   38, 222                                                                             Kyrylenko, I., Golubov, O., Slyusarev, I., et al. 2023, ApJ, 953, 20
+Chow, I. & Brown, P. G. 2025, Icarus, 429, 116444                                      Landgraf, M., Baggaley, W. J., Grün, E., Krüger, H., & Linkert, G. 2000, J. Geo-
+Cook, N. V., Ragozzine, D., Granvik, M., & Stephens, D. C. 2016, ApJ, 825, 51             phys. Res., 105, 10343
+de la Fuente Marcos, C. & de la Fuente Marcos, R. 2018a, MNRAS, 473, 3434              Le Pichon, A., Antier, K., Cansi, Y., et al. 2008, Meteoritics & Planetary Science,
+de la Fuente Marcos, C. & de la Fuente Marcos, R. 2018b, MNRAS, 473, 2939                 43, 1797
+de la Fuente Marcos, R., Alarcon, M. R., Licandro, J., et al. 2025, Astronomy &        Marčeta, D. 2023, Astronomy and Computing, 42, 100690
+   Astrophysics, 700, L9
+                                                                                       Marčeta, D. & Seligman, D. Z. 2023, Planetary Science Journal, 4, 230
+Denneau, L., Siverd, R., Tonry, J., et al. 2025, MPEC
+                                                                                       Matlovič, P., Kornoš, L., Kováčová, M., Tóth, J., & Licandro, J. 2020, A&A,
+Desch, S. & Jackson, A. 2023, arXiv e-prints, arXiv:2311.07699
+Devillepoix, H. A. R., Bland, P. A., Sansom, E. K., et al. 2019, MNRAS, 483,              636, A122
+   5166                                                                                McIntosh, B. A. 1990, Icarus, 86, 299
+Di Mare, L., Cicalò, S., Rossi, A., Alessi, E. M., & Valsecchi, G. B. 2019, in LPI     Meisel, D. D., Janches, D., & Mathews, J. D. 2002, ApJ, 579, 895
+   Contributions, Vol. 2109, First International Orbital Debris Conference, 6007       Milley, E. P. 2010, Master’s thesis, University of Calgary, Canada
+Director, Operational Test and Evaluation (DOT&E). 2019, FY2019                        Moorhead, A. V. 2016, MNRAS, 455, 4329
+   Annual Report: Space-Based Infrared System (SBIRS), https:                          Moskovitz, N. A., Fatka, P., Farnocchia, D., et al. 2019, Icarus, 333, 165
+   //www.dote.osd.mil/Portals/97/pub/reports/FY2019/af/                                Neslušan, L., Svoreň, J., & Porubčan, V. 1995, Earth Moon and Planets, 68, 427
+   2019sbirs.pdf?ver=2020-01-30-115238-610. Accessed: 1st April                        Olech, A., Żoładek,
+                                                                                                       ˛     P., Wiśniewski, M., et al. 2016, MNRAS, 461, 674
+   2025                                                                                Opik, E. J. 1956, Irish Astronomical Journal, 4, 84
+Drummond, J. D. 1981, Icarus, 45, 545                                                  Palotai, C., Sankar, R., Free, D. L., et al. 2019, MNRAS, 487, 2307
+Drummond, J. D. 2000, Icarus, 146, 453                                                 Peña-Asensio, E., Küppers, M., Trigo-Rodríguez, J. M., & Rimola, A. 2024a,
+Egal, A., Gural, P. S., Vaubaillon, J., Colas, F., & Thuillot, W. 2017, Icarus, 294,      Planetary Science Journal, 5, 206
+   43                                                                                  Peña-Asensio, E. & Sánchez-Lozano, J. M. 2024, Advances in Space Research,
+Engelhardt, T., Jedicke, R., Vereš, P., et al. 2017, AJ, 153, 133                         74, 1073
+Farnocchia, D., Jenniskens, P., Robertson, D. K., et al. 2017, Icarus, 294, 218        Peña-Asensio, E., Trigo-Rodríguez, J. M., Gritsevich, M., & Rimola, A. 2021,
+Fernando, B., Mialle, P., Ekström, G., et al. 2024, Geophysical Journal Interna-          MNRAS, 504, 4829
+   tional, 238, 1027–1039                                                              Peña-Asensio, E., Trigo-Rodríguez, J. M., & Rimola, A. 2022, AJ, 164, 76
+Fisher, W. J. 1928, Harvard College Observatory Circular, 331, 1                       Peña-Asensio, E., Trigo-Rodríguez, J. M., Rimola, A., Corretgé-Gilart, M., &
+Fitzsimmons, A., Meech, K., Matrà, L., Pfalzner, S., & Dotson, R. 2024, Inter-            Koschny, D. 2023, MNRAS, 520, 5173
+   stellar Objects and Exocomets (University of Arizona Press), 731–766                Peña-Asensio, E., Visuri, J., Trigo-Rodríguez, J. M., et al. 2024b, Icarus, 408,
+Froncisz, M., Brown, P., & Weryk, R. J. 2020, Planet. Space Sci., 190, 104980             115844
+Fu, H., Jedicke, R., Durda, D. D., Fevig, R., & Scotti, J. V. 2005, Icarus, 178,       Peña-Asensio, E., Grèbol-Tomàs, P., Trigo-Rodríguez, J. M., Ramírez-Moreta,
+   434                                                                                    P., & Kresken, R. 2024, Monthly Notices of the Royal Astronomical Society:
+Galligan, D. P. 2001, MNRAS, 327, 623                                                     Letters, 533, L92
+Grün, E. & Landgraf, M. 2000, J. Geophys. Res., 105, 10291                             Rożek, A., Breiter, S., & Jopek, T. J. 2011, MNRAS, 412, 987
+Grün, E., Staubach, P., Baguhl, M., et al. 1997, Icarus, 129, 270
+                                                                                       Seligman, D. & Laughlin, G. 2018, AJ, 155, 217
+Grün, E., Zook, H. A., Baguhl, M., et al. 1993, Nature, 362, 428
+                                                                                       Seligman, D. Z., Micheli, M., Farnocchia, D., et al. 2025, The Astrophysical
+Hajduková, M. & Kornoš, L. 2020, Planetary and Space Science, 190, 104965
+Hajduková, M., Kornoš, L., & Tóth, J. 2014, Meteoritics & Planetary Science,              Journal Letters, 989, L36
+   49, 63                                                                              Seligman, D. Z. & Moro-Martín, A. 2022, Contemporary Physics, 63, 200
+Hajdukova, M., Sterken, V., Wiegert, P., & Kornoš, L. 2020, Planetary and Space        Sergienko, M. V., Sokolova, M. G., & Kholshevnikov, K. V. 2020a, Astronomy
+   Science, 192, 105060                                                                   Reports, 64, 458
+Hajduková, M., Stober, G., Barghini, D., et al. 2024, A&A, 691, A8                     Sergienko, M. V., Sokolova, M. G., Nefedyev, Y. A., & Andreev, A. O. 2020b,
+Hajduková, Jr., M. 1993, in Meteoroids and their Parent Bodies, ed. J. Stohl &            Astronomy Reports, 64, 1087
+   I. P. Williams, 61                                                                  Shober, P. M. & Vaubaillon, J. 2024, A&A, 686, A130
+Hajdukova, Jr., M. 1994, A&A, 288, 330                                                 Siraj, A. & Loeb, A. 2022a, ApJ, 939, 53
+Hajduková, M., Sterken, V., & Wiegert, P. 2019, Meteoroids: Sources of Meteors         Siraj, A. & Loeb, A. 2022b, ApJ, 941, L28
+   on Earth and Beyond (Cambridge University Press), 235                               Socas-Navarro, H. 2024, arXiv e-prints, arXiv:2405.17219
+Halliday, I., Blackwell, A. T., & Griffin, A. A. 1990, Meteoritics, 25, 93             Sokolova, M. G., Kondratyeva, E. D., & Nefedyev, Y. A. 2013, Advances in
+Hildebrand, A. R., Hanton, L. T. J., Ciceri, F., et al. 2018, in 49th Annual Lunar        Space Research, 52, 1217
+   and Planetary Science Conference, Lunar and Planetary Science Conference,           Southworth, R. B. & Hawkins, G. S. 1963, Smithsonian Contributions to Astro-
+   3006                                                                                   physics, 7, 261
+
+Article number, page 14
+                                                  E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+Space Operations Command, United States Space Force. 2023, Factsheet of
+   the Space Based Infrared System (SBIRS), https://media.defense.
+   gov/2023/Feb/10/2003159902/-1/-1/1/SBIRS%20FACTSHEET.PDF.
+   Accessed: 1st January 2025
+Spurný, P., Borovička, J., & Shrbený, L. 2020, Meteoritics & Planetary Science,
+   55, 376
+Spurný, P., Oberst, J., & Heinlein, D. 2003, Nature, 423, 151
+Sturges, H. A. 1926, Journal of the American Statistical Association, 21, 65
+Tagliaferri, E., Spalding, R., Jacobs, C., Worden, S. P., & Erlich, A. 1994, in
+   Hazards Due to Comets and Asteroids, 199
+Unsalan, O., Jenniskens, P., Yin, Q.-Z., et al. 2019, Meteoritics & Planetary Sci-
+   ence, 54, 953
+Ďurišová, S., Neslušan, L., Hajduková, M., Rudawska, R., & Jopek, T. J. 2024,
+   MNRAS, 535, 3661
+Vida, D., Brown, P. G., Campbell-Brown, M., Wiegert, P., & Gural, P. S. 2020,
+   MNRAS, 491, 3996
+Vida, D., Šegon, D., Šegon, M., et al. 2021, in European Planetary Science
+   Congress, EPSC2021–139
+Von Niessl, G. & Hoffmeister, C. 1925, Denkschriften der Kaiserlichen
+   Akademie der Wissenschaften Wien. Mathematisch-Naturwissenchaftliche
+   Klasse, 100, 1
+Štohl, J. 1970, Bulletin of the Astronomical Institutes of Czechoslovakia, 21, 10
+Weryk, R. J. & Brown, P. 2004, Earth Moon and Planets, 95, 221
+Whipple, F. L. & Jacchia, L. G. 1957, Smithsonian Contributions to Astro-
+   physics, 1, 183
+Wiegert, P. & Brown, P. 2005, Icarus, 179, 139
+Wiegert, P. A. 2014, Icarus, 242, 112
+Williams, G. V., Sato, H., Sarneczky, K., et al. 2017, Central Bureau Electronic
+   Telegrams, 4450, 1
+Williams, I. P., Ryabova, G. O., Baturin, A. P., & Chernitsov, A. M. 2004, MN-
+   RAS, 355, 1171
+Williams, I. P. & Wu, Z. 1993, MNRAS, 262, 231
+Wisniewski, K. S., Brown, P. G., Moser, D. E., & Longenbaugh, R. 2024, Icarus,
+   417, 116118
+Wu, Z. & Williams, I. P. 1992, MNRAS, 259, 617
+Zuluaga, J. I., Cuartas-Restrepo, P. A., Ospina, J., & Sucerquia, M. 2019,
+   Monthly Notices of the Royal Astronomical Society: Letters, 486, L69
+
+
+
+
+                                                                                                             Article number, page 15
+                                                 A&A proofs: manuscript no. aa54224-25
+
+Appendix A: Supporting figures
+Figure A.1 illustrates the relationship between DD values and
+some key fireball parameters: time and total impact energy.
+Three fireballs that occurred during mid-2015 exhibit notably
+high DD values (top panel); the other high DD value event is the
+second oldest calibrated fireball. Moreover, Figure A.1 demon-
+strates that events with higher DD values consistently exhibit
+lower than average energy levels (bottom panel). The full list of
+hyperbolic fireballs considered is provided in Table A.1, which
+includes their geolocation, energy, and pre-impact velocity com-
+ponents. Figures A.2 and A.3 show the distribution of these ve-
+locity components for the CNEOS and EN datasets.
+
+
+
+
+Fig. A.1: Relationship between the DD values (comparing
+CNEOS-derived and ground-based orbits) and fireball time (top)
+and total impact energy (bottom). These values are for the 18
+calibrated fireballs, and fireball parameters are those provided by
+the CNEOS database. Selected DD thresholds are indicated with
+dashed vertical lines corresponding to cutoff values of 0.008,
+0.05, and 0.1. Fireballs flagged as having low-DD (DD < 0.1)
+are denoted by squares and high-DD (DD > 0.1) with circles.
+Fireballs in each panel are color-coded according to the y axis
+variable of the other panel.
+
+
+
+
+Article number, page 16
+                                             E. Peña-Asensio et al.: Error in CNEOS fireball database
+
+                                      Table A.1: List of 6 hyperbolic fireballs in the CNEOS database.
+
+                Date (UTC)                  Lat. [º]    Lon. [º]    Alt. [km]     Ei [kt]    V x [km/s]    Vy [km/s]      Vz [km/s]
+                2022-07-28 01:36:08           -6.0       -86.9        37.5         0.68         -17.1        23.5            -7.2
+                2021-05-06 05:54:27          -34.7       141.0        31.0        0.076          9.6         -24.4           -4.6
+                2017-03-09 04:16:37           40.5       -18.0        23.0           1          -15.3        25.8           -20.8
+                2015-02-17 13:19:50           -8.0       -11.2        39.0         0.11         -28.2         3.4            4.6
+                2014-01-08 17:05:34           -1.3       147.6        18.7         0.11          -3.4        -43.5          -10.3
+                2009-04-10 18:42:45          -44.7        25.7        32.4         0.73         -18.9         2.6            0.3
+Notes. Columns include the date of peak brightness, geodetic latitude and longitude, altitude, total impact energy, pre-impact velocity components
+in a geocentric Earth-fixed reference frame with axes aligned to Earth’s rotation and equatorial plane, derived eccentricity, and orbital inclination.
+Bold values denote the velocity component with excess.
+
+
+
+
+Fig. A.2: Relationship between the total velocity and the pre-impact velocity components in a geocentric Earth-fixed reference
+frame, as provided by the CNEOS database. Fireballs flagged as having low-DD (DD < 0.1) are denoted by blue squares and high-
+DD (DD > 0.1) with red circles. Fireballs with DD <0.008 have a yellow plus symbol. The normalized histogram for each component
+is stacked above the top frame of each panel. The number of bins was calculated based on Sturges’s rule (Sturges 1926). Adapted
+from (Hajduková et al. 2024).
+
+
+
+
+Fig. A.3: Relationship between the total velocity and the pre-impact velocity components in a geocentric J2000 reference frame, as
+provided by the EN catalog. Hyperbolic fireballs are marked with crosses. The normalized histogram for each component is stacked
+above the top frame of each panel. The number of bins was calculated based on Sturges’s rule (Sturges 1926). Same representation
+as in Hajduková et al. (2024).
+
+
+
+
+                                                                                                                             Article number, page 17
+

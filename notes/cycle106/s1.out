@@ -1,0 +1,21 @@
+n located 888 speed 363
+replicate LS5 PM coef 0.561 se 0.156
+LS1 ocean share 0.729
+LS1 PM(land) 0.320 se 0.296 | PMxocean 0.332 se 0.348 LR 0.91 P 0.3396 | PM(ocean)=0.652
+   ocean=0 PM=0 n 108 frac 0.463
+   ocean=0 PM=1 n 133 frac 0.534
+   ocean=1 PM=0 n 321 frac 0.321
+   ocean=1 PM=1 n 326 frac 0.426
+LS2 pre2018 n 573 speed frac 0.284 PM coef 0.582 se 0.200 LR 8.65 P 0.0033 | raw AM 0.245 PM 0.323
+LS2 2018+ n 315 speed frac 0.635 PM coef 0.528 se 0.261 LR 4.14 P 0.0420 | raw AM 0.571 PM 0.690
+LS3 speed-bearing PM=0 alt listed 152 x.0 49 share 0.322
+LS3 speed-bearing PM=1 alt listed 208 x.0 76 share 0.365
+   one-sided Fisher P (PM more x.0) 0.2316
+LS3b flagged 13 PM share flagged 0.769 vs all vector events 0.579 (n 363)
+LS4 speed=False n 525 energy .0 share 0.137
+LS4 speed=True n 363 energy .0 share 0.063
+   Fisher P (no-speed more .0) 0.0003
+   last digit no-speed [('0', 76), ('1', 62), ('2', 65), ('3', 56), ('4', 45), ('5', 47), ('6', 41), ('7', 42), ('8', 50), ('9', 41)]
+   last digit speed [('0', 31), ('1', 33), ('2', 47), ('3', 34), ('4', 45), ('5', 43), ('6', 31), ('7', 31), ('8', 44), ('9', 24)]
+LS5 n 363 N 188 S 175 obs diff 0.417 | iso sim mean 0.525 sd 0.043 | obs-sim -0.109
+   P(Vz<0) N 0.697 S 0.280; mean radiant elev 42.8
