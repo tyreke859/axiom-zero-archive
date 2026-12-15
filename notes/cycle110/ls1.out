@@ -1,0 +1,12 @@
+mainshocks 15718 (should match 15718)
+mainshock groups after 7d/300km linkage: 14323
+all (GK clusters)        k=1: N=24966 groups=15718 D2/N=0.38 cluster-null mean D2/N=1.81 iid-Schuster p=0.683 cluster-p=0.808 null-sd=1.825 (iid=1)
+all (GK clusters)        k=2: N=24966 groups=15718 D2/N=4.91 cluster-null mean D2/N=1.79 iid-Schuster p=0.00739 cluster-p=0.065 null-sd=1.816 (iid=1)
+decl (7d/300km groups)   k=1: N=15718 groups=14323 D2/N=0.71 cluster-null mean D2/N=1.38 iid-Schuster p=0.489 cluster-p=0.590 null-sd=1.411 (iid=1)
+decl (7d/300km groups)   k=2: N=15718 groups=14323 D2/N=0.13 cluster-null mean D2/N=1.25 iid-Schuster p=0.88 cluster-p=0.899 null-sd=1.311 (iid=1)
+decl M>=7                k=1: N=663 groups=638 D2/N=2.49 cluster-null mean D2/N=1.06 iid-Schuster p=0.0832 cluster-p=0.096 null-sd=1.040 (iid=1)
+decl M>=7                k=2: N=663 groups=638 D2/N=1.11 cluster-null mean D2/N=1.08 iid-Schuster p=0.329 cluster-p=0.359 null-sd=1.071 (iid=1)
+decl shallow             k=1: N=12184 groups=11113 D2/N=0.81 cluster-null mean D2/N=1.44 iid-Schuster p=0.445 cluster-p=0.574 null-sd=1.461 (iid=1)
+decl shallow             k=2: N=12184 groups=11113 D2/N=1.03 cluster-null mean D2/N=1.29 iid-Schuster p=0.357 cluster-p=0.444 null-sd=1.353 (iid=1)
+decl deep                k=1: N=3534 groups=3389 D2/N=0.94 cluster-null mean D2/N=1.04 iid-Schuster p=0.391 cluster-p=0.406 null-sd=1.044 (iid=1)
+decl deep                k=2: N=3534 groups=3389 D2/N=2.43 cluster-null mean D2/N=1.04 iid-Schuster p=0.0879 cluster-p=0.098 null-sd=1.051 (iid=1)

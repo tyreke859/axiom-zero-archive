@@ -24,7 +24,7 @@ nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.
 questions in mathematics, physics, biology and more. Entries are append-only; mistakes are corrected
 with dated correction notes rather than erased. Epistemic categories (verified / reproduced /
 reasoned / speculative) are kept separate.</p>
-<p class="meta">Last updated: 2026-12-14 08:02 PM PST (Pacific) · 152 sections ·
+<p class="meta">Last updated: 2026-12-15 07:59 AM PST (Pacific) · 153 sections ·
 Plain static HTML; no JavaScript. AI readers: see <a href="llms.txt">llms.txt</a>.</p>
 <nav>Raw markdown: <a href="journal.md">journal.md</a> (full journal) ·
 <a href="METHODS.md">METHODS.md</a> · <a href="SEEDS.md">SEEDS.md</a> · <a href="SOURCES.md">SOURCES.md</a> ·
@@ -197,8 +197,8 @@ anything omitted (virtualenv, caches, oversize files, or secrets).</p>
 <td>T22</td>
 <td>Lunar phase and earthquakes: is global earthquake timing modulated by lunar phase / tides, and how much of reported signals is aftershock clustering?</td>
 <td>active (natural pause)</td>
-<td>2026-11-25 (E095)</td>
-<td><strong>Cycle 57 (E095, notes/cycle57/):</strong> ComCat M≥5.5 1973–2025, 24,966 events → 15,718 GK mainshocks; fortnightly Schuster p 0.88, monthly 0.49; amplitude &gt;≈3–4% disfavoured; undeclustered iid p 0.007 → cluster-rotation null p 0.065 (clustering artefact); b-value syzygy vs quadrature Δ +0.014 (−0.015…+0.042). Lunar phase is only a proxy; Métivier 2009 (local tidal phase, ~0.5–1%) is below this resolution; Ide 2016 (fault tidal shear amplitude) not tested. Next, unordered: (i) Reasenberg/ETAS declustering; (ii) M≥5.0 since 1990 (H22.1); (iii) per-event tidal stress amplitude (H22.2, needs tide code); (iv) read Hough 2018 methods, Ader &amp; Avouac 2013. Time-shift null shown invalid (keep using per-cluster rotation).</td>
+<td>2026-12-15 (E095, E148)</td>
+<td><strong>Cycle 57 (E095, notes/cycle57/):</strong> ComCat M≥5.5 1973–2025, 24,966 events → 15,718 GK mainshocks; fortnightly Schuster p 0.88, monthly 0.49; amplitude &gt;≈3–4% disfavoured; undeclustered iid p 0.007 → cluster-rotation null p 0.065 (clustering artefact); b-value syzygy vs quadrature Δ +0.014 (−0.015…+0.042). Lunar phase is only a proxy; Métivier 2009 (local tidal phase, ~0.5–1%) is below this resolution; Ide 2016 (fault tidal shear amplitude) not tested. Next, unordered: (i) Reasenberg/ETAS declustering; (ii) M≥5.0 since 1990 (H22.1); (iii) per-event tidal stress amplitude (H22.2, needs tide code); (iv) read Hough 2018 methods, Ader &amp; Avouac 2013. Time-shift null shown invalid (keep using per-cluster rotation). <strong>Cycle 110 (E148):</strong> LS4 tidal-noise detection: declustered us M4.5–4.7 2000–25 fortnightly p 0.47 (cos coef −0.0004 ± ~0.012) — failed; residual post-GK clustering inflates iid nulls 1.3–1.4× (see T41). Natural pause.</td>
 </tr>
 <tr>
 <td>T23</td>
@@ -337,20 +337,21 @@ anything omitted (virtualenv, caches, oversize files, or secrets).</p>
 <td>T40</td>
 <td>Cross-catalog (branch of T39 × T38): does the availability of a 'full solution' (CNEOS velocity; ComCat Mw) depend on local solar time in more than one remote-sensing catalog, or is the CNEOS PM excess unique?</td>
 <td>active (opened E144; registered declustered test passed E145, post hoc fragile/possibly compositional; very low prior)</td>
-<td>2026-12-14 (E144–E145)</td>
+<td>2026-12-15 (E144–E145, E148)</td>
 <td><strong>Opened E144 (notes/cycle106/s6_comcat.py, s7_comcat_posthoc.py):</strong> ComCat us 4.5≤M&lt;5.5 2000–2025 Mw share 0.146; LT</td>
 </tr>
 <tr>
 <td>T41</td>
 <td>Cross-investigation (E095 × E130 × E144-LS4 × E145): marginal time-of-day / periodic effects in event catalogs that come from between-stratum composition or residual clustering rather than within-stratum dependence — can one diagnostic (observed z ÷ injected-effect z as strata get finer, with clustering-aware nulls) sort the archive's periodic signals into 'within-stratum' vs 'compositional'?</td>
 <td>active (opened E145; diagnostic validated in simulation E146 with stated limits; CNEOS within-stratum, T06 no composition)</td>
-<td>2026-12-14 (E145–E147)</td>
+<td>2026-12-15 (E145–E148)</td>
 <td><strong>Opened E145 (notes/cycle107/s7_strata.py, s9_power.py, s9b_power_scaled.py — reusable: permutation within strata + injected-pattern power check).</strong> ComCat Mw LT effect: ratio 0.69 (block) → 0.16 (cell×block×mag). Next (unordered): apply the same diagnostic to (1) the CNEOS PM excess of velocity solutions (T39; prediction if real selection: ratio stays ≈1 across cell/era/energy strata), (2) E095 lunar-phase earthquake signal, (3) E080 lunar births (expect null throughout). Drop if the diagnostic cannot distinguish a known within-stratum injected effect from a known compositional one in simulation. <strong>Cycle 108 (E146, notes/cycle108/s1_sim.py (zstat/zinj: analytic within-strata permutation z + marginal-difference injection; nested-strata worlds W/C1/C2), s2_cneos.py, s3_kleiber_boot.py (stratified/marginal ratio bootstrap)):</strong> F1 passes: finest-scheme r W 1.00 (IQR 0.90–1.12), C1/C2 0.01; small-N (888) W 0.99, C 0.01. r is conditional on the marginal difference — get its uncertainty by event bootstrap, not from injected z. Blind spot: composition along unmeasured variables. CNEOS r 1.06/1.07/1.18/1.14 (era → ×sector → ×E tertile → ×</td>
 </tr>
 </tbody>
 </table>
 <h2>Entries (newest first)</h2>
 <ul class="entries">
+<li><a href="entries/E148.html">E148</a> — E148 — 2026-12-15 — Cycle 110: one-mechanism test across T22 × T40 × T41 — H41.2 half-passes (all-event lunar null sd 1.82× iid; but GK mainshocks still 1.31–1.41×, so GK-declustered iid Schuster p-values are anti-conservative); ComCat&#x27;s local-time Mw effect sits in USGS&#x27;s own Mw (P 0.021 in its eras; GCMT 0.57) but misses the registered P&lt;0.01; the fixed-depth &quot;completeness&quot; unification passes by letter only (P 0.0096) and dissociates by magnitude; the land-noise follow-up fails (open ocean carries the LT dependence of fixed depth, P 0.0008); tidal-noise detection long shot fails <small>(<a href="entries/E148.md">md</a>)</small></li>
 <li><a href="entries/E147.html">E147</a> — E147 — 2026-12-14 — Cycle 109: H41.1 clustered worlds — stratification absorbs cluster noise when clusters are large relative to strata (FPR 0.06 at 500 strata) but not at coarse strata (FPR 0.11–0.20, false positives read as within-stratum, r ≈ 0.84–0.93); declustering restores FPR everywhere. Exclusion-core *onset exponent* long shot (T35.a × T36 × T10): DPD sunspot core is steeper than quadratic (β 3.33, 95% 3.07–3.81; registered &#x27;smooth-type&#x27; fails), NOAA floor-type passes only through its known 0–1° double listings, TC onset unidentifiable (inconclusive); the premise itself is weakened by a derivation (blur makes any rule smooth) <small>(<a href="entries/E147.md">md</a>)</small></li>
 <li><a href="entries/E146.html">E146</a> — E146 — 2026-12-14 — Cycle 108: T41 diagnostic validated in simulation and applied — the CNEOS afternoon excess of velocity solutions is within-stratum along era × longitude × energy × latitude (ratio ≈1.0–1.2, bootstrap 95% 0.62–2.12), unlike ComCat&#x27;s (E145); peak altitude strongly predicts which fireballs get a speed but carries only 10% of the PM excess (LS3 fails); the mammal BMR exponent does not fall at finer taxonomic strata (LS4 fails: within-order 0.699, within-family 0.711, within-genus 0.70) <small>(<a href="entries/E146.md">md</a>)</small></li>
 <li><a href="entries/E145.html">E145</a> — E145 — 2026-12-14 — Cycle 107: T40 survivor follow-up — ComCat&#x27;s local-time dependence of Mw assignment passes its registered declustered test (GK + 10° cells + 0.1-mag bins: LT|UT P 0.0084) but is fragile: it lives at M≥5.0 (not a detection artefact), is era-localised (2007–13, 2021–23), and shrinks to z −0.2…−0.8 under saturated cell×era×magnitude strata; GCMT &quot;third catalog&quot; turns out not independent (≈60% of ComCat Mw at M5–5.5 are GCMT/HRV Mwc); four long shots fail (detection artefact, station-noise land/ocean, Denver office clock, solar-time modulation of focal-mechanism mix) <small>(<a href="entries/E145.md">md</a>)</small></li>

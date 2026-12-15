@@ -270,3 +270,8 @@ E147,T41,2026-12-14,clustered-world within-stratum FPR (20 strata cap 2000),0.20
 E147,T36,2026-12-14,DPD exclusion-core onset exponent beta,3.33,3.07-3.81,dimensionless,exponent,yes,final,,,3.07,3.81
 E147,T36,2026-12-14,NOAA matched-day 0-1 deg ratio,1.67,24 vs 14.4,ratio,ratio,yes,final,,,1.67,1.67
 E147,T35.a,2026-12-14,TC genesis onset exponent beta (USA),2.32,1.23-418,dimensionless,exponent,yes,final,,,1.23,418
+E148,T41,2026-12-15,fortnightly rotation-null sd D2/N all ComCat M>=5.5 1973-2025,1.816,iid=1,ratio,sd,yes,final,,,1.816,1.816
+E148,T41,2026-12-15,fortnightly rotation-null sd D2/N GK mainshocks,1.311,k=1 1.411,ratio,sd,yes,final,,,1.311,1.411
+E148,T40,2026-12-15,LT|UT P USGS-computed Mw (eras 2007-13+2021-23),0.021,gcmt 0.57,p,p-value,yes,final,,,0.021,0.021
+E148,T40,2026-12-15,LT|UT P fixed depth open ocean M4.5-5.0 decl (post hoc),0.00076,land 0.098,p,p-value,yes,final,,,0.00076,0.00076
+E148,T22,2026-12-15,fortnightly Schuster p us M4.5-4.7 decl 2000-2025,0.47,,p,p-value,yes,final,,,0.47,0.47

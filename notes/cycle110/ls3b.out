@@ -1,0 +1,7 @@
+Y==mw* check: 1.0
+fixed depth M4.5-5.0 decl near land      n  33292 rate 0.3275 LT|UT LR   7.8 P 0.0983 morning-rest +0.0176
+fixed depth M4.5-5.0 decl open ocean     n  18235 rate 0.6368 LT|UT LR  19.1 P 0.000758 morning-rest -0.0100
+land day 0.3303 night 0.3258 n 33292
+   [np.float64(0.311), np.float64(0.311), np.float64(0.35), np.float64(0.332), np.float64(0.34), np.float64(0.319), np.float64(0.346), np.float64(0.311)]
+ocean day 0.6491 night 0.6299 n 18235
+   [np.float64(0.631), np.float64(0.625), np.float64(0.612), np.float64(0.647), np.float64(0.657), np.float64(0.643), np.float64(0.634), np.float64(0.649)]

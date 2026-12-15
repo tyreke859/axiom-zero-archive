@@ -1,0 +1,34 @@
+Y==mw* check: 1.0
+== LS2 Mw source carrier (M5.0-5.5 decl)
+{np.str_('brk'): np.int64(1), np.str_('car'): np.int64(4), np.str_('csem'): np.int64(1), np.str_('gcmt'): np.int64(2919), np.str_('guc'): np.int64(19), np.str_('hrv'): np.int64(2379), np.str_('mdd'): np.int64(1), np.str_('nied'): np.int64(34), np.str_('pgc'): np.int64(10), np.str_('rom'): np.int64(1), np.str_('rsnc'): np.int64(3), np.str_('ucr'): np.int64(4), np.str_('us'): np.int64(3696), np.str_('us_gcmt'): np.int64(1)}
+any Mw                                   n  14960 rate 0.6065 LT|UT LR  10.4 P 0.0346 morning-rest -0.0218
+Mw from gcmt                             n  14960 rate 0.1951 LT|UT LR   2.5 P 0.652 morning-rest +0.0022
+Mw from hrv                              n  14960 rate 0.1590 LT|UT LR   4.3 P 0.365 morning-rest -0.0064
+Mw from us                               n  14960 rate 0.2471 LT|UT LR   8.4 P 0.0766 morning-rest -0.0173
+-- eras 2007-13 + 2021-23 only
+any Mw (eras)                            n   6368 rate 0.6379 LT|UT LR  16.2 P 0.00274 morning-rest -0.0373
+Mw from gcmt (eras)                      n   6368 rate 0.4259 LT|UT LR   3.0 P 0.565 morning-rest -0.0037
+Mw from hrv (eras)                       n   6368 rate 0.0000 LT|UT LR   0.0 P 1 morning-rest +0.0000
+Mw from us (eras)                        n   6368 rate 0.2068 LT|UT LR  11.5 P 0.0212 morning-rest -0.0349
+== LS3 fixed depth
+fixed share overall 0.4411087881841563
+fixed depth M4.5-5.5 decl                n  66487 rate 0.4411 LT|UT LR  13.4 P 0.00956 morning-rest +0.0061
+fixed depth M5.0-5.5 decl                n  14960 rate 0.4555 LT|UT LR   3.5 P 0.471 morning-rest -0.0037
+fixed depth M4.5-5.0 decl                n  51527 rate 0.4369 LT|UT LR  12.5 P 0.0141 morning-rest +0.0089
+   LT  0- 3h fixed 0.4304  Mw 0.1793
+   LT  3- 6h fixed 0.4347  Mw 0.1816
+   LT  6- 9h fixed 0.4466  Mw 0.1688
+   LT  9-12h fixed 0.4446  Mw 0.1820
+   LT 12-15h fixed 0.4531  Mw 0.1908
+   LT 15-18h fixed 0.4405  Mw 0.1841
+   LT 18-21h fixed 0.4490  Mw 0.1855
+   LT 21-24h fixed 0.4305  Mw 0.1846
+== LS4 fortnightly lunar modulation of counts
+M4.5-4.7 k=1: N 28278 Schuster p 0.257 cos-coef -0.0011 sin-coef -0.0138
+M4.5-4.7 k=2: N 28278 Schuster p 0.466 cos-coef -0.0004 sin-coef +0.0104
+M4.7-5.0 k=1: N 23249 Schuster p 0.832 cos-coef -0.0036 sin-coef +0.0043
+M4.7-5.0 k=2: N 23249 Schuster p 0.195 cos-coef +0.0069 sin-coef +0.0153
+M5.0-5.2 k=1: N 8072 Schuster p 0.304 cos-coef -0.0117 sin-coef -0.0213
+M5.0-5.2 k=2: N 8072 Schuster p 0.124 cos-coef +0.0284 sin-coef -0.0150
+M5.2-5.5 k=1: N 6888 Schuster p 0.418 cos-coef +0.0131 sin-coef +0.0183
+M5.2-5.5 k=2: N 6888 Schuster p 0.671 cos-coef +0.0131 sin-coef +0.0078
