@@ -1,0 +1,5 @@
+worlds 200 median clusters 5590.5
+FPR marginal 0.300  within-fine event-level 0.060  declustered 0.060
+among within-fine false positives (n=12): r median 0.61 IQR -0.73..0.78; frac r>=0.7 0.42
+among marginal false positives (n=60): r median 0.26; frac r>=0.7 0.08
+sd of z: marginal 2.31 fine 1.04 decl 1.0

@@ -1,0 +1,10 @@
+/workspace/axiom-zero/notes/cycle109/onset.py:5: RuntimeWarning: overflow encountered in exp
+  g0=1/(1+np.exp(-p[0])); r0=np.exp(p[1]); b=np.exp(p[2])
+/workspace/axiom-zero/notes/cycle109/onset.py:3: RuntimeWarning: overflow encountered in power
+  def model(r,g0,r0,b): return g0+(1-g0)*(1-np.exp(-(r/r0)**b))
+/workspace/axiom-zero/notes/cycle109/onset.py:13: RuntimeWarning: overflow encountered in exp
+  p=best.x; return 1/(1+np.exp(-p[0])),np.exp(p[1]),np.exp(p[2])
+/workspace/axiom-zero/notes/cycle109/onset.py:3: RuntimeWarning: overflow encountered in power
+  def model(r,g0,r0,b): return g0+(1-g0)*(1-np.exp(-(r/r0)**b))
+/workspace/axiom-zero/notes/cycle109/onset.py:5: RuntimeWarning: overflow encountered in exp
+  g0=1/(1+np.exp(-p[0])); r0=np.exp(p[1]); b=np.exp(p[2])

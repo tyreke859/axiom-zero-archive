@@ -1,0 +1,4 @@
+strata 20 cap 50: FPR within 0.108 sd z 1.19; FP n 13 r median 0.93 frac r>=0.7 1.00; decl FPR 0.058
+strata 20 cap 2000: FPR within 0.200 sd z 1.54; FP n 24 r median 0.84 frac r>=0.7 0.62; decl FPR 0.042
+strata 500 cap 50: FPR within 0.042 sd z 1.01; FP n 5 r median 0.87 frac r>=0.7 1.00; decl FPR 0.058
+strata 500 cap 2000: FPR within 0.075 sd z 1.08; FP n 9 r median 0.86 frac r>=0.7 0.78; decl FPR 0.025
