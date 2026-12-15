@@ -1,0 +1,13 @@
+Y==mw* check: 1.0
+LS1 sample n 18235 fixed share 0.6368 median |lon_event-lon_land| 5.6 share >=22.5deg 0.044
+== placebo for secondary-proxy gain (post hoc)
+event lon + 45                             n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT  19.1 P 0.000758 | proxy|UT+ev   0.0 P 1 | ev|UT+proxy   0.0 P 1
+event lon + 90                             n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT  19.1 P 0.000758 | proxy|UT+ev   0.0 P 1 | ev|UT+proxy   0.0 P 1
+event lon + 135                            n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT  19.1 P 0.000758 | proxy|UT+ev   0.0 P 1 | ev|UT+proxy   0.0 P 1
+event lon + 180                            n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT  19.1 P 0.000758 | proxy|UT+ev   0.0 P 1 | ev|UT+proxy   0.0 P 1
+per-cell random offset draw 0              n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT   7.6 P 0.106 | proxy|UT+ev  12.1 P 0.0168 | ev|UT+proxy  23.5 P 9.93e-05
+per-cell random offset draw 1              n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT   7.5 P 0.112 | proxy|UT+ev   4.0 P 0.4 | ev|UT+proxy  15.6 P 0.00355
+per-cell random offset draw 2              n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT   4.0 P 0.406 | proxy|UT+ev   4.2 P 0.378 | ev|UT+proxy  19.3 P 0.00069
+per-cell random offset draw 3              n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT   9.5 P 0.0496 | proxy|UT+ev  11.7 P 0.0193 | ev|UT+proxy  21.3 P 0.000274
+per-cell random offset draw 4              n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT   5.6 P 0.235 | proxy|UT+ev  10.9 P 0.0272 | ev|UT+proxy  24.5 P 6.44e-05
+lon30 minus event lon: median abs 14.4

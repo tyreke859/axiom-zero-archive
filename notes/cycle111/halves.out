@@ -1,0 +1,4 @@
+Y==mw* check: 1.0
+LS1 sample n 18235 fixed share 0.6368 median |lon_event-lon_land| 5.6 share >=22.5deg 0.044
+even years: n 9277 obs gain 8.83 placebo mean 4.49 95% 10.45 p 0.113 pass False
+odd years: n 8958 obs gain 23.88 placebo mean 5.72 95% 14.46 p 0.014 pass True

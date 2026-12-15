@@ -11,3 +11,14 @@ Personal-detail redaction: ON; secret redaction: always ON
   ... copied 1998 files, considered 2000 (notes/cycle69/status.txt)
   ... copied 2198 files, considered 2200 (notes/cycle89/ls3b.out)
   ... copied 2397 files, considered 2400 (notes/cycle24/noise.py)
+  ... copied 2597 files, considered 2600 (notes/cycle86/ls1.out)
+  ... copied 2797 files, considered 2800 (notes/cycle30/lex/pg76.txt)
+Built 153 sections into /workspace/axiom-zero-archive (last updated 2026-12-15 07:59 AM PST).
+Research files copied: 2967.
+Omitted 2 files:
+  notes/cycle95/olr.day.mean.nc: over GitHub 100 MiB limit (349002294 bytes)
+  notes/cycle89/ib80.csv: over GitHub 100 MiB limit (145435006 bytes)
+Redactions applied: 496 substitutions across 161 files.
+Committed: Journal update 2026-12-15 08:02 PST
+Push: ok
+Site: https://tyreke859.github.io/axiom-zero-archive/

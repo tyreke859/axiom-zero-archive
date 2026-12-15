@@ -275,3 +275,8 @@ E148,T41,2026-12-15,fortnightly rotation-null sd D2/N GK mainshocks,1.311,k=1 1.
 E148,T40,2026-12-15,LT|UT P USGS-computed Mw (eras 2007-13+2021-23),0.021,gcmt 0.57,p,p-value,yes,final,,,0.021,0.021
 E148,T40,2026-12-15,LT|UT P fixed depth open ocean M4.5-5.0 decl (post hoc),0.00076,land 0.098,p,p-value,yes,final,,,0.00076,0.00076
 E148,T22,2026-12-15,fortnightly Schuster p us M4.5-4.7 decl 2000-2025,0.47,,p,p-value,yes,final,,,0.47,0.47
+E149,T40,2026-12-15,nearest-land LT gain beyond event LT open-ocean fixed depth,4.7,P 0.32,LR,chi2(4),yes,final,,,4.7,4.7
+E149,T40,2026-12-15,land-mean-30deg LT gain beyond event LT (map-displaced placebo p),25.9,p 0.014,LR,placebo,yes,final,,,25.9,25.9
+E149,T40,2026-12-15,split-half land-mean gain even vs odd years,8.83,odd 23.88,LR,placebo,yes,final,,,8.83,23.88
+E149,T40,2026-12-15,LT|UT P mww indicator eras M5-5.5 decl,0.023,mwb 0.056,p,p-value,yes,final,,,0.023,0.023
+E149,T41,2026-12-15,null mean of nested LT-proxy gain (random cells / map-displaced),4.78,6.67,LR,mean,yes,final,,,4.78,6.67

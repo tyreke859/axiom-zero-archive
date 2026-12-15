@@ -1,0 +1,23 @@
+Y==mw* check: 1.0
+LS1 sample n 18235 fixed share 0.6368 median |lon_event-lon_land| 5.6 share >=22.5deg 0.044
+== LS1
+nearest land (primary)                     n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT  21.3 P 0.000271 | proxy|UT+ev   4.7 P 0.315 | ev|UT+proxy   2.5 P 0.649
+land mean lon within 30deg (secondary)     n  18235 | LTev|UT  19.1 P 0.000758 | LTproxy|UT  25.0 P 4.99e-05 | proxy|UT+ev  25.9 P 3.38e-05 | ev|UT+proxy  19.9 P 0.000519
+nearest land, separation>=22.5deg          n    810 | LTev|UT   7.2 P 0.127 | LTproxy|UT   8.3 P 0.0797 | proxy|UT+ev   4.9 P 0.299 | ev|UT+proxy   3.7 P 0.445
+LS1 pass: False
+== LS4
+not run (LS1 failed)
+== LS2 nst
+nst present share (sample) 0.565  gap present 0.912
+low-nst indicator (open ocean M4.5-5)    n  10295 rate 0.4932 LT|UT LR   4.2 P 0.378 morning-rest +0.0101
+  low-nst by 3h LT [np.float64(0.484), np.float64(0.506), np.float64(0.483), np.float64(0.519), np.float64(0.479), np.float64(0.479), np.float64(0.486), np.float64(0.509)] overall 0.493
+  corr(fixed, low-nst) 0.209
+high-gap indicator (open ocean M4.5-5)   n  16622 rate 0.4968 LT|UT LR   2.3 P 0.674 morning-rest +0.0039
+  high-gap by 3h LT [np.float64(0.501), np.float64(0.523), np.float64(0.495), np.float64(0.504), np.float64(0.483), np.float64(0.485), np.float64(0.471), np.float64(0.506)]
+== LS3 magType carrier
+{np.str_('m'): np.int64(13), np.str_('mb'): np.int64(2278), np.str_('md'): np.int64(2), np.str_('ml'): np.int64(12), np.str_('ms'): np.int64(1), np.str_('mw'): np.int64(2), np.str_('mwb'): np.int64(202), np.str_('mwc'): np.int64(2726), np.str_('mwr'): np.int64(79), np.str_('mww'): np.int64(1053)}
+magType mb                               n   6368 rate 0.3577 LT|UT LR  15.7 P 0.00351 morning-rest +0.0383
+magType mwb                              n   6368 rate 0.0317 LT|UT LR   9.2 P 0.0559 morning-rest -0.0063
+magType mwc                              n   6368 rate 0.4281 LT|UT LR   2.9 P 0.575 morning-rest -0.0025
+magType mww                              n   6368 rate 0.1654 LT|UT LR  11.4 P 0.0227 morning-rest -0.0313
+mwb by year {2007: 10, 2008: 22, 2009: 19, 2010: 16, 2011: 21, 2012: 40, 2013: 71, 2021: 2, 2022: 0, 2023: 1}
