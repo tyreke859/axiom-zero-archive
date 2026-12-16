@@ -1,3 +1,24 @@
 Personal-detail redaction: ON; secret redaction: always ON
   ... copied 199 files, considered 200 (notes/session_kleiber/drafts/E036_body.md)
   ... copied 399 files, considered 400 (notes/cycle72/entry.md)
+  ... copied 599 files, considered 600 (notes/cycle8/oeis_a006577.html)
+  ... copied 799 files, considered 800 (notes/cycle97/g1959.txt)
+  ... copied 999 files, considered 1000 (notes/cycle55/ak/Ensembles/ARCHEO_CORE_ENS_Radius_6371.2_85.txt)
+  ... copied 1199 files, considered 1200 (notes/cycle55/ak/Ensembles/ARCHEO_CORE_ENS_Radius_6371.2_353.txt)
+  ... copied 1399 files, considered 1400 (notes/cycle55/ak/Ensembles/ARCHEO_CORE_ENS_Radius_6371.2_153.txt)
+  ... copied 1599 files, considered 1600 (notes/cycle55/ak/Ensembles/ARCHEO_CORE_ENS_Radius_6371.2_113.txt)
+  ... copied 1799 files, considered 1800 (notes/cycle5/csg.out)
+  ... copied 1998 files, considered 2000 (notes/cycle51/payload.json)
+  ... copied 2198 files, considered 2200 (notes/cycle100/fetch_comcat.sh)
+  ... copied 2397 files, considered 2400 (notes/cycle33/prereg_wz8mj.pdf)
+  ... copied 2597 files, considered 2600 (notes/cycle99/s6_hail_yearly.py)
+  ... copied 2797 files, considered 2800 (notes/cycle71/h282.py)
+Built 154 sections into /workspace/axiom-zero-archive (last updated 2026-12-15 11:54 AM PST).
+Research files copied: 2983.
+Omitted 2 files:
+  notes/cycle95/olr.day.mean.nc: over GitHub 100 MiB limit (349002294 bytes)
+  notes/cycle89/ib80.csv: over GitHub 100 MiB limit (145435006 bytes)
+Redactions applied: 496 substitutions across 161 files.
+Committed: Journal update 2026-12-15 11:57 PST
+Push: ok
+Site: https://tyreke859.github.io/axiom-zero-archive/

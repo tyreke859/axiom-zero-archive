@@ -1,0 +1,11 @@
+between-state slope (state means, unweighted) 1.077±0.091 n 42
+  weighted by n metros 0.960±0.078
+  corr(state mean logpop, state mean log wage) 0.409
+LS3 decomposition emp/pop metro coef 0.0644±0.0166
+LS3 decomposition wage metro coef 0.0183±0.0100
+LS3 decomposition est/pop metro coef 0.0423±0.0167
+LS3 cubic pop metro coef 0.0782±0.0235
+LS3 + state FE metro coef 0.0690±0.0236
+matched (|dlogpop|<0.02, with replacement) n 143 mean 0.0484 median 0.0609 frac>0 0.60
+  metro per-capita slope in overlap -0.001±0.113
+  micro per-capita slope in overlap 0.059±0.100

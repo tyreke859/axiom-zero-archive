@@ -1,0 +1,7 @@
+LS1 pooled beta 1.1498 HC1 0.0152 cl 0.0134 n 377
+LS1 within beta 1.1778 HC1 0.0150 cl 0.0149 n 364 states 42
+  pooled on same subset 1.1512
+  ratio (bw-1)/(bp-1) = 1.187 ; same-subset 1.176 ; PASS=False
+LS2 low 1.0292±0.0850 (CI 0.863–1.196) high 1.1887±0.0240 diff z 1.81 p1 0.0355
+LS3 metro coef 0.0827 (x1.210) HC1 se 0.0229 z 3.62 p 0.0003 cl se 0.0206 n 310
+LS4 beta_est 1.0184±0.0092 ; firm size 0.0336±0.0082 ; emp 1.0520±0.0088 ; wage 0.0978±0.0090
