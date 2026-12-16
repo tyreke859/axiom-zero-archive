@@ -1,0 +1,10 @@
+identity check max |NR-(NW+ADJ)|/NR: 0.0
+step NW/pop 0.0687 +- 0.0175 n 269
+step NR/pop 0.0291 +- 0.0141 n 269
+FU-A ratio 0.424 -> FAIL
+FU-B metro coef on ADJ/NW -0.0992 +- 0.0259 z -3.82 one-sided P 6.6e-05 -> PASS
+  mean ADJ/NW overlap metros 0.018 micros 0.092; all metros 0.010 all micros 0.071
+LS-1 CBSA n 301 beta NW 1.0950 NR 1.0942 | county n 939 beta NW 1.1801 NR 1.0794 | dNW 0.0851 dNR -0.0148 -> PASS
+LS-2 beta DIR 1.0960 beta NR 1.0942 diff 0.0018 CI [-0.0229,0.0296] -> FAIL
+LS-2b beta transfers 0.9691 CI [0.9522,0.9851] -> PASS
+LS-3 micros n 439 (missing gaz 4) rho 0.395 P 8.1e-18 -> PASS

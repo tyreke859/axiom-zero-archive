@@ -1,0 +1,9 @@
+LS-1 cluster boot dNW 95% [0.0540,0.1187]  dNR [-0.0345,0.0034]  P(|dNW|>=2|dNR|) 0.962
+LS-3 partial Spearman (ctrl log pop) 0.379; rho(logpop, ADJ/NW) 0.120
+LS-4 n 439 a 0.535 lam 32.1 km c -0.007; boot lam 95% [13.2,71.6] (500 fits) -> FAIL
+  nearest-metro distance quartiles [51. 67. 98.]
+  d 0-50 n 106 mean ADJ/NW 0.141 median 0.129
+  d 50-80 n 176 mean ADJ/NW 0.080 median 0.046
+  d 80-120 n 90 mean ADJ/NW 0.008 median -0.014
+  d 120-200 n 56 mean ADJ/NW 0.004 median -0.008
+  d 200-2000 n 11 mean ADJ/NW -0.011 median -0.020
