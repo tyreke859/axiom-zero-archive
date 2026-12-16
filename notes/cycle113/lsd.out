@@ -1,0 +1,5 @@
+{'10': 'Personal income (thousands of dollars)', '35': 'Earnings by place of work', '42': 'Plus: Adjustment for residence 6/', '45': 'Equals: Net earnings by place of residence', '46': 'Plus: Dividends, interest, and rent 7/', '47': 'Plus: Personal current transfer receipts', '50': 'Wages and salaries', '60': 'Supplements to wages and salaries', '70': "Proprietors' income 9/"}
+LS-D n 301 beta_work 1.0928 beta_res 1.0629 diff 0.0299 CI [0.0165, 0.0421] -> FAIL
+  post hoc CBP payroll beta same sample 1.1331
+  post hoc metro step PI/pop 0.0165±0.0103 n 269
+  post hoc metro step earn_work/pop 0.0678±0.0172 n 269

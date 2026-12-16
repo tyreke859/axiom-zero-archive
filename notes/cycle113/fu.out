@@ -1,0 +1,10 @@
+core found 764 of 872 ; overlap 310 with core 278 with BEA 269
+sanity: metros with core<50k 2 micros with core>=50k 0
+FU1 n 278 metro w/o core 0.0849±0.0241 ; with core 0.0704±0.0321 ; core coef 0.0494±0.0695 ; ratio 0.83 -> FAIL
+FU2 n 269 CBP emp step 0.0652±0.0178 ; BEA emp step 0.0409±0.0111 ; ratio 0.63 -> FAIL
+  post hoc non-CBP jobs/pop step 0.0132±0.0180 n 267; share B>E 267/269
+FU3 n 310 2019 metro step 0.0864±0.0220 P 8.5e-05 -> PASS
+LS-A cbsa low 1.071±0.100 high 1.178±0.019 d 0.107
+LS-A core low 0.729±0.098 high 0.980±0.068 d 0.252
+LS-A -> FAIL
+  post hoc full-metro beta on core 0.988±0.026

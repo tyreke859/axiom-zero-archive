@@ -1644,7 +1644,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE
 - **Methods / data on box:** notes/cycle74/zipf_cities.py. Verified present: `notes/cycle74/`: zipf_cities.py
 - **Open / unexplained:** Eeckhout sample; historical delineations.
-- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150)
+- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151)
 
 ### E113 | 2026-12-03 | T29
 - **Subject:** T29 Urban Areas and range-matching
@@ -1652,7 +1652,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE WINDOW
 - **Methods / data on box:** notes/cycle75: ua.py, ua_fix.py, curv.py. Verified present: `notes/cycle74/`: xs.npy; `notes/cycle75/`: curv.py, ua.py, ua_fix.py, xlsx2csv.py
 - **Open / unexplained:** Rozenfeld data year.
-- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150)
+- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151)
 
 ### E114 | 2026-12-04 | T30, T29
 - **Subject:** T30 Atlantic tropical-storm counts by duration (HURDAT2 1851-2025)
@@ -1848,7 +1848,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL UNITS (documented designation rule -> dated core; resolution/tie artefact; exact permutation expectation)
 - **Methods / data on box:** notes/cycle99: prereg.md (+addendum 1), s1.py (1° bin sunspot engine for RGO/NOAA/DPD, per-birth records in s1.pkl), s2.py (LS-B fits, LS-C, 0–1° diagnostics), torn.csv + s3_tornado.py (ordered pair end->start, within-date time permutation), s4_ties.py, hail.zip + s5_hail.py (date+state+county groups, exact expectation), s6_hail_yearly.py
 - **Open / unexplained:** what ended the hail rule ~1996; wind catalog replication; staggered onset; 1950–72 tornado same-minute duplicates; NOAA 0–1° double listings (H36.5).
-- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E150 (added E150)
+- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E150 (added E150), E151 (added E151)
 
 ### E138 | 2026-12-11 | T37, T38, T33, T15, T36, T35.b
 - **Subject:** H37.1 wind-catalog replication of the SPC 16 km/15 min merge-rule core; minute-rounding check; H37.2 state onset; ComCat/PDL association rule (16 s, ~100 km, cross-source only) as a designation fingerprint (LS2); held-out duplicate-shell test H38.1 (1975–1999); LS3 near-simultaneous big-event pairs; order (smaller-first) control
@@ -1856,7 +1856,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL CLUSTER (documented merge rule replicated in second catalog; duplicate shell outside association radius; ramped vs stepped edges; detection-order asymmetry)
 - **Methods / data on box:** notes/cycle100: prereg.md (+2 addenda), wind.zip, s1_wind.py (generic SPC engine; argv zip [ls1]), s2_comcat.py (ComCat pair engine), fetch_comcat.sh, glob_/old_/ci_YYYY.csv, s3–s8 post hoc/held-out scripts with .out files, s2.pkl
 - **Open / unexplained:** 1996 end of SPC rule; partial 1989–95; exact edge position of duplicate shell (10-km bins); sub-event vs masking for big-event pairs; order asymmetry vs lag and Δm; impact on E121/E074–E076 (expected negligible).
-- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E148 (added E148), E149 (added E149)
+- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E148 (added E148), E149 (added E149), E151 (added E151)
 
 ### E139 | 2026-12-12 | T38, T37, T33, T15, T35.b
 - **Subject:** full follow-up of E138 survivors: H38.1 edge position of ComCat cross-network duplicate shell (10-km bins, 1975–2025), H38.2(b) position of small first events relative to Wells–Coppersmith rupture length, H38.3 magnitude scaling of the smaller-first (masking) timescale out to 1 h incl. S California; long shots LS-B/LS-C 'catalog arrow' (smaller-first) in SPC hail and wind 1996–2023
@@ -1864,7 +1864,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL CLUSTER SPEC (association radius hole vs offset-set peak; opposing order processes masking vs triggering; underspecified registration)
 - **Methods / data on box:** notes/cycle101: prereg.md (+addendum 1), s1.py (vectorised ComCat loader with depth/net and pairs(E,tmax) via k-offset loop; modes P1 P2 P3 LSB), s2_posthoc.py (leaks, ak split), s3_wind.py (LSB on wind), *.out, entry.md; data reused from notes/cycle100 (ComCat CSVs, wind.zip) and notes/cycle99/hail.zip
 - **Open / unexplained:** offsets of associated origins (H38.1′); masking timescale separated from triggering (H38.3′); nature of small first events (H38.2); leak review status (H38.5); hail-specific order asymmetry (H37.4).
-- **Related:** E138,E137,E121,E074,E075,E076,E130,E136,E131,E132,E133,E134, E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147), E148 (added E148), E149 (added E149)
+- **Related:** E138,E137,E121,E074,E075,E076,E130,E136,E131,E132,E133,E134, E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147), E148 (added E148), E149 (added E149), E151 (added E151)
 
 ### E140 | 2026-12-12 | T39 (new), T37, T38, T36, T05, T22
 - **Subject:** NASA/JPL CNEOS fireball catalog (1,074 events; 888 located; 363 with speed + ECEF velocity vector): velocity-split local mean solar time (apex/antapex geometry), radiant-elevation integrity, entry-elevation distribution vs isotropic, impact-energy formula drift, stability of the noon/midnight 2nd harmonic across the late-2017 sensor change; post hoc speed vs vector-norm consistency
@@ -1915,7 +1915,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL CLUSTER (composition/Simpson; clustering inflation of periodic signals; provenance overlap between catalogs)
 - **Methods / data on box:** notes/cycle107: prereg.md (+addendum 1), load.py (GK on cycle100 ComCat files), arrays.npz, s2_models.py (cell-FE logistic LR tests), s3_gcmt.py (ComCat–GCMT matching), gcmt_hit.npy, jan76_dec20.ndk (GCMT 1976–2020), s4_posthoc.py (magSource), s5_era.py, s6_concentration.py, s7_strata.py (within-strata permutation), s9_power.py / s9b_power_scaled.py (injected-pattern power check), s8_ls5_mech.py (GCMT ndk parser incl. T/N/P plunges, Mw, GK on GCMT), *.out
 - **Open / unexplained:** why the 2007–13 and 2021–23 morning deficits; residual aftershocks vs processing (H40.4/H40.5); possible LT bias of mb; third catalog outside moment-tensor chain.
-- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080, E146 (added E146), E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150)
+- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080, E146 (added E146), E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151)
 
 ### E146 | 2026-12-14 | T41, T39, T06, T40
 - **Subject:** validation of the T41 strata-fineness diagnostic (observed within-stratum z ÷ z under injected marginal effect) in simulated nested-strata catalogs; application to the CNEOS PM excess of velocity solutions; long shots: peak altitude as mediator of the PM excess (H39.8), compositional fall of the mammal BMR exponent at finer taxonomic strata
@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150)
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151)
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -1950,7 +1950,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (observer-side vs event-side clock; structured placebos widen nested-test nulls; year-localised processing effects)
 - **Methods / data on box:** notes/cycle111: prereg.md, ls.py (loads cycle110 ls234 loader + nst/gap re-read; 1° land KD-tree nearest-land and 30° land-mean longitude; cmp() nested LT-proxy LR; base2 with cell size), placebo.py, placebo_null.py (random per-cell offsets), placebo_smooth.py (map-displaced real offset field — reusable smooth spatial null), halves.py, *.out, entry.md
 - **Open / unexplained:** why odd years carry the land-mean gain; mww availability by era (W-phase thresholds); true station geometry by year; nst meaning across eras.
-- **Related:** E148,E145,E144,E141,E146,E147,E138,E139,E095, E150 (added E150)
+- **Related:** E148,E145,E144,E141,E146,E147,E138,E139,E095, E150 (added E150), E151 (added E151)
 
 ### E150 | 2026-12-15 | T42 (new), T41, T29, T06, T37
 - **Subject:** urban scaling of CBP payroll across 872 US CBSAs (2021): composition across states (T41 diagnostic), size-window dependence, metro/micro designation step, firm-count vs firm-size decomposition
@@ -1958,4 +1958,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE WINDOW SELECT (pooled vs within slope with suppression; administrative threshold fingerprint; window-dependent exponent)
 - **Methods / data on box:** notes/cycle112: prereg.md, load.py (CBP 2021 MSA totals × PEP 2021 CBSA merge → rows.pkl), fit.py (ols() with HC1 + cluster SE; LS1–LS4), posthoc.py, fit.out, posthoc.out, cbp21msa.txt/.zip, cbsa_pop.csv. Census API now needs a key; use www2.census.gov flat files.
 - **Open / unexplained:** H42.3 core-size vs CBP-coverage explanation of the metro step; 52 unmatched CBSAs; β_emp 1.05 vs Bettencourt 1.01; pandemic-year representativeness; GDP version.
-- **Related:** E146,E145,E147,E148,E149,E112,E113,E137,E138,E139
+- **Related:** E146,E145,E147,E148,E149,E112,E113,E137,E138,E139, E151 (added E151)
+
+### E151 | 2026-12-16 | T42
+- **Subject:** follow-up of the E150 metro/micro step (H42.3): urban-core size (2020 UA via land-part county assignment), BEA total employment coverage, CBP 2019 replication; long shots: core-population window flattening, 50,000 place-population bunching (census 2020 base, PEP 2023), estimate drift toward 50k, workplace vs residence exponent gap (BEA CAINC4)
+- **Key findings (final):** overlap n 278: metro step 0.0849 ± 0.0241 → 0.0704 ± 0.0321 with log core (FU1 fail, ratio 0.83, weak power: dummy ≈ core≥50k). n 269: CBP emp/pop step 0.0652 ± 0.0178, BEA total emp/pop 0.0409 ± 0.0111 (FU2 fail, 0.63). 2019 payroll step 0.0864 ± 0.0220, P 8.5e-5 (FU3 pass). Window: on CBSA Δβ 0.107, on core Δβ 0.252 (LS-A fail). R(50k) base 1.10 (32/29) rank 9/33, 2023 0.79 rank 26/33 (LS-B fail); drift 7/43 vs 13/40, P 0.977 (LS-C fail). Metros n 301: β earnings-by-work 1.0928, personal income 1.0629, diff 0.0299 CI [0.0165, 0.0421] (LS-D fail vs 0.03). Post hoc: CBP payroll β 1.133 same sample; payroll on core 0.988 (reverse bound 1.100); core on CBSA 1.086; step in PI/pop 0.0165 ± 0.0103 vs earnings-by-work/pop 0.0678 ± 0.0172. Arcaute et al. 2015 (arXiv 1301.1674) boundary dependence = consensus context.
+- **Structures:** SCALE SELECT WINDOW (unit-boundary mismatch: workplace vs residence; threshold fingerprint direction test; collinear dummy-vs-continuous design limit)
+- **Methods / data on box:** notes/cycle113: prereg.md, fu.py (core assignment from UA–county land parts × ua2020.csv; BEA CAEMP25N county→CBSA via cbsa_pop.csv STCOU; CBP 2019 reader; ols HC1) → fu.out, fu.pkl; ls.py (post hoc core decomposition; place-threshold bunching R(T) with placebo thresholds; Fisher drift test) → ls.out; lsd.py (CAINC4 lines 10/35 by CBSA, bootstrap) → lsd.out; ua_county.txt, sub-est2023.csv. Large BEA/CBP zips re-downloadable from the URLs in E151 (deleted from box to keep the archive small).
+- **Open / unexplained:** H42.5 in-commuting across CBSA boundaries (ACS county-to-county flows); LS-D with CAINC4 line 45 instead of line 10; 108 CBSAs without core; 2 metros with core <50k; delineation vintages (CT planning regions).
+- **Related:** E150,E112,E113,E137,E138,E139,E145,E149,E146

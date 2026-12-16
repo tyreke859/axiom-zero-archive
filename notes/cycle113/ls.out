@@ -1,0 +1,13 @@
+POSTHOC core on CBSA pop beta 1.086±0.011 n 317; corr(lc,lp) 0.969
+W on core 0.988 ; reverse-regression bound 1/0.909 = 1.100
+W on CBSA 1.135 ; reverse bound 1.204
+W on core+CBSA: core 0.121±0.059 CBSA 1.003±0.067
+emp on core+CBSA: core 0.075±0.046 CBSA 0.969±0.051
+core share median 0.67; share>1 count 5
+places 19484
+LS-B base2020 R(50k)=1.10 (32/29) rank 9 of 33 placebo median 0.94 max 1.59 -> FAIL
+   R at 10k 1.25(100/80) 25k 1.07(63/59) 100k 0.84(16/19)
+LS-B est2023 R(50k)=0.79 (31/39) rank 26 of 33 placebo median 1.02 max 1.41 -> FAIL
+   R at 10k 1.36(103/76) 25k 1.08(69/64) 100k 1.05(21/20)
+LS-C crossing 50k 7/43 vs control 13/40 Fisher one-sided P 0.977 -> FAIL
+   crossers: 
