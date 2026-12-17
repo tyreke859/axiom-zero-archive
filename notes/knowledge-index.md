@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151)
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153)
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -1958,7 +1958,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE WINDOW SELECT (pooled vs within slope with suppression; administrative threshold fingerprint; window-dependent exponent)
 - **Methods / data on box:** notes/cycle112: prereg.md, load.py (CBP 2021 MSA totals × PEP 2021 CBSA merge → rows.pkl), fit.py (ols() with HC1 + cluster SE; LS1–LS4), posthoc.py, fit.out, posthoc.out, cbp21msa.txt/.zip, cbsa_pop.csv. Census API now needs a key; use www2.census.gov flat files.
 - **Open / unexplained:** H42.3 core-size vs CBP-coverage explanation of the metro step; 52 unmatched CBSAs; β_emp 1.05 vs Bettencourt 1.01; pandemic-year representativeness; GDP version.
-- **Related:** E146,E145,E147,E148,E149,E112,E113,E137,E138,E139, E151 (added E151), E152 (added E152)
+- **Related:** E146,E145,E147,E148,E149,E112,E113,E137,E138,E139, E151 (added E151), E152 (added E152), E153 (added E153)
 
 ### E151 | 2026-12-16 | T42
 - **Subject:** follow-up of the E150 metro/micro step (H42.3): urban-core size (2020 UA via land-part county assignment), BEA total employment coverage, CBP 2019 replication; long shots: core-population window flattening, 50,000 place-population bunching (census 2020 base, PEP 2023), estimate drift toward 50k, workplace vs residence exponent gap (BEA CAINC4)
@@ -1966,7 +1966,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT WINDOW (unit-boundary mismatch: workplace vs residence; threshold fingerprint direction test; collinear dummy-vs-continuous design limit)
 - **Methods / data on box:** notes/cycle113: prereg.md, fu.py (core assignment from UA–county land parts × ua2020.csv; BEA CAEMP25N county→CBSA via cbsa_pop.csv STCOU; CBP 2019 reader; ols HC1) → fu.out, fu.pkl; ls.py (post hoc core decomposition; place-threshold bunching R(T) with placebo thresholds; Fisher drift test) → ls.out; lsd.py (CAINC4 lines 10/35 by CBSA, bootstrap) → lsd.out; ua_county.txt, sub-est2023.csv. Large BEA/CBP zips re-downloadable from the URLs in E151 (deleted from box to keep the archive small).
 - **Open / unexplained:** H42.5 in-commuting across CBSA boundaries (ACS county-to-county flows); LS-D with CAINC4 line 45 instead of line 10; 108 CBSAs without core; 2 metros with core <50k; delineation vintages (CT planning regions).
-- **Related:** E150,E112,E113,E137,E138,E139,E145,E149,E146, E152 (added E152)
+- **Related:** E150,E112,E113,E137,E138,E139,E145,E149,E146, E152 (added E152), E153 (added E153)
 
 ### E152 | 2026-12-16 | T42, T41
 - **Subject:** H42.5 (metro/micro step = net cross-boundary commuting) tested with BEA CAINC4 line 42 adjustment for residence; unit-boundary differential (county vs CBSA exponents, work vs residence basis); gravity drain of micros; decay length vs commute budget; E150 suppression as commuting or price levels (state FE, MARPP); capital income and transfer exponents; processing fingerprint of BEA benchmark years
@@ -1974,4 +1974,13 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT (unit-boundary × measurement-basis mismatch: exponent moves with unit only for work-basis quantities; accounting-identity split of event vs recording side; pooled-vs-within ratio >1 persisting)
 - **Methods / data on box:** notes/cycle114: prereg.md (+3 addenda), run.py (CAINC4 by CBSA via cycle112/cbsa_pop.csv; FU-A/B, LS-1..3), rob.py (CBSA-cluster bootstrap; partial Spearman; exp decay fit), ls56.py (state FE within(); multi-year drain series), ls7.py (MARPP RPP), fua_boot.py, *.out, ls3.npy, lapi.txt (BEA methodology text), 2021_Gaz_cbsa_national.txt, MARPP_MSA_2008_2025.csv. CAINC4 zip deleted (URL in E152).
 - **Open / unexplained:** LS-1 held-out (other years/countries); H42.6 residual residence step 0.029; E150 suppression cause; 2016 drain jump; Sci. Rep. 2021 authors.
-- **Related:** E150, E151, E112, E113, E137, E138, E139, E145, E146, E147, E148, E149
+- **Related:** E150, E151, E112, E113, E137, E138, E139, E145, E146, E147, E148, E149, E153 (added E153)
+
+### E153 | 2026-12-16 | T42, T43 (new), T41, T06
+- **Subject:** full follow-up of E152's LS-1 survivor (county-vs-CBSA exponent gap for workplace-basis earnings): held-out years, components, 1969–2025 time series, farm composition, within-CBSA slopes, census commuting comparison, procyclical CBSA exponent
+- **Key findings (final):** fixed 2023 delineation, 309 metros/956 counties, pop = CAINC4 L20. dNW 2010 +0.1134 / 2019 +0.0999 / 2021 +0.0847; dNR +0.0043 / −0.0065 / −0.0142 (FU1 pass). 2021 d employment +0.057, L46 +0.024, L47 +0.004 (FU2 pass). Total dNW 1969–2025 ρ(year) 0.02 (LS-A fail); farm earnings (L12) carry annual jitter: sd ratio 0.267, corr −0.86 (LS-F pass). Nonfarm d 0.133 (1969) → 0.143 (2005) → 0.100 (2025). Work−residence differential 0.087 (1969) → 0.127 (2005) → 0.104 (2025); diff / census out-of-county share 0.436, 0.492, 0.450, 0.476 (1970–2000; r 0.96, n 4, partly circular). ACS GCT0805 2021–24: 23.5, 24.6, 25.3, 25.6% vs BEA-implied 23.2–23.7. Within-CBSA FE 2021 NW 1.239 [1.203, 1.272], NR 1.068 (LS-B inconclusive); 2009→2023 within nonfarm −0.0175, residence −0.0199 (LS-G fail). β_CBSA nonfarm 1.083 (2009) → 1.101 (2023); Δd shares 0.55 (LS-I fail). Hill top-200 ζ NW 1.087 vs NR 1.149, CI incl. 0 (LS-C fail). Benchmark-year jumps 1.7×/0.7× median (LS-D fail). Δβ_CBSA vs ΔUNRATE r −0.435 (P 0.0009; Spearman −0.38; block boot [−0.69, −0.08]) (LS-K pass by hair).
+- **Structures:** SCALE SELECT / aggregation dependence (exponent moves with unit size only when numerator and denominator are not co-located); composition carries jitter (small rural component dominates year-to-year slope noise); common-mode trend vs basis-specific differential decomposition
+- **Methods / data on box:** notes/cycle115: prereg.md + addenda 1–5, run.py (generic dfor(year, lines): county vs CBSA β for any CAINC4 line, fixed delineation, L20 pop), ls_bc.py (CBSA-FE within slopes + cluster bootstrap; Hill tails), jumps.py (leave-one-CBSA-out influence on annual changes), farm.py (nonfarm series, farm share), lsgh.py (within-slope change, core shares), lsi.py (parts(): β_CBSA/β_county by year), diffser.py → diff_series.npy (year, d_work_nf, d_res_nf, diff), lsk.py → beta_cbsa_nf.npy, UNRATE.csv, jtw.out, *.out. CAINC4/CAEMP25N csv+zip deleted (URLs in E153).
+- **Open / unexplained:** H42.7 out of sample (ACS 2010/2019); H42.8 on independent data; mining/oil alternative to farm jitter; 2009–11 β_CBSA trough; 2000 census share 26.69% (computed) vs 26.6% (table); co-location speculation (T43).
+- **Related:** E152, E151, E150, E146, E145, E147, E148, E149, E137, E138, E139, E112, E113
+

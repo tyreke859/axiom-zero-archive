@@ -1,0 +1,6 @@
+1970 share 0.1924 diff 0.0839 ratio 0.436
+1980 share 0.2081 diff 0.1023 ratio 0.492
+1990 share 0.2388 diff 0.1074 ratio 0.450
+2000 share 0.2669 diff 0.1271 ratio 0.476
+fit slope 0.515 intercept -0.0115
+r 0.9596

@@ -1,0 +1,2 @@
+# Addendum 3 (written ~8:00 PM PST 2026-12-16, after lsgh.out; no CBSA-level or county-level beta for 2009/2023 seen separately)
+LS-I ("great divergence" side): decline of d_nonfarm 2009->2023 (~ -0.033) comes mostly from a RISE in the CBSA-level beta of nonfarm workplace earnings: Delta beta_CBSA >= +0.02 AND Delta beta_CBSA accounts for >= 2/3 of -Delta d. CBSA-cluster bootstrap on Delta beta_CBSA reported.

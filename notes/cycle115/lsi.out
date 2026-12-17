@@ -1,0 +1,26 @@
+years 1969 2025
+2021 NW CBSA 1.0954 (n309) county 1.1801 (n956) d 0.0847
+2021 NR CBSA 1.0936 (n309) county 1.0794 (n956) d -0.0142
+2010 NW CBSA 1.0772 (n309) county 1.1906 (n956) d 0.1134
+2010 NR CBSA 1.0781 (n309) county 1.0824 (n956) d 0.0043
+2019 NW CBSA 1.0948 (n309) county 1.1948 (n956) d 0.0999
+2019 NR CBSA 1.0921 (n309) county 1.0856 (n956) d -0.0065
+nonfarm work 1969 beta CBSA 1.1023 county 1.2350 d 0.1327
+nonfarm work 1990 beta CBSA 1.1127 county 1.2531 d 0.1404
+nonfarm work 2000 beta CBSA 1.1183 county 1.2530 d 0.1347
+nonfarm work 2009 beta CBSA 1.0832 county 1.2208 d 0.1376
+nonfarm work 2015 beta CBSA 1.0903 county 1.2070 d 0.1166
+nonfarm work 2019 beta CBSA 1.0956 county 1.2083 d 0.1126
+nonfarm work 2023 beta CBSA 1.1013 county 1.2056 d 0.1043
+nonfarm work 2025 beta CBSA 1.1007 county 1.2003 d 0.0997
+nonfarm work Delta beta_CBSA 0.0181 CI [0.0081,0.0285]; Delta d -0.0332; share of -Dd from Dbeta_CBSA 0.55
+LS-I -> FAIL
+residence L45 1969 beta CBSA 1.0804 county 1.0950 d 0.0146
+residence L45 1990 beta CBSA 1.0966 county 1.1113 d 0.0147
+residence L45 2000 beta CBSA 1.1099 county 1.1080 d -0.0019
+residence L45 2009 beta CBSA 1.0803 county 1.0868 d 0.0065
+residence L45 2015 beta CBSA 1.0875 county 1.0843 d -0.0033
+residence L45 2019 beta CBSA 1.0921 county 1.0856 d -0.0065
+residence L45 2023 beta CBSA 1.0958 county 1.0753 d -0.0205
+residence L45 2025 beta CBSA 1.0960 county 1.0767 d -0.0193
+residence L45 Delta beta_CBSA 0.0156 CI [0.0063,0.0253]; Delta d -0.0270; share of -Dd from Dbeta_CBSA 0.58

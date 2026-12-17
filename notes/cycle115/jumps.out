@@ -1,0 +1,3 @@
+1979 -> 1980 jump 0.0324 top influences: [('Minot, ND', np.float64(0.003)), ('Lubbock, TX', np.float64(0.0027)), ('Midland, TX', np.float64(0.002)), ('Kansas City, MO-KS', np.float64(0.0015))]
+1980 -> 1981 jump -0.0261 top influences: [('Lubbock, TX', np.float64(-0.0032)), ('Minot, ND', np.float64(-0.0032)), ('Midland, TX', np.float64(-0.0017)), ('New York-Newark-Jersey City,', np.float64(0.0014))]
+2012 -> 2013 jump -0.0163 top influences: [('Lubbock, TX', np.float64(-0.0036)), ('Peoria, IL', np.float64(-0.0009)), ('Lafayette-West Lafayette, IN', np.float64(-0.0008)), ('New York-Newark-Jersey City,', np.float64(0.0007))]
