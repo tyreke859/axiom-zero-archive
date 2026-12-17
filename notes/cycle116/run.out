@@ -1,0 +1,12 @@
+2021 gdp    N2vsN1 countries 17 beta_f 1.1051 beta_c 1.0694 d +0.0357 boot SE 0.0417 P(d<=0) 0.207
+2021 gdp    N3vsN2 countries 26 beta_f 1.1271 beta_c 1.1043 d +0.0227 boot SE 0.0376 P(d<=0) 0.210
+2021 hhi    N2vsN1 countries 15 beta_f 1.0417 beta_c 1.0249 d +0.0169 boot SE 0.0237 P(d<=0) 0.275
+2021 deaths N2vsN1 countries 17 beta_f 0.9884 beta_c 0.9753 d +0.0131 boot SE 0.0272 P(d<=0) 0.367
+2021 deaths N3vsN2 countries 25 beta_f 0.9037 beta_c 0.9981 d -0.0945 boot SE 0.0248 P(d<=0) 1.000
+2021 LS-A common 15 countries ['AT', 'BE', 'BG', 'DE', 'EL', 'ES', 'FI', 'FR', 'HU', 'IT', 'NL', 'PL', 'PT', 'RO', 'SE']: dGDP +0.0470 dHHI +0.0169 diff +0.0302 SE 0.0314 P(diff<=0) 0.097
+2019 gdp    N2vsN1 countries 17 beta_f 1.1036 beta_c 1.0626 d +0.0410 boot SE 0.0396 P(d<=0) 0.138
+2019 gdp    N3vsN2 countries 26 beta_f 1.1236 beta_c 1.1019 d +0.0216 boot SE 0.0392 P(d<=0) 0.292
+2019 hhi    N2vsN1 countries 15 beta_f 1.0432 beta_c 1.0239 d +0.0193 boot SE 0.0251 P(d<=0) 0.245
+2019 deaths N2vsN1 countries 17 beta_f 1.0019 beta_c 0.9724 d +0.0295 boot SE 0.0317 P(d<=0) 0.185
+2019 deaths N3vsN2 countries 25 beta_f 0.9068 beta_c 0.9979 d -0.0911 boot SE 0.0356 P(d<=0) 0.995
+2019 LS-A common 15 countries ['AT', 'BE', 'BG', 'DE', 'EL', 'ES', 'FI', 'FR', 'HU', 'IT', 'NL', 'PL', 'PT', 'RO', 'SE']: dGDP +0.0498 dHHI +0.0193 diff +0.0305 SE 0.0318 P(diff<=0) 0.099

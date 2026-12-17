@@ -1,0 +1,9 @@
+deaths cov65=False n_ctry 25 b3 0.9037 b2 0.9981 d32 -0.0945 SE 0.0243 P(d<=0) 1.000
+deaths cov65=True  n_ctry 25 b3 0.9682 b2 0.9743 d32 -0.0060 SE 0.0128 P(d<=0) 0.744
+births cov65=False n_ctry 26 b3 1.0658 b2 0.9866 d32 +0.0792 SE 0.0290 P(d<=0) 0.000
+births cov65=True  n_ctry 26 b3 1.0083 b2 1.0002 d32 +0.0080 SE 0.0068 P(d<=0) 0.103
+gdp    cov65=False n_ctry 26 b3 1.1271 b2 1.1043 d32 +0.0227 SE 0.0386 P(d<=0) 0.238
+gdp    cov65=True  n_ctry 26 b3 1.1264 b2 1.1003 d32 +0.0261 SE 0.0486 P(d<=0) 0.289
+log share65 vs log pop within country: N3 -0.07622481023888163 N2 0.02044979799664505
+beds N2vsN1(summed) n_ctry 15 b2 1.0357 b1 0.9453 d21 +0.0904 SE 0.0432 P(d<=0) 0.016
+deaths same-units d21 +0.0065 SE 0.0347

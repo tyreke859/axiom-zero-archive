@@ -1,0 +1,2 @@
+LS-K NUTS3 n_ctry 17 n 925: beta_GDP 1.1132 -> 1.0651 (coef log65 0.121, log20-64 3.905); reduction of beta-1 0.42 boot 95% [-0.01,0.82]
+LS-M physicians n_ctry 16 ['AT', 'BE', 'BG', 'EL', 'ES', 'FI', 'FR', 'HU', 'IT', 'NL', 'PL', 'PT', 'RO', 'RS', 'SE', 'TR'] b2 1.0926 b1 1.0645 d21 +0.0281 SE 0.0302 P(d<=0) 0.129

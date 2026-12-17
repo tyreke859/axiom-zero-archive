@@ -1,0 +1,11 @@
+LS-H 2021 n_ctry 16 ['AT', 'BE', 'BG', 'DE', 'EL', 'ES', 'FI', 'FR', 'HU', 'IT', 'NL', 'PL', 'PT', 'RO', 'RS', 'SE']
+  d21_GDP no cov +0.0467 SE 0.0417 P 0.104 | with log(Ework/Eres) +0.0042 SE 0.0344 P 0.471; shrink 0.91
+  coef on ratio N2 1.149 N1 1.487; gradient of log ratio on log pop N2 +0.0043 N1 -0.0174
+LS-H 2019 n_ctry 16 ['AT', 'BE', 'BG', 'DE', 'EL', 'ES', 'FI', 'FR', 'HU', 'IT', 'NL', 'PL', 'PT', 'RO', 'RS', 'SE']
+  d21_GDP no cov +0.0495 SE 0.0404 P 0.087 | with log(Ework/Eres) +0.0012 SE 0.0346 P 0.521; shrink 0.98
+  coef on ratio N2 1.490 N1 1.847; gradient of log ratio on log pop N2 +0.0122 N1 -0.0163
+LS-I 2019 deaths n 25 d32 -0.0911 SE 0.0335 P 0.995 -> cov65 -0.0043 SE 0.0100 shrink 0.95
+LS-I 2019 births n 26 d32 +0.0878 SE 0.0305 P 0.000 -> cov65 +0.0168 SE 0.0076 shrink 0.81
+LS-I 2019 gdp    n 26 d32 +0.0216 SE 0.0378 P 0.234 -> cov65 +0.0268 SE 0.0497 shrink -0.24
+LS-J deaths: d32 -0.0945; OVB-reconstructed -0.0949; coef65 N3 0.924 N2 0.715; grad65 N3 -0.0689 N2 +0.0351
+LS-J births: d32 +0.0792; OVB-reconstructed +0.0799; coef65 N3 -0.760 N2 -0.726; grad65 N3 -0.0750 N2 +0.0204

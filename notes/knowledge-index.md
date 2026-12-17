@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153)
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154)
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -1932,7 +1932,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT (stratification as cluster fixed effect; exclusion-core shape; measurement blur turns rules smooth)
 - **Methods / data on box:** notes/cycle109: prereg.md, onset.py (onset fit + bootstrap, reusable for any binned ratio curve), ls1_cluster_sim.py, ls1b_posthoc.py (clustered worlds; reuses cycle108 zstat/zinj), ls2_sunspot.py (cycle98 engine, 1° bins), ls3_tc.py (cycle89 knox2, 100-km bins; needs pandas in .venv, installed this cycle), *.out, *.npy, entry.md
 - **Open / unexplained:** H41.2 (E095 sd ratio); H35.a-1 TC ramp width by era; linear synthetic case stopped silently; grouping-rule radii undocumented here.
-- **Related:** E146,E145,E095,E137,E136,E135,E129,E128,E127,E126,E134,E110,E138,E139, E148 (added E148), E149 (added E149)
+- **Related:** E146,E145,E095,E137,E136,E135,E129,E128,E127,E126,E134,E110,E138,E139, E148 (added E148), E149 (added E149), E154 (added E154)
 
 
 ### E148 | 2026-12-15 | T41, T40, T22, T33
@@ -1958,7 +1958,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE WINDOW SELECT (pooled vs within slope with suppression; administrative threshold fingerprint; window-dependent exponent)
 - **Methods / data on box:** notes/cycle112: prereg.md, load.py (CBP 2021 MSA totals × PEP 2021 CBSA merge → rows.pkl), fit.py (ols() with HC1 + cluster SE; LS1–LS4), posthoc.py, fit.out, posthoc.out, cbp21msa.txt/.zip, cbsa_pop.csv. Census API now needs a key; use www2.census.gov flat files.
 - **Open / unexplained:** H42.3 core-size vs CBP-coverage explanation of the metro step; 52 unmatched CBSAs; β_emp 1.05 vs Bettencourt 1.01; pandemic-year representativeness; GDP version.
-- **Related:** E146,E145,E147,E148,E149,E112,E113,E137,E138,E139, E151 (added E151), E152 (added E152), E153 (added E153)
+- **Related:** E146,E145,E147,E148,E149,E112,E113,E137,E138,E139, E151 (added E151), E152 (added E152), E153 (added E153), E154 (added E154)
 
 ### E151 | 2026-12-16 | T42
 - **Subject:** follow-up of the E150 metro/micro step (H42.3): urban-core size (2020 UA via land-part county assignment), BEA total employment coverage, CBP 2019 replication; long shots: core-population window flattening, 50,000 place-population bunching (census 2020 base, PEP 2023), estimate drift toward 50k, workplace vs residence exponent gap (BEA CAINC4)
@@ -1974,7 +1974,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT (unit-boundary × measurement-basis mismatch: exponent moves with unit only for work-basis quantities; accounting-identity split of event vs recording side; pooled-vs-within ratio >1 persisting)
 - **Methods / data on box:** notes/cycle114: prereg.md (+3 addenda), run.py (CAINC4 by CBSA via cycle112/cbsa_pop.csv; FU-A/B, LS-1..3), rob.py (CBSA-cluster bootstrap; partial Spearman; exp decay fit), ls56.py (state FE within(); multi-year drain series), ls7.py (MARPP RPP), fua_boot.py, *.out, ls3.npy, lapi.txt (BEA methodology text), 2021_Gaz_cbsa_national.txt, MARPP_MSA_2008_2025.csv. CAINC4 zip deleted (URL in E152).
 - **Open / unexplained:** LS-1 held-out (other years/countries); H42.6 residual residence step 0.029; E150 suppression cause; 2016 drain jump; Sci. Rep. 2021 authors.
-- **Related:** E150, E151, E112, E113, E137, E138, E139, E145, E146, E147, E148, E149, E153 (added E153)
+- **Related:** E150, E151, E112, E113, E137, E138, E139, E145, E146, E147, E148, E149, E153 (added E153), E154 (added E154)
 
 ### E153 | 2026-12-16 | T42, T43 (new), T41, T06
 - **Subject:** full follow-up of E152's LS-1 survivor (county-vs-CBSA exponent gap for workplace-basis earnings): held-out years, components, 1969–2025 time series, farm composition, within-CBSA slopes, census commuting comparison, procyclical CBSA exponent
@@ -1982,5 +1982,13 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT / aggregation dependence (exponent moves with unit size only when numerator and denominator are not co-located); composition carries jitter (small rural component dominates year-to-year slope noise); common-mode trend vs basis-specific differential decomposition
 - **Methods / data on box:** notes/cycle115: prereg.md + addenda 1–5, run.py (generic dfor(year, lines): county vs CBSA β for any CAINC4 line, fixed delineation, L20 pop), ls_bc.py (CBSA-FE within slopes + cluster bootstrap; Hill tails), jumps.py (leave-one-CBSA-out influence on annual changes), farm.py (nonfarm series, farm share), lsgh.py (within-slope change, core shares), lsi.py (parts(): β_CBSA/β_county by year), diffser.py → diff_series.npy (year, d_work_nf, d_res_nf, diff), lsk.py → beta_cbsa_nf.npy, UNRATE.csv, jtw.out, *.out. CAINC4/CAEMP25N csv+zip deleted (URLs in E153).
 - **Open / unexplained:** H42.7 out of sample (ACS 2010/2019); H42.8 on independent data; mining/oil alternative to farm jitter; 2009–11 β_CBSA trough; 2000 census share 26.69% (computed) vs 26.6% (table); co-location speculation (T43).
-- **Related:** E152, E151, E150, E146, E145, E147, E148, E149, E137, E138, E139, E112, E113
+- **Related:** E152, E151, E150, E146, E145, E147, E148, E149, E137, E138, E139, E112, E113, E154 (added E154)
 
+
+### E154 | 2026-12-17 | T43, T42, T41
+- **Subject:** T43 co-location speculation tested in Eurostat NUTS 1/2/3 (2021, 2019): within-country exponent drift d between levels for GDP (workplace), household disposable income (residence), deaths and births (residence), hospital beds and physicians (facility); age-share and commuting-ratio covariates; NUTS3 GDP superlinearity vs age structure
+- **Key findings (final):** deaths d32 −0.0945 (SE 0.025; 2019 −0.0911) → −0.006 with log share65; births d32 +0.0792 (2019 +0.0878) → +0.008/+0.017; GDP d32 +0.023 (n.s.) unchanged by age; share65 gradient on log pop N3 −0.076 vs N2 +0.020. GDP−HHI d21 diff +0.030 SE 0.031 (15 ctry, underpowered). Beds d21 +0.090 (P 0.016), physicians +0.028 (n.s.). log(E_work/E_res) absorbs GDP d21 0.047→0.004 (gap n.s.). Age+working-age remove 42% of NUTS3 β_GDP−1 (1.113→1.065; CI −0.01–0.82). Correction: co-location criterion refuted; H43.1 = drift is the omitted-variable term of covariates with level-dependent population gradients.
+- **Structures:** SCALE SELECT STRATA (exponent drift across nested unit levels = omitted-variable term; covariate gradient sign flip between levels; residence-based counts can drift)
+- **Methods / data on box:** notes/cycle116: prereg.md (+addenda 1–3a), fetch.py (generic Eurostat JSON-stat get(ds, **filters) → {(geo,time): value}), run.py (country-FE β per NUTS level, cluster bootstrap with relabelled resampled countries), run2.py (covariate FE fits, NUTS1 by summing NUTS2 children), run3.py (generic fe/rows/countries/dboot helpers; LS-H/I/J), run4.py, *.out, eurostat.pkl (all tables fetched).
+- **Open / unexplained:** US county deaths/births drift (H43.1 prediction); urban health vs age collinearity; beds catchment (H43.2); organism side (body temperature gradients by taxonomic level); NUTS3 household income absent.
+- **Related:** E153, E152, E151, E150, E147, E146, E112, E113, E137
