@@ -1,0 +1,37 @@
+=== LS-2a: MAMMALS WITH Tb (n=507 of 638, orders=22, families=93, genera=317) ===
+  Pooled: beta_BMR=0.6960, beta_BMR(+Tb)=0.6836 (gamma_Tb=+0.0497), s_Tb=+0.2496 degC/dec
+  within-order  (mr>=0.3, n=503, k=19):
+    raw BMR  : bp=0.6960, bw=0.6978, d=+0.0018 [-0.0414, +0.0552]
+    +Tb      : bp=0.6836, bw=0.6907, d=+0.0071 [-0.0193, +0.0562] (gamma_w=+0.0329)
+    +1000/T_K: bp=0.6837, bw=0.6906, d=+0.0069 [-0.0192, +0.0572]
+    s_Tb     : pooled=+0.2496, within=+0.2175, ds_Tb=-0.0321 -> gamma*ds_Tb=-0.0011
+  within-order  (mr>=0.0, n=505, k=20):
+    raw BMR  : bp=0.6960, bw=0.6979, d=+0.0018 [-0.0395, +0.0580]
+    +Tb      : bp=0.6836, bw=0.6907, d=+0.0071 [-0.0187, +0.0542] (gamma_w=+0.0330)
+    +1000/T_K: bp=0.6837, bw=0.6906, d=+0.0069 [-0.0205, +0.0522]
+    s_Tb     : pooled=+0.2496, within=+0.2182, ds_Tb=-0.0314 -> gamma*ds_Tb=-0.0010
+  within-family (mr>=0.3, n=456, k=51):
+    raw BMR  : bp=0.6960, bw=0.7168, d=+0.0208 [-0.0243, +0.0564]
+    +Tb      : bp=0.6836, bw=0.7109, d=+0.0272 [-0.0115, +0.0638] (gamma_w=+0.0230)
+    +1000/T_K: bp=0.6837, bw=0.7108, d=+0.0271 [-0.0125, +0.0619]
+    s_Tb     : pooled=+0.2496, within=+0.2595, ds_Tb=+0.0099 -> gamma*ds_Tb=+0.0002
+  within-family (mr>=0.0, n=471, k=57):
+    raw BMR  : bp=0.6960, bw=0.7166, d=+0.0206 [-0.0236, +0.0563]
+    +Tb      : bp=0.6836, bw=0.7106, d=+0.0270 [-0.0116, +0.0626] (gamma_w=+0.0234)
+    +1000/T_K: bp=0.6837, bw=0.7106, d=+0.0269 [-0.0165, +0.0605]
+    s_Tb     : pooled=+0.2496, within=+0.2571, ds_Tb=+0.0075 -> gamma*ds_Tb=+0.0002
+  within-genus  (mr>=0.3, n=163, k=38):
+    raw BMR  : bp=0.6960, bw=0.7204, d=+0.0244 [-0.1123, +0.1391]
+    +Tb      : bp=0.6836, bw=0.7106, d=+0.0270 [-0.1164, +0.1349] (gamma_w=+0.0137)
+    +1000/T_K: bp=0.6837, bw=0.7105, d=+0.0268 [-0.0975, +0.1493]
+    s_Tb     : pooled=+0.2496, within=+0.7185, ds_Tb=+0.4689 -> gamma*ds_Tb=+0.0064
+  within-genus  (mr>=0.0, n=273, k=83):
+    raw BMR  : bp=0.6960, bw=0.7141, d=+0.0180 [-0.1243, +0.1306]
+    +Tb      : bp=0.6836, bw=0.7102, d=+0.0266 [-0.1063, +0.1356] (gamma_w=+0.0055)
+    +1000/T_K: bp=0.6837, bw=0.7101, d=+0.0264 [-0.1059, +0.1396]
+    s_Tb     : pooled=+0.2496, within=+0.7055, ds_Tb=+0.4559 -> gamma*ds_Tb=+0.0025
+
+=== LS-2b: ALL CLASSES IN bas_metabolic_rates.csv (POOLED vs WITHIN-GENUS) ===
+Columns in bas_metabolic_rates.csv: ['Ref [a]', 'Phylum', 'Class', 'Species', 'Mb [b]', 'Tb [c]', 'MR [d]', 'Unit (MR) [e]', 'Usage [f]']
+Classes found: {'Mammalia': 639, 'Cephalopoda': 219, 'Reptilia': 155, 'Osteichthyes': 138, 'Aves': 83, 'Echinoidea': 36, 'Asteroidea': 26, 'Holothuroidea': 26, 'Hydrozoa': 23, 'Ophiuroidea': 19, 'Crinoidea': 13, 'Scyphozoa': 12}
+Sample row (Mammalia): {'Ref [a]': '1', 'Phylum': 'Chordata', 'Class': 'Mammalia', 'Species': 'Tachyglossus aculeatus', 'Mb [b]': '2725', 'Tb [c]': '30.7', 'MR [d]': '2.404', 'Unit (MR) [e]': 'W', 'Usage [f]': '1'}

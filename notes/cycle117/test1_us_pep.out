@@ -1,0 +1,49 @@
+Verified YEAR code for 2021: YEAR=3 (matched 200/200 counties)
+Verified YEAR code for 2022: YEAR=4 (matched 200/200 counties)
+Verified YEAR code for 2023: YEAR=5 (matched 200/200 counties)
+Metropolitan CBSAs matched: 387/387, counties: 1186
+
+=== LS-1a: DEATHS (2021, 2022, 2023) ===
+2021 DEATHS (raw)                : b_cty=0.9019, b_cbsa=0.9223, d=-0.0205 (SE=0.0094, 95%CI=[-0.0387, -0.0015]) [B=387, C=1185]
+2021 DEATHS + log(share65)       : b_cty=0.9393, b_cbsa=0.9532, d=-0.0139 (SE=0.0090, 95%CI=[-0.0314, +0.0040]) [B=387, C=1185] | gamma_c=+0.696, gamma_b=+0.672
+   -> 2021 |d| reduction by share65: 32.2%
+2022 DEATHS (raw)                : b_cty=0.8975, b_cbsa=0.9155, d=-0.0180 (SE=0.0094, 95%CI=[-0.0357, +0.0007]) [B=387, C=1185]
+2022 DEATHS + log(share65)       : b_cty=0.9338, b_cbsa=0.9471, d=-0.0133 (SE=0.0081, 95%CI=[-0.0294, +0.0027]) [B=387, C=1185] | gamma_c=+0.689, gamma_b=+0.711
+   -> 2022 |d| reduction by share65: 26.2%
+2023 DEATHS (raw)                : b_cty=0.8834, b_cbsa=0.9135, d=-0.0301 (SE=0.0087, 95%CI=[-0.0466, -0.0121]) [B=387, C=1185]
+2023 DEATHS + log(share65)       : b_cty=0.9180, b_cbsa=0.9439, d=-0.0259 (SE=0.0074, 95%CI=[-0.0396, -0.0107]) [B=387, C=1185] | gamma_c=+0.680, gamma_b=+0.705
+   -> 2023 |d| reduction by share65: 14.1%
+
+=== LS-1b: BIRTHS (2021, 2022, 2023) ===
+2021 BIRTHS (raw)                : b_cty=1.0133, b_cbsa=1.0097, d=+0.0036 (SE=0.0073, 95%CI=[-0.0112, +0.0178]) [B=387, C=1186]
+2021 BIRTHS + log(share65)       : b_cty=0.9853, b_cbsa=0.9816, d=+0.0037 (SE=0.0063, 95%CI=[-0.0085, +0.0156]) [B=387, C=1186] | gamma_c=-0.514, gamma_b=-0.612
+2021 BIRTHS + log(share_f1544)   : b_cty=0.9801, b_cbsa=0.9957, d=-0.0156 (SE=0.0081, 95%CI=[-0.0317, +0.0002]) [B=387, C=1186] | gamma_c=+0.709, gamma_b=+0.669
+   -> 2021 |d| reduction: share65=-2.4%, share_f1544=-331.3%
+2022 BIRTHS (raw)                : b_cty=1.0171, b_cbsa=1.0125, d=+0.0046 (SE=0.0071, 95%CI=[-0.0097, +0.0183]) [B=387, C=1185]
+2022 BIRTHS + log(share65)       : b_cty=0.9887, b_cbsa=0.9848, d=+0.0039 (SE=0.0059, 95%CI=[-0.0080, +0.0150]) [B=387, C=1185] | gamma_c=-0.540, gamma_b=-0.623
+2022 BIRTHS + log(share_f1544)   : b_cty=0.9861, b_cbsa=0.9990, d=-0.0129 (SE=0.0074, 95%CI=[-0.0271, +0.0017]) [B=387, C=1185] | gamma_c=+0.682, gamma_b=+0.655
+   -> 2022 |d| reduction: share65=16.1%, share_f1544=-181.5%
+2023 BIRTHS (raw)                : b_cty=1.0197, b_cbsa=1.0117, d=+0.0080 (SE=0.0075, 95%CI=[-0.0065, +0.0222]) [B=387, C=1185]
+2023 BIRTHS + log(share65)       : b_cty=0.9914, b_cbsa=0.9842, d=+0.0072 (SE=0.0060, 95%CI=[-0.0047, +0.0189]) [B=387, C=1185] | gamma_c=-0.556, gamma_b=-0.639
+2023 BIRTHS + log(share_f1544)   : b_cty=0.9881, b_cbsa=0.9982, d=-0.0101 (SE=0.0081, 95%CI=[-0.0261, +0.0058]) [B=387, C=1185] | gamma_c=+0.708, gamma_b=+0.672
+   -> 2023 |d| reduction: share65=10.1%, share_f1544=-26.0%
+
+=== LS-1c: COVARIATE GRADIENTS ON LOG10(POP) (2023) ===
+2023 log(share65) [beta-1=grad]  : b_cty=0.9483, b_cbsa=0.9570, d=-0.0087 (SE=0.0076, 95%CI=[-0.0231, +0.0073]) [B=387, C=1186]
+   -> share65 gradient: s_county=-0.0517, s_cbsa=-0.0430, diff=-0.0087 [-0.0231, +0.0073]
+2023 log(share_f1544) [beta-1=grad]: b_cty=1.0460, b_cbsa=1.0202, d=+0.0258 (SE=0.0047, 95%CI=[+0.0163, +0.0347]) [B=387, C=1186]
+   -> share_f1544 gradient: s_county=+0.0460, s_cbsa=+0.0202, diff=+0.0258 [+0.0163, +0.0347]
+2023 log(share85) [beta-1=grad]  : b_cty=0.9609, b_cbsa=0.9574, d=+0.0036 (SE=0.0114, 95%CI=[-0.0191, +0.0256]) [B=387, C=1186]
+   -> share85 gradient: s_county=-0.0391, s_cbsa=-0.0426, diff=+0.0036 [-0.0191, +0.0256]
+
+=== LS-1d: REGISTERED COUNTER-CASES (2023) ===
+2023 TOT_FEMALE (neg control)    : b_cty=1.0081, b_cbsa=1.0037, d=+0.0044 (SE=0.0014, 95%CI=[+0.0018, +0.0072]) [B=387, C=1186]
+2023 INTERNATIONALMIG>0 (raw)    : b_cty=1.4534, b_cbsa=1.3572, d=+0.0962 (SE=0.0419, 95%CI=[+0.0114, +0.1732]) [B=385, C=1075]
+2023 INTERNATIONALMIG>0 + s65    : b_cty=1.4014, b_cbsa=1.3186, d=+0.0827 (SE=0.0409, 95%CI=[+0.0039, +0.1628]) [B=385, C=1075] | gamma_c=-1.226, gamma_b=-0.897
+   -> INTERNATIONALMIG |d| retained after share65: 86.0%
+2021 INTERNATIONALMIG>0 (raw)    : b_cty=1.4001, b_cbsa=1.3324, d=+0.0678 (SE=0.0433, 95%CI=[-0.0192, +0.1519]) [B=379, C=1047]
+2021 INTERNATIONALMIG>0 + s65    : b_cty=1.3504, b_cbsa=1.3006, d=+0.0499 (SE=0.0452, 95%CI=[-0.0394, +0.1424]) [B=379, C=1047] | gamma_c=-1.020, gamma_b=-0.644
+   -> 2021 INTERNATIONALMIG |d| retained after share65: 73.6%
+2022 INTERNATIONALMIG>0 (raw)    : b_cty=1.4122, b_cbsa=1.3278, d=+0.0845 (SE=0.0428, 95%CI=[-0.0064, +0.1622]) [B=384, C=1053]
+2022 INTERNATIONALMIG>0 + s65    : b_cty=1.3652, b_cbsa=1.2975, d=+0.0677 (SE=0.0456, 95%CI=[-0.0185, +0.1532]) [B=384, C=1053] | gamma_c=-1.044, gamma_b=-0.682
+   -> 2022 INTERNATIONALMIG |d| retained after share65: 80.1%

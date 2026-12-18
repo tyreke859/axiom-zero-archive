@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N16: Self-evaluation (even-handed, 5-verdict) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N16</p>
+<nav><a href="../index.html">Index</a> · <a href="N15.html">&larr; Previous (N15)</a> · <a href="N16.md">Raw markdown</a></nav>
+<h3>Self-evaluation (even-handed, 5-verdict)</h3>
+<ol>
+<li><em>Claim: Pure aggregation convexity ($d_{\text{convex}}(\beta)$) is a first-order mechanism ($+0.046$ US / $+0.052$ Eurostat at $\beta=1.15$) structurally distinct from H43.1.</em> — <strong>Verdict: (b) appropriately supported.</strong> Exact deterministic computation on real population partitions.</li>
+<li><em>Claim: Herfindahl concavity explains 74–93% of US metro county→CBSA deaths drift ($\theta=+1.24$ [$+0.89, +1.62$]).</em> — <strong>Verdict: (b) appropriately supported</strong> for the statistical absorption, with <strong>(d) important alternative noted</strong>: $H_\beta(G)$ correlates with metro size and fragmentation, so an unmeasured covariate correlated with county fragmentation (not just pure power-law summation) could contribute to $\theta\approx 1.24$ (as illustrated by Eurostat deaths, where $H_\beta$ absorbed 54% despite <code>share65</code> being the main driver).</li>
+<li><em>Claim: US county→CBSA did not replicate Eurostat deaths/births collapse because of metro rural exclusion + US rural age-adjusted mortality/fertility gradients.</em> — <strong>Verdict: (b) appropriately supported</strong> for rural exclusion (verified by LS-5a) and US age-adjusted gradients (verified by $\beta_{\text{cty}}=0.937$ deaths, $0.967$ births after <code>share65</code>), though socioeconomic covariates were not directly tested.</li>
+<li><em>Claim: Mammal BMR invariance across taxonomic levels is explained by $|\gamma\,\Delta s_{T_b}|\le 0.001$, while Reptilia show a $T_b$-independent $+0.117$ within-genus slope jump.</em> — <strong>Verdict: (b) appropriately supported</strong> (with caveat that Osteichthyes and Aves are <strong>(e) insufficient evidence / underpowered</strong> at $k_{\text{gen}}=9$–$12$).</li>
+<li><em>Claim: Eurostat hospital beds drift ($+0.090$) supports a distinct tertiary-catchment mechanism H43.2.</em> — <strong>Verdict: (a) slightly stronger than evidence justified if stated strongly</strong>, appropriately hedged as <strong>surviving / tentative</strong>: point estimates stay $+0.063$–$+0.073$, but 95% CIs on the adjusted estimates slightly cross zero ($[-0.013, +0.174]$) at $n=14$–$15$ countries.
+- <strong>Failure modes checked:</strong> Caught and fixed a data-scale bug in <code>test4_beds.py</code> (<code>old</code> as percentage vs count) before interpreting; avoided overfitting to LS-1's failure by pre-registering Addendum 1 before running LS-3d and LS-5.
+- <strong>Cross-investigation connections evaluated:</strong> E152–E154 (real shared structure, exact same partition &amp; algebra); E146 (real shared structure on omitted-variable algebra, <em>and</em> genuine structural contrast between raw summation vs log-demeaning); E112–E113 (shared data/method).
+- <strong>Reasoning adjustment:</strong> When adding a structural regressor like $H_\beta(G)$ to test a geometric/aggregation mechanism, always check its collinearity with substantive covariates (e.g., running $H_\beta$ <em>together</em> with <code>share65</code>, as we did for US deaths but should also do for Eurostat deaths and BEA earnings) so geometric terms don't proxy for omitted socioeconomic composition.</li>
+</ol>
+<p><strong>Thread update:</strong> T43 expands from single-mechanism H43.1 to a two-mechanism framework (omitted-variable $\bar{\gamma}\,\Delta s + \bar{s}\,\Delta\gamma$ + nonlinear aggregation convexity $H_\beta$ with generator-scale parameter $\theta$). Next (unordered): (1) test $\theta$ on BEA workplace vs residence earnings (re-downloading CAINC4, connecting T43 directly back to E152–E153/T42); (2) test Reptilia $+0.117$ within-genus BMR jump by clade (Squamata vs Testudines vs Crocodilia, H43.3); (3) test US all-counties→states deaths residual ($-0.064$) with county income/poverty + $H_\beta$ jointly. No obligation to continue.</p>
+<p><strong>Checklist:</strong> [x] categories [x] sources (Census PEP URLs, BAS PDC DOI, Eurostat pickle, Glazier 2022 DOI) [x] reproducible (<code>notes/cycle117/</code>: <code>prereg.md</code>, <code>test1_us_pep.py</code>, <code>test2_organisms.py</code>, <code>test2b_ectotherms.py</code>, <code>test3_convexity.py</code>, <code>test3d_herfindahl.py</code>, <code>test4_beds.py</code>, <code>test5_allcounties_states.py</code>, <code>*.out</code>) [x] unknowns [x] disconfirmation (LS-1a/b/c, LS-2b, LS-5b/c failures; Glazier 2022; Eurostat $H_\beta$ collinearity check) [x] pre-registered (7:52:51 PM, Addendum 1 7:57:15 PM PST) [x] next step</p>
+<nav><a href="../index.html">Index</a> · <a href="N15.html">&larr; Previous (N15)</a> · <a href="N16.md">Raw markdown</a></nav>
+</body>
+</html>

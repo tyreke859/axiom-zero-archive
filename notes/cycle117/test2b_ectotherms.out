@@ -1,0 +1,44 @@
+=== UNITS & USAGE BY CLASS ===
+  Mammalia        : {('W', '1'): 638, ('W', '0'): 1}
+  Cephalopoda     : {('mW', '1'): 34, ('mW', '0'): 185}
+  Reptilia        : {('mW', '1'): 155}
+  Osteichthyes    : {('mW', '0'): 68, ('mW', '1'): 70}
+  Aves            : {('W', '1'): 83}
+  Echinoidea      : {('mW', '0'): 14, ('mW', '1'): 22}
+  Asteroidea      : {('mW', '0'): 5, ('mW', '1'): 21}
+  Holothuroidea   : {('mW', '1'): 17, ('mW', '0'): 9}
+  Hydrozoa        : {('mW', '1'): 23}
+  Ophiuroidea     : {('mW', '1'): 16, ('mW', '0'): 3}
+  Crinoidea       : {('mW', '0'): 4, ('mW', '1'): 9}
+  Scyphozoa       : {('mW', '1'): 12}
+
+=== LS-2b RESULTS BY CLASS (Usage==1, valid M, W, Tb) ===
+  Mammalia       (mr>=0.3, n=507, nw=163, k_gen=38):
+    raw MR: bp=0.6960, bw=0.7204, d=+0.0244 [-0.1134, +0.1515]
+    +Tb   : bp=0.6836, bw=0.7106, d=+0.0270 [-0.1086, +0.1463] (red=-10.6%, gp=+0.0497, gw=+0.0137)
+    s_Tb  : pooled=+0.250, within=+0.718, ds=+0.469 degC/dec | gamma_p*ds=+0.0233
+  Mammalia       (mr>=0.0, n=507, nw=273, k_gen=83):
+    raw MR: bp=0.6960, bw=0.7141, d=+0.0180 [-0.1253, +0.1265]
+    +Tb   : bp=0.6836, bw=0.7102, d=+0.0266 [-0.1165, +0.1298] (red=-47.4%, gp=+0.0497, gw=+0.0055)
+    s_Tb  : pooled=+0.250, within=+0.706, ds=+0.456 degC/dec | gamma_p*ds=+0.0227
+  Reptilia       (mr>=0.3, n=155, nw=69, k_gen=22):
+    raw MR: bp=0.7528, bw=0.8581, d=+0.1053 [-0.0010, +0.2496]
+    +Tb   : bp=0.7613, bw=0.8652, d=+0.1038 [+0.0214, +0.2186] (red=+1.4%, gp=+0.0379, gw=+0.0140)
+    s_Tb  : pooled=-0.226, within=-0.505, ds=-0.278 degC/dec | gamma_p*ds=-0.0106
+  Reptilia       (mr>=0.0, n=155, nw=85, k_gen=29):
+    raw MR: bp=0.7528, bw=0.8699, d=+0.1171 [+0.0060, +0.2698]
+    +Tb   : bp=0.7613, bw=0.8777, d=+0.1163 [+0.0234, +0.2328] (red=+0.7%, gp=+0.0379, gw=+0.0225)
+    s_Tb  : pooled=-0.226, within=-0.344, ds=-0.118 degC/dec | gamma_p*ds=-0.0045
+  Aves           (mr>=0.3): insufficient multi-species genera (n=83)
+  Aves           (mr>=0.0, n=83, nw=26, k_gen=12):
+    raw MR: bp=0.6439, bw=0.7238, d=+0.0799 [-0.2098, +0.3498]
+    +Tb   : bp=0.6438, bw=0.6932, d=+0.0494 [-0.3359, +0.2959] (red=+38.2%, gp=+0.0319, gw=-0.0268)
+    s_Tb  : pooled=+0.003, within=-1.145, ds=-1.147 degC/dec | gamma_p*ds=-0.0367
+  Osteichthyes   (mr>=0.3, n=70, nw=24, k_gen=9):
+    raw MR: bp=0.7800, bw=0.6785, d=-0.1015 [-0.2688, +0.2324]
+    +Tb   : bp=0.8387, bw=0.7848, d=-0.0539 [-0.1465, +0.1974] (red=+46.9%, gp=+0.0306, gw=+0.0540)
+    s_Tb  : pooled=-1.916, within=-1.969, ds=-0.053 degC/dec | gamma_p*ds=-0.0016
+  Osteichthyes   (mr>=0.0, n=70, nw=31, k_gen=12):
+    raw MR: bp=0.7800, bw=0.6781, d=-0.1019 [-0.2596, +0.2463]
+    +Tb   : bp=0.8387, bw=0.7759, d=-0.0627 [-0.1413, +0.1386] (red=+38.5%, gp=+0.0306, gw=+0.0495)
+    s_Tb  : pooled=-1.916, within=-1.977, ds=-0.061 degC/dec | gamma_p*ds=-0.0019

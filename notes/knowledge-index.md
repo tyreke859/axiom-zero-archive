@@ -1644,7 +1644,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE
 - **Methods / data on box:** notes/cycle74/zipf_cities.py. Verified present: `notes/cycle74/`: zipf_cities.py
 - **Open / unexplained:** Eeckhout sample; historical delineations.
-- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151)
+- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151), E155 (added E155)
 
 ### E113 | 2026-12-03 | T29
 - **Subject:** T29 Urban Areas and range-matching
@@ -1652,7 +1652,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE WINDOW
 - **Methods / data on box:** notes/cycle75: ua.py, ua_fix.py, curv.py. Verified present: `notes/cycle74/`: xs.npy; `notes/cycle75/`: curv.py, ua.py, ua_fix.py, xlsx2csv.py
 - **Open / unexplained:** Rozenfeld data year.
-- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151)
+- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151), E155 (added E155)
 
 ### E114 | 2026-12-04 | T30, T29
 - **Subject:** T30 Atlantic tropical-storm counts by duration (HURDAT2 1851-2025)
@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154)
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155)
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -1974,7 +1974,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT (unit-boundary × measurement-basis mismatch: exponent moves with unit only for work-basis quantities; accounting-identity split of event vs recording side; pooled-vs-within ratio >1 persisting)
 - **Methods / data on box:** notes/cycle114: prereg.md (+3 addenda), run.py (CAINC4 by CBSA via cycle112/cbsa_pop.csv; FU-A/B, LS-1..3), rob.py (CBSA-cluster bootstrap; partial Spearman; exp decay fit), ls56.py (state FE within(); multi-year drain series), ls7.py (MARPP RPP), fua_boot.py, *.out, ls3.npy, lapi.txt (BEA methodology text), 2021_Gaz_cbsa_national.txt, MARPP_MSA_2008_2025.csv. CAINC4 zip deleted (URL in E152).
 - **Open / unexplained:** LS-1 held-out (other years/countries); H42.6 residual residence step 0.029; E150 suppression cause; 2016 drain jump; Sci. Rep. 2021 authors.
-- **Related:** E150, E151, E112, E113, E137, E138, E139, E145, E146, E147, E148, E149, E153 (added E153), E154 (added E154)
+- **Related:** E150, E151, E112, E113, E137, E138, E139, E145, E146, E147, E148, E149, E153 (added E153), E154 (added E154), E155 (added E155)
 
 ### E153 | 2026-12-16 | T42, T43 (new), T41, T06
 - **Subject:** full follow-up of E152's LS-1 survivor (county-vs-CBSA exponent gap for workplace-basis earnings): held-out years, components, 1969–2025 time series, farm composition, within-CBSA slopes, census commuting comparison, procyclical CBSA exponent
@@ -1982,7 +1982,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT / aggregation dependence (exponent moves with unit size only when numerator and denominator are not co-located); composition carries jitter (small rural component dominates year-to-year slope noise); common-mode trend vs basis-specific differential decomposition
 - **Methods / data on box:** notes/cycle115: prereg.md + addenda 1–5, run.py (generic dfor(year, lines): county vs CBSA β for any CAINC4 line, fixed delineation, L20 pop), ls_bc.py (CBSA-FE within slopes + cluster bootstrap; Hill tails), jumps.py (leave-one-CBSA-out influence on annual changes), farm.py (nonfarm series, farm share), lsgh.py (within-slope change, core shares), lsi.py (parts(): β_CBSA/β_county by year), diffser.py → diff_series.npy (year, d_work_nf, d_res_nf, diff), lsk.py → beta_cbsa_nf.npy, UNRATE.csv, jtw.out, *.out. CAINC4/CAEMP25N csv+zip deleted (URLs in E153).
 - **Open / unexplained:** H42.7 out of sample (ACS 2010/2019); H42.8 on independent data; mining/oil alternative to farm jitter; 2009–11 β_CBSA trough; 2000 census share 26.69% (computed) vs 26.6% (table); co-location speculation (T43).
-- **Related:** E152, E151, E150, E146, E145, E147, E148, E149, E137, E138, E139, E112, E113, E154 (added E154)
+- **Related:** E152, E151, E150, E146, E145, E147, E148, E149, E137, E138, E139, E112, E113, E154 (added E154), E155 (added E155)
 
 
 ### E154 | 2026-12-17 | T43, T42, T41
@@ -1991,4 +1991,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT STRATA (exponent drift across nested unit levels = omitted-variable term; covariate gradient sign flip between levels; residence-based counts can drift)
 - **Methods / data on box:** notes/cycle116: prereg.md (+addenda 1–3a), fetch.py (generic Eurostat JSON-stat get(ds, **filters) → {(geo,time): value}), run.py (country-FE β per NUTS level, cluster bootstrap with relabelled resampled countries), run2.py (covariate FE fits, NUTS1 by summing NUTS2 children), run3.py (generic fe/rows/countries/dboot helpers; LS-H/I/J), run4.py, *.out, eurostat.pkl (all tables fetched).
 - **Open / unexplained:** US county deaths/births drift (H43.1 prediction); urban health vs age collinearity; beds catchment (H43.2); organism side (body temperature gradients by taxonomic level); NUTS3 household income absent.
-- **Related:** E153, E152, E151, E150, E147, E146, E112, E113, E137
+- **Related:** E153, E152, E151, E150, E147, E146, E112, E113, E137, E155 (added E155)
+
+### E155 | 2026-12-17 | T43, T42, T06
+- **Subject:** T43 out-of-sample tests across US Census PEP 2021–2023 (county→CBSA and all-counties→states), Clarke–Johnston 2025 vertebrates (BMR/MR + Tb across taxonomic levels), and Eurostat 2021 hospital beds; pure aggregation convexity / Herfindahl fragmentation artifact (H_β) and generator-scale diagnostic (θ)
+- **Key findings (final):** US metro county→CBSA (387 CBSAs, 1,186 counties): 2023 deaths d=−0.0301 [−0.0466, −0.0121], +share65 removes only 14.1% (→−0.0259; 2021 32%, 2022 26%; LS-1a fail); births null (+0.0080, LS-1b fail); Δs65=−0.0087 n.s. (LS-1c fail); TOT_FEMALE +0.0044 & INTMIG>0 +0.0962 (86% retained after share65, LS-1d pass). Pure aggregation convexity (LS-3 pass): deterministic d_convex(β=1.15)=+0.0462 US / +0.0522 Eurostat (≈0.31–0.35(β−1), exact 0 at β=1, negative for β<1). Herfindahl generator-scale test (LS-3d pass): adding H_β collapses US deaths drift by 93% raw (θ=+0.73) and 74% after share65 (θ=+1.238 [+0.894, +1.621], d→+0.0067); INTMIG 46% (θ=+0.35). All 3,144 US counties→51 states (LS-5): rural inclusion recovers Δs65=−0.0460 (LS-5a pass) & raw deaths d=−0.0836 (matching Eurostat), yet share65 removes only 23.4% (→−0.0640, LS-5b fail; concavity −0.0278); births raw −0.0070 → −0.0351 after share65 (US rural age-adjusted mortality & fertility gradients). Organisms (LS-2): mammals n=507 |γΔs_Tb|≤0.001 (order/family) explains E146 stability (LS-2a pass); Reptilia n=155 within-genus d=+0.1171 [+0.0060, +0.2698] untouched by Tb (LS-2b fail, H43.3); Osteichthyes exposes 2nd OVB term s̄Δγ. Eurostat 2021 hospital beds d21=+0.0904 resists share65 (+0.0729) & commuting (+0.0718) (LS-4 pass, H43.2 survives).
+- **Structures:** AGGREGATION CONVEXITY / HERFINDAHL FRAGMENTATION (summed power laws with β≠1 pull coarse β toward 1 via H_β(G)); TWO-TERM OVB DRIFT (γ̄Δs + s̄Δγ); SUMMATION VS LOG-DEMEANING ASYMMETRY (spatial aggregation vs taxonomic FE)
+- **Methods / data on box:** notes/cycle117/: prereg.md (+Addendum 1), test1_us_pep.py, test2_organisms.py, test2b_ectotherms.py, test3_convexity.py, test3d_herfindahl.py, test4_beds.py, test5_allcounties_states.py, *.out, co-est2023-alldata.csv, cc-est2023-agesex-all.csv, entry.md.
+- **Open / unexplained:** θ (Herfindahl generator-scale) for BEA workplace vs residence earnings (E152–E153); Reptilia +0.117 within-genus BMR jump by clade (H43.3); US all-counties→states deaths residual (−0.064) with income/poverty + H_β; H43.2 beds tertiary catchment.
+- **Related:** E154, E153, E152, E146, E112, E113

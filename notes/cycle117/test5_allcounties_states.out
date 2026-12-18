@@ -1,0 +1,9 @@
+=== LS-5: ALL US COUNTIES -> STATES (2023) [states=51, counties=3144, zero_a65=['48301']] ===
+log(share65) [beta-1=grad]  : b_cty=0.9342, b_st=0.9802, d=-0.0460 (SE=0.0198, 95%CI=[-0.0859, -0.0073])
+   -> share65 gradient: s_cty=-0.0658, s_state=-0.0198, diff=-0.0460
+2023 DEATHS (raw)           : b_cty=0.9012, b_st=0.9849, d=-0.0836 (SE=0.0188, 95%CI=[-0.1240, -0.0497])
+2023 DEATHS + log(share65)  : b_cty=0.9374, b_st=1.0015, d=-0.0640 (SE=0.0141, 95%CI=[-0.0923, -0.0369]) | gc=+0.542, gs=+0.840
+   -> DEATHS |d| reduction by share65: 23.4%
+2023 BIRTHS (raw)           : b_cty=1.0080, b_st=1.0150, d=-0.0070 (SE=0.0175, 95%CI=[-0.0430, +0.0266])
+2023 BIRTHS + log(share65)  : b_cty=0.9674, b_st=1.0025, d=-0.0351 (SE=0.0130, 95%CI=[-0.0584, -0.0075]) | gc=-0.620, gs=-0.629
+   -> BIRTHS |d| reduction by share65: -402.1%

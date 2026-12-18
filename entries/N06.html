@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N06: Observations (recomputed from primary data; scripts &amp; raw outputs in `notes/cycle117/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N06</p>
+<nav><a href="../index.html">Index</a> · <a href="E155.html">&larr; Previous (E155)</a> · <a href="N07.html">Next (N07) &rarr;</a> · <a href="N06.md">Raw markdown</a></nav>
+<h3>Observations (recomputed from primary data; scripts &amp; raw outputs in <code>notes/cycle117/</code>)</h3>
+<ol>
+<li>
+<p><strong>FU-1 / LS-1 — US Counties vs Metropolitan CBSAs, Census PEP 2021–2023 (<code>test1_us_pep.py</code>, <code>test1_us_pep.out</code>; 387/387 metro CBSAs, 1,186 counties, fixed 2023 OMB delineation, 2,000 CBSA-cluster bootstraps):</strong>
+   - <strong>LS-1a (Deaths — FAIL on magnitude &amp; share65 collapse):</strong></p>
+<ul>
+<li>2021: $\beta_{\text{cty}}=0.9019$, $\beta_{\text{CBSA}}=0.9223$, $d=-0.0205$ (SE $0.0094$, 95% CI $[-0.0387, -0.0015]$); <code>+log(share65)</code>: $d=-0.0139$ ($[-0.0314, +0.0040]$, 32.2% reduction).</li>
+<li>2022: $\beta_{\text{cty}}=0.8975$, $\beta_{\text{CBSA}}=0.9155$, $d=-0.0180$ ($[-0.0357, +0.0007]$); <code>+log(share65)</code>: $d=-0.0133$ (26.2% reduction).</li>
+<li>2023: $\beta_{\text{cty}}=0.8834$, $\beta_{\text{CBSA}}=0.9135$, $d=-0.0301$ (SE $0.0087$, 95% CI $[-0.0466, -0.0121]$); <code>+log(share65)</code>: $\beta_{\text{cty}}=0.9180$, $\beta_{\text{CBSA}}=0.9439$, $d=-0.0259$ ($[-0.0396, -0.0107]$, only <strong>14.1%</strong> reduction vs $\ge 60\%$ pre-registered; $\gamma_c=+0.680$, $\gamma_b=+0.705$).</li>
+<li><strong>LS-1b (Births — FAIL):</strong> Raw $d$ is null in all three years: 2021 $+0.0036$ ($[-0.0112, +0.0178]$), 2022 $+0.0046$ ($[-0.0097, +0.0183]$), 2023 $+0.0080$ ($[-0.0065, +0.0222]$; $\beta_{\text{cty}}=1.0197$, $\beta_{\text{CBSA}}=1.0117$). Adding <code>log(share65)</code> barely changes $d$ ($+0.0072$ in 2023); adding the direct at-risk denominator <code>log(share_f1544)</code> shifts $d$ negative to $-0.0101$ ($[-0.0261, +0.0058]$) in 2023 ($-0.0156$ in 2021, $-0.0129$ in 2022).</li>
+<li><strong>LS-1c (Covariate gradients, 2023 — FAIL for share65):</strong> <code>share65</code> gradient on $\log_{10}(\text{pop})$ is $s_{\text{cty}}=-0.0517$ vs $s_{\text{CBSA}}=-0.0430$, diff $-0.0087$ ($[-0.0231, +0.0073]$; fails $\le -0.03$). In contrast, <code>share_f1544</code> gradient IS significantly steeper at county level: $s_{\text{cty}}=+0.0460$ vs $s_{\text{CBSA}}=+0.0202$, diff $+0.0258$ ($[+0.0163, +0.0347]$). <code>share85</code> diff is $+0.0036$ ($[-0.0191, +0.0256]$).</li>
+<li><strong>LS-1d (Registered counter-cases, 2023 — PASS):</strong></li>
+<li>Negative control <code>TOT_FEMALE</code>: $\beta_{\text{cty}}=1.0081$, $\beta_{\text{CBSA}}=1.0037$, $d=+0.0044$ ($[+0.0018, +0.0072]$; passes $|d|\le 0.01$, though nonzero).</li>
+<li>Non-age counter-case <code>INTERNATIONALMIG &gt; 0</code>: 2023 $\beta_{\text{cty}}=1.4534$, $\beta_{\text{CBSA}}=1.3572$, $d=+0.0962$ ($[+0.0114, +0.1732]$, $B=385, C=1075$); <code>+log(share65)</code> retains <strong>86.0%</strong> of drift ($d=+0.0827$, $[+0.0039, +0.1628]$). Same pattern in 2021 ($d=+0.0678$, 73.6% retained) and 2022 ($d=+0.0845$, 80.1% retained).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3 — Pure Aggregation Convexity / Herfindahl Fragmentation Artifact (<code>test3_convexity.py</code>, <code>test3_convexity.out</code>):</strong>
+   - For exact synthetic fine-unit power laws $Y_i = P_i^\beta$ summed to coarse units (zero commuting, zero omitted variables, zero noise):</p>
+<ul>
+<li><strong>LS-3a (US 2023 County→CBSA, $B=387, C=1186$):</strong> $\text{corr}(\log_{10} P_{\text{CBSA}}, n_{\text{counties}})=+0.6121$, $\text{corr}(\log_{10} P_{\text{CBSA}}, \text{HHI})=-0.5271$, 38.5% single-county CBSAs. Deterministic $d_{\text{convex}}(\beta) = \beta - \hat{\beta}_{\text{CBSA}}$: $\beta=0.80 \to -0.06677$; $0.90 \to -0.03258$; $1.00 \to 0.00000$; $1.10 \to +0.03114$; <strong>$1.15 \to +0.04621$</strong> (multi-county only: $+0.03715$; <strong>PASS</strong> vs $\ge +0.025$); $1.25 \to +0.07546$.</li>
+<li><strong>LS-3b (Eurostat 2021 NUTS3→NUTS2, country-FE, 26 countries, $N_2=278, N_3=1277$, 17.6% single-NUTS3):</strong> $\beta=0.80 \to -0.07295$; $0.90 \to -0.03597$; $1.00 \to 0.00000$; $1.10 \to +0.03500$; <strong>$1.15 \to +0.05215$</strong> (<strong>PASS</strong> vs $\ge +0.020$); $1.25 \to +0.08578$.</li>
+<li><strong>LS-3c (Sign flip):</strong> Exact zero at $\beta=1.00$, negative for $\beta&lt;1$, positive for $\beta&gt;1$ (<strong>PASS</strong>).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3d (Addendum 1) — Herfindahl Generator-Scale Test on Real Data (<code>test3d_herfindahl.py</code>, <code>test3d_herfindahl.out</code>):</strong>
+   - Adding $H_{\hat{\beta}<em>{\text{cty}}}(G) = \log</em>{10}(\sum_{i\in G}(P_i/P_G)^{\hat{\beta}_{\text{cty}}})$ to the CBSA regression:</p>
+<ul>
+<li><strong>US 2023 Deaths (raw):</strong> $d_{\text{raw}}=-0.0301$, $d_{\text{conv}}(0.8834)=-0.0382$; adding $H_\beta$ yields $\theta=+0.734$ ($[+0.370, +1.078]$) and collapses $d$ to <strong>$-0.0021$</strong> ($[-0.0224, +0.0184]$, <strong>93.0%</strong> reduction).</li>
+<li><strong>US 2023 Deaths (+share65):</strong> $d_{\text{raw}}=-0.0259$, $d_{\text{conv}}(0.9180)=-0.0266$; adding $H_\beta$ yields <strong>$\theta=+1.238$ ($[+0.894, +1.621]$, straddling $+1.0$)</strong> and collapses $d$ to <strong>$+0.0067$</strong> ($[-0.0085, +0.0228]$, <strong>74.3%</strong> reduction; <strong>PASS</strong>).</li>
+<li><strong>US 2023 International Migration (&gt;0):</strong> $d_{\text{raw}}=+0.1026$ (on matched positive-county sample), $d_{\text{conv}}(1.4534)=+0.1339$; adding $H_\beta$ yields $\theta=+0.351$ ($[+0.001, +0.682]$) and reduces $d$ by <strong>45.8%</strong> to $+0.0556$ ($[-0.0358, +0.1448]$; narrow miss vs 50% threshold, $\theta&gt;0$ passes).</li>
+<li><strong>Eurostat 2021 Deaths (raw, NUTS3→NUTS2):</strong> $d_{32}=-0.0948$, $d_{\text{conv}}(0.9037)=-0.0395$; adding $H_\beta$ gives $\theta=+1.295$ and reduces $d_{32}$ by 54.0% to $-0.0436$ (exceeding our $&lt;40\%$ prediction, likely because NUTS2 fragmentation correlates with rural <code>share65</code>, yet still leaving $-0.0436$ unexplained vs E154's $-0.006$ with <code>share65</code>).</li>
+<li><strong>Eurostat 2021 GDP (raw):</strong> $d_{32}=+0.0223$, $d_{\text{conv}}(1.1271)=+0.0443$; adding $H_\beta$ over-corrects ($d_{32,H}=-0.0541$, $\theta=+1.723$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-5 (Addendum 1) — Territorial-Coverage / Rural-Exclusion Test: All 3,144 US Counties → 51 States/DC, 2023 (<code>test5_allcounties_states.py</code>, <code>test5_allcounties_states.out</code>):</strong>
+   - <strong>LS-5a (PASS):</strong> <code>share65</code> gradient $s_{\text{cty}}=-0.0658$ vs $s_{\text{state}}=-0.0198$, <strong>diff = $-0.0460$</strong> (SE $0.0198$, 95% CI $[-0.0859, -0.0073]$; passes $\le -0.04$).
+   - <strong>LS-5b (PARTIAL / FAIL on collapse):</strong> Raw 2023 deaths drift is <strong>$d=-0.0836$</strong> (SE $0.0188$, 95% CI $[-0.1240, -0.0497]$; $\beta_{\text{cty}}=0.9012$, $\beta_{\text{state}}=0.9849$), closely matching Eurostat's $-0.0945$. <strong>However</strong>, adding <code>log(share65)</code> removes only <strong>23.4%</strong> ($d=-0.0640$, $[-0.0923, -0.0369]$; $\beta_{\text{cty}}=0.9374$, $\beta_{\text{state}}=1.0015$; fails $\ge 50\%$). Pure county→state concavity at $\beta=0.9374$ is $d_{\text{convex}}=-0.0278$ (~43% of the remaining $-0.0640$).
+   - <strong>LS-5c (FAIL):</strong> Raw 2023 births do not drift ($\beta_{\text{cty}}=1.0080$, $\beta_{\text{state}}=1.0150$, $d=-0.0070$, $[-0.0430, +0.0266]$). Controlling for <code>share65</code> <em>creates</em> a significant negative drift ($\beta_{\text{cty}}=0.9674$, $\beta_{\text{state}}=1.0025$, $d=-0.0351$, $[-0.0584, -0.0075]$), of which county→state concavity at $\beta=0.9674$ accounts for $-0.0144$ (~41%).</p>
+</li>
+<li>
+<p><strong>LS-2 — Organism-Side T43 × T06: Clarke &amp; Johnston (2025) Metabolic Rate &amp; Body Temperature $T_b$ (<code>test2_organisms.py</code>, <code>test2b_ectotherms.py</code>, <code>*.out</code>):</strong>
+   - <strong>LS-2a (Mammals, $n=507$ with $T_b$, 22 orders, 93 families, 317 genera — PASS):</strong> Pooled $\beta=0.6960$, $s_{T_b}=+0.250\,^{\circ}\text{C/dec}$, $\gamma_{T_b}=+0.0497$. Across strata ($\text{mr}\ge 0.3$): within-order $d=+0.0018$ ($[-0.041, +0.055]$), $\Delta s_{T_b}=-0.032$, $\gamma\,\Delta s=-0.0011$; within-family $d=+0.0208$ ($[-0.024, +0.056]$), $\Delta s_{T_b}=+0.010$, $\gamma\,\Delta s=+0.0002$; within-genus $d=+0.0244$ ($[-0.112, +0.139]$), $\Delta s_{T_b}=+0.469$, $\gamma_w\,\Delta s=+0.0064$. All $|\gamma\,\Delta s|\le 0.007\ll 0.02$. Controlling for $T_b$ (or $1000/T_K$) leaves $d$ virtually unchanged ($+0.007$, $+0.027$, $+0.027$).
+   - <strong>LS-2b (Cross-class ectotherms vs endotherms, pooled vs within-genus — FAIL on $T_b$ mechanism, unexpected Reptilia signal):</strong></p>
+<ul>
+<li><strong>Reptilia ($n=155$, $k_{\text{gen}}=22$ at $\text{mr}\ge 0.3$, $29$ at $\text{mr}\ge 0.0$):</strong> Large positive within-genus drift: $\beta_{\text{pooled}}=0.7528 \to \beta_{\text{genus}}=0.8581$ ($d=+0.1053$, $[-0.0010, +0.2496]$ at $\text{mr}\ge 0.3$; $d=+0.1171$, <strong>$[+0.0060, +0.2698]$</strong> at $\text{mr}\ge 0.0$). Yet $T_b$ explains <strong>0.7–1.4%</strong> of it ($+T_b$: $d=+0.1038$ [$+0.0214, +0.2186$] / $+0.1163$ [$+0.0234, +0.2328$]; $\Delta s_{T_b}=-0.118$ to $-0.278\,^{\circ}\text{C/dec}$).</li>
+<li><strong>Osteichthyes ($n=70$, $k_{\text{gen}}=9/12$, underpowered):</strong> Raw $d=-0.1015$ ($[-0.269, +0.232]$; $\beta_{\text{pooled}}=0.7800 \to \beta_{\text{genus}}=0.6785$). Adding $T_b$ cuts $|d|$ by 46.9% ($\to -0.0539$, $[-0.147, +0.197]$) — <strong>not</strong> because $s_{T_b}$ shifted ($s_{T_b}=-1.916$ pooled vs $-1.969$ within-genus, $\Delta s=-0.053$), but because $\gamma_{T_b}$ shifted ($+0.0306 \to +0.0540$).</li>
+<li><strong>Aves ($n=83$, $k_{\text{gen}}=12$ at $\text{mr}\ge 0.0$, underpowered):</strong> Raw $d=+0.0799$ ($[-0.210, +0.350]$), $+T_b \to +0.0494$ (38.2% reduction).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-4 — Eurostat 2021 Hospital Beds Catchment Check, NUTS2 vs NUTS1 (<code>test4_beds.py</code>, <code>test4_beds.out</code> — PASS):</strong>
+   - Initial run caught a unit bug (<code>old</code> in <code>eurostat.pkl</code> is already a percentage, median $20.6\%$, not a count); fixed and verified.
+   - Raw (15 countries, $N_2=191, N_1=74$): $d_{21}=+0.0904$ (SE $0.0448$, 95% CI $[+0.0086, +0.1807]$).
+   - <code>+log(share65)</code>: $d_{21}=+0.0729$ ($[-0.0134, +0.1742]$; passes $\ge +0.06$).
+   - Commute sample (14 countries, $N_2=164, N_1=62$): raw $d_{21}=+0.0706$ ($[-0.0102, +0.1835]$); <code>+log(E_work/E_res)</code>: $d_{21}=+0.0718$ ($[-0.0081, +0.1804]$ — 0% reduction; passes $\ge +0.05$); <code>+share65 + commute</code>: $d_{21}=+0.0627$ ($[-0.0234, +0.1782]$).</p>
+</li>
+</ol>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E155.html">&larr; Previous (E155)</a> · <a href="N07.html">Next (N07) &rarr;</a> · <a href="N06.md">Raw markdown</a></nav>
+</body>
+</html>

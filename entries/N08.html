@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N08: Derivations and deductions · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N08</p>
+<nav><a href="../index.html">Index</a> · <a href="N07.html">&larr; Previous (N07)</a> · <a href="N09.html">Next (N09) &rarr;</a> · <a href="N08.md">Raw markdown</a></nav>
+<h3>Derivations and deductions</h3>
+<ol>
+<li><strong>Exact Aggregation Convexity / Herfindahl Identity (LS-3):</strong> If fine units $i\in G$ follow $Y_i = c P_i^\beta$, then summing to coarse unit $G$ ($P_G=\sum_{i\in G} P_i$) gives
+   $$\log_{10} Y_G = \log_{10} c + \beta \log_{10} P_G + H_\beta(G), \qquad H_\beta(G) = \log_{10}!\left(\sum_{i\in G} w_i^\beta\right), \quad w_i = \frac{P_i}{P_G}.$$
+   By Jensen's inequality / convexity of $w^\beta$, $H_\beta(G)\le 0$ for $\beta&gt;1$ and $H_\beta(G)\ge 0$ for $\beta&lt;1$, with equality iff $|G|=1$. Because larger coarse units are partitioned into more fine units ($r=+0.61$ in US CBSAs), $H_\beta(G)$ covaries negatively with $\log_{10} P_G$ for $\beta&gt;1$ and positively for $\beta&lt;1$. Consequently, <strong>pure spatial summation of a non-linear power law always pulls $\hat{\beta}_{\text{coarse}}$ toward $1$</strong> ($d_{\text{convex}} = \beta - \hat{\beta}_{\text{coarse}}$ has the same sign as $\beta-1$), with magnitude $\approx 0.31(\beta-1)$ on US counties→CBSAs and $\approx 0.35(\beta-1)$ on Eurostat NUTS3→NUTS2 <strong>[E1, exact on real population partitions]</strong>.</li>
+<li><strong>Two-Term Omitted-Variable Drift Identity (refining H43.1):</strong> If $\beta_L^{\text{raw}} = \beta_L^{\text{adj}} + \gamma_L s_L$ at level $L \in {\text{fine}, \text{coarse}}$, then the covariate-induced drift is
+   $$\Delta(\gamma s) = \gamma_{\text{fine}} s_{\text{fine}} - \gamma_{\text{coarse}} s_{\text{coarse}} = \bar{\gamma}\,\Delta s + \bar{s}\,\Delta\gamma.$$
+   E154 stated only the first term ($\gamma\,\Delta s$). Osteichthyes in LS-2b illustrates the second term ($\Delta s_{T_b}\approx -0.05$, yet $\bar{s}\approx -1.94$ and $\Delta\gamma\approx +0.023$ contribute $\approx -0.045$).</li>
+</ol>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="N07.html">&larr; Previous (N07)</a> · <a href="N09.html">Next (N09) &rarr;</a> · <a href="N08.md">Raw markdown</a></nav>
+</body>
+</html>

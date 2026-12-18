@@ -1,0 +1,19 @@
+=== LS-3a: US 2023 County -> CBSA Pure Convexity (B=387, C=1186) ===
+  corr(log10(P_CBSA), n_counties) = +0.6121
+  corr(log10(P_CBSA), HHI)        = -0.5271
+  fraction single-county CBSAs    = 0.385 (149/387)
+  beta=0.80: b_CBSA=0.86677, d_convex=-0.06677  (multi-county only: d=-0.05267)
+  beta=0.90: b_CBSA=0.93258, d_convex=-0.03258  (multi-county only: d=-0.02586)
+  beta=1.00: b_CBSA=1.00000, d_convex=-0.00000  (multi-county only: d=-0.00000)
+  beta=1.10: b_CBSA=1.06886, d_convex=+0.03114  (multi-county only: d=+0.02497)
+  beta=1.15: b_CBSA=1.10379, d_convex=+0.04621  (multi-county only: d=+0.03715)
+  beta=1.25: b_CBSA=1.17454, d_convex=+0.07546  (multi-county only: d=+0.06093)
+
+=== LS-3b: Eurostat 2021 NUTS3 -> NUTS2 Pure Convexity (N2=278, N3=1277, countries=26) ===
+  fraction single-NUTS3 NUTS2 = 0.176 (49/278)
+  beta=0.80: b_NUTS2_FE=0.87295, d_convex=-0.07295
+  beta=0.90: b_NUTS2_FE=0.93597, d_convex=-0.03597
+  beta=1.00: b_NUTS2_FE=1.00000, d_convex=+0.00000
+  beta=1.10: b_NUTS2_FE=1.06500, d_convex=+0.03500
+  beta=1.15: b_NUTS2_FE=1.09785, d_convex=+0.05215
+  beta=1.25: b_NUTS2_FE=1.16422, d_convex=+0.08578
