@@ -1,0 +1,74 @@
+
+=== PARTITION: US Counties -> Metro CBSAs (2023) (coarse=325, fine=1066) ===
+  Mean max_share (core dominance) = 0.776 (median 0.809)
+  Fragmentation exponents vs log10(P_G):
+    alpha_Neff (1/HHI)   = 0.3069
+    alpha_Shannon (exp H)= 0.3669  <-- EXACT local beta->1 derivative of d_convex/(beta-1)!
+    alpha_n (raw count)  = 0.4778
+  Convexity contraction d_convex/(beta-1):
+    at beta=1.15: 0.3547  (diff from alpha_Neff = +0.0478, from alpha_Shannon = -0.0121)
+    at beta=0.85: 0.3803  (diff from alpha_Neff = +0.0734, from alpha_Shannon = +0.0135)
+  Gabaix-Ibragimov Zipf exponents (zeta_coarse vs zeta_fine):
+    k= 50: z_coarse=1.2993±0.2599, z_fine=2.3268±0.4654 | obs(zf-zc)=+1.0275 | pred(Neff)=+0.1325, pred(Shan)=+0.1734
+    k=100: z_coarse=1.1395±0.1612, z_fine=2.1277±0.3009 | obs(zf-zc)=+0.9882 | pred(Neff)=+0.0618, pred(Shan)=+0.0808
+    k=135: z_coarse=1.0858±0.1322, z_fine=1.9447±0.2367 | obs(zf-zc)=+0.8588 | pred(Neff)=+0.0380, pred(Shan)=+0.0497
+    k=200: z_coarse=1.0038±0.1004, z_fine=1.6885±0.1688 | obs(zf-zc)=+0.6847 | pred(Neff)=+0.0017, pred(Shan)=+0.0022
+
+=== PARTITION: US Counties -> States (2023) (coarse=51, fine=3144) ===
+  Mean max_share (core dominance) = 0.250 (median 0.174)
+  Fragmentation exponents vs log10(P_G):
+    alpha_Neff (1/HHI)   = 0.3609
+    alpha_Shannon (exp H)= 0.4375  <-- EXACT local beta->1 derivative of d_convex/(beta-1)!
+    alpha_n (raw count)  = 0.5706
+  Convexity contraction d_convex/(beta-1):
+    at beta=1.15: 0.4219  (diff from alpha_Neff = +0.0610, from alpha_Shannon = -0.0155)
+    at beta=0.85: 0.4546  (diff from alpha_Neff = +0.0937, from alpha_Shannon = +0.0171)
+  Gabaix-Ibragimov Zipf exponents (zeta_coarse vs zeta_fine):
+    k= 50: z_coarse=0.8661±0.1732, z_fine=1.9708±0.3942 | obs(zf-zc)=+1.1047 | pred(Neff)=-0.0756, pred(Shan)=-0.1041
+
+=== PARTITION: Eurostat NUTS3 -> NUTS2 (2021) (coarse=285, fine=1300) ===
+  Mean max_share (core dominance) = 0.528 (median 0.476)
+  Fragmentation exponents vs log10(P_G):
+    alpha_Neff (1/HHI)   = 0.3432
+    alpha_Shannon (exp H)= 0.3761  <-- EXACT local beta->1 derivative of d_convex/(beta-1)!
+    alpha_n (raw count)  = 0.4183
+  Convexity contraction d_convex/(beta-1):
+    at beta=1.15: 0.3703  (diff from alpha_Neff = +0.0271, from alpha_Shannon = -0.0058)
+    at beta=0.85: 0.3821  (diff from alpha_Neff = +0.0389, from alpha_Shannon = +0.0060)
+  Gabaix-Ibragimov Zipf exponents (zeta_coarse vs zeta_fine):
+    k= 50: z_coarse=2.6902±0.5380, z_fine=2.0517±0.4103 | obs(zf-zc)=-0.6385 | pred(Neff)=+0.8832, pred(Shan)=+1.0188
+    k=100: z_coarse=2.2394±0.3167, z_fine=2.0702±0.2928 | obs(zf-zc)=-0.1692 | pred(Neff)=+0.6476, pred(Shan)=+0.7471
+    k=135: z_coarse=2.1104±0.2569, z_fine=1.9861±0.2417 | obs(zf-zc)=-0.1243 | pred(Neff)=+0.5802, pred(Shan)=+0.6693
+    k=200: z_coarse=1.8143±0.1814, z_fine=1.9053±0.1905 | obs(zf-zc)=+0.0910 | pred(Neff)=+0.4255, pred(Shan)=+0.4909
+
+=== SYNTHETIC CHECK: UNIFORM vs CORE-DOMINANT FRAGMENTATION (zeta_c=1.20, alpha=0.30) ===
+
+=== PARTITION: Synthetic UNIFORM split (zeta_c=1.20, alpha=0.30) (coarse=2000, fine=2503) ===
+  Mean max_share (core dominance) = 0.890 (median 1.000)
+  Fragmentation exponents vs log10(P_G):
+    alpha_Neff (1/HHI)   = 0.3344
+    alpha_Shannon (exp H)= 0.3344  <-- EXACT local beta->1 derivative of d_convex/(beta-1)!
+    alpha_n (raw count)  = 0.3344
+  Convexity contraction d_convex/(beta-1):
+    at beta=1.15: 0.3344  (diff from alpha_Neff = -0.0000, from alpha_Shannon = -0.0000)
+    at beta=0.85: 0.3344  (diff from alpha_Neff = -0.0000, from alpha_Shannon = -0.0000)
+  Gabaix-Ibragimov Zipf exponents (zeta_coarse vs zeta_fine):
+    k= 50: z_coarse=1.3720±0.2744, z_fine=2.2718±0.4544 | obs(zf-zc)=+0.8997 | pred(Neff)=+0.1869, pred(Shan)=+0.1869
+    k=100: z_coarse=1.3112±0.1854, z_fine=2.0633±0.2918 | obs(zf-zc)=+0.7521 | pred(Neff)=+0.1564, pred(Shan)=+0.1564
+    k=135: z_coarse=1.2753±0.1552, z_fine=1.8490±0.2251 | obs(zf-zc)=+0.5737 | pred(Neff)=+0.1383, pred(Shan)=+0.1383
+    k=200: z_coarse=1.2383±0.1238, z_fine=1.6945±0.1694 | obs(zf-zc)=+0.4562 | pred(Neff)=+0.1197, pred(Shan)=+0.1197
+
+=== PARTITION: Synthetic CORE-60% split (zeta_c=1.20, alpha=0.30) (coarse=2000, fine=2503) ===
+  Mean max_share (core dominance) = 0.917 (median 1.000)
+  Fragmentation exponents vs log10(P_G):
+    alpha_Neff (1/HHI)   = 0.2747
+    alpha_Shannon (exp H)= 0.3024  <-- EXACT local beta->1 derivative of d_convex/(beta-1)!
+    alpha_n (raw count)  = 0.3344
+  Convexity contraction d_convex/(beta-1):
+    at beta=1.15: 0.2977  (diff from alpha_Neff = +0.0229, from alpha_Shannon = -0.0047)
+    at beta=0.85: 0.3072  (diff from alpha_Neff = +0.0325, from alpha_Shannon = +0.0048)
+  Gabaix-Ibragimov Zipf exponents (zeta_coarse vs zeta_fine):
+    k= 50: z_coarse=1.3720±0.2744, z_fine=1.6227±0.3245 | obs(zf-zc)=+0.2507 | pred(Neff)=+0.1409, pred(Shan)=+0.1612
+    k=100: z_coarse=1.3112±0.1854, z_fine=1.5796±0.2234 | obs(zf-zc)=+0.2684 | pred(Neff)=+0.1179, pred(Shan)=+0.1348
+    k=135: z_coarse=1.2753±0.1552, z_fine=1.5447±0.1880 | obs(zf-zc)=+0.2694 | pred(Neff)=+0.1043, pred(Shan)=+0.1193
+    k=200: z_coarse=1.2383±0.1238, z_fine=1.5284±0.1528 | obs(zf-zc)=+0.2901 | pred(Neff)=+0.0903, pred(Shan)=+0.1033

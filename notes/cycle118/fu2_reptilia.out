@@ -1,0 +1,43 @@
+Total Reptilia valid rows: 155
+Clade counts: Counter({'Lizards_Amphisbaenia': 91, 'Serpentes': 59, 'Testudines': 3, 'Crocodilia': 1, 'Rhynchocephalia': 1})
+
+=== REPTILIA SUMMARY ===
+  All Reptilia (no Tb), within-genus       (n=155, nk= 69, ng=22): pooled=0.7528, within=0.8581, d=+0.1053 [-0.0045, +0.2452]
+  All Reptilia (+Tb), within-genus         (n=155, nk= 69, ng=22): pooled=0.7613, within=0.8652, d=+0.1038 [+0.0183, +0.2184]
+  All Reptilia (no Tb), within-clade       (n=155, nk=153, ng= 3): pooled=0.7528, within=0.8372, d=+0.0845 [-0.0206, +0.0912]
+  All Reptilia (no Tb), within-Ref         (n=155, nk=  0, ng= 0): pooled=0.7528, within=nan, d=+nan [+nan, +nan]
+  Squamata only (no Tb), within-genus      (n=150, nk= 69, ng=22): pooled=0.7633, within=0.8581, d=+0.0948 [-0.0151, +0.2354]
+  Squamata only (+Tb), within-genus        (n=150, nk= 69, ng=22): pooled=0.7669, within=0.8652, d=+0.0983 [+0.0144, +0.2195]
+  Lizards only (no Tb), within-genus       (n= 91, nk= 52, ng=15): pooled=0.8681, within=0.7975, d=-0.0706 [-0.1427, +0.0564]
+  Snakes only (no Tb), within-genus        (n= 59, nk= 17, ng= 7): pooled=0.7754, within=0.9963, d=+0.2210 [+0.1339, +0.4779]
+
+=== BY CLADE (POOLED) ===
+  Lizards_Amphisbaenia   n= 91: mean_logM=+1.29, mean_logW=-1.80, intercept=-2.921, slope=0.8681
+  Serpentes              n= 59: mean_logM=+2.48, mean_logW=-1.12, intercept=-3.035, slope=0.7754
+  Testudines             n=  3: mean_logM=+2.86, mean_logW=-1.17, intercept=-3.221, slope=0.7187
+  Crocodilia             n=  1: logM=[3.10957855], logW=[-0.59483983]
+  Rhynchocephalia        n=  1: logM=[2.63346846], logW=[-1.1436639]
+
+=== QUALIFYING GENERA (n=22) & LEAVE-ONE-OUT ===
+  Acanthodactylus    (Lizard) n= 7, rng=0.58, SSx=0.221, b_g=+0.854 | LOO d=+0.0971 (bw=0.8582)
+  Anolis             (Lizard) n= 3, rng=0.93, SSx=0.436, b_g=+0.750 | LOO d=+0.1099 (bw=0.8631)
+  Boa                (Serpen) n= 2, rng=0.49, SSx=0.118, b_g=+0.857 | LOO d=+0.0998 (bw=0.8581)
+  Chalcides          (Lizard) n= 2, rng=0.47, SSx=0.113, b_g=+1.159 | LOO d=+0.1036 (bw=0.8546)
+  Cnemidophorus      (Lizard) n= 2, rng=0.67, SSx=0.227, b_g=+1.173 | LOO d=+0.0980 (bw=0.8507)
+  Coleonyx           (Lizard) n= 2, rng=0.44, SSx=0.097, b_g=+0.325 | LOO d=+0.1127 (bw=0.8634)
+  Eunectes           (Serpen) n= 2, rng=1.11, SSx=0.611, b_g=+0.868 | LOO d=+0.0995 (bw=0.8574)
+  Lacerta            (Lizard) n= 3, rng=0.81, SSx=0.327, b_g=+0.444 | LOO d=+0.1176 (bw=0.8722)
+  Lepidophyma        (Lizard) n= 2, rng=0.70, SSx=0.244, b_g=+0.724 | LOO d=+0.1116 (bw=0.8615)
+  Liasis             (Serpen) n= 2, rng=0.41, SSx=0.082, b_g=+1.434 | LOO d=+0.0982 (bw=0.8533)
+  Liophis            (Serpen) n= 2, rng=0.98, SSx=0.480, b_g=+1.081 | LOO d=+0.0940 (bw=0.8468)
+  Natrix             (Serpen) n= 2, rng=0.56, SSx=0.159, b_g=+1.577 | LOO d=+0.0944 (bw=0.8464)
+  Philodryas         (Serpen) n= 2, rng=0.34, SSx=0.059, b_g=+1.339 | LOO d=+0.1015 (bw=0.8552)
+  Phrynosoma         (Lizard) n= 3, rng=0.34, SSx=0.061, b_g=+0.977 | LOO d=+0.1035 (bw=0.8573)
+  Plestiodon         (Lizard) n= 2, rng=0.49, SSx=0.122, b_g=+1.093 | LOO d=+0.1019 (bw=0.8552)
+  Podarcis           (Lizard) n= 4, rng=0.33, SSx=0.069, b_g=+0.957 | LOO d=+0.0996 (bw=0.8574)
+  Python             (Serpen) n= 5, rng=1.42, SSx=1.521, b_g=+0.934 | LOO d=+0.0822 (bw=0.8443)
+  Sauromalus         (Lizard) n= 2, rng=0.58, SSx=0.170, b_g=+1.040 | LOO d=+0.1030 (bw=0.8549)
+  Sceloporus         (Lizard) n= 5, rng=0.74, SSx=0.360, b_g=+0.937 | LOO d=+0.0985 (bw=0.8551)
+  Uta                (Lizard) n= 2, rng=0.59, SSx=0.172, b_g=+0.580 | LOO d=+0.1083 (bw=0.8630)
+  Varanus            (Lizard) n=10, rng=2.21, SSx=3.665, b_g=+0.778 | LOO d=+0.1802 (bw=0.9048)
+  Xantusia           (Lizard) n= 3, rng=1.10, SSx=0.630, b_g=+0.832 | LOO d=+0.1102 (bw=0.8598)

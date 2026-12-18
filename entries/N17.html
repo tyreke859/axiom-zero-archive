@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N17: Observations (recomputed from primary data; scripts &amp; raw outputs in `notes/cycle118/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N17</p>
+<nav><a href="../index.html">Index</a> · <a href="E156.html">&larr; Previous (E156)</a> · <a href="N18.html">Next (N18) &rarr;</a> · <a href="N17.md">Raw markdown</a></nav>
+<h3>Observations (recomputed from primary data; scripts &amp; raw outputs in <code>notes/cycle118/</code>)</h3>
+<ol>
+<li>
+<p><strong>FU-1a &amp; LS-1 — BEA CAINC4 (1969–2025 release, 2023 &amp; 2000; 309 metro CBSAs, 956 counties, fixed 2023 OMB delineation, 1,000 CBSA-cluster bootstraps; <code>fu1a_ls1_bea.py</code>, <code>fu1a_ls1_bea.out</code>, <code>fu1a_region_l72.py</code>, <code>fu1a_region_l72.out</code>):</strong>
+   - <strong>Workplace earnings (L35, 2023):</strong> $\beta_{\text{cty}}=1.1801$, $\beta_{\text{CBSA}}=1.0972$, $d_{\text{raw}}=+0.0829$ [$+0.0479, +0.1171$]; $d_{\text{convex}}=+0.0617$. Adding $H_\beta$ gives <strong>$\theta=-0.404$ [$-0.833, -0.039$]</strong> and <em>increases</em> drift to $d_H=+0.1078$ [$+0.0700, +0.1486$]. Replicates in <strong>2000</strong>: $d_{\text{raw}}=+0.1182$, $\theta=-0.193$ [$-0.475, +0.057$], $d_H=+0.1334$.
+   - <strong>Net workplace earnings (NW = L35−L36) &amp; Wages/salaries (L50):</strong> Identical pattern — 2023 NW $\theta=-0.414$ [$-0.830, -0.026$] (2000: $-0.180$); 2023 L50 $\theta=-0.354$ [$-0.686, -0.031$] (2000: $-0.175$).
+   - <strong>Nonfarm proprietors' income (L72, 2023, 308 CBSAs):</strong> $\beta_{\text{cty}}=1.1596$, $\beta_{\text{CBSA}}=1.1406$, $d_{\text{raw}}=+0.0190$, $\theta=-0.081$.
+   - <strong>Residence-adjusted earnings (L45, 2023):</strong> $d_{\text{raw}}=-0.0205$ [$-0.0414, -0.0012$], $\theta=-0.254$ [$-1.191, +0.568$]. <strong>Personal income (L10, 2023):</strong> $d_{\text{raw}}=-0.0069$, $\theta=+0.366$ [$-0.504, +1.208$]. <strong>Transfers (L47, 2023):</strong> $\beta_{\text{cty}}=0.9626$, $d_{\text{raw}}=+0.0051$, $\theta=-0.319$ [$-1.931, +1.000$].
+   - <strong>Farm proprietors' income (L71 — verified boundary control, $\beta_{\text{cty}}\approx 0$):</strong> 2023 ($B=169, C=366$) $\beta_{\text{cty}}=-0.1210$, $\beta_{\text{CBSA}}=0.4095$, $d_{\text{raw}}=-0.5305$ [$-0.7186, -0.3375$], <strong>$\theta=+1.055$ [$+0.827, +1.302$]</strong> (collapses drift 78.3% to $-0.1150$). 2000 ($B=211, C=485$): $d_{\text{raw}}=-0.4396$, <strong>$\theta=+1.030$ [$+0.714, +1.327$]</strong> (76.7% collapse).
+   - <strong>Collinearity &amp; Region-FE disconfirmation checks:</strong> Across all BEA flows, $\text{corr}(H_\beta, \log_{10} n_{\text{counties}}) = -0.940$ to $-0.952$ (for $\beta&gt;1$) and $+0.958$ to $+1.000$ (for $\beta&lt;1$). Entering $\log_{10}(n)$ jointly with $H_\beta$ on 2023 L35 gives $\gamma_n=+0.1400$ [$+0.0400, +0.2467$] and renders $\theta|n=+0.577$ [$-0.174, +1.487$] unidentified. Adding US Census Region FE makes $\theta$ <em>more</em> negative (L35: $-0.404 \to -0.530$; L50: $-0.354 \to -0.435$; L72: $-0.081 \to -0.476$).</p>
+</li>
+<li>
+<p><strong>FU-1b — Eurostat 2021 joint $H_\beta$ + <code>share65</code> &amp; H43.2 Hospital Beds (<code>fu1b_eurostat.py</code>, <code>fu1b_eurostat.out</code>, country-FE, 1,000 country-stratified bootstraps):</strong>
+   - <strong>Deaths (NUTS3→NUTS2, 25 ctries, 250 coarse, 1,181 fine):</strong> $d_{\text{raw}}=-0.0909$ [$-0.1324, -0.0511$]; <code>+share65</code> alone collapses to $-0.0048$ [$-0.0231, +0.0123$]; <code>+H_beta</code> alone gives $-0.0402$ ($\theta=+1.304$ [$+0.958, +1.761$]); <code>+share65+H_beta</code> gives $+0.0147$ [$-0.0051, +0.0324$] ($\theta|\text{s65}=+1.611$).
+   - <strong>Births (NUTS3→NUTS2, 26 ctries, 276 coarse, 1,256 fine):</strong> $d_{\text{raw}}=+0.0787$; <code>+share65</code> alone collapses to $+0.0094$ [$-0.0055, +0.0230$]; <code>+share65+H_beta</code> gives $+0.0093$ ($\theta|\text{s65}=+0.062$, null).
+   - <strong>GDP (NUTS3→NUTS2, 26 ctries, 276 coarse, 1,262 fine):</strong> $d_{\text{raw}}=+0.0289$ [$-0.0171, +0.0634$]; <strong>$\theta=+1.756$ [$+1.210, +2.371$]</strong> ($+2.040$ with <code>share65</code>; $+2.098$ [$+0.200, +4.620$] even with $\log_{10} n$), flipping $d$ to $-0.0474$ [$-0.0893, -0.0120$] — <strong>opposite sign</strong> to US CBSA workplace earnings.
+   - <strong>Hospital Beds (H43.2, NUTS2→NUTS1, 15 ctries, 74 coarse, 191 fine):</strong> $d_{\text{raw}}=+0.0904$ [$+0.0175, +0.1854$], $d_{\text{convex}}=+0.0091$; <code>+H_beta</code> leaves $d_H=+0.0626$ [$+0.0057, +0.1610$]; <code>+s65+H</code> gives $+0.0392$ [$-0.0122, +0.1358$]. <strong>Direct core-vs-satellite test</strong> (67 multi-NUTS2 NUTS1 regions): largest-population NUTS2 has mean $4721.9$ vs satellites $4863.3$ (raw <code>beds/pop*1000</code> units), core $&gt;$ satellite in only <strong>29/67 (43.3%)</strong>, paired $t=-0.701$ ($p=0.486$), Wilcoxon $p=0.303$ — <strong>H43.2 largest-NUTS2 catchment fails.</strong></p>
+</li>
+<li>
+<p><strong>FU-2 — H43.3 Reptilia BMR within-genus jump (Clarke–Johnston 2025 <code>bas_metabolic_rates.csv</code>, $n=155$, <code>Usage==1</code>, all <code>mW</code>; <code>fu2_reptilia.py</code>, <code>fu2_reptilia.out</code>):</strong>
+   - Exact replication of E155 <code>mr&gt;=0.3</code>: pooled $0.7528$, within-genus ($n_k=69, n_g=22$) $0.8581$, $d=+0.1053$ [$-0.0045, +0.2452$] (+$T_b$: $+0.1038$ [$+0.0183, +0.2184$]). (E155's $+0.1171$ was <code>mr&gt;=0.0</code>, confirmed in <code>cycle117/test2b_ectotherms.out</code>.)
+   - <strong>H43.3a (Non-Squamata artifact) FAILS:</strong> Only 5/155 rows are non-Squamata (3 Testudines, 1 Crocodilia, 1 Rhynchocephalia). Restricting to <strong>Squamata ($n=150$)</strong> leaves $d=+0.0948$ [$-0.0151, +0.2354$] (+$T_b$: $+0.0983$ [$+0.0144, +0.2195$]).
+   - <strong>Lizard-vs-Snake decomposition (unexpected finding):</strong></p>
+<ul>
+<li><strong>Lizards + Amphisbaenia ($n=91, n_k=52, n_g=15$):</strong> mean $\log_{10} M=+1.29$, intercept $-2.921$, pooled $0.8681$, within-genus $0.7975$, <strong>$d=-0.0706$ [$-0.1427, +0.0564$]</strong> (no positive jump).</li>
+<li><strong>Serpentes / Snakes ($n=59, n_k=17, n_g=7$):</strong> mean $\log_{10} M=+2.48$, intercept $-3.035$, pooled $0.7754$, within-genus <strong>$0.9963$</strong>, <strong>$d=+0.2210$ [$+0.1339, +0.4779$]</strong>!</li>
+<li><strong>Within-clade FE</strong> (Lizards vs Snakes vs Turtles) raises Reptilia slope from $0.7528$ to $0.8372$ ($+0.0845$, <strong>80.2%</strong> of the $+0.1053$ jump). Leave-one-genus-out across all 22 genera keeps $d \in [+0.0822, +0.1802]$ (dropping <code>Varanus</code> raises $d$ to $+0.1802$; 6 of 7 snake genera have slopes $0.857$–$1.577$). <code>Ref [a]</code> has 0 qualifying within-study pairs.</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 — US all-counties→states deaths &amp; births residual with BEA 2023 per-capita income L30 (<code>ls2_allcounties_income.py</code>, <code>ls2_allcounties_income.out</code>; 3,079 matched counties across 50 states, 2,000 state-cluster bootstraps):</strong>
+   - <strong>Deaths 2023:</strong> $d_{\text{raw}}=-0.0821$ [$-0.1221, -0.0477$]; <code>+share65</code> $-0.0625$; <code>+pc_income</code> $-0.0710$; <code>+share65+pc_income</code> $-0.0432$ [$-0.0758, -0.0173$] (47.3% reduction; $\gamma_{s65}=+0.614, \gamma_{\text{inc}}=-0.510$; county income slope $+0.0183$ vs state $-0.0043$); <strong><code>+share65+pc_income+H_beta</code></strong> gives <strong>$d_{\text{all}}=-0.0229$ [$-0.0507, +0.0043$]</strong> (<strong>72.1% reduction</strong>, CI crosses zero; <strong>$\theta_{\text{all}}=+1.032$ [$+0.319, +2.660$]</strong>; raw $\theta_0=+0.983$ [$+0.569, +1.583$]). Narrowly fails the pre-registered $\ge 80\%$ / $|d|\le 0.017$ cutoff.
+   - <strong>Births 2023:</strong> <code>pc_income</code> has zero effect ($\gamma_{\text{inc}}=+0.009$), leaving <code>+s65+inc</code> at $-0.0329$ and <code>+s65+inc+H</code> at $-0.0217$ [$-0.0448, +0.0039$].</p>
+</li>
+<li>
+<p><strong>LS-3 — Cross-Archive T29×T43 Dual Fixed Point at 1 (<code>ls3_zipf_duality.py</code>, <code>ls3_zipf_duality.out</code>):</strong>
+   - <strong>LS-3a (PASS — exact Shannon-entropy identity):</strong> $\lim_{\beta\to 1} d_{\text{convex}}(\beta)/(\beta-1) = \alpha_{\text{Shannon}} = \text{slope}(\log_{10} N_{\text{Shannon}} \text{ on } \log_{10} P_G)$. Verified across all three real partitions to within $\pm 0.017$:</p>
+<ul>
+<li>US Counties→CBSAs: $\alpha_{\text{Shannon}}=0.3669$ vs $d_{\text{convex}}/(\beta-1)=0.3547$ ($\beta=1.15$, diff $-0.0121$) and $0.3803$ ($\beta=0.85$, diff $+0.0135$); $\alpha_{N_{\text{eff}}}=0.3069$ (diff $+0.0478$ at $1.15$, passes $\pm 0.05$).</li>
+<li>US Counties→States: $\alpha_{\text{Shannon}}=0.4375$ vs $0.4219$ ($1.15$, diff $-0.0155$) and $0.4546$ ($0.85$, diff $+0.0171$).</li>
+<li>Eurostat NUTS3→NUTS2: $\alpha_{\text{Shannon}}=0.3761$ vs $0.3703$ ($1.15$, diff $-0.0058$) and $0.3821$ ($0.85$, diff $+0.0060$).</li>
+<li><strong>LS-3b (FAIL — clean falsification):</strong> At $k=100$, US Counties vs CBSAs gives $\zeta_c=1.140, \zeta_f=2.128$ (obs $+0.988$ vs pred $+0.081$, 12× off); US Counties vs States ($k=50$) gives $\zeta_c=0.866 &lt; 1$ (pred $-0.104$) vs obs $+1.105$ (opposite sign); Eurostat NUTS3 vs NUTS2 ($k=100$) gives $\zeta_c=2.239, \zeta_f=2.070$ (obs $-0.169$ vs pred $+0.747$, opposite sign). Crucially, even a <strong>synthetic uniform Pareto split</strong> ($N=2000, \zeta_c=1.20, \alpha=0.30$) gives obs $+0.752$ vs pred $+0.156$ at $k=100$ (while core-60% split gives $+0.268$), exposing a finite-sample upper-truncation / top-unit multiplicity breakdown of the continuum integral.</li>
+</ul>
+</li>
+</ol>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E156.html">&larr; Previous (E156)</a> · <a href="N18.html">Next (N18) &rarr;</a> · <a href="N17.md">Raw markdown</a></nav>
+</body>
+</html>

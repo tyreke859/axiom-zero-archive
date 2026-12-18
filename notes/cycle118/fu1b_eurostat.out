@@ -1,0 +1,39 @@
+Keys in eurostat.pkl: ['beds', 'beds19', 'births', 'births19', 'deaths', 'deaths19', 'eres2019', 'eres2021', 'ework2019', 'ework2021', 'gdp', 'gdp19', 'hhi', 'hhi19', 'old', 'old19', 'phys', 'pop', 'pop19', 'work']
+old is_pct: NUTS3=True, NUTS2=True
+
+=== EUROSTAT 2021 Deaths (NUTS3->NUTS2, 25 ctries, 250 coarse, 1181 fine) ===
+  beta_fine=0.9045, beta_coarse=0.9954, d_raw=-0.0909 [-0.1324, -0.0511]
+  d_convex=-0.0388
+  +share65: d_s65=-0.0048 [-0.0231, +0.0123]
+  +H_beta:  theta=+1.304 [+0.958, +1.761], d_H=-0.0402 [-0.0756, -0.0016]
+  +s65+H:   theta|s65=+1.611 [+0.784, +2.410], d_both=+0.0147 [-0.0051, +0.0324]
+  +H+logn:  theta|n=+2.411 [+0.082, +4.918], gamma_n=-0.1035 [-0.2935, +0.1175]
+
+=== EUROSTAT 2021 Births (NUTS3->NUTS2, 26 ctries, 276 coarse, 1256 fine) ===
+  beta_fine=1.0652, beta_coarse=0.9866, d_raw=+0.0787 [+0.0423, +0.1175]
+  d_convex=+0.0228
+  +share65: d_s65=+0.0094 [-0.0055, +0.0230]
+  +H_beta:  theta=+1.249 [+0.650, +1.891], d_H=+0.0502 [+0.0164, +0.0848]
+  +s65+H:   theta|s65=+0.062 [-8.846, +11.677], d_both=+0.0093 [-0.0059, +0.0236]
+  +H+logn:  theta|n=+1.441 [-0.718, +4.223], gamma_n=+0.0122 [-0.1268, +0.1581]
+
+=== EUROSTAT 2021 GDP (NUTS3->NUTS2, 26 ctries, 276 coarse, 1262 fine) ===
+  beta_fine=1.1249, beta_coarse=1.0960, d_raw=+0.0289 [-0.0171, +0.0634]
+  d_convex=+0.0434
+  +share65: d_s65=+0.0335 [-0.0109, +0.0678]
+  +H_beta:  theta=+1.756 [+1.210, +2.371], d_H=-0.0474 [-0.0893, -0.0120]
+  +s65+H:   theta|s65=+2.040 [+1.462, +2.762], d_both=-0.0534 [-0.0923, -0.0189]
+  +H+logn:  theta|n=+2.098 [+0.200, +4.620], gamma_n=+0.0415 [-0.1767, +0.2988]
+
+=== EUROSTAT 2021 Hospital Beds (H43.2) (NUTS2->NUTS1, 15 ctries, 74 coarse, 191 fine) ===
+  beta_fine=1.0357, beta_coarse=0.9453, d_raw=+0.0904 [+0.0175, +0.1854]
+  d_convex=+0.0091
+  +share65: d_s65=+0.0729 [+0.0003, +0.1618]
+  +H_beta:  theta=+3.043 [-21.758, +17.060], d_H=+0.0626 [+0.0057, +0.1610]
+  +s65+H:   theta|s65=+6.060 [-29.246, +45.076], d_both=+0.0392 [-0.0122, +0.1358]
+  +H+logn:  theta|n=-0.781 [-92.491, +53.796], gamma_n=-0.1299 [-0.3539, +0.7007]
+
+=== H43.2 CORE-vs-SATELLITE HOSPITAL BEDS/1000 POP (multi-NUTS2 NUTS1, n=67) ===
+  Mean core=4721.856, Mean sat=4863.348, Mean diff=-141.492 (median -114.144)
+  Core > Sat in 29/67 (43.3%)
+  Paired t=-0.701 (p=0.4859), Wilcoxon p=0.3027
