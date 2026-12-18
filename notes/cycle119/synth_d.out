@@ -1,0 +1,7 @@
+rows 488 species 90 genera 54
+BAS snakes within-genus residual sd 0.1121 dex
+BAS design: simulated d mean -0.0011, sd 0.0712, 95% [-0.1385,+0.1407]; P(d>=+0.221)=0.0014; P(within>=0.996)=0.0006
+   genus_sd=0.05: d sd 0.0624, P(d>=0.221)=0.0000
+   genus_sd=0.3: d sd 0.0922, P(d>=0.221)=0.0090
+Dupoue adult within-genus residual sd 0.1413 dex
+Dupoue design: simulated d mean -0.0009, sd 0.0812, 95% [-0.1593,+0.1582]; P(d>=+0.221)=0.0036; observed d=+0.085, P(d>=0.085)=0.1416

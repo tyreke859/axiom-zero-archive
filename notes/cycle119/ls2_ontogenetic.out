@@ -1,0 +1,10 @@
+rows 488 species 90 genera 54
+  Agkistrodon piscivorus     study [8]          T=10.0 SMR nmass=3 range=0.31 slope=1.050
+  Agkistrodon piscivorus     study [8]          T=15.0 SMR nmass=3 range=0.31 slope=0.987
+  Agkistrodon piscivorus     study [8]          T=20.0 SMR nmass=3 range=0.31 slope=0.954
+  Agkistrodon piscivorus     study [8]          T=25.0 SMR nmass=3 range=0.31 slope=0.900
+  Agkistrodon piscivorus     study [8]          T=30.0 SMR nmass=3 range=0.31 slope=0.856
+  Agkistrodon piscivorus     study [8]          T=35.0 SMR nmass=3 range=0.31 slope=0.811
+  Crotalus durissus          study [23,24]      T=30.0 SMR nmass=4 range=0.35 slope=0.785
+series n=7; median slope=0.900; mean=0.906; range [0.785,1.050]
+relaxed (>=2 masses) series n=16; median=1.018; mean=1.217

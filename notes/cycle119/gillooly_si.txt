@@ -1,0 +1,2144 @@
+From: Gillooly et al., A Broad-Scale Comparison of Aerobic Activity Levels in Vertebrates: Endotherms versus Ectotherms
+
+
+The following supplementary materials provide the data shown in Figures 1-3, followed by analyses of the residual for the regression models
+
+from Tables 1 and 2.
+
+
+
+
+Appendix 1: Data on body mass (BM; g), body temperature (T; oC), and resting metabolic rate (RMR; ml O2/hr) for birds, mammals, reptiles,
+
+amphibians and fishes. Bird and mammal species noted with asterisks in Column 2 were assumed to have body temperatures of 41.5 and 36.5,
+
+respectively (see Methods).
+
+
+
+ Class       Genus                 Species                BM           T        RMR         M/RMR-Ref.         Temp.-
+                                                                                                               Ref.
+ birds       Agelaius             phoeniceus             43.00       41.00      86.46             [1]          [1]
+ birds       Amadina              erythrocephala         22.00       39.60      37.63             [1]          [1]
+ birds       Ammodramus           savannarum             14.00       38.60      31.88             [1]          [1]
+ birds       Amphispiza           bilineata              12.00       40.80      35.94             [1]          [1]
+ birds       Anas                 platyrhynchos         1020.00      41.30      728.60            [2]          [3]
+ birds       Anhinga              anhinga               1040.00      39.10      572.00            [1]          [1]
+ birds       Apteryx              australis             3140.00      37.90      841.79            [2]          [3]
+ birds       Apteryx              haastii               2530.00      38.40      949.25            [2]          [3]
+ birds       Apteryx              owenii                1100.00      37.40      573.13            [2]          [3]
+ birds       Bonusa               umbellus              644.00       41.50      386.40            [1]          [1]
+ birds       Bubo                 virginianus           1000.00      39.90      590.00            [1]          [1]
+ birds       Buteo                lineatus              658.00       40.30      377.95            [1]          [1]
+ birds       Cardinalis           cardinalis             41.00       40.50      81.36             [1]          [1]
+
+
+                                                                       1
+birds   Cardinalis    sinuata            32.00     40.90    64.00    [1]   [1]
+birds   Carpodacus    cassinii           27.00     40.40    60.85    [1]   [1]
+birds   Carpodacus    mexicanus          20.00     41.00    55.54    [1]   [1]
+birds   Cassuarius    bennetti          17600.00   39.20   4477.61   [2]   [3]
+birds   Chalcophaps   indica             124.00    39.30    142.04   [1]   [1]
+birds   Chordeiles    minor              73.00     41.50    37.00    [1]   [1]
+birds   Coereba       flaveola           10.00     40.60    38.50    [1]   [1]
+birds   Colius        colius             35.00     36.30    31.77    [1]   [1]
+birds   Colius        striatus           51.00     36.00    42.55    [1]   [1]
+birds   Columba       leucomela          456.00    38.50    436.47   [1]   [1]
+birds   Contopus      virens             14.00     41.50    46.15    [1]   [1]
+birds   Coturnix      coturnix           98.00     39.60    185.10   [1]   [1]
+birds   Coturnix      pectoralis         96.00     41.60    114.96   [1]   [1]
+birds   Dendragapus   obscurus          1131.00    42.00    887.82   [2]   [3]
+birds   Dendroica     coronata           12.00     40.50    33.81    [1]   [1]
+birds   Dendroica     dominica           10.00     39.70    28.81    [1]   [1]
+birds   Dendroica     palmarum           10.00     40.90    27.93    [1]   [1]
+birds   Diomedea      immutabilis       2522.00    40.60   1336.48   [2]   [3]
+birds   Diomedea      chrysostoma       3753.00    40.30   1523.82   [2]   [3]
+birds   Diomedea      exulans           8130.00    39.60   3637.61   [2]   [3]
+birds   Dromaius      novaehollandiae   38300.00   38.10   8991.04   [4]   [3]
+birds   Empidonax     virescens          12.00     40.50    31.73    [1]   [1]
+birds   Falco         sparverius         116.00    40.20    118.55   [1]   [1]
+birds   Gallus         gallus           2710.00    40.10   1075.52   [2]   [3]
+birds   Geococcyx     californianus      285.00    39.80    261.92   [1]   [1]
+birds   Geopelia      cuneata            39.00     38.10    47.61    [1]   [1]
+birds   Geophaps      plumifera          89.00     40.50    75.65    [1]   [1]
+birds   Geopilia      placida            52.00     38.90    63.58    [1]   [1]
+birds   Geothlypis    trichas            11.00     41.00    30.85    [1]   [1]
+birds   Himatione     sanguinea          15.00     41.00    57.13    [1]   [1]
+birds   Icterus       galbula            38.00     40.00    90.00    [1]   [1]
+birds   Larus         argentatus        1000.00    42.00    860.42   [1]   [1]
+
+
+                                                    2
+birds   Leucosarcia     melanoleuca       445.00    38.70    303.53   [1]   [1]
+birds   Lichmera        indistincta        9.00     39.00    37.25    [1]   [1]
+birds   Lonchura        fuscans            10.00    38.90    17.77    [1]   [1]
+birds   Lophortyx       gambelii          126.00    41.20    135.51   [1]   [1]
+birds   Macronectes     giganteus         4780.00   40.60   2392.12   [2]   [3]
+birds   Manacus         vitellinus         16.00    37.90    41.69    [1]   [1]
+birds   Meliphaga       virescens          25.00    39.00    63.40    [1]   [1]
+birds   Melithreptus    lunatus            14.00    40.20    44.62    [1]   [1]
+birds   Melospiza       georgiana          15.00    39.70    38.14    [1]   [1]
+birds   Melospiza       melodia            19.00    40.90    45.46    [1]   [1]
+birds   Miafra          erythrocephalus    27.00    40.80    74.63    [1]   [1]
+birds   Myiarchus       crinitus           34.00    41.20    68.82    [1]   [1]
+birds   Nyctea          scandiaca         2026.00   40.90    754.57   [2]   [3]
+birds   Ocyphaps        lophotes          187.00    38.70    194.33   [1]   [1]
+birds   Otus            trichopsis        100.00    37.00    65.87    [1]   [1]
+birds   Pandion         haliaetus         1495.00   39.00    988.84   [1]   [1]
+birds   Parula          americana          7.00     38.00    22.05    [1]   [1]
+birds   Parus           atricapillus       10.00    38.30    42.57    [1]   [1]
+birds   Passerculus     sandwichensis      16.00    39.80    40.23    [1]   [1]
+birds   Phalacrocorax   auritus           1330.00   40.20    984.20   [1]   [1]
+birds   Phaps           chalcoptera       304.00    39.40    273.93   [1]   [1]
+birds   Phaps           elegans           190.00    39.00    221.74   [1]   [1]
+birds   Phylidonyris    melanops           19.00    40.20    52.45    [1]   [1]
+birds   Pica            nuttalli          152.00    39.40    263.08   [1]   [1]
+birds   Pica            pica              159.00    39.50    214.02   [1]   [1]
+birds   Pipra           mentalis           12.00    37.90    34.91    [1]   [1]
+birds   Podargus        strigoides        341.00    37.80    201.19   [1]   [1]
+birds   Pooectes        gramineus          22.00    39.50    49.02    [1]   [1]
+birds   Protonotaria    citrea             13.00    40.30    35.46    [1]   [1]
+birds   Psaltriparus    minimus            6.00     40.20    21.78    [1]   [1]
+birds   Psittirostra    bailleui           36.00    39.40    82.98    [1]   [1]
+birds   Pterocles       orientalis        386.00    40.20    348.80   [1]   [1]
+
+
+                                                     3
+birds     Ptilinopus    melanospila        94.00     41.80     90.96    [1]   [1]
+birds     Ptilinopus    superbus          120.00     38.10    138.97    [1]   [1]
+birds     Pygoscelis    adeliae           3970.00    38.00   2190.81    [2]   [3]
+birds     Rhea          americana        21700.00    39.70   6859.70    [4]   [3]
+birds     Sayornis      phoebe             22.00     41.20     61.56    [1]   [1]
+birds     Scardafella   inca               42.00     40.20     46.62    [1]   [1]
+birds     Seiurus       aurocapillus       19.00     41.50     43.13    [1]   [1]
+birds     Seiurus       noveboracensis     19.00     41.70     49.93    [1]   [1]
+birds     Sephanoides   sephanoides        6.00      36.50     18.20    [1]   [1]
+birds     Sialia        mexicana           28.00     40.40     75.62    [1]   [1]
+birds     Spheniscus    humboldti         3870.00    39.00   1699.97    [1]   [1]
+birds     Spinus        pinus              14.00     38.80     62.38    [1]   [1]
+birds     Spinus        tristis            13.00     39.30     54.27    [1]   [1]
+birds     Spizella      passerina          12.00     40.80     34.51    [1]   [1]
+birds     Strix         occidentalis      571.00     41.50    478.21    [1]   [1]
+birds     Struthio      camelus          100000.00   39.30   27223.88   [2]   [3]
+birds     Todus         mexicanus          6.00      36.90     20.18    [1]   [1]
+birds     Wilsonia      citrina            12.00     41.20     38.52    [1]   [1]
+birds     Zonotrichia   albicollis         20.00     40.50     50.50    [1]   [1]
+birds     Zonotrichia   leucophrys         26.00     40.90     61.07    [1]   [1]
+birds     Zonotrichia   querula            33.00     41.30     80.59    [1]   [1]
+birds     Zosterops     lateralis          12.00     36.90     28.63    [1]   [1]
+mammals   Abrothrix     longipilis         42.00     37.40     57.53    [1]   [1]
+mammals   Acinonyx      jubatus          37900.00    39.00   8982.00    [1]   [1]
+mammals   Acomys        cahirinus          42.00     37.50     46.20    [1]   [1]
+mammals   Acomys        russatus           56.00     37.30     42.90    [1]   [1]
+mammals   Aconaemys     fuscus            112.00     37.30    120.96    [1]   [1]
+mammals   Acrobates     pygmaeus           14.00     34.70     15.12    [1]   [1]
+mammals   Aepyprimnus   rufescens         2820.00    36.50   1071.60    [1]   [1]
+mammals   Aethomys      namaquensis        64.00     36.80     56.75    [1]   [1]
+mammals   Agouti        paca              9156.00    37.20   2746.80    [1]   [1]
+mammals   Ailurus       fulgens           5740.00    37.60    878.22    [1]   [1]
+
+
+                                                      4
+mammals   Akodon             azarae           24.00     37.70     40.80    [1]   [1]
+mammals   Alces               alces         325000.00   38.60   51376.12   [5]   [3]
+mammals   Alopex             lagopus         3600.00    38.60   1374.00    [1]   [1]
+mammals   Ammospermophilus   leucurus         96.00     37.50     93.88    [1]   [1]
+mammals   Anoura             caudifera        12.00     36.50     42.67    [1]   [1]
+mammals   Antechinomys       laniger          26.00     35.80     25.28    [1]   [1]
+mammals   Antechinus         flavipes         47.00     35.00     45.11    [1]   [1]
+mammals   Antechinus         stuartii         28.00     35.10     33.79    [1]   [1]
+mammals   Antechinus         swainsoni        67.00     36.00     63.00    [1]   [1]
+mammals   Antilocapra        americana      37800.00    38.50   9310.03    [5]   [6]
+mammals   Aotus              trivirgatus     820.00     38.00    442.00    [1]   [1]
+mammals   Aplodontia         rufa            630.00     38.00    277.20    [1]   [1]
+mammals   Apodemus           flavicollis      24.00     36.70     43.26    [1]   [1]
+mammals   Apodemus           hermonensis      21.00     37.00     50.02    [1]   [1]
+mammals   Apodemus           mystacinus       40.00     35.50     56.03    [1]   [1]
+mammals   Apodemus           sylvaticus       24.00     36.70     43.26    [1]   [1]
+mammals   Arborimus          longicaudus      22.00     37.30     58.86    [1]   [1]
+mammals   Arctictis          binturong      14280.00    36.70   2284.80    [1]   [1]
+mammals   Arctogalidia       trivirgata      2010.00    36.20    552.75    [1]   [1]
+mammals   Artibeus           jamaicensis      45.00     36.40     76.84    [1]   [1]
+mammals   Artibeus           lituratus        70.00     37.30    107.95    [1]   [1]
+mammals   Arvicola           terrestris       92.00     37.50    106.68    [1]   [1]
+mammals   Atelerix           albiventris     450.00     35.20    148.50    [1]   [1]
+mammals   Auliscomys         micropus         62.00     37.40     97.81    [1]   [1]
+mammals   Baiomys            taylori          7.00      36.00     17.09    [1]   [1]
+mammals   Bassariscus        sumichrast      1280.00    38.80    633.60    [1]   [1]
+mammals   Bathyergus         janetta         406.00     34.70    215.18    [1]   [1]
+mammals   Bathyergus         suillus         620.00     35.30    303.80    [1]   [1]
+mammals   Bettongia          gaimardi        1385.00    35.60    641.26    [1]   [1]
+mammals   Bettongia          penicillata     1018.00    37.20    561.43    [1]   [1]
+mammals   Blarina            brevicaudata     22.00     38.30     71.10    [5]   [3]
+mammals   Blarina            carolinensis     10.00     36.80     33.67    [5]   [3]
+
+
+                                                         5
+mammals   Bos              taurus          347000.00   38.40   54943.88   [5]   [3]
+mammals   Bradypus         variegatus       3790.00    33.00    685.99    [1]   [1]
+mammals   Burramys         parvus            44.00     36.10     36.77    [1]   [1]
+mammals   Cabassous        centralis        4330.00    33.60    916.80    [1]   [1]
+mammals   Calomys          musculinus        17.00     36.20     27.60    [1]   [1]
+mammals   Calomys          venustus          50.00     37.10     74.70    [1]   [1]
+mammals   Caluromys        derbianus        329.00     35.00    225.02    [1]   [1]
+mammals   Camelus          dromedarius     407000.00   37.20   40259.10   [5]   [3]
+mammals   Canis            latrans         10000.00    37.00   2686.57    [1]   [1]
+mammals   Canis            mesomelas        7720.00    38.00   3860.00    [1]   [1]
+mammals   Cannomys         badius           344.00     36.00    172.00    [1]   [1]
+mammals   *Capreolus       capreolus       21500.00    36.50   8301.49    [5]   [3]
+mammals   Capromys         pilorides        2630.00    35.70    604.90    [1]   [1]
+mammals   Carollia         perspicillata     15.00     36.40     43.06    [1]   [1]
+mammals   Cavia            porcellus        629.00     39.00    346.00    [1]   [1]
+mammals   *Cephalophus     monticola        4200.00    36.50   1804.48    [5]   [3]
+mammals   Cercartetus      conncinnus        19.00     34.40     22.32    [1]   [1]
+mammals   Cercartetus      lepidus           13.00     33.70     18.77    [1]   [1]
+mammals   Cercartetus      nanus             70.00     35.60     60.20    [1]   [1]
+mammals   Cercopithecus    mitis            8500.00    37.50   3391.50    [1]   [1]
+mammals   Cerdocyon        thous            5444.00    38.20   1524.32    [1]   [1]
+mammals   *Cervus          elaphus         67000.00    36.50   20136.72   [5]   [3]
+mammals   Chaetodipus      baileyi           29.00     32.50     34.54    [1]   [1]
+mammals   Chaetodipus      californicus      22.00     38.00     21.34    [1]   [1]
+mammals   Chaetodipus      fallax            20.00     32.60     26.85    [1]   [1]
+mammals   Chaetodipus      hispidus          40.00     36.80     49.38    [1]   [1]
+mammals   Chaetodipus      intermedius       15.00     36.00     17.87    [1]   [1]
+mammals   Chaetophractus   nationi          2150.00    35.50    559.00    [1]   [1]
+mammals   Chaetophractus   vellerosus       1110.00    34.40    306.36    [1]   [1]
+mammals   Chaetophractus   villosus         4540.00    35.10    808.12    [1]   [1]
+mammals   Chalinolobus     gouldii           18.00     31.10     25.20    [1]   [1]
+mammals   Cheirogaleus     medius           300.00     38.00    195.00    [1]   [1]
+
+
+                                                        6
+mammals   Chelemys        macronyx         62.00     36.80     84.32    [1]   [1]
+mammals   Chinchilla      laniger         426.00     35.70    200.20    [1]   [1]
+mammals   Chironectes     minimus         935.00     35.00    456.50    [1]   [1]
+mammals   Choloepus       hoffmanni       3770.00    34.40    603.20    [1]   [1]
+mammals   Chroeomys       anadinus         35.00     37.70     64.70    [1]   [1]
+mammals   Chroeomys       olivaceus        27.00     37.20     49.41    [1]   [1]
+mammals   Chrotopterus    auritus          96.00     37.20    141.27    [1]   [1]
+mammals   Chrysochloris   asiatica         44.00     34.00     51.48    [1]   [1]
+mammals   Clethrionomys   californicus     18.00     37.50     61.12    [1]   [1]
+mammals   Clethrionomys   gapperi          22.00     37.90     49.34    [1]   [1]
+mammals   Coendou         prehensilis     3280.00    36.70    918.40    [1]   [1]
+mammals   Colobus         guereza        10450.00    37.00   2978.00    [1]   [1]
+mammals   Condylura       cristata         49.00     37.70    110.25    [1]   [1]
+mammals   Connochaetes    taurinus       196500.00   38.00   41207.10   [5]   [7]
+mammals   Cricetomys      gambianus       1870.00    35.60   1140.70    [1]   [1]
+mammals   Cricetulus      migratorius      31.00     38.10     43.90    [1]   [1]
+mammals   Cricetus        cricetus        362.00     39.50    231.68    [1]   [1]
+mammals   Crocidura       poensis          17.00     35.50     30.99    [5]   [3]
+mammals   Crocidura       crossei          10.00     34.30     22.39    [5]   [3]
+mammals   Crocidura       hildegardeae     12.00     35.70     29.91    [5]   [3]
+mammals   Crocidura       luna             13.00     34.80     26.87    [5]   [3]
+mammals   Crocidura       olivieri         39.00     35.30     58.39    [5]   [3]
+mammals   Crocidura       russula          14.00     34.70     26.87    [5]   [3]
+mammals   Crocidura       suaveolens       8.00      35.10     21.49    [5]   [3]
+mammals   Crocidura       viaria           15.00     34.50     22.93    [5]   [3]
+mammals   Cryptomys       bocagei          94.00     33.70     69.56    [1]   [1]
+mammals   Cryptomys       damarensis      138.00     35.20     78.66    [1]   [1]
+mammals   Cryptomys       darlingi         60.00     33.30     58.80    [1]   [1]
+mammals   Cryptomys       hottentotus      80.00     35.00     55.46    [1]   [1]
+mammals   Cryptomys       mechowi         267.00     34.00    160.20    [1]   [1]
+mammals   Cryptotis        parva           6.00      37.00     44.78    [5]   [3]
+mammals   Ctenomys        australis       340.00     37.30    116.62    [1]   [1]
+
+
+                                                      7
+mammals   Ctenomys      fulvus          300.00    36.20    189.00   [1]   [1]
+mammals   Ctenomys      maulinus        215.00    36.20    187.10   [1]   [1]
+mammals   Ctenomys      opimus          214.00    36.00    109.70   [1]   [1]
+mammals   Ctenomys      peruanus        490.00    35.20    220.50   [1]   [1]
+mammals   Ctenomys      talarum         121.00    36.10    109.63   [1]   [1]
+mammals   Cyclopes      didactylus      240.00    33.00    114.48   [1]   [1]
+mammals   Cynomys       ludovicanus     1112.00   36.70    422.67   [1]   [1]
+mammals   Cynopterus    brachyotis       37.00    36.50    47.50    [1]   [1]
+mammals   Dasycercus    cristicaudata   101.00    36.90    51.01    [1]   [1]
+mammals   Dasyprocta    azarae          3849.00   37.50   1886.00   [1]   [1]
+mammals   Dasyprocta    leporina        2687.00   38.30   1558.50   [1]   [1]
+mammals   Dasypus       novemcinctus    3510.00   34.50    865.22   [1]   [1]
+mammals   Dasyuroides   byrnei           92.00    35.20    71.71    [1]   [1]
+mammals   Dasyurus      geoffroyi       1354.00   36.20    568.68   [1]   [1]
+mammals   Dasyurus      hallucatus      558.00    35.90    243.01   [1]   [1]
+mammals   Dasyurus      maculatus       1782.00   36.90    588.06   [1]   [1]
+mammals   Dasyurus      viverrinus      982.00    35.90    396.24   [1]   [1]
+mammals   Dendrolagus   matschiei       6960.00   36.30   1425.67   [5]   [3]
+mammals   Desmodillus   auricularis      72.00    35.90    87.75    [1]   [1]
+mammals   Desmodus      rotundus         29.00    35.00    34.69    [1]   [1]
+mammals   Diaemus       youngi           37.00    31.10    37.33    [1]   [1]
+mammals   Dicrostonyx   groenlandicus    60.00    38.40    98.85    [1]   [1]
+mammals   Didelphis     marsupialis     1165.00   35.00    570.61   [1]   [1]
+mammals   Didelphis     virginiana      2488.00   35.00    831.93   [1]   [1]
+mammals   Diphylla      ecaudata         28.00    32.40    38.64    [1]   [1]
+mammals   Dipodomys     agilis           61.00    37.00    63.63    [1]   [1]
+mammals   Dipodomys     deserti         106.00    36.80    92.22    [1]   [1]
+mammals   Dipodomys     merriami         37.00    37.00    42.46    [1]   [1]
+mammals   Dipodomys     microps          57.00    35.00    66.92    [1]   [1]
+mammals   Dipodomys     ordii            47.00    34.60    64.21    [1]   [1]
+mammals   Dipodomys     panamintinus     64.00    36.90    74.28    [1]   [1]
+mammals   Dipus         sagitta         160.00    36.80    121.15   [1]   [1]
+
+
+                                                   8
+mammals   Dobsonia       anderseni          241.00     36.40     174.00    [1]   [1]
+mammals   Dobsonia       minor              74.00      36.50     74.40     [1]   [1]
+mammals   Dobsonia       moluccensis        404.00     36.80     367.90    [1]   [1]
+mammals   Dobsonia       praedatrix         180.00     37.10     142.50    [1]   [1]
+mammals   Dolichotis     salinicola        1613.00     38.40     725.90    [1]   [1]
+mammals   Echinosorex    gymnura            721.00     36.30     504.84    [1]   [1]
+mammals   Echymipera     kalabu             695.00     35.00     340.55    [1]   [1]
+mammals   Echymipera     rufescens         1276.00     35.20     541.02    [1]   [1]
+mammals   Eira           barbara           2950.00     38.40    1221.30    [1]   [1]
+mammals   Elephantulus   brachyrhynchus     45.00      37.50     43.71     [1]   [1]
+mammals   Elephantulus   edwardii           50.00      37.60     54.50     [1]   [1]
+mammals   Elephantulus   intufi             46.00      37.20     52.00     [1]   [1]
+mammals   Elephantulus   myurus             63.00      36.90     66.31     [1]   [1]
+mammals   Elephantulus   rozeti             45.00      37.10     47.80     [1]   [1]
+mammals   Elephantulus   rufescens          53.00      37.30     56.87     [1]   [1]
+mammals   Elephas        maximus          2730000.00   36.00   409500.00   [8]   [3]
+mammals   Eligmodontia   typus              18.00      36.40     29.93     [1]   [1]
+mammals   Eonycteris     spelaea            52.00      34.00     48.00     [1]   [1]
+mammals   Eptesicus      fuscus             10.00      36.00     20.80     [1]   [1]
+mammals   Equus          asinus           177500.00    37.40   29534.33    [5]   [9]
+mammals   Equus          caballus         260000.00    37.40   65000.00    [8]   [9]
+mammals   Eremitalpa     granti             20.00      33.60     10.00     [1]   [1]
+mammals   Erinaceus      concolor           823.00     35.20     347.18    [1]   [1]
+mammals   Erinaceus      europaeus          750.00     34.00     337.50    [1]   [1]
+mammals   Erophylla      bombifrons         16.00      32.00     17.71     [1]   [1]
+mammals   Erythrocebus   patas             3000.00     39.30    1068.00    [1]   [1]
+mammals   Eulemur        fulvus            2330.00     36.50     746.00    [1]   [1]
+mammals   Eumops         perotis            56.00      32.60     39.76     [1]   [1]
+mammals   Euphractus     sexcinctus        8190.00     34.20    1236.69    [1]   [1]
+mammals   Felis          concolor          37200.00    37.60    8841.70    [1]   [1]
+mammals   Felis          pardalis          10500.00    38.00    3126.30    [1]   [1]
+mammals   Felis          serval            10100.00    36.50    3137.20    [1]   [1]
+
+
+                                                        9
+mammals   Felis            wiedii            3600.00   38.00    937.20   [1]   [1]
+mammals   Felis            yagouaroundi      8400.00   38.40   1737.00   [1]   [1]
+mammals   Fennecus         zerda             1215.00   38.80    583.20   [1]   [1]
+mammals   Fossa            fossana           2260.00   37.90    906.26   [1]   [1]
+mammals   Funisciurus      congicus          112.00    39.30    95.45    [1]   [1]
+mammals   Galago           senegalensis      172.00    37.90    137.20   [1]   [1]
+mammals   Galea            musteloides       322.00    37.30    264.00   [1]   [1]
+mammals   Galerella        sanguinea         540.00    38.70    410.40   [1]   [1]
+mammals   Geogale          aurita             7.00     30.80     7.73    [1]   [1]
+mammals   Geomys           bursaris          197.00    35.00    137.90   [1]   [1]
+mammals   Geomys           pinetis           173.00    36.30    133.15   [1]   [1]
+mammals   Georychus        capensis          195.00    36.40    115.67   [1]   [1]
+mammals   Gerbillurus      paeba              34.00    38.70    34.82    [1]   [1]
+mammals   Gerbillurus      setzeri            46.00    37.60    37.02    [1]   [1]
+mammals   Gerbillurus      tytonis            30.00    36.90    31.69    [1]   [1]
+mammals   Gerbillurus      vallinus           39.00    37.40    34.76    [1]   [1]
+mammals   Gerbillus        allenybi           35.00    36.30    38.83    [1]   [1]
+mammals   Gerbillus        dasyurus           28.00    38.60    29.26    [1]   [1]
+mammals   Gerbillus        gerbillus          30.00    37.20    42.47    [1]   [1]
+mammals   Gerbillus        nanus              28.00    38.80    22.15    [1]   [1]
+mammals   Gerbillus        pusillus           13.00    34.60    13.48    [1]   [1]
+mammals   Gerbillus        pyramidum         109.00    36.10    81.38    [1]   [1]
+mammals   Glaucomys        volans             64.00    39.00    67.46    [1]   [1]
+mammals   Glossophaga      soricina           10.00    35.50    29.38    [1]   [1]
+mammals   Gracilinanus     microtarsus        13.00    35.00    18.72    [1]   [1]
+mammals   Graomys          griseoflavus       69.00    36.10    83.97    [1]   [1]
+mammals   Heliophobius     argentocinereus    88.00    35.10    74.80    [1]   [1]
+mammals   Hemiechinus      auritus           400.00    33.80    152.00   [1]   [1]
+mammals   Herpestes        javanicus         611.00    39.80    403.26   [1]   [1]
+mammals   Heterocephalus   glaber             32.00    32.10    20.48    [1]   [1]
+mammals   Heterohyrax      brucei            2000.00   36.70    720.00   [1]   [1]
+mammals   Heteromys        anomalus           69.00    36.00    100.49   [1]   [1]
+
+
+                                                       10
+mammals   Heteromys       desmarestianus       76.00     33.80     99.15    [1]   [1]
+mammals   Hipposideros    galeritus            9.00      31.90     9.35     [1]   [1]
+mammals   Histiotus       velatus              11.00     30.50     15.68    [1]   [1]
+mammals   Homo            sapiens            70000.00    36.80   14700.00   [8]   [9]
+mammals   Hydrochaeris    hydrochaeris       26385.00    37.10   6596.30    [1]   [1]
+mammals   Hydromys        chrysogaster        900.00     36.60    528.30    [1]   [1]
+mammals   Hylomys         suillus              58.00     37.30     60.11    [1]   [1]
+mammals   Hystrix         africaeaustralis   11300.00    37.50   2361.70    [1]   [1]
+mammals   Isoodon         auratus             428.00     33.80    149.80    [1]   [1]
+mammals   Isoodon         macrourus           1551.00    35.90    573.87    [1]   [1]
+mammals   Isoodon         obesulus            717.00     33.90    222.27    [1]   [1]
+mammals   Isthmomys       pirrensis           138.00     37.60    121.35    [1]   [1]
+mammals   Jaculus         jaculus              75.00     37.50     92.25    [1]   [1]
+mammals   Jaculus         orientalis          139.00     37.00    139.00    [1]   [1]
+mammals   Kerodon         ruprestris          801.00     38.20    360.50    [1]   [1]
+mammals   *Kobus          ellipsiprymnus     100000.00   36.50   26677.43   [5]   [3]
+mammals   Koopmania       concolor             20.00     35.30     39.79    [1]   [1]
+mammals   Lagorchestes    conspicillatus      2660.00    36.00    850.75    [5]   [3]
+mammals   Lagostomus      maximus             6784.00    36.80   1899.50    [1]   [1]
+mammals   Lagurus         curtatus             30.00     37.10     50.30    [1]   [1]
+mammals   Lama            glama              115000.00   38.70   8765.37    [5]   [3]
+mammals   Lasiorhinus     latifrons          29917.00    35.30   2991.70    [1]   [1]
+mammals   Lemmus          lemmus               80.00     37.80    192.00    [1]   [1]
+mammals   Lemmus          sibericus            50.00     38.30     90.19    [1]   [1]
+mammals   Lemniscomys     griselda             48.00     36.90     57.62    [1]   [1]
+mammals   Lemniscomys     rosalia              51.00     36.50     61.47    [1]   [1]
+mammals   Leptonycteris   curasoae             22.00     35.70     44.00    [1]   [1]
+mammals   Lepus            arcticus           3004.00    38.90   1081.79    [5]   [3]
+mammals   Lepus           townsendii          2620.00    38.20   1504.48    [5]   [3]
+mammals   Lepus           alleni              3362.00    37.90   1529.55    [5]   [3]
+mammals   Lepus           americanus          2100.00    39.80   1191.04    [5]   [3]
+mammals   Lepus           californicus        2300.00    39.20   1309.25    [5]   [3]
+
+
+                                                         11
+mammals   Lepus           timidus         3025.00    39.70   2115.22   [5]   [3]
+mammals   Liomys          irroratus        48.00     37.00    53.87    [1]   [1]
+mammals   Liomys          salvani          44.00     37.00    46.87    [1]   [1]
+mammals   Loris           tardigradus      284.00    35.50    128.00   [1]   [1]
+mammals   Lutra           lutra           10000.00   38.10   4500.00   [1]   [1]
+mammals   Lutreolina      crassicaudata    812.00    35.80    406.00   [1]   [1]
+mammals   Macroderma      gigas            148.00    37.00    139.12   [1]   [1]
+mammals   Macroglossus    minimus          16.00     36.20    18.50    [1]   [1]
+mammals   Macropus        robustus        30000.00   36.10   6171.94   [5]   [3]
+mammals   Macropus        eugenii         4796.00    36.50   1393.43   [5]   [3]
+mammals   Macroscelides   proboscideus     39.00     36.20    52.26    [1]   [1]
+mammals   Macrotis        lagotis         1294.00    35.00    449.67   [1]   [1]
+mammals   Macrotus        californicus     12.00     35.00    14.63    [1]   [1]
+mammals   Madoqua          kirkii         4290.00    39.00   2143.88   [5]   [10]
+mammals   Malacothrix     typica           22.00     37.00    20.62    [1]   [1]
+mammals   Manis           crassicaudata   15910.00   33.40   1240.98   [1]   [1]
+mammals   Manis           javanica        4220.00    32.30   1105.64   [1]   [1]
+mammals   Manis           pentadactyla    3638.00    33.40    667.85   [1]   [1]
+mammals   Manis           tetradactyla    1430.00    33.00    229.09   [1]   [1]
+mammals   Manis           tricuspis       1365.00    32.60    276.00   [1]   [1]
+mammals   Maresomys       boliviensis      77.00     36.30    110.59   [1]   [1]
+mammals   Marmosa         robinsoni        122.00    34.00    97.60    [1]   [1]
+mammals   Marmota         flaviventris    4295.00    36.50   1546.20   [1]   [1]
+mammals   Marmota         monax           2650.00    37.00    662.50   [1]   [1]
+mammals   Martes          americana        900.00    38.00    594.90   [1]   [1]
+mammals   Mastomys        natalensis       42.00     38.00    32.79    [1]   [1]
+mammals   Megadontomys    thomasi          111.00    37.80    124.10   [1]   [1]
+mammals   Melonycteris    melanops         53.00     34.90    43.30    [1]   [1]
+mammals   Meriones        hurriane         69.00     36.10    54.51    [1]   [1]
+mammals   Meriones        tristrami        112.00    36.50    98.56    [1]   [1]
+mammals   Meriones        unguiculatus     67.00     38.20    77.05    [1]   [1]
+mammals   Mesocricetus    auratus          98.00     38.10    147.00   [1]   [1]
+
+
+                                                     12
+mammals   Metachirus      nudicaudatus     336.00   35.00   204.96   [1]   [1]
+mammals   Microdipodops   megacephalus     11.00    32.80   30.17    [1]   [1]
+mammals   Microdipodops   pallidus         15.00    39.30   19.76    [1]   [1]
+mammals   Microgale       cowani           12.00    33.00   31.96    [1]   [1]
+mammals   Microgale       dobsoni          45.00    30.90   56.40    [1]   [1]
+mammals   Microgale       talazaci         44.00    30.80   43.56    [1]   [1]
+mammals   Micromys        minutus           7.00    38.00   21.08    [1]   [1]
+mammals   Microtus        agrestis         28.00    37.60   63.60    [1]   [1]
+mammals   Microtus        arvalis          20.00    37.00   62.00    [1]   [1]
+mammals   Microtus        brandti          40.00    36.20   76.78    [1]   [1]
+mammals   Microtus        breweri          53.00    37.30   73.81    [1]   [1]
+mammals   Microtus        californicus     44.00    38.80   68.20    [1]   [1]
+mammals   Microtus        guentheri        44.00    38.30   80.15    [1]   [1]
+mammals   Microtus        longicaudus      29.00    38.00   67.52    [1]   [1]
+mammals   Microtus        mexicanus        29.00    37.90   46.94    [1]   [1]
+mammals   Microtus        montanus         35.00    35.30   83.33    [1]   [1]
+mammals   Microtus        ochrogaster      47.00    37.90   79.08    [1]   [1]
+mammals   Microtus        oeconomus        34.00    38.40   100.93   [1]   [1]
+mammals   Microtus        pennsylvanicus   39.00    38.50   75.08    [1]   [1]
+mammals   Microtus        pinetorum        26.00    38.30   58.40    [1]   [1]
+mammals   Microtus        richardsoni      66.00    38.70   128.02   [1]   [1]
+mammals   Microtus        xanthognathus    69.00    38.00   98.64    [1]   [1]
+mammals   Miniopterus     gigas            107.00   35.60   94.34    [1]   [1]
+mammals   Miniopterus     schreibersi      11.00    37.70   25.97    [1]   [1]
+mammals   Molossus        molossus         16.00    31.40   22.46    [1]   [1]
+mammals   Monodelphis     brevicaudata     76.00    33.70   56.51    [1]   [1]
+mammals   Monodelphis     domestica        104.00   32.60   60.01    [1]   [1]
+mammals   Monophyllus     redmani           9.00    34.00   11.14    [1]   [1]
+mammals   Mormoops        blainvilli        9.00    32.00    8.00    [1]   [1]
+mammals   Mormoops        megalophylla     17.00    36.90   24.42    [1]   [1]
+mammals   Mus             minutoides        8.00    36.30   24.02    [1]   [1]
+mammals   Muscardenis     avellanarius     24.00    35.80   62.98    [1]   [1]
+
+
+                                                    13
+mammals   Mustela        erminea          75.00     39.60    165.00   [1]   [1]
+mammals   Mustela        frenata          225.00    39.00    240.58   [1]   [1]
+mammals   Mustela        vison            660.00    39.00    488.40   [1]   [1]
+mammals   Myoprocta      acouchy          914.00    35.40    502.70   [1]   [1]
+mammals   Myopus         schisticolor     26.00     39.00    93.46    [1]   [1]
+mammals   Myotis         lucifuga          5.00     37.00     8.92    [1]   [1]
+mammals   Myoxus         glis             200.00    37.70    158.00   [1]   [1]
+mammals   Myrmecobius    fasciatus        400.00    32.50    142.40   [1]   [1]
+mammals   Myrmecophaga   tridactyla      30600.00   32.50   2607.12   [1]   [1]
+mammals   Mystromys      albicaudatus     94.00     33.00    126.79   [1]   [1]
+mammals   Nandinia       binotata        4270.00    37.40    862.54   [1]   [1]
+mammals   Nannospalax    ehrenbergi       134.00    35.50    82.83    [1]   [1]
+mammals   Nannospalax    leucodon         201.00    36.30    148.74   [1]   [1]
+mammals   Napaeozapus    insignis         22.00     37.00    39.60    [1]   [1]
+mammals   Nasua          narica          3670.00    38.60   1207.43   [1]   [1]
+mammals   Nasua          nasua           4000.00    36.40    992.00   [1]   [1]
+mammals   Natalus        tumidirostris     5.00     32.20     8.32    [1]   [1]
+mammals   Neofiber       alleni           258.00    37.10    216.80   [1]   [1]
+mammals   Neomys         fodiens          17.00     37.30    55.52    [5]   [3]
+mammals   Neotoma        fuscipes         187.00    36.60    147.73   [1]   [1]
+mammals   Neotoma        lepida           110.00    36.80    86.90    [1]   [1]
+mammals   Neurotrichus   gibbsii          12.00     38.40    46.49    [1]   [1]
+mammals   Ningaui        yvonnae          12.00     34.40    15.66    [1]   [1]
+mammals   Noctilio       albiventris      27.00     32.00    31.59    [1]   [1]
+mammals   Noctilio       leporinus        61.00     33.80    70.76    [1]   [1]
+mammals   Notiosorex     crawfordi         4.00     37.60    13.25    [5]   [3]
+mammals   Notomys        alexis           32.00     38.00    45.22    [1]   [1]
+mammals   Notomys        cervinus         34.00     38.50    41.72    [1]   [1]
+mammals   Notoryctes     caurinus         34.00     30.80    21.42    [1]   [1]
+mammals   Nycticebus     coucang         1160.00    35.40    272.60   [1]   [1]
+mammals   Nyctimene      albiventer       31.00     35.90    27.30    [1]   [1]
+mammals   Nyctimene      cyclotis         40.00     36.00    64.60    [1]   [1]
+
+
+                                                    14
+mammals   Nyctimene         major              14.00     33.00     20.40    [1]   [1]
+mammals   Nyctophilus       geoffroyi          8.00      31.60     11.20    [1]   [1]
+mammals   Ochrotomys        nuttalli           20.00     36.40     27.11    [1]   [1]
+mammals   Octodon           degus             193.00     37.60    170.24    [1]   [1]
+mammals   Octodontomys      gliroides         152.00     37.20    130.70    [1]   [1]
+mammals   Octomys           mimax             119.00     36.70    115.04    [1]   [1]
+mammals   Odocoileus        virginianus      58588.00    39.00   25586.87   [5]   [3]
+mammals   Oligoryzomys      longicaudatus      28.00     37.30     51.04    [1]   [1]
+mammals   Ondatra           zibethicus        1005.00    37.40    642.94    [1]   [1]
+mammals   Oreamnos           americanus      32000.00    38.60   8312.96    [5]   [3]
+mammals   Ornithorhynchus   anatinus          693.00     34.00    194.04    [1]   [1]
+mammals   Orycteropus       afer             48000.00    34.50   6144.00    [1]   [1]
+mammals   Oryctolagus       cuniculus         2350.00    39.00   1540.30    [5]   [3]
+mammals   Otomys            irroratus         102.00     37.60     84.86    [1]   [1]
+mammals   Otomys            sloggetti         113.00     38.00    133.68    [1]   [1]
+mammals   Otomys            unisulcatus        96.00     34.80    106.56    [1]   [1]
+mammals   Ovis              canadensis       69125.00    39.40   19103.28   [5]   [3]
+mammals   Oxymycterus       roberti            84.00     38.30     91.02    [1]   [1]
+mammals   *Pagophilus       groenlandicus    38600.00    36.50   14668.00   [8]   [3]
+mammals   Panthera          leo              98000.00    37.90   16954.00   [1]   [1]
+mammals   Panthera          tigris           137900.00   37.50   23994.60   [1]   [1]
+mammals   Papio             anubis            9500.00    37.30   2777.89    [1]   [1]
+mammals   Papio             ursinus          16900.00    37.00   5147.00    [1]   [1]
+mammals   Paradoxurus       hermaphroditus    3160.00    36.50    759.98    [1]   [1]
+mammals   Paraechinus       aethiopicus       450.00     34.20    112.50    [1]   [1]
+mammals   Paranyctimene     raptor             24.00     33.80     24.50    [1]   [1]
+mammals   Paraxerus         cepapi            224.00     39.10    145.34    [1]   [1]
+mammals   Paraxerus         palliatus         367.00     39.30    260.29    [1]   [1]
+mammals   Parotomys         brantsii           87.00     35.10     83.91    [1]   [1]
+mammals   *Pecari           tajacu           20500.00    36.50   5940.00    [5]   [3]
+mammals   Pedetes           capensis          2300.00    35.90    793.50    [1]   [1]
+mammals   Perameles         gunni             837.00     35.20    420.17    [1]   [1]
+
+
+                                                         15
+mammals   Perameles       nasuta           645.00     36.10    316.05    [1]   [1]
+mammals   Perodicticus    potto            964.00     36.10    326.60    [1]   [1]
+mammals   Perognathus     flavus            8.00      34.60     17.31    [1]   [1]
+mammals   Perognathus     longimembris      9.00      34.70     9.52     [1]   [1]
+mammals   Peromyscus      californicus      50.00     36.40     58.03    [1]   [1]
+mammals   Peromyscus      crinitus          16.00     35.70     25.12    [1]   [1]
+mammals   Peromyscus      eremicus          22.00     36.60     33.11    [1]   [1]
+mammals   Peromyscus      gossypinus        22.00     37.50     36.98    [1]   [1]
+mammals   Peromyscus      leucopus          26.00     37.50     57.20    [1]   [1]
+mammals   Peromyscus      maniculatus       23.00     37.20     46.15    [1]   [1]
+mammals   Peromyscus      oreas             25.00     36.20     43.51    [1]   [1]
+mammals   Peromyscus      sitkensis         28.00     36.00     46.74    [1]   [1]
+mammals   Peromyscus      truei             33.00     36.40     62.60    [1]   [1]
+mammals   Peropteryx      macrotis          5.00      34.40     11.55    [1]   [1]
+mammals   Petauroides     volans           1141.00    35.40    573.92    [1]   [1]
+mammals   Petaurus        breviceps        127.00     35.90     89.94    [1]   [1]
+mammals   Petrodromus     tetradactylus    206.00     37.50    179.52    [1]   [1]
+mammals   Phascogale      tapoatafa        157.00     37.40    127.17    [1]   [1]
+mammals   Phascolarctos   cinereus         4765.00    35.80   1034.01    [1]   [1]
+mammals   Phenacomys      intermedius       22.00     37.90     67.30    [1]   [1]
+mammals   Philander       opossum          751.00     35.80    337.95    [1]   [1]
+mammals   *Phoca          fasciata        54000.00    36.50   21060.00   [8]   [3]
+mammals   Phoca           vitulina        27400.00    37.80   13152.00   [8]   [11]
+mammals   *Phoca          groenlandica    149968.00   36.50   30416.30   [5]   [3]
+mammals   *Phocoena       phocoena        28500.00    36.50   19380.00   [8]   [3]
+mammals   Phodopus        sungorus          26.00     36.10     40.86    [1]   [1]
+mammals   Phyllostomus    discolor          34.00     34.60     47.91    [1]   [1]
+mammals   Phyllostomus    hastatus          84.00     34.70    100.20    [1]   [1]
+mammals   Phyllotis       darwini           59.00     36.20     71.39    [1]   [1]
+mammals   Phyllotis       xanthopygus       55.00     37.30     56.65    [1]   [1]
+mammals   Planigale       gilesi            9.00      35.10     6.98     [1]   [1]
+mammals   Planigale       maculata          11.00     34.50     12.00    [1]   [1]
+
+
+                                                      16
+mammals   Planigale         tenuirostris          7.00     34.50     11.29    [1]   [1]
+mammals   Platyrrhinus      lineatus             22.00     36.40     44.90    [1]   [1]
+mammals   Pltilocerus       lowii                58.00     36.50     43.50    [1]   [1]
+mammals   Potorous          tridactylus          976.00    35.90    416.43    [1]   [1]
+mammals   Potos             flavus              2343.00    36.10    795.95    [1]   [1]
+mammals   Priodontes        maximus             45190.00   33.60   3027.73    [1]   [1]
+mammals   Procavia          capensis            2400.00    37.00    660.00    [1]   [1]
+mammals   Procavia          habessinica         2250.00    38.00    900.00    [1]   [1]
+mammals   Procavia          johnstoni           2750.00    39.00   1178.65    [1]   [1]
+mammals   Procyon           lotor               5075.00    38.00   1598.63    [1]   [1]
+mammals   Proechimys        semispinosus         498.00    37.90    313.70    [1]   [1]
+mammals   Proteles          cristatus           8100.00    36.40   2194.30    [1]   [1]
+mammals   Pseudantechinus   macdonnellensis      43.00     34.20     27.15    [1]   [1]
+mammals   Pseudocheirus     occidentalis         861.00    36.50    408.98    [1]   [1]
+mammals   Pseudocheirus     peregrinus           916.00    37.40    430.52    [1]   [1]
+mammals   Pseudomys         gracilicaudatus      80.00     36.80     83.79    [1]   [1]
+mammals   Pseudomys         hermannsburgensis    12.00     37.80     23.30    [1]   [1]
+mammals   Pteronotus        davyi                 9.00     38.80     15.32    [1]   [1]
+mammals   Pteronotus        parnellii            19.00     36.40     30.72    [1]   [1]
+mammals   Pteronotus        personatus           14.00     37.50     22.96    [1]   [1]
+mammals   Pteronotus        quadridens            5.00     31.00     6.13     [1]   [1]
+mammals   Pteropus          giganteus            562.00    36.70    290.70    [1]   [1]
+mammals   Pteropus          hypomelanus          521.00    35.70    290.10    [1]   [1]
+mammals   Pteropus          poliocephalus        598.00    36.50    316.90    [1]   [1]
+mammals   Pteropus          pumilus              194.00    36.10    126.40    [1]   [1]
+mammals   Pteropus          rodricensis          255.00    36.50    134.90    [1]   [1]
+mammals   Pteropus          scapulatus           362.00    37.00    242.54    [1]   [1]
+mammals   Pteropus          vampyrus            1024.00    36.90    804.10    [1]   [1]
+mammals   Rangifer          tarandus            85000.00   39.20   21431.64   [5]   [3]
+mammals   Raphicerus        campestris          9600.00    39.00   3693.13    [5]   [3]
+mammals   Rattus            fuscipes             76.00     37.50     84.36    [1]   [1]
+mammals   Rattus            lutreolis            109.00    36.70     63.22    [1]   [1]
+
+
+                                                           17
+mammals   Rattus            villosissimus     251.00    35.90    145.85   [1]   [1]
+mammals   Reithrodontomys   megalotis          9.00     36.80    22.50    [1]   [1]
+mammals   Rhabdomys         pumilio            40.00    37.00    32.08    [1]   [1]
+mammals   Rhinonycteris     aurantius          8.00     36.10    16.21    [1]   [1]
+mammals   Rhinophylla       pumilio            10.00    34.70    18.62    [1]   [1]
+mammals   Rousettus         aegyptiacus       146.00    34.80    122.60   [1]   [1]
+mammals   Rousettus         amplexicaudatus    92.00    36.50    104.30   [1]   [1]
+mammals   Saccopteryx       bilineata          8.00     35.50    14.51    [1]   [1]
+mammals   Saccostomus       campestris         61.00    35.30    51.49    [1]   [1]
+mammals   Saimiri           sciureus          875.00    38.00    800.63   [1]   [1]
+mammals   Sarcophilus       harrisii          5775.00   35.80   1325.36   [1]   [1]
+mammals   Scalopus          aquaticus          48.00    36.00    67.68    [1]   [1]
+mammals   Sciurus           aberti            624.00    40.70    430.56   [1]   [1]
+mammals   Sciurus           carolinensis      440.00    38.70    369.60   [1]   [1]
+mammals   Scotinomys        teguina            12.00    37.60    31.20    [1]   [1]
+mammals   Scotinomys        xerampelinus       15.00    36.20    31.92    [1]   [1]
+mammals   Sekeetamys        calurus            57.00    37.50    44.38    [1]   [1]
+mammals   Setifer           setosus           530.00    32.20    121.90   [1]   [1]
+mammals   Setonix           brachyurus        2940.00   36.30    881.19   [5]   [3]
+mammals   Sigmodon          hispidus          139.00    38.10    230.40   [1]   [1]
+mammals   Sminthopsis       crassicaudata      16.00    35.20    25.10    [1]   [1]
+mammals   Sminthopsis       macroura           19.00    33.30    22.54    [1]   [1]
+mammals   Sminthopsis       murina             19.00    35.00    21.47    [1]   [1]
+mammals   Sorex             alpinus            8.00     38.60    48.18    [5]   [3]
+mammals   Sorex             cinereus           8.00     38.40    55.52    [5]   [3]
+mammals   Sorex             coronatus          9.00     37.60    51.94    [5]   [3]
+mammals   Sorex             minutus            5.00     38.50    32.24    [5]   [3]
+mammals   Sorex             vagrans            5.00     38.00    28.12    [5]   [3]
+mammals   Spalacopus        cyanus            135.00    36.50    106.80   [1]   [1]
+mammals   Spermophilus      armatus           320.00    35.70    147.20   [1]   [1]
+mammals   Spermophilus      beecheyi          600.00    37.60    317.79   [1]   [1]
+mammals   Spermophilus      beldingi          303.00    35.50    127.26   [1]   [1]
+
+
+                                                        18
+mammals   Spermophilus   citellus            240.00     37.50    228.00    [1]   [1]
+mammals   Spermophilus   lateralis           237.00     36.30    143.40    [1]   [1]
+mammals   Spermophilus   mohavensis          240.00     37.00    112.80    [1]   [1]
+mammals   Spermophilus   parryi              650.00     37.00    520.00    [1]   [1]
+mammals   Spermophilus   richardsoni         274.00     35.50    131.52    [1]   [1]
+mammals   Spermophilus   spilosoma           174.00     36.10     92.22    [1]   [1]
+mammals   Spermophilus   tereticaudus        167.00     36.30     93.52    [1]   [1]
+mammals   Spermophilus   townsendii          229.00     35.60    105.34    [1]   [1]
+mammals   Spermophilus   tridecemlineatus    205.00     35.70    140.44    [1]   [1]
+mammals   Spermophilus   undulatus           680.00     38.00    667.08    [1]   [1]
+mammals   Spilocuscus    maculatus           4250.00    34.70   1143.25    [1]   [1]
+mammals   Spilogale      putorius            624.00     36.40    299.52    [1]   [1]
+mammals   Steatomys      pratensis            38.00     34.10     18.77    [1]   [1]
+mammals   Sturnira       lilium               22.00     36.40     53.22    [1]   [1]
+mammals   Suncus         murinus              52.00     38.70     87.76    [5]   [3]
+mammals   Suncus         etruscus             3.00      36.00     8.96     [5]   [3]
+mammals   Suricata       suricatta           850.00     36.30    310.25    [1]   [1]
+mammals   Sus            scrofa             135000.00   39.00   18653.73   [5]   [7]
+mammals   Syconycteris   australis            16.00     35.90     21.85    [1]   [1]
+mammals   Sylvilagus     audubonii           702.00     38.30    460.30    [5]   [3]
+mammals   Tachyglossus   aculeatus           2725.00    30.70    430.55    [1]   [1]
+mammals   Tachyglossus   setosus             3580.00    30.00    547.74    [1]   [1]
+mammals   Tachyoryctes   splendens           191.00     35.90    150.89    [1]   [1]
+mammals   Tadarida       brasiliensis         17.00     36.00     20.28    [1]   [1]
+mammals   Tamandua       mexicana            3977.00    32.00    991.52    [1]   [1]
+mammals   Tamandua       tetradactyla        3500.00    33.50    898.80    [1]   [1]
+mammals   Tamias         amoenus              57.00     37.00     96.27    [1]   [1]
+mammals   Tamias         merriami             75.00     37.00     78.75    [1]   [1]
+mammals   Tamias         minimus              46.00     37.00     72.73    [1]   [1]
+mammals   Tamias         striatus             87.00     38.20     90.02    [1]   [1]
+mammals   Tamiasciurus   hudsonicus          228.00     38.70    254.55    [1]   [1]
+mammals   Tarsipes       rostratus            10.00     36.60     29.00    [1]   [1]
+
+
+                                                        19
+mammals    Tarsius           syrichta       113.00     33.80     76.70    [1]   [1]
+mammals    Tatera            afra           107.00     34.00    182.12    [1]   [1]
+mammals    Tatera            leucogaster    158.00     35.10    132.56    [1]   [1]
+mammals    Taurotragus       oryx          150000.00   39.10   35969.55   [5]   [3]
+mammals    Taxidea           taxus          9000.00    38.00   2700.00    [1]   [1]
+mammals    Tenrec            ecaudatus      650.00     33.00    130.65    [1]   [1]
+mammals    Thallomys         paedulcus      132.00     36.70     87.27    [1]   [1]
+mammals    Thomomys          bottae         143.00     36.00    120.12    [1]   [1]
+mammals    Thomomys          talpoides      107.00     36.20    142.04    [1]   [1]
+mammals    Thomomys          umbrinus        85.00     34.60     72.25    [1]   [1]
+mammals    Thrichomys        apereoides     323.00     37.60    206.70    [1]   [1]
+mammals    Tolypeutes        matacus        1160.00    33.00    209.96    [1]   [1]
+mammals    Tonatia           bidens          27.00     37.00     55.07    [1]   [1]
+mammals    *Tragulus         javanicus      1618.00    36.50    871.34    [5]   [3]
+mammals    Trichosurus       vulpecula      2005.00    36.00    731.64    [1]   [1]
+mammals    Tupaia            glis           123.00     37.00     93.48    [1]   [1]
+mammals    Tursiops          truncatus     175000.00   37.30   59500.00   [8]   [12]
+mammals    Tympanoctomys     barrerae        71.00     35.70     77.11    [1]   [1]
+mammals    Uroderma          bilobatum       16.00     35.10     31.59    [1]   [1]
+mammals    Ursus             americanus    77200.00    38.30   27792.00   [8]   [3]
+mammals    Ursus             ursinus       67608.00    37.70   8377.35    [5]   [3]
+mammals    Vulpes            macrotis       1769.00    38.00    887.14    [1]   [1]
+mammals    Vulpes            vulpes         4440.00    38.70   2442.00    [1]   [1]
+mammals    Xerus             inauris        542.00     36.80    326.28    [1]   [1]
+mammals    Xerus             princeps       602.00     37.60    340.13    [1]   [1]
+mammals    Zaedyus           pichi          1740.00    35.20    393.24    [1]   [1]
+mammals    Zaglossus         bruijni       10300.00    30.80   1215.40    [1]   [1]
+mammals    Zapus             hudsonicus      24.00     37.30     35.70    [1]   [1]
+reptiles   Acabthodactylus   boskianus       16.00     20.00     1.95     [1]   [1]
+reptiles   Acanthodactylus   erythrurus      9.00      35.00     3.15     [1]   [1]
+reptiles   Acanthodactylus   opheodurus      4.00      35.00     1.38     [1]   [1]
+reptiles   Acanthodactylus   pardalis        10.00     40.00     6.79     [1]   [1]
+
+
+                                                       20
+reptiles   Acanthodactylus   schmidti            15.00    35.00    3.22    [1]   [1]
+reptiles   Acanthodactylus   schreiberi          11.00    40.00    3.04    [1]   [1]
+reptiles   Acanthodactylus   scutellatus         7.00     40.00    3.04    [1]   [1]
+reptiles   Acanthophis       praelongus         106.00    33.00    7.39    [1]   [1]
+reptiles   Acontias          meleagris           7.00     33.00    0.68    [1]   [1]
+reptiles   Acrantophis       dumerili           2549.00   34.00   75.32    [1]   [1]
+reptiles   Acrochordus       aradurae           1048.00   30.00   24.62    [1]   [1]
+reptiles   Alligator         mississippiensis   1287.00   35.00   103.73   [1]   [1]
+reptiles   Amblyrhynchus     cristatus          748.00    25.00   27.28    [1]   [1]
+reptiles   Amphibolurus      barbatus           373.00    37.00   52.22    [1]   [1]
+reptiles   Amphibolurus      nuchalis            34.00    37.00    6.86    [1]   [1]
+reptiles   Anarbylus         switaki             9.00     25.00    0.70    [1]   [1]
+reptiles   Anguis            fragilis            13.00    20.00    1.46    [1]   [1]
+reptiles   Anniella          pulchra             5.00     30.00    0.57    [1]   [1]
+reptiles   Anolis            acutus              4.00     30.00    1.25    [1]   [1]
+reptiles   Anolis            bonariensis         12.00    33.00    1.69    [1]   [1]
+reptiles   Anolis            carolinensis        5.00     30.00    0.85    [1]   [1]
+reptiles   Anolis            limifrons           1.00     30.00    0.34    [1]   [1]
+reptiles   Antaresia         childreni          373.00    33.00   33.90    [1]   [1]
+reptiles   Antaresia         stimsoni           372.00    33.00   29.37    [1]   [1]
+reptiles   Aspidites         melanocephalus     1028.00   33.00   103.78   [1]   [1]
+reptiles   Blanus            cinereus            2.00     35.00    0.79    [1]   [1]
+reptiles   Boa               constrictor        7816.00   34.00   196.57   [1]   [1]
+reptiles   Bunopus           tuberculatus        3.00     35.00    2.56    [1]   [1]
+reptiles   Candoia           carinatus          522.00    34.00   16.34    [1]   [1]
+reptiles   Chalcides         ocellatus           22.00    35.00    3.13    [1]   [1]
+reptiles   Chelydra          serpentina         3473.00   30.00   125.03   [1]   [1]
+reptiles   Chironius         quadricarinatus     61.00    20.00    2.07    [1]   [1]
+reptiles   Cnemidophorus     murinus             85.00    40.00   15.56    [1]   [1]
+reptiles   Cnemidophorus     tigris              18.00    37.00    4.86    [1]   [1]
+reptiles   Coleonyx          variegatus          3.00     25.00    0.50    [1]   [1]
+reptiles   Coluber           constrictor        262.00    35.00   16.77    [1]   [1]
+
+
+                                                          21
+reptiles   Corallus       caninus           556.00    34.00   19.26    [1]   [1]
+reptiles   Corallus       enhydris          802.00    34.00   27.00    [1]   [1]
+reptiles   Cosymbotus     platyurus          4.00     27.00    0.35    [1]   [1]
+reptiles   Crotalus       viridis           301.00    35.00   21.67    [1]   [1]
+reptiles   Crotaphytus    collaris          30.00     37.00    8.40    [1]   [1]
+reptiles   Ctenotus       labillardieri      3.00     20.00    0.20    [1]   [1]
+reptiles   Cyclagras      gigas            2680.00    20.00   85.76    [1]   [1]
+reptiles   Diadophis      punctatus          5.00     20.00    0.28    [1]   [1]
+reptiles   Diplometopon   zarudnyi           6.00     35.00    0.97    [1]   [1]
+reptiles   Dipsas         albifrons         22.00     20.00    0.79    [1]   [1]
+reptiles   Dipsosaurus    dorsalis          40.00     45.00   10.09    [1]   [1]
+reptiles   Egernia        cunninghami       261.00    30.00   22.71    [1]   [1]
+reptiles   Elaphe         guttata           800.00    25.00   90.40    [1]   [1]
+reptiles   Epicrates      cenchria          416.00    34.00   19.38    [1]   [1]
+reptiles   Eryx           colubrinus        86.00     34.00    4.81    [1]   [1]
+reptiles   Eumeces        fasciatus          7.00     30.00    1.68    [1]   [1]
+reptiles   Eumeces        inexpectatus      10.00     30.00    1.47    [1]   [1]
+reptiles   Eumeces        obsoletus         30.00     37.00   10.20    [1]   [1]
+reptiles   Eunectes       murinus          1130.00    20.00   23.73    [1]   [1]
+reptiles   Eunectes       notaeus          14400.00   20.00   216.00   [1]   [1]
+reptiles   Garthia        gaudichaudi        1.00     35.00    0.19    [1]   [1]
+reptiles   Gekko          gecko             62.00     30.00    5.93    [1]   [1]
+reptiles   Gerrhonotus    multicarinatus    29.00     30.00    4.93    [1]   [1]
+reptiles   Gonotodes      antillensis        2.00     34.00    0.30    [1]   [1]
+reptiles   Helicops       modestus          196.00    30.00   10.78    [1]   [1]
+reptiles   Hemidactylus   frenatus           4.00     30.00    0.92    [1]   [1]
+reptiles   Iguana         iguana            795.00    30.00   64.40    [1]   [1]
+reptiles   Klauberina     riversiana        19.00     35.00    0.38    [1]   [1]
+reptiles   Lacerta        sicula             9.00     20.00    0.49    [1]   [1]
+reptiles   Lacerta        trilineata        71.00     20.00    1.63    [1]   [1]
+reptiles   Lacerta        agilis             8.00     35.00    4.09    [1]   [1]
+reptiles   Lacerta        viridis           31.00     20.00    0.84    [1]   [1]
+
+
+                                                      22
+reptiles   Lacerta        vivipara         4.00     35.00    2.18    [1]   [1]
+reptiles   Lampropeltis   getulus         1217.00   26.00   34.08    [1]   [1]
+reptiles   Lampropeltis   miliaris        401.00    30.00   31.28    [1]   [1]
+reptiles   Leimadophis    poecilogyrus     42.00    20.00    1.68    [1]   [1]
+reptiles   Lepidophyma    gaigeae          5.00     30.00    0.65    [1]   [1]
+reptiles   Lepidophyma    smithi           25.00    30.00    1.75    [1]   [1]
+reptiles   Liasis         fuscus          1307.00   33.00   52.28    [1]   [1]
+reptiles   Liasis         olivaceus       3323.00   30.00   109.67   [1]   [1]
+reptiles   Lichanura      roseofusca      314.00    32.00   113.04   [1]   [1]
+reptiles   Lichanura      trivirgata      182.00    34.00   10.09    [1]   [1]
+reptiles   Masticodryas   bifossatus      735.00    20.00   31.61    [1]   [1]
+reptiles   Masticophis    flagellum       262.00    35.00   222.70   [1]   [1]
+reptiles   Morelia        spilota         2829.00   33.00   124.46   [1]   [1]
+reptiles   Natrix         maura            23.00    35.00    2.79    [1]   [1]
+reptiles   Natrix         natrix           83.00    35.00   16.15    [1]   [1]
+reptiles   Nerodia        rhombifera      238.00    30.00   22.61    [1]   [1]
+reptiles   Ophisaurus     ventralis        32.00    25.00    1.24    [1]   [1]
+reptiles   Oxyrhopus      trigeminus       98.00    20.00    3.43    [1]   [1]
+reptiles   Pelamis        platurus        116.00    30.00    6.96    [1]   [1]
+reptiles   Philodryas     olfersii        176.00    20.00    6.86    [1]   [1]
+reptiles   Philodryas     patagoniensis   388.00    20.00   19.79    [1]   [1]
+reptiles   Philodryas     serra           135.00    20.00    4.73    [1]   [1]
+reptiles   Phrynosoma     cornutum         35.00    35.00    5.81    [1]   [1]
+reptiles   Phrynosoma     douglassi        28.00    35.00    4.79    [1]   [1]
+reptiles   Phrynosoma     m'calli          16.00    37.00    4.40    [1]   [1]
+reptiles   Physignathus   lesueurii       504.00    37.00   70.56    [1]   [1]
+reptiles   Pitupophis     catenifer       548.00    40.00   75.08    [1]   [1]
+reptiles   Podarcis       hispanica        4.00     35.00    2.11    [1]   [1]
+reptiles   Podarcis       lilfordi         8.00     30.00    1.70    [1]   [1]
+reptiles   Podarcis       muralis          6.00     35.00    2.35    [1]   [1]
+reptiles   Psammodromus   algirus          5.00     35.00    2.63    [1]   [1]
+reptiles   Pseudemys      scripta         305.00    40.00   27.42    [1]   [1]
+
+
+                                                    23
+reptiles   Pseudonaja        nuchalis         214.00    33.00   15.84    [1]   [1]
+reptiles   Ptyodactylus      hasselquistii     9.00     30.00    1.24    [1]   [1]
+reptiles   Python            curtis          2374.00    34.00   65.59    [1]   [1]
+reptiles   Python            molurus         33955.00   34.00   675.20   [1]   [1]
+reptiles   Python            regius           831.00    34.00   28.44    [1]   [1]
+reptiles   Python            reticulatus     14326.00   34.00   486.86   [1]   [1]
+reptiles   Python            sebae           16140.00   34.00   394.28   [1]   [1]
+reptiles   Salvadora         hexalepis        65.00     30.00    6.96    [1]   [1]
+reptiles   Sauromalus        hispidus         574.00    40.00   68.88    [1]   [1]
+reptiles   Sauromalus        obesus           150.00    30.00   10.80    [1]   [1]
+reptiles   Sceloporos        occidentalis     10.00     40.00   81.85    [1]   [1]
+reptiles   Sceloporus        graciosus         5.00     37.00    1.75    [1]   [1]
+reptiles   Sceloporus        olivaceus        24.00     20.00    1.58    [1]   [1]
+reptiles   Sceloporus        undulatus         4.00     35.00    1.35    [1]   [1]
+reptiles   Sceloporus        variabilis       12.00     35.00   21.80    [1]   [1]
+reptiles   Scelotes          gronovii          1.00     33.00    0.25    [1]   [1]
+reptiles   Scincella         lateralis         1.00     30.00    0.31    [1]   [1]
+reptiles   Scinus            mitranus         15.00     35.00    2.19    [1]   [1]
+reptiles   Sibynomorphis     mikanii          11.00     20.00    1.35    [1]   [1]
+reptiles   Spalerosophis     cliffordi        351.00    30.00   47.74    [1]   [1]
+reptiles   Sphaerodactylus   beattyi           0.00     30.00    0.09    [1]   [1]
+reptiles   Sphaerodactylus   cinereus          0.00     27.00    0.04    [1]   [1]
+reptiles   Sphaerodactylus   macrolepis        1.00     30.00    0.13    [1]   [1]
+reptiles   Sphenodon         punctatum        430.00    25.00   13.33    [1]   [1]
+reptiles   Sphenops          sepsoides         7.00     30.00    0.58    [1]   [1]
+reptiles   Storeria          dekayi            7.00     30.00    1.17    [1]   [1]
+reptiles   Tarentola         mauritanica       7.00     35.00    1.20    [1]   [1]
+reptiles   Terrapene         ornata           354.00    30.00    5.27    [1]   [1]
+reptiles   Thamnodyastes     strigatus        55.00     20.00    2.26    [1]   [1]
+reptiles   Thamnophis        butleri          19.00     25.00    1.17    [1]   [1]
+reptiles   Thamnophis        proximus         31.00     30.00    4.65    [1]   [1]
+reptiles   Thamnophis        sirtalis         38.00     30.00    3.60    [1]   [1]
+
+
+                                                        24
+reptiles     Tiliqua          rugosa           509.00    35.00    73.24    [1]   [1]
+reptiles     Tiliqua          scincoides       493.00    30.00    44.37    [1]   [1]
+reptiles     Trachydosaurus   rugosus          461.00    37.00    64.54    [1]   [1]
+reptiles     Trogonophis      weigmanni         5.00     25.00     0.19    [1]   [1]
+reptiles     Uromastyx        microlepis       292.00    40.00    32.54    [1]   [1]
+reptiles     Uta              mearnsi           14.00    37.00     3.50    [1]   [1]
+reptiles     Uta              stansburiana      4.00     40.00    17.58    [1]   [1]
+reptiles     Varanus          albigularis      963.00    35.00    149.27   [1]   [1]
+reptiles     Varanus          bengalensis      3440.00   30.00    175.44   [1]   [1]
+reptiles     Varanus          exanthematicus   3836.00   35.00   6729.42   [1]   [1]
+reptiles     Varanus          giganteus        2502.00   34.70    238.44   [1]   [1]
+reptiles     Varanus          gilleni           28.00    37.00     5.36    [1]   [1]
+reptiles     Varanus          gouldii          1086.00   35.00    97.74    [1]   [1]
+reptiles     Varanus          mertensi         904.00    35.00    70.51    [1]   [1]
+reptiles     Varanus          panoptes         2005.00   20.50    54.94    [1]   [1]
+reptiles     Varanus          varius           4410.00   30.00    220.50   [1]   [1]
+reptiles     Varnus           rosenbergi       1269.00   35.00    167.55   [1]   [1]
+reptiles     Vipera           berus             63.00    25.00     5.67    [1]   [1]
+reptiles     Xantusia         henshawi          4.00     30.00     0.52    [1]   [1]
+reptiles     Xantusia         vigilis           2.00     30.00     0.26    [1]   [1]
+reptiles     Xenodon          guentheri         50.00    20.00     1.75    [1]   [1]
+reptiles     Xenodon          merremii         502.00    20.00    21.59    [1]   [1]
+reptiles     Xenodon          neuwiedii         53.00    20.00     1.96    [1]   [1]
+amphibians   Acris            crepitans         2.00     5.00      0.05    [1]   [1]
+amphibians   Agalychnis       callidryas        6.00     20.00     0.35    [1]   [1]
+amphibians   Ambystoma        gracile           30.00    15.00     0.64    [1]   [1]
+amphibians   Ambystoma        jeffersonianum    9.00     15.00     0.32    [1]   [1]
+amphibians   Ambystoma        macrodactylum     4.00     15.00     0.45    [1]   [1]
+amphibians   Ambystoma        maculatum         16.00    15.00     0.36    [1]   [1]
+amphibians   Ambystoma        opacum            6.00     15.00     0.46    [1]   [1]
+amphibians   Ambystoma        talpoideum        7.00     15.00     0.56    [1]   [1]
+amphibians   Ambystoma        tigrinum          35.00    15.00     1.55    [1]   [1]
+
+
+                                                         25
+amphibians   Amphiuma           means            125.00   18.00   4.88    [1]   [1]
+amphibians   Amphiuma           tridactylum      493.00   25.00   9.86    [1]   [1]
+amphibians   Aneides            ferreus           3.00    25.00   0.21    [1]   [1]
+amphibians   Aneides            flavipunctatus    5.00    15.00   0.12    [1]   [1]
+amphibians   Aneides            hardii            1.00    25.00   0.09    [1]   [1]
+amphibians   Aneides            lugubris          6.00    15.00   0.15    [1]   [1]
+amphibians   Batrachoseps       attenuatus        2.00    20.00   0.09    [1]   [1]
+amphibians   Bolitoglossa       franklini         3.00    15.00   0.06    [1]   [1]
+amphibians   Bolitoglossa       morio             2.00    15.00   0.04    [1]   [1]
+amphibians   Bolitoglossa       occidentalis      1.00    15.00   0.02    [1]   [1]
+amphibians   Bolitoglossa       subpalmata        2.00    15.00   0.05    [1]   [1]
+amphibians   Bombina            orientalis        3.00    20.00   0.15    [1]   [1]
+amphibians   Boulengerula       taitanus          5.00    35.00   0.86    [1]   [1]
+amphibians   Bufo               alvaris          151.00   15.00   11.87   [1]   [1]
+amphibians   Bufo               americanus       27.00    20.00   1.38    [1]   [1]
+amphibians   Bufo               boreas           54.00    25.00   5.58    [1]   [1]
+amphibians   Bufo               calamita          9.00    20.00   0.50    [1]   [1]
+amphibians   Bufo               cognatus         40.00    20.00   4.47    [1]   [1]
+amphibians   Bufo               debilus           1.00    15.00   0.08    [1]   [1]
+amphibians   Bufo               marinus          252.00   22.00   11.09   [1]   [1]
+amphibians   Bufo               terrestris       102.00   30.00   61.25   [1]   [1]
+amphibians   Bufo               woodhousii       65.00    20.00   4.41    [1]   [1]
+amphibians   Ceratophrys        calcarata        56.00    25.00   2.97    [1]   [1]
+amphibians   Chiromantis        petersi          11.00    25.00   0.80    [1]   [1]
+amphibians   Chiropterotriton   bromeliacia       1.00    15.00   0.01    [1]   [1]
+amphibians   Colostethus        inguinalis        2.00    20.00   0.14    [1]   [1]
+amphibians   Colostethus        nubicola          0.00    20.00   0.03    [1]   [1]
+amphibians   Colostethus        trinitatus        1.00    25.00   0.20    [1]   [1]
+amphibians   Conraua            goliath          251.00   25.00   18.86   [1]   [1]
+amphibians   Crinia             parinsignifera    1.00    25.00   0.18    [1]   [1]
+amphibians   Crinia             signifera         1.00    10.00   0.08    [1]   [1]
+amphibians   Cryptobranchus     alleganiensis    514.00   5.00    4.46    [1]   [1]
+
+
+                                                          26
+amphibians   Cyclorana           platycephala      11.00    15.00   0.59   [1]   [1]
+amphibians   Dendrobates         auratus            2.00    25.00   0.16   [1]   [1]
+amphibians   Desmognathus        monticola          5.00    15.00   0.31   [1]   [1]
+amphibians   Desmognathus        ochrophaes         3.00    5.00    0.03   [1]   [1]
+amphibians   Desmognathus        quadramaculatus   23.00    5.00    0.16   [1]   [1]
+amphibians   Dicamptodon         ensatus           101.00   15.00   1.31   [1]   [1]
+amphibians   Discoglossus        pictus            31.00    20.00   1.14   [1]   [1]
+amphibians   Eleutherodactylus   coqui              4.00    20.00   0.18   [1]   [1]
+amphibians   Eleutherodactylus   portoricensis      4.00    15.00   0.26   [1]   [1]
+amphibians   Ensatina            eschscholtzi       5.00    25.00   0.36   [1]   [1]
+amphibians   Eurycea             longicauda         2.00    15.00   0.05   [1]   [1]
+amphibians   Eurycea             multiplicata       1.00    20.00   0.09   [1]   [1]
+amphibians   Eurycea             nana               0.00    25.00   0.01   [1]   [1]
+amphibians   Eurycea             neotenes           0.00    25.00   0.03   [1]   [1]
+amphibians   Eurycea             pterophila         0.00    25.00   0.02   [1]   [1]
+amphibians   Gastrophryne        carolinesis        2.00    20.00   0.10   [1]   [1]
+amphibians   Geotrypetes         seraphini          2.00    20.00   0.07   [1]   [1]
+amphibians   Gyrinophilus        danielsi          14.00    15.00   0.32   [1]   [1]
+amphibians   Gyrinophilus        porphyrictus      15.00    15.00   0.89   [1]   [1]
+amphibians   Hydromantes         sp.                3.00    15.00   0.12   [1]   [1]
+amphibians   Hyla                arenicolor         3.00    20.00   0.32   [1]   [1]
+amphibians   Hyla                chrysoscelis       5.00    20.00   0.71   [1]   [1]
+amphibians   Hyla                cinerea            9.00    22.00   1.51   [1]   [1]
+amphibians   Hyla                crepitans         10.00    25.00   1.15   [1]   [1]
+amphibians   Hyla                crucifer           1.00    20.00   0.15   [1]   [1]
+amphibians   Hyla                gratiosa          14.00    29.00   1.32   [1]   [1]
+amphibians   Hyla                maxima            41.00    25.00   3.93   [1]   [1]
+amphibians   Hyla                regilla            3.00    20.00   0.17   [1]   [1]
+amphibians   Hyla                squirella          2.00    27.00   0.36   [1]   [1]
+amphibians   Hyla                versicolor         9.00    19.00   0.67   [1]   [1]
+amphibians   Hyperolius          marmoratus         1.00    20.00   0.07   [1]   [1]
+amphibians   Hyperolius          parallelus         1.00    20.00   0.08   [1]   [1]
+
+
+                                                            27
+amphibians   Hyperolius        tuberilinguis      1.00    20.00   0.07   [1]   [1]
+amphibians   Hyperolius        viridiflavus       1.00    20.00   0.08   [1]   [1]
+amphibians   Kaloula           pulchra           31.00    20.00   0.80   [1]   [1]
+amphibians   Kassina           senegalensis       3.00    20.00   0.23   [1]   [1]
+amphibians   Kassina           weali              6.00    20.00   0.34   [1]   [1]
+amphibians   Lepidobatrachus   llanensis         89.00    25.00   8.58   [1]   [1]
+amphibians   Leptodactylus     typhonius          5.00    25.00   0.59   [1]   [1]
+amphibians   Microhyla         carolinensis       4.00    15.00   0.23   [1]   [1]
+amphibians   Molga             torosa            18.00    18.50   2.73   [1]   [1]
+amphibians   Necturus          maculosus         102.00   15.00   1.22   [1]   [1]
+amphibians   Notophthalmus     viridescens        1.00    15.00   0.08   [1]   [1]
+amphibians   Occidozyga        martensii          9.00    35.00   1.08   [1]   [1]
+amphibians   Odontophrynus     americanus        15.00    20.00   0.56   [1]   [1]
+amphibians   Osteopilus        septentrionalis    5.00    20.00   0.33   [1]   [1]
+amphibians   Phyllobates       subpunctatus       2.00    15.00   0.11   [1]   [1]
+amphibians   Phyllomedusa      sauvagei          18.00    38.00   6.13   [1]   [1]
+amphibians   Physalaemus       pustulosus         3.00    25.00   0.34   [1]   [1]
+amphibians   Plethodon         cinereus           1.00    20.00   0.05   [1]   [1]
+amphibians   Plethodon         dorsalis           1.00    10.00   0.02   [1]   [1]
+amphibians   Plethodon         glutinosus         4.00    25.00   0.32   [1]   [1]
+amphibians   Plethodon         jordani            4.00    17.50   0.14   [1]   [1]
+amphibians   Plethodon         neomexicanus       2.00    25.00   0.15   [1]   [1]
+amphibians   Plethodon         spp.               3.00    22.00   0.19   [1]   [1]
+amphibians   Pseudacris        nigrita            1.00    25.00   0.16   [1]   [1]
+amphibians   Pseudacris        triseriata         2.00    18.50   0.21   [1]   [1]
+amphibians   Pseudobranchus    striatus           3.00    25.00   0.18   [1]   [1]
+amphibians   Pseudoeurycea     belli             11.00    15.00   0.19   [1]   [1]
+amphibians   Pseudoeurycea     brunnata           3.00    15.00   0.66   [1]   [1]
+amphibians   Pseudoeurycea     cephalica          1.00    15.00   0.04   [1]   [1]
+amphibians   Pseudoeurycea     cochranae          2.00    15.00   0.05   [1]   [1]
+amphibians   Pseudoeurycea     gadovii            3.00    15.00   0.09   [1]   [1]
+amphibians   Pseudoeurycea     goebeli            4.00    5.00    0.04   [1]   [1]
+
+
+                                                          28
+amphibians   Pseudoeurycea   leprosa          2.00    15.00   0.06    [1]   [1]
+amphibians   Pseudoeurycea   rex              2.00    15.00   0.04    [1]   [1]
+amphibians   Pseudoeurycea   smithii          7.00    15.00   0.12    [1]   [1]
+amphibians   Pseudotriton    ruber           10.00    15.00   0.23    [1]   [1]
+amphibians   Pternohyla      fodiens         15.00    20.00   0.48    [1]   [1]
+amphibians   Pyxicephalus    adspersus       562.00   20.00   14.22   [1]   [1]
+amphibians   Rana            arvalis         17.00    30.00   7.69    [1]   [1]
+amphibians   Rana            aspersa         563.00   18.50   31.67   [1]   [1]
+amphibians   Rana            berlandieri     70.00    29.00   7.04    [1]   [1]
+amphibians   Rana            blythi          89.00    25.00   4.37    [1]   [1]
+amphibians   Rana            cancrivora      20.00    35.00   4.10    [1]   [1]
+amphibians   Rana            catesbeiana     621.00   20.00   33.10   [1]   [1]
+amphibians   Rana            chalconota       4.00    25.00   0.39    [1]   [1]
+amphibians   Rana            clamitans       34.00    14.00   1.74    [1]   [1]
+amphibians   Rana            cyanophlyctis    0.00    29.00   0.22    [1]   [1]
+amphibians   Rana            erythraea       19.00    35.00   3.87    [1]   [1]
+amphibians   Rana            esculenta       57.00    15.00   2.52    [1]   [1]
+amphibians   Rana            hexadactyla     52.00    29.00   11.99   [1]   [1]
+amphibians   Rana            magna           34.00    30.00   2.85    [1]   [1]
+amphibians   Rana            muscosa         18.00    15.00   0.61    [1]   [1]
+amphibians   Rana            nicobariensis    3.00    25.00   0.26    [1]   [1]
+amphibians   Rana            palustris       36.00    21.50   3.67    [1]   [1]
+amphibians   Rana            pipiens         53.00    22.00   3.40    [1]   [1]
+amphibians   Rana            ridibunda       48.00    23.00   4.04    [1]   [1]
+amphibians   Rana            sylvatica       13.00    20.00   1.08    [1]   [1]
+amphibians   Rana            temporaria      53.00    22.00   6.10    [1]   [1]
+amphibians   Rana            virgatipes       7.00    25.00   1.02    [1]   [1]
+amphibians   Rhyacotriton    olympicus        3.00    15.00   0.25    [1]   [1]
+amphibians   Salamandra      maculosa        28.00    18.50   3.64    [1]   [1]
+amphibians   Salamandra      salamandra      19.00    15.00   1.55    [1]   [1]
+amphibians   Scaphiopus      couchii         25.00    21.00   1.82    [1]   [1]
+amphibians   Scaphiopus      hammondii       24.00    15.00   2.22    [1]   [1]
+
+
+                                                      29
+amphibians   Scaphiopus       holbrooki         14.00    15.00   1.17    [1]   [1]
+amphibians   Siren            intermedia        75.00    25.00   10.76   [1]   [1]
+amphibians   Siren            lacertina        1182.00   25.00   32.17   [1]   [1]
+amphibians   Smilisca         baudinii          24.00    15.00   1.58    [1]   [1]
+amphibians   Taricha          granulosa         14.00    15.00   1.09    [1]   [1]
+amphibians   Taricha          rivularis         11.00    15.00   0.30    [1]   [1]
+amphibians   Taricha          torosa            20.00    17.00   1.35    [1]   [1]
+amphibians   Telmatobius      culeus           122.00    10.00   1.72    [1]   [1]
+amphibians   Telmatobius      marmoratus        18.00    10.00   0.92    [1]   [1]
+amphibians   Thorius          sp.               0.00     15.00   0.01    [1]   [1]
+amphibians   Typhlonectes     compressicauda   138.00    25.00   11.25   [1]   [1]
+amphibians   Xenopus          laevis            41.00    25.00   3.53    [1]   [1]
+amphibians   Xenopus          mulleri           24.00    17.00   2.51    [1]   [1]
+fishes       Acipenser        transmontanus    950.00    15.00   50.54   [1]   [1]
+fishes       Ameiurus         nebulosus        147.00    20.00   6.89    [1]   [1]
+fishes       Anguilla         anguilla          80.00    25.00   2.91    [1]   [1]
+fishes       Anguilla         australis        700.00    20.00   10.78   [1]   [1]
+fishes       Anguilla         japonica         325.00    30.00   28.67   [1]   [1]
+fishes       Anguilla         rostrata         315.00    15.00   4.63    [1]   [1]
+fishes       Arapaima         gigas            2300.00   28.00   45.08   [1]   [1]
+fishes       Balistes         carolinensis     700.00    17.90   52.43   [1]   [1]
+fishes       Callionymus      lyra             105.00    11.50   4.96    [1]   [1]
+fishes       Catostomus       commersonii      100.00    20.00   6.48    [1]   [1]
+fishes       Chaenocephalus   aceratus         1130.00   10.00   31.90   [1]   [1]
+fishes       Channa           punctata         134.00    31.00   4.69    [1]   [1]
+fishes       Chiloscyllium    plagiosum        880.00    23.00   34.50   [1]   [1]
+fishes       Cirrhinus        cirrhosus        180.00    30.50   15.50   [1]   [1]
+fishes       Clarias          batrachus         96.00    26.00   5.43    [1]   [1]
+fishes       Cyclothone       acclinidens       1.00     3.00    0.02    [1]   [1]
+fishes       Cyprinus         carpio           1960.00   15.00   80.95   [1]   [1]
+fishes       Dasyatis         sabina           859.00    22.50   65.54   [1]   [1]
+fishes       Encheliophis     homei             8.00     30.00   0.45    [1]   [1]
+
+
+                                                         30
+fishes   Erpetoichthys     calabaricus      27.00    27.00    2.21    [1]   [1]
+fishes   Esox              lucius          600.00    10.00   16.80    [1]   [1]
+fishes   Exodon            paradoxus        5.00     25.00    0.29    [1]   [1]
+fishes   Fundulus          parvipinnis      6.00     20.00    0.60    [1]   [1]
+fishes   Gadus             morhua          3030.00   10.00   116.66   [1]   [1]
+fishes   Gambusia          affinis          0.00     30.00    0.07    [1]   [1]
+fishes   Genyagnus         monopterygius   276.00    17.00    3.28    [1]   [1]
+fishes   Gillichthys       mirabilis        5.00     15.00    0.19    [1]   [1]
+fishes   Glossogobius      giuris           23.00    22.00    1.98    [1]   [1]
+fishes   Heteropneustes    fossilis         75.00    26.00    4.88    [1]   [1]
+fishes   Hippoglossoides   platessoides    390.00    3.50     4.64    [1]   [1]
+fishes   Ictalurus         punctatus       825.00    18.00   24.26    [1]   [1]
+fishes   Kuhlia            sandvicensis     56.00    23.00    2.31    [1]   [1]
+fishes   Labeo             rohita           12.00    25.00    3.31    [1]   [1]
+fishes   Lampetra          fluviatilis      64.00    9.50     1.56    [1]   [1]
+fishes   Lampetra          planeri          3.00     15.20    0.12    [1]   [1]
+fishes   Lepomis           gibbosus         45.00    20.00    1.41    [1]   [1]
+fishes   Lepomis           macrochirus     118.00    25.00    8.61    [1]   [1]
+fishes   Leporinus         fasciatus        8.00     30.00    0.85    [1]   [1]
+fishes   Leuciscus         idus            600.00    5.00     8.40    [1]   [1]
+fishes   Limanda           limanda         400.00    5.00     4.20    [1]   [1]
+fishes   Lipophrys         pholis           23.00    16.00    1.93    [1]   [1]
+fishes   Macrognathus      aculeatus        54.00    30.00    3.30    [1]   [1]
+fishes   Melanogrammus     aeglefinus      156.00    10.00    6.55    [1]   [1]
+fishes   Micropterus       salmoides       350.00    30.00   39.81    [1]   [1]
+fishes   Microstomus       kitt            249.00    10.00    5.75    [1]   [1]
+fishes   Monopterus        cuchia          173.00    25.00    3.51    [1]   [1]
+fishes   Mugil             cephalus        259.00    14.50   12.87    [1]   [1]
+fishes   Mugil             curema          140.00    20.00   12.59    [1]   [1]
+fishes   Mystus            cavasius         56.00    29.00    9.64    [1]   [1]
+fishes   Myxine            glutinosa        38.00    15.00    1.85    [1]   [1]
+fishes   Oncorhynchus      mykiss          1200.00   10.00   40.32    [1]   [1]
+
+
+                                                     31
+fishes   Oncorhynchus         nerka            1432.00   15.00   44.11    [1]   [1]
+fishes   Ophiodon             elongatus        9090.00   12.00   229.07   [1]   [1]
+fishes   Oreochromis          aureus           697.00    26.00   32.20    [1]   [1]
+fishes   Oreochromis          niloticus        310.00    26.00   12.37    [1]   [1]
+fishes   Orthodon             microlepidotus   678.00    15.00   37.02    [1]   [1]
+fishes   Petromyzon           marinus           76.00    20.00    6.56    [1]   [1]
+fishes   Platichthys          flesus           494.00    10.00   15.56    [1]   [1]
+fishes   Platichthys          stellatus        1475.00   11.50   33.04    [1]   [1]
+fishes   Pleuronectes         platessa         632.00    10.00   20.79    [1]   [1]
+fishes   Protopterus          annectens        368.00    30.00   24.90    [1]   [1]
+fishes   Pseudopleuronectes   americanus       716.00    10.00   17.04    [1]   [1]
+fishes   Rhinogobiops         nicholsii         4.00     15.00    0.18    [1]   [1]
+fishes   Salmo                salar            227.00    15.00   17.64    [1]   [1]
+fishes   Salmo                trutta           615.00    10.00   24.11    [1]   [1]
+fishes   Salvelinus           alpinus          210.00    15.00   11.76    [1]   [1]
+fishes   Salvelinus           fontinalis       1760.00   10.00   77.62    [1]   [1]
+fishes   Salvelinus           namaycush         83.00    20.10    4.87    [1]   [1]
+fishes   Sander               lucioperca       600.00    10.00   23.94    [1]   [1]
+fishes   Sarotherodon         galilaeus        283.00    26.00   13.87    [1]   [1]
+fishes   Scorpaena            porcus            50.00    20.00    2.31    [1]   [1]
+fishes   Scyliorhinus         canicula         857.00    7.00    16.50    [1]   [1]
+fishes   Scyliorhinus         stellaris        2800.00   19.00    9.80    [1]   [1]
+fishes   Sebastes             diploproa         2.00     20.00    0.30    [1]   [1]
+fishes   Sebastolobus         altivelis        198.00    5.70     0.55    [1]   [1]
+fishes   Seriola              quinqueradiata   989.00    19.20   102.46   [1]   [1]
+fishes   Squalus              acanthias        8970.00   13.00   156.98   [1]   [1]
+fishes   Thymallus            arcticus         283.00    12.00   22.78    [1]   [1]
+fishes   Tilapia              zillii           315.00    26.00   13.01    [1]   [1]
+fishes   Torpedo              marmorata        3300.00   16.00   66.99    [1]   [1]
+fishes   Typhlogobius         californiensis    3.00     15.00    0.03    [1]   [1]
+
+
+
+
+                                                         32
+References, Appendix 1
+
+   1. White, C.R., N.F. Phillips, and R.S. Seymour. 2006. The scaling and temperature dependence of vertebrate metabolism.
+      Biology Letters 2(1): p. 125-127.
+
+   2. McKechnie, A.E. and B.O. Wolf. 2004. The allometry of avian basal metabolic rate: good predictions need good data.
+      Physiological and Biochemical Zoology 77(3): p. 502-521.
+
+   3. Clarke, A. and P. Rothery. 2008. Scaling of body temperature in mammals and birds. Functional Ecology 22(1): p. 58-67.
+
+   4. Crawford, E.C. and R.C. Lasiewski. 1968. Oxygen consumption and respiratory evaporation of the emu and rhea. Condor, p.
+      333-339.
+
+   5. Savage, V.M., et al. 2004. The predominance of quarter power scaling in biology. Functional Ecology 18: p. 257-282.
+
+   6. Hébert, J., et al. 2008. Thermoregulation in pronghorn antelope (Antilocapra americana, Ord) in winter. J. Exp. Biol. 211: p.
+      749-756.
+
+   7. Tacutu, R., et al. 2013. Human Ageing Genomic Resources: Integrated databases and tools for the biology and genetics of
+      ageing. Nucleic Acids Research 41(D1): p. D1027–D1033.
+
+   8. Elgar, M.A. and P.H. Harvey. 1987. Basal metabolic rates in mammals: allometry, phylogeny and ecology. Functional
+      Ecology 1(1): p. 25-36.
+
+   9. Mortola, J.P. and C. Lanthier. 2004. Scaling the amplitudes of the circadian pattern of resting oxygen consumption, body
+      temperature and heart rate in mammals. Comparative Biochemistry and Physiology, Part A 139: p. 83-95.
+
+   10. Maskrey, M. and P.P. Hoppe. 1979. Thermoregulation and oxygen consumption in Kirk's Dik-Dik (Madoqua kirkii) at
+       ambient temperatures of 10-45 oC. Comp Biochem Physiol 62(a): p. 827-830.
+
+   11. Miller, K., M. Rosenmann, and P. Morrison. 1976. Oxygen uptake and temperature regulation of young harbor seals (Phoca
+       vitulina richardi) in water. Comp Biochem Physiol 54(a): p. 105-107.
+
+
+                                                                 33
+12. Hampton, I.F.G., et al. 1971. Heat transfer and body temperature in the Atlantic Bottlenose Dolphin, Tursiops truncatus. Int. J.
+    Biometeor 15(2-4): p. 247-253.
+
+
+
+
+Appendix 2: Data on body mass (BM; g), body temperature (T; oC), and maximum metabolic rate (MMR; ml O2/hr) for birds, mammals,
+
+reptiles, amphibians and fishes. Bird and mammal species noted with asterisks in Column 2 were assumed to have body temperatures of
+
+41.5 and 36.5, respectively (see Methods).
+
+
+                                                                                             M/MMR-
+Class      Genus                 Species              BM           T         MMR               Ref.        Temp.-Ref.
+birds      *Alectura             lathami            1100.00      41.50      5340.00            [1]            [2]
+birds      Anas                  crecca              237.00      41.40      2364.18            [2]            [3]
+birds      Anas                  rubriceps          1026.00      41.40      13934.33           [2]            [3]
+birds      Anser                 indicus            2600.00      41.40      23928.36           [2]            [3]
+birds      Arremonops            conirostris         41.00       42.40       594.63            [2]            [4]
+birds      *Basileuterus         rufifrons           11.00       41.50       211.34            [2]            [4]
+birds      Branta                leucopsis          2100.00      41.30      18197.01           [2]            [3]
+birds      Calidris              canutus             128.00      40.10      1450.75            [2]            [3]
+birds      *Camptostoma          obsoletum            7.00       41.50       171.94            [2]            [4]
+birds      *Capsiempis           flaveola             7.00       41.50       180.90            [2]            [4]
+birds      Catharus              fuscescens          32.00       42.80       811.34            [2]            [5]
+
+                                                                34
+birds   *Chiroxiphia      lanceolata        19.00    41.50    361.79   [2]   [4]
+birds   *Coccothraustes   vespertinus       59.00    41.50   1988.06   [2]   [3]
+birds   Colibri           coruscans          9.00    42.50    383.28   [2]   [3]
+birds   Colibri           thallasinus        6.00    42.50    240.00   [2]   [3]
+birds   Columba           livia             330.00   41.00   5928.36   [2]   [3]
+birds   Columbina         talpacoti         40.00    42.10    512.24   [2]   [4]
+birds   Corvus            cryptoleucus      480.00   41.80   4997.01   [2]   [3]
+birds   Corvus            ossifragus        275.00   42.10   4083.58   [2]   [3]
+birds   Cyanocompsa       cyanoides         28.00    41.60    390.45   [4]   [4]
+birds   *Dendrocincla     fuliginosa        34.00    41.50    573.13   [2]   [4]
+birds   Dendroica         striata           19.00    42.00    211.34   [2]   [5]
+birds   *Elaenia          chiriquensis      22.00    41.50    386.87   [2]   [4]
+birds   Erithacus         rubecula          16.00    40.60    281.19   [2]   [5]
+birds   *Eucometis        penicillata       29.00    41.50    494.33   [2]   [4]
+birds   Euphonia          laniirostris      13.00    41.90    232.84   [4]   [4]
+birds   Falco             sparverius        120.00   40.50   2543.28   [2]   [3]
+birds   Falco             tinnunculus       180.00   40.60   2471.64   [2]   [3]
+birds   Fringilla         coelebs           22.00    40.80    954.63   [2]   [5]
+birds   Fringilla         montifringilla    23.00    40.80    906.27   [2]   [5]
+birds   Gallus            gallus           1075.00   40.10   5730.00   [2]   [6]
+birds   *Habia            fuscicauda        39.00    41.50    478.21   [2]   [4]
+birds   Hirundo           rustica           18.00    41.40    411.94   [2]   [3]
+birds   *Hylophilus       flavipes          12.00    41.50    268.66   [2]   [4]
+birds   Larus             atricilla         299.00   41.10   3402.99   [2]   [3]
+birds   Larus             delawarensis      427.00   41.30   3850.75   [2]   [3]
+birds   Larus             marinus           800.00   41.20   6501.49   [2]   [5]
+birds   Luscinia          luscinia          26.00    41.50    340.30   [2]   [3]
+birds   *Manacus          vitellinus        15.00    41.50    268.66   [2]   [4]
+birds   Melopsittacus     undulatus         35.00    41.50    788.06   [2]   [3]
+birds   Melospiza         melodia           22.00    42.80    277.61   [2]   [5]
+birds   Mimus             gilvus            62.00    42.20    879.40   [4]   [4]
+birds   *Myiobius         atricaudus        12.00    41.50    200.60   [2]   [4]
+
+                                                     35
+birds   *Myiodynastes   maculatus          47.00    41.50    714.63   [2]   [4]
+birds   *Myiozetetes    similis            23.00    41.50    377.91   [2]   [4]
+birds   Myrmeciza       longipes           29.00    41.30    360.00   [4]   [4]
+birds   *Myrmotherula   fulviventris        9.00    41.50    116.42   [2]   [4]
+birds   Numida          meleagris         1520.00   43.30   8892.00   [2]   [7]
+birds   Oenanthe        oenanthe           31.00    41.20    805.97   [2]   [5]
+birds   *Oncostoma      olivaceum           8.00    41.50    84.18    [2]   [4]
+birds   *Oryzoborus     angolensis         12.00    41.50    245.37   [2]   [4]
+birds   Parus           montanus           12.00    42.70    571.34   [2]   [5]
+birds   *Pipra          mentalis           14.00    41.50    297.31   [2]   [4]
+birds   Pluvialis       dominica           140.00   38.30   1604.78   [2]   [5]
+birds   Progne          chalybea           37.00    41.90    542.69   [4]   [4]
+birds   *Pyrrhula       pyrrhula           30.00    41.50   1004.78   [2]   [5]
+birds   *Ramphocaenus   melanurus          10.00    41.50    136.12   [2]   [4]
+birds   Ramphocelus     dimidiatus         26.00    41.60    490.75   [4]   [4]
+birds   Regulus         regulus             3.00    39.50    51.94    [2]   [5]
+birds   *Saltator       striatipectus      39.00    41.50    467.46   [2]   [4]
+birds   *Sclerurus      guatemalensis      37.00    41.50    472.84   [2]   [4]
+birds   *Spinus         spinus             13.00    41.50    533.73   [2]   [5]
+birds   Sporophila      americana          10.00    41.40    245.37   [4]   [4]
+birds   *Sporophila     nigricollis         9.00    41.50    263.28   [2]   [4]
+birds   Sturnus         roseus             72.00    41.50   1468.66   [2]   [3]
+birds   Sturnus         vulgaris           84.00    41.50   1808.96   [2]   [3]
+birds   Tachycineta     albilinea          13.00    42.10    211.34   [4]   [4]
+birds   *Thamnophilus   doliatus           28.00    41.50    376.12   [2]   [4]
+birds   Thraupis        episcopus          30.00    41.30    437.01   [4]   [4]
+birds   *Thraupis       palmarum           31.00    41.50    385.07   [2]   [4]
+birds   Thryothorus     fasciatoventris    25.00    42.60    311.64   [2]   [4]
+birds   Thryothorus     leucotis           20.00    42.70    372.54   [4]   [4]
+birds   Thryothorus     rutilus            15.00    42.60    236.42   [2]   [4]
+birds   *Todirostrum    cinereum            7.00    41.50    130.75   [2]   [4]
+birds   *Tolmomyias     assimilis          15.00    41.50    250.75   [2]   [4]
+
+                                                    36
+ birds    Troglodytes         aedon             14.00     42.00     317.01     [4]    [4]
+ birds    Turdus              grayi             72.00     42.10     911.64     [4]    [4]
+ birds    Tyrannulus          elatus             7.00     42.20     146.87     [2]    [4]
+ birds    Tyrannus            melancholicus     40.00     42.20     472.84     [2]    [4]
+ birds    Vermivora           peregrina         11.00     42.30     395.82     [2]    [5]
+ birds    Vireo               flavoviridis      18.00     41.90     311.64     [4]    [4]
+ birds    Xenops              minutus           11.00     41.50     252.54     [4]    [4]
+mammals   Alopex              lagopus          4400.00    38.60    57340.80    [2]    [8]
+mammals   Ammospermophilus    leucurus          103.00    37.50     863.83     [2]    [8]
+mammals   Antilocapra         americanus      32000.00    38.50   576000.00    [8]    [9]
+mammals   Apodemus            agrarius          23.00     36.50     274.06     [2]    [8]
+mammals   Apodemus            flavicollis       35.00     36.70     539.73     [2]    [8]
+mammals   Baiomys             taylori            7.00     36.00     113.04     [2]    [8]
+mammals   Bettongia           penicillata      1100.00    37.20    11664.00    [2]    [8]
+mammals   Bos                 indicus         207000.00   38.40   357480.00    [2]    [8]
+mammals   Bos                 taurus          475250.00   38.40   1454265.00   [2]    [8]
+mammals   Callospermophilus   lateralis         134.00    36.30    1089.00     [2]    [8]
+mammals   Canis               latrans         12400.00    37.00   136998.00    [2]    [8]
+mammals   Canis               lupus           27550.00    38.40   258624.00    [2]    [8]
+mammals   Capra               aegagrus        18900.00    39.50    60102.00    [2]    [8]
+mammals   Capra               hircus          21150.00    39.50    65880.00    [2]    [8]
+mammals   Cavia               porcellus         879.00    39.00    3264.61     [2]    [8]
+mammals   Chaetodipus         fallax            20.00     32.60     218.40     [2]    [8]
+mammals   Chaetodipus         penicillatus      20.00     35.20     197.66     [2]    [8]
+mammals   Connochaetes        taurinus        98000.00    38.00   261360.00    [8]   [10]
+mammals   Dasyprocta          cristata         3720.00    38.40    20503.15    [2]    [8]
+mammals   Dipodomys           merriami          35.00     37.00     287.12     [2]    [8]
+mammals   Dipodomys           ordii             40.00     34.60     319.71     [2]    [8]
+mammals   Dipodomys           panamintinus      73.00     36.90     525.00     [2]    [8]
+mammals   Dipodomys           simulans          57.00     36.40     394.62     [2]    [8]
+mammals   Dromiciops          gliroides         25.00     36.00     294.26     [8]   [11]
+mammals   Equus               caballus        446250.00   37.40   3646755.00   [8]   [12]
+
+                                                          37
+mammals   *Gazella          granti             11200.00    36.50   36000.00    [2]    [8]
+mammals   Genetta           tigrina             1458.00    38.50    9288.00    [8]   [13]
+mammals   *Helogale         parvula              583.00    36.50    4464.00    [2]    [8]
+mammals   Heteromys         desmarestianus       83.00     33.80     516.00    [2]    [8]
+mammals   Homo              sapiens            68922.00    36.80   253782.00   [8]   [12]
+mammals   Hydrochaeris      hydrochaeris       48300.00    37.10   71638.56    [2]    [8]
+mammals   Ictidomys         tridecemlineatus     189.00    35.70     887.80    [2]    [8]
+mammals   *Kobus            defassa            114000.00   36.50   323280.00   [2]    [8]
+mammals   *Lemmiscus        curtatus             19.00     36.50     173.00    [2]    [8]
+mammals   Liomys            salvini              53.00     37.00     309.00    [2]    [8]
+mammals   Macropus          rufus              28500.00    36.80   304380.00   [2]    [8]
+mammals   Madoqua           kirkii              4354.00    39.00   14220.00    [8]   [14]
+mammals   Meriones          unguiculatus         68.00     38.20     649.20    [2]    [8]
+mammals   Mesocricetus      auratus              103.00    38.10     565.47    [2]    [8]
+mammals   Microdipodops     megacephalus         14.00     32.80     178.20    [2]    [8]
+mammals   Microtus          arvalis              23.00     37.00     413.40    [2]    [8]
+mammals   Microtus          montanus             38.00     35.30     369.20    [2]    [8]
+mammals   Microtus          oeconomus            38.00     38.40     428.88    [2]    [8]
+mammals   *Mungos           mungo               1151.00    36.50    8399.99    [2]    [8]
+mammals   Mus               domesticus           22.00     36.70     249.40    [2]    [8]
+mammals   Mustela           erminea              42.00     39.60     749.00    [2]    [8]
+mammals   Mustela           nivalis              92.00     39.40    1492.80    [2]    [8]
+mammals   Mustela           vison                686.00    39.00    5642.00    [2]    [8]
+mammals   *Myodes           glareolus            23.00     36.50     318.60    [2]    [8]
+mammals   *Neotragus        moschatus           3500.00    36.50   20232.00    [2]    [8]
+mammals   Notomys           alexis               33.00     38.00     252.00    [2]    [8]
+mammals   Octodon           degus                140.00    37.60     549.60    [2]    [8]
+mammals   Oryctolagus       cuniculus           3500.00    39.00    7518.00    [2]    [8]
+mammals   Otospermophilus   beecheyi             717.00    37.60    4830.80    [2]    [8]
+mammals   Ovis              aries              22650.00    39.40   63000.00    [2]    [8]
+mammals   Panthera          leo                30000.00    37.90   108000.00   [2]    [8]
+mammals   Pedetes           capensis            3000.00    35.90   17460.00    [2]    [8]
+
+                                                           38
+mammals     Perognathus     parvus               21.00     35.30     236.40     [2]    [8]
+mammals     Peromyscus      leucopus             28.00     36.70     294.30     [2]    [8]
+mammals     Peromyscus      maniculatus          23.00     36.60     263.30     [2]    [8]
+mammals     Phoca           vitulina           25000.00    37.80   49200.00     [8]   [15]
+mammals     Phyllostomus    hastatus             101.00    34.70    2939.10     [2]    [8]
+mammals     Rattus          norvegicus           205.00    37.20    1188.00     [2]    [8]
+mammals     Rattus          rattus               139.00    37.20     905.87     [2]    [8]
+mammals     Sus             scrofa             18500.00    38.60   103680.00    [8]   [10]
+mammals     Tamias          merriami             75.00     37.00     444.75     [2]    [8]
+mammals     Tamias          minimus              31.00     37.00     421.00     [2]    [8]
+mammals     Tamias          striatus             90.00     38.20    1288.80     [2]    [8]
+mammals     Taurotragus     oryx               217000.00   39.10   471600.00    [2]    [8]
+mammals     Trichosurus     vulpecula           1850.00    36.00    7714.50     [2]   [16]
+mammals     Tursiops        truncatus          192000.00   37.30   338803.00    [8]   [17]
+mammals     Urocitellus     beldingi             312.00    35.50    1732.80     [2]    [8]
+mammals     Vulpes          vulpes              4610.00    38.70   50364.00     [2]    [8]
+ reptiles   Alligator       mississippiensis    2620.00    30.00     480.00    [18]   [18]
+ reptiles   Amblyrhynchus    cristatus           489.00    30.00     298.29    [19]   [19]
+ reptiles   Anarbylus        switaki              9.00     25.00      3.58     [20]   [20]
+ reptiles   Chalcides       ocellatus            19.00     33.00     34.05     [21]   [21]
+ reptiles   Chelydra        serpentina          3473.00    30.00    1701.77    [19]   [19]
+ reptiles   Cnemidophorus   murinus              55.00     40.00     89.98     [19]   [19]
+ reptiles   Cnemidophorus   tigris               18.00     30.00     16.20     [19]   [19]
+ reptiles   Coleonyx        variegatus            4.00     25.00      2.10     [22]   [22]
+ reptiles   Coluber         constrictor          262.00    35.00     267.24    [19]   [19]
+ reptiles   Crocodylus      porosus             1003.00    32.00     411.60    [23]   [23]
+ reptiles   Crotalus        viridis              301.00    35.00     156.52    [19]   [19]
+ reptiles   Cyclodina       macgregori           20.00     25.00      2.10     [24]   [24]
+ reptiles   Cyclura         nubila              1254.00    38.00    1014.00    [25]   [25]
+ reptiles   Diplodactylus    galeatus             4.00     20.00      1.62     [24]   [24]
+ reptiles   Diplodactylus   intermedius           5.00     20.00      2.28     [24]   [24]
+ reptiles   Dipsosaurus     dorsalis             35.00     30.00     31.33     [19]   [19]
+
+                                                           39
+reptiles   Egernia         cunninghami       257.00   30.00   128.50   [19]   [19]
+reptiles   Elgaria          multicarinatus   24.00    30.00   13.20    [19]   [19]
+reptiles   Eumeces         skiltonianus       5.00    25.00    3.36    [22]   [22]
+reptiles   Heloderma       suspectum         464.00   25.00   275.56   [26]   [26]
+reptiles   Heloderma       horridum          803.00   31.20   811.20   [24]   [24]
+reptiles   Hoplodactylus   maculatus          6.00    25.00    1.50    [24]   [24]
+reptiles   Iguana          iguana            795.00   30.00   365.70   [19]   [19]
+reptiles   Intellagama     lesueurii         549.00   30.00   252.54   [19]   [19]
+reptiles   Lacerta         viridis           10.00    30.00   14.90    [19]   [19]
+reptiles   Masticophis     flagellum         262.00   35.00   267.24   [19]   [19]
+reptiles   Moloch          horridus          28.00    35.00   27.42    [24]   [24]
+reptiles   Naultinus       manukanus          7.00    25.00    1.62    [24]   [24]
+reptiles   Nephrurus        levis            13.00    20.00    3.40    [24]   [24]
+reptiles   Nephrurus       asper             25.00    20.00    7.83    [24]   [24]
+reptiles   Oligosoma       polychroma         3.00    25.00    2.24    [24]   [24]
+reptiles   Pachydactylus    bibroni          15.00    25.00    7.87    [24]   [24]
+reptiles   Phelsuma        madagascarensis   24.00    25.00   11.35    [24]   [24]
+reptiles   Phrynosoma      douglassia         5.00    35.00    4.95    [24]   [24]
+reptiles   Pituophis       catenifer         548.00   30.00   257.56   [19]   [19]
+reptiles   Pogona          barbata           239.00   30.00   133.84   [19]   [19]
+reptiles   Rhoptropus       bradfieldi        5.00    25.00    2.00    [24]   [24]
+reptiles   Sauromalus      hispidus          574.00   30.00   258.30   [19]   [19]
+reptiles   Sceloporus       occidentalis     13.00    30.00   17.29    [19]   [19]
+reptiles   Spalerosophis    diadema          386.00   30.00   146.68   [19]   [19]
+reptiles   Sphenodon       punctatus         520.00   30.00   83.20    [19]   [19]
+reptiles   Teratoscincus   przewalski        11.00    25.00    5.80    [24]   [24]
+reptiles   Terrapene       ornata            354.00   30.00   127.44   [19]   [19]
+reptiles   Thamnophis      sirtalis           2.00    30.00    3.15    [27]   [27]
+reptiles   Tiliqua         scincoides        493.00   30.00   118.32   [19]   [19]
+reptiles   Tiliqua          rugosus          421.00   30.00   193.66   [19]   [19]
+reptiles   Trachemys       scripta           305.00   30.00   195.20   [19]   [19]
+reptiles   Varanus         gouldii           674.00   30.00   384.18   [19]   [19]
+
+                                                      40
+ reptiles    Varanus        spp.              714.00   30.00    264.18   [19]   [19]
+ reptiles    Varanus        caudolineatus     15.00    35.00    94.00    [28]   [28]
+ reptiles    Varanus        brevicauda        17.00    35.00    56.40    [28]   [28]
+ reptiles    Varanus        gilleni            8.00    35.00    43.50    [28]   [28]
+ reptiles    Varanus        eremius           40.00    35.00    91.90    [28]   [28]
+ reptiles    Varanus        acanthurus        74.00    35.00    170.00   [28]   [28]
+ reptiles    Varanus        tristis           103.00   35.00    310.00   [28]   [28]
+ reptiles    Varanus        gouldii           402.00   35.00    459.00   [28]   [28]
+ reptiles    Varanus        rosenbergi       1503.00   35.00   1860.00   [28]   [28]
+ reptiles    Varanus        panoptes         2240.00   35.00   2364.00   [28]   [28]
+amphibians   Agalychnis     callidryas         6.00    20.00     2.99    [29]   [29]
+amphibians   Ambystoma      gracile           22.00    15.00     2.02    [29]   [29]
+amphibians   Ambystoma      jeffersonianum     5.00    15.00     0.41    [29]   [29]
+amphibians   Ambystoma      laterale           4.00    21.00     1.82    [29]   [29]
+amphibians   Ambystoma      macrodactylum      2.00    15.00     0.29    [29]   [29]
+amphibians   Ambystoma      tigrinum          38.00    15.00     2.78    [29]   [29]
+amphibians   Amphiuma       means             125.00   18.00    14.75    [29]   [29]
+amphibians   Amphiuma       tridactylum       493.00   25.00    31.06    [29]   [29]
+amphibians   Aneides        lugubris           5.00    23.00     3.78    [29]   [29]
+amphibians   Batrachoseps   attenuatus         1.00    23.00     0.49    [29]   [29]
+amphibians   Bolitoglossa   occidentalis       1.00    15.00     0.11    [29]   [29]
+amphibians   Bolitoglossa   rostrata           3.00    15.00     0.26    [29]   [29]
+amphibians   Bolitoglossa   subpalmata         2.00    13.00     0.41    [29]   [29]
+amphibians   Bombina        orientalis         3.00    20.00     1.23    [29]   [29]
+amphibians   Bufo           alvarius          174.00   26.00    231.86   [29]   [29]
+amphibians   Bufo           americanus        30.00    20.00    33.39    [29]   [29]
+amphibians   Bufo           boreas            25.00    26.00    33.34    [29]   [29]
+amphibians   Bufo           halophilus        58.00    20.00    43.87    [29]   [29]
+amphibians   Bufo           calamita           9.00    20.00     6.78    [29]   [29]
+amphibians   Bufo           cognatus          40.00    20.00    46.33    [29]   [29]
+amphibians   Bufo           marinus           266.00   25.00    379.70   [29]   [29]
+amphibians   Bufo           retiformis        10.00    26.00    19.62    [29]   [29]
+
+                                                       41
+amphibians   Bufo                woodhousii        71.00    20.00   90.17   [29]   [29]
+amphibians   Bufo                boreas            47.00    20.00   31.27   [29]   [29]
+amphibians   Colostethus         inguinalis         2.00    20.00   1.13    [29]   [29]
+amphibians   Colostethus         nubicola           0.00    20.00   0.14    [29]   [29]
+amphibians   Dendrobates         auratus            2.00    25.00   2.04    [29]   [29]
+amphibians   Desmognathus        ochrophaeus        2.00    21.00   0.47    [29]   [29]
+amphibians   Desmognathus        quadramaculatus   28.00    21.00   2.16    [29]   [29]
+amphibians   Discoglossus        pictus            31.00    20.00   8.17    [29]   [29]
+amphibians   Eleutherodactylus   coqui              5.00    20.00   1.38    [29]   [29]
+amphibians   Ensatina            eschscholtzi       2.00    23.00   0.78    [29]   [29]
+amphibians   Eurycea             longicauda         1.00    15.00   0.28    [29]   [29]
+amphibians   Gastrophryne        carolinensis       2.00    20.00   1.55    [29]   [29]
+amphibians   Geotrypetes         seraphani          2.00    20.00   0.31    [29]   [29]
+amphibians   Gyrinophilus        porphyriticus      7.00    15.00   0.71    [29]   [29]
+amphibians   Hydromantes         platycephalus      2.00    15.00   0.39    [29]   [29]
+amphibians   Hyla                arenicolor         3.00    20.00   2.84    [29]   [29]
+amphibians   Hyla                cadaverina         3.00    23.00   3.88    [29]   [29]
+amphibians   Hyla                chrysoscelis       5.00    20.00   5.38    [29]   [29]
+amphibians   Hyla                cinerea           10.00    21.00   7.51    [30]   [30]
+amphibians   Hyla                crucifer           1.00    20.00   1.36    [29]   [29]
+amphibians   Hyla                gratiosa          14.00    29.00   17.25   [29]   [29]
+amphibians   Hyla                regilla            4.00    23.00   4.18    [29]   [29]
+amphibians   Hyla                squiirella         2.00    28.00   3.94    [29]   [29]
+amphibians   Hyla                versicolor         9.00    19.30   9.33    [29]   [29]
+amphibians   Hyperolius          viridiflavus       1.00    20.00   0.66    [29]   [29]
+amphibians   Kaloula             pulchra           31.00    20.00   21.37   [29]   [29]
+amphibians   Necturus            maculosus         102.00   15.00   3.16    [29]   [29]
+amphibians   Notophthalmus       viridescens        1.00    15.00   0.22    [29]   [29]
+amphibians   Odontophrynus       americanus        15.00    20.00   8.79    [29]   [29]
+amphibians   Osteopilus          septentrionalis   16.00    21.00   15.16   [30]   [30]
+amphibians   Physalaermus        pustulosus         2.00    25.00   3.35    [29]   [29]
+amphibians   Plethodon           glutinosus         4.00    22.00   0.64    [29]   [29]
+
+                                                            42
+amphibians   Plethodon          jordani          4.00    27.00     1.89    [29]   [29]
+amphibians   Plethodon          yonahlossee      5.00    22.00     0.76    [29]   [29]
+amphibians   Pseudacris         crucifer         1.00    21.00     1.01    [30]   [30]
+amphibians   Pseudacris         regilla          4.00    21.00     4.94    [30]   [30]
+amphibians   Pseudoeurycea      belli           15.00    15.00     0.77    [29]   [29]
+amphibians   Pseudoeurycea      gadovii          2.00    15.00     0.25    [29]   [29]
+amphibians   Pseudoeurycea      smithii          5.00    15.00     0.46    [29]   [29]
+amphibians   Pseudoeurycea      unguidentis      3.00    15.00     0.34    [29]   [29]
+amphibians   Pseudotriton       ruber           11.00    15.00     1.02    [29]   [29]
+amphibians   Pternohyla         fodiens         15.00    20.00     5.99    [29]   [29]
+amphibians   Pyxicephalus       adspersus       400.00   20.00    343.88   [29]   [29]
+amphibians   Rana               catesbeiana     403.00   20.00    87.76    [29]   [29]
+amphibians   Rana               clamitans       50.00    20.00    16.85    [29]   [29]
+amphibians   Rana               palustris       20.00    20.00    10.58    [29]   [29]
+amphibians   Rana               pipiens         35.00    25.00    25.37    [29]   [29]
+amphibians   Rana               sylvatica       13.00    20.00     9.46    [29]   [29]
+amphibians   Salamandra         salamandra       8.00    15.00     1.05    [29]   [29]
+amphibians   Scaphiopus         couchii         21.00    25.00    40.87    [29]   [29]
+amphibians   Scaphiopus         hammondi        11.00    15.00     4.32    [29]   [29]
+amphibians   Semnodactylus      senegalensis     3.00    20.00     2.48    [29]   [29]
+amphibians   Semnodactylus      weali            6.00    20.00     4.12    [29]   [29]
+amphibians   Taricha            torosa          11.00    15.00     1.48    [29]   [29]
+amphibians   Xenopus            laevis          36.00    25.00    48.41    [29]   [29]
+  fishes     Coregonus          clupeaformis    364.00   12.00    112.84   [31]   [31]
+  fishes     Ctenopharyngodon   idellus         316.00   25.00    69.85    [32]   [32]
+  fishes     Danio              rerio            1.00    24.00     0.43    [33]   [33]
+  fishes     Esox               lucius         1291.00   15.00    136.12   [34]   [34]
+  fishes     Gadus              morhua         1420.00   5.00     159.22   [35]   [35]
+  fishes     Gasterosteus       aculeatus        3.00    13.50     5.73    [36]   [36]
+  fishes     Isurus             oxyrinchus     4900.00   19.50   1853.73   [37]   [37]
+  fishes     Labeo               erythrurus      2.00    25.00     1.21    [38]   [38]
+  fishes     Lepomis            macrochirus     128.00   22.00    54.99    [39]   [39]
+
+                                                         43
+fishes    Leporinus            fasciatus            4.00      25.00         1.38           [38]           [38]
+fishes    Menidia             menidia               1.00      28.00         0.90           [40]           [40]
+fishes    Micropterus         salmoides            150.00     25.00        34.03           [41]           [41]
+fishes    Negaprion           brevirostris        1050.00     22.00        225.67          [42]           [42]
+fishes    Notothenia          neglecta             190.00     0.50         54.81           [43]           [43]
+fishes    Oncorhynchus        kisutch             2300.00     9.00         847.16          [44]           [44]
+fishes    Oncorhynchus        mykiss              1200.00     9.80         367.88          [45]           [45]
+fishes    Oncorhynchus        nerka               2690.00     18.00       1701.49          [44]           [44]
+fishes    Oncorhynchus        tshawytscha          370.00     9.50         121.43          [46]           [46]
+fishes    Oreochromis         mossambicus          76.00      26.00        53.55           [47]           [47]
+fishes    Platichthys         flesus               395.00     15.00        59.37           [48]           [48]
+fishes    Pomoxis             annularis            91.00      25.00        24.18           [49]           [49]
+fishes    Scolopsis            bilineata           97.00      28.00        31.16           [50]           [50]
+fishes    Scophthalmus        maximus              450.00     18.00        68.60           [51]           [51]
+fishes    Scyliorhinus         stellaris          2600.00     18.30        297.96          [52]           [52]
+fishes    Triakis             semifasciata        1920.00     16.00        234.63          [53]           [53]
+
+
+References, Appendix 2
+
+1. Seymour, R.S., S. Runciman, and R.V. Baudinette. 2008. Development of maximum metabolic rate and pulmonary diffusing
+   capacity in the superprecocial Australian Brush Turkey Alectura lathami: An allometric and morphometric study. Comparative
+   Biochemistry and Physiology, Part A 150: p. 169-175.
+
+2. Clarke, A. and P. Rothery. 2008 Scaling of body temperature in mammals and birds. Functional Ecology 22(1): p. 58-67.
+
+3. Hedenstrom, A. 2008. Power and metabolic scope of bird flight: a phylogenetic analysis of biomechanical predictions. J Comp
+   Physiol A 194: p. 685-691.
+
+4. Wiersma, P., et al. 2007. Tropical birds have a slow pace of life. PNAS 104(22): p. 9340-9345.
+
+5. Nudds, R.L. and D.M. Bryant. 2000. The energetic cost of short flight in birds. J Exp Biol 203: p. 1561-1572.
+
+
+                                                             44
+6. Hammond, K.A., et al. 2000. The mechanistic basis of aerobic performance variation in red junglefowl. J. Exp. Biol. 203: p.
+   2053-2064.
+
+7. Ellerby, D.J., et al. 2003. Measurement of maximum oxygen consumption in guinea fowl Numida meleagris indicates
+   that birds and mammals display a similar diversity of aerobic scopes during running. Physiol. Biochem. Zool.76: p. 695–703.
+
+8. Dlugosz, E.M., et al. 2013. Phylogenetic analysis of mammalian maximal oxygen consumption during exercise. J Exp Biol
+   216: p. 4712-4721.
+
+9. Hébert, J., et al. 2008. Thermoregulation in pronghorn antelope (Antilocapra americana, Ord) in winter. J. Exp. Biol. 211: p.
+   749-756.
+
+10. Tacutu, R., et al. 2013. Human Ageing Genomic Resources: Integrated databases and tools for the biology and genetics of
+    ageing. Nucleic Acids Research 41(D1): p. D1027–D1033.
+
+11. Nespolo, R.F., et al. 2010. Bioenergetics of torpor in the Microbiotherid marsupial, Monito del Monte (Dromiciops gliroides):
+    the role of temperature and food availability. J Comp Physiol B 180: p. 767-783.
+
+12. Mortola, J.P. and C. Lanthier. 2004. Scaling the amplitudes of the circadian pattern of resting oxygen consumption, body
+    temperature and heart rate in mammals. Comparative Biochemistry and Physiology, Part A 139: p. 83-95.
+
+13. Hennemann, W.W.I. and M.J. Konecny. 1980. Oxygen consumption in large spotted genets, Genetta tigrina. Journal of
+    Mammalogy 61(4): p. 747-750.
+
+14. Maskrey, M. and P.P. Hoppe. 1979. Thermoregulation and oxygen consumption in Kirk's Dik-Dik (Madoqua kirkii) at ambient
+    temperatures of 10-45 oC. Comp Biochem Physiol 62(a): p. 827-830.
+
+15. Miller, K., M. Rosenmann, and P. Morrison. 1976. Oxygen uptake and temperature regulation of young harbor seals (Phoca
+    vitulina richardi) in water. Comp Biochem Physiol 54(a): p. 105-107.
+
+16. Baudinette RV, Seymour RS, and Orbach J. 1978. Cardiovascular responses to exercise in the brush-tailed possum. J Comp
+    Physiol B 124: p. 143-147.
+
+
+                                                              45
+17. Hampton, I.F.G., et al. 1971. Heat transfer and body temperature in the Atlantic Bottlenose Dolphin, Tursiops truncatus. Int. J.
+    Biometeor. 15(2-4): p. 247-253.
+
+18. Munns, S.L., et al. 2005. Terrestrial locomotion does not constrain venous return in the American alligator, Alligator
+    mississippiensis. J. Exp. Biol. 208: p. 3331-3339.
+
+19. Bennett, A. F. 1982. The energetics of reptilian activity, in Biology of the Reptilia, C. Gans and W.R. Dawson, Editors.
+    Academic: New York. p. 155-199.
+
+20. Putnam, R.W. and R.W. Murphy. 1982. Low metabolic rate in a nocturnal desert lizard Anarbylus switaki murphy (Sauria :
+    Gekkonidae). Comp Biochem Physiol 71(a): p. 119-123.
+
+21. Pough, F.H. and R.M. Andrews. 1984. Individual and sibling-group variation in metabolism of lizards: The aerobic capacity
+    model for the origin of endothermy. Comp Biochem Physiol 79a(3): p. 415-419.
+
+22. Farley, C.T. and M. Emshwiller. 1996. Efficiency of uphill locomotion in nocturnal and diurnal lizards. J. Exp. Biol. 199: p.
+    577-592.
+
+23. Owerkowicz, T. and R.V. Baudinette. 2008. Exercise training enhances aerobic capacity in juvenile estuarine crocodiles
+    (Crocodylus porosus). Comp Biochem Physiol A 150: p. 211-216.
+
+24. Hare, K.M., et al. 2007. Low cost of locomotion in lizards that are active at low temperatures. Physiological and Biochemical
+    Zoology 80(1): p. 46-58.
+
+25. Conley, K.L., et al. 1995. Heart mitochondrial properties and aerobic capacity are similarly related in a mammal and a reptile.
+    J. Exp. Biol. 198: p. 739-746.
+
+26. John-Alder, H.B., C.H. Lowe, and A.F. Bennett. 1983. Thermal dependence of locomotory energetics and aerobic capacity of
+    the gila monster (Heloderma suspectum). J Comp Physiol 151: p. 119-126.
+
+27. Garland, T.J. and A.F. Bennett. 1990. Quantitative genetics of maximal oxygen consumption in a garter snake. American
+    Journal of Physiology 259: p. R986-R992.
+
+
+                                                               46
+28. Thompson, G.G. and P.C. Withers. 1997. Standard and maximal metabolic rates of Goannas (Squamata: Varanidae).
+    Physiological Zoology 70(3): p. 307-323.
+
+29. Gatten, R.E.J., K. Miller, and R. Full. 1992. Energetics at rest and during locomotion, in Environmental Physiology of the
+    Amphibians, M.E. Feder and W.W. Burggren, Editors. University of Chicago Press: Chicago. p. 314–377.
+
+30. Walton, B.M. 1993. Physiology and phylogeny: The evolution of locomotor energetics in hylid frogs. The American Naturalist
+    141(1): p. 26-50.
+
+31. Bernatchez, L. and J.J. Dodson. 1985. Influence of temperature and current speed on the swimming capacity of lake whitefish
+    (Coregonus clupeaformis) and cisco (C. artedii). Can. J . Fish. Aquat. Sci. 42: p. 1522-1529.
+
+32. Zhang, Y., et al. 2014. Intraspecific mass scaling of metabolic rates in grass carp (Ctenopharyngodon idellus). J Comp Physiol
+    B 184: p. 347-354.
+
+33. Lucas, M.C. and I.G. Priede. 1992. Utilization of metabolic scope in relation to feeding and activity by individual and grouped
+    zebrafish, Brachydanio rerio (Hamilton-Buchanan). Journal of Fish Biology 41: p. 175-190.
+
+34. Armstrong, J.D., I.G. Priede, and M.C. Lucas. 1992. The link between respiratory capacity and changing metabolic demands
+    during growth of northern pike, Esox lucius L. Journal of Fish Biology 41(Supplement B): p. 65-75.
+
+35. Reidy, S.P., S.R. Kerr, and J.A. Nelson. 2000. Aerobic and anaerobic swimming performance of individual atlantic cod. J.
+    Exp. Biol. 203: p. 347-357.
+
+36. Lester, R.J.G. 1971.The influence of Schistocephalus plerocercoids on the respiration of Gasterosteus and a possible resulting
+    effect on the behavior of the fish. Canadian Journal of Zoology 49: p. 361-366.
+
+37. Sepulveda, C.A., J.B. Graham, and D. Bernal. 2007. Aerobic metabolic rates of swimming juvenile mako sharks, Isurus
+    oxyrinchus. Mar Biol 152: p. 1087-1094.
+
+38. Beamish, F.W.H. 1981. Swimming performance and metabolic rate of three tropical fishes in relation to temperature.
+    Hydrobiologia 83: p. 245-254.
+
+
+                                                              47
+39. Kendall, J.L., et al. 2007. Mechanical and energetic factors underlying gait transitions in bluegill sunfish (Lepomis
+    macrochirus). J. Exp. Biol. 210: p. 4265-4271.
+
+40. Arnott, S.A., S. Chiba, and D.O. Conover. 2006. Evolution of intrinsic growth rate: Metabolic costs drive trade-offs between
+    growth and swimming performance in Menidia menidia. Evolution 60(6): p. 1269-1278.
+
+41. Beamish, F.W.H. 1970. Oxygen consumption of largemouth bass, Micropterus salmoides, in relation to swimming speed and
+    temperature. Canadian Journal of Zoology 48(6): p. 1221-1228.
+
+
+
+42. Bushnell, P.G., P.L. Lutz, and S.H. Gruber. 1989. The metabolic rate of an active, tropical elasmobranch, the lemon shark
+    (Negaprion brevirostris). J. Exp. Biol. 48: p. 279-283.
+
+43. Johnston, I.A., A. Clarke, and P. Ward. 1991. Temperature and metabolic rate in sedentary fish from the Antarctic, North Sea
+    and Indo-West Pacific Ocean. Marine Biology 109: p. 191-195.
+
+44. Lee, C.G., et al. 2003. The effect of temperature on swimming performance and oxygen consumption in adult sockeye
+    (Oncorhynchus nerka) and coho (O. kisutch) salmon stocks. J. Exp. Biol. 206: p. 3239-3251.
+
+45. Kiceniuk, J.W. and D.R. Jones. 1977. The oxygen transport system in trout (Salmo gairdneri) during sustained exercise. J.
+    Exp. Biol. 69: p. 247-260.
+
+46. Clark TD, et al. 2008. Circulatory limits to oxygen supply during an acute temperature increase in the Chinook salmon
+    (Oncorhynchus tshawytscha). Am J Physiol 295: p. R1631–R1639.
+
+47. McKenzie, D.J., et al. 2003. Effects of growth hormone transgenesis on metabolic rate, exercise performance and hypoxia
+    tolerance in tilapia hybrids. Journal of Fish Biology 63: p. 398-409.
+
+48. Duthie, G.G. 1982. The respiratory metabolism of temperature-adapted flatfish at rest and during swimming activity and the
+    use of anaerobic metabolism at moderate swimming speeds. J. Exp. Biol. 97: p. 359-373.
+
+
+
+
+                                                               48
+    49. Parsons, G.R. and J.L.J. Sylvester. 1992. Swimming efficiency of the white crappie, Pomoxis annularis. Copeia (4): p. 1033-
+        1038.
+
+    50. Roche, D.G., et al. 2013. Finding the best estimates of metabolic rates in a coral reef fish. J. Exp. Biol. 216: p. 2103-2110.
+
+    51. Mallekh, R. and J.P. LaGardere. 2002. Effect of temperature and dissolved oxygen concentration on the metabolic rate of the
+        turbot and the relationship between metabolic scope and feeding demand. Journal of Fish Biology 60: p. 1105-1115.
+
+    52. Piiper J, et al. 1977. Respiration and circulation during swimming activity in the dogfish Scyliorhinus stellaris. Respiration
+        Physiology 30(221-239).
+
+    53. Lai NC, et al. 1989. Elevated pericardial pressure and cardiac output In the leopard shark Triakis semifasciata during exercise:
+        the role of the pericardioperitoneal canal. J. Exp. Biol. 147: p. 263-277.
+
+
+
+Appendix 3: Data on body mass (BM; g), body temperature (T; oC), heart mass (HM; g) and % ventricle mass (% V) for birds,
+
+mammals, reptiles, amphibians and fishes.
+
+ Class       Species                        BM         T        HM           %V     BM-ref.          T-ref.         HM-ref.
+ birds       Accipiter nisus            180.00       41.60      2.36                  [1]              [2]            [1]
+ birds       Agelaius phoeniceus         45.00       42.40      0.50                  [1]              [2]            [1]
+ birds       Anas platyrhynchos         1500.00      41.30      9.15                  [1]              [2]            [1]
+ birds       Anser rossii               3200.00      42.90      21.76                 [1]              [2]            [1]
+ birds       Archilochus colubris         3.00       39.10      0.07                  [1]              [2]            [1]
+ birds       Ardea cinerea              1300.00      40.10      11.44                 [1]              [2]            [1]
+ birds       Athene noctua              170.00       40.40      1.02                  [1]              [2]            [1]
+ birds       Bubo bubo                  2100.00      40.80      13.02                 [1]              [2]            [1]
+ birds       Bubo virginianus           1144.00      40.80      5.55                  [3]              [2]            [3]
+ birds       Buteo buteo                780.00       40.50      6.86                  [1]              [2]            [1]
+ birds       Calidris alpina             37.00       41.60      0.31                  [1]              [2]            [1]
+ birds       Columba livia              350.00       37.00      3.50                  [1]              [2]            [1]
+
+
+                                                                        49
+birds   Corvus brachyrhynchos     450.00     42.20   5.45          [1]   [2]   [1]
+birds   Corvus corax              800.00     42.30   7.12          [1]   [2]   [1]
+birds   Corvus corone             650.00     42.10   7.15          [1]   [2]   [1]
+birds   Corvus monedula            80.00     42.10   0.84          [1]   [2]   [1]
+birds   Coturnix japonica         120.00     41.50   1.06          [1]   [2]   [1]
+birds   Cyanocitta cristata        80.00     42.70   0.88          [1]   [2]   [1]
+birds   Cygnus atratus            6800.00    40.10   41.48         [1]   [2]   [1]
+birds   Cygnus buccinator         7000.00    40.10   35.00         [1]   [2]   [1]
+birds   Cygnus olor               7200.00    40.10   33.84         [1]   [2]   [1]
+birds   Dendroica coronata         11.00     42.50   0.15          [1]   [2]   [1]
+birds   Dendroica palmarum          8.00     42.60   0.10          [1]   [2]   [1]
+        Dromaius
+birds                             37500.00   38.00   319.00        [4]   [2]   [4]
+        novaehollandiae
+birds   Euphagus cyanocephalus      48.00    42.20   0.61          [1]   [2]   [1]
+birds   Falco sparverius           180.00    40.50   2.50          [1]   [2]   [1]
+birds   Fringilla coelebs           21.00    40.80   0.31          [1]   [2]   [1]
+birds   Fulica americana           494.00    40.90   3.29          [3]   [2]   [3]
+birds   Gallus gallus             2916.00    41.00   8.16          [5]   [6]   [5]
+birds   Grus japonensis           8000.00    40.70   64.00         [1]   [2]   [1]
+birds   Hirundo rupestris           12.00    41.40   0.19          [1]   [2]   [1]
+birds   Larus argentatus          1200.00    41.20   10.68         [1]   [2]   [1]
+birds   Larus atricilla            800.00    41.10   6.80          [1]   [2]   [1]
+birds   Larus ridibundus           215.00    41.20   2.04          [5]   [2]   [5]
+birds   Meleagris gallopavo       16770.00   41.60   54.33         [7]   [8]   [7]
+birds   Melopsittacus undulatus     45.00    41.50   0.54          [1]   [2]   [1]
+birds   Nyctea scandiaca          1500.00    40.90   9.00          [1]   [2]   [1]
+birds   Otus asio                  350.00    39.60   2.80          [1]   [2]   [1]
+birds   Parus carolinensis          10.00    42.70   0.14          [1]   [2]   [1]
+birds   Passer domesticus           33.00    42.10   0.41          [1]   [2]   [1]
+birds   Pelecanus occidentalis    3400.00    42.20   27.54         [1]   [2]   [1]
+birds   Pica pica                   80.00    41.80   0.96          [1]   [2]   [1]
+birds   Pygoscelis adeliae        3900.00    38.00   42.40         [9]   [2]   [9]
+
+
+                                                              50
+birds     Regulus calendula            6.00      42.10     0.10       [1]    [2]    [1]
+birds     Sayornis phoebe              19.00     43.30     0.23       [1]    [2]    [1]
+birds     Struthio camelus           70000.00    39.10    420.00      [1]    [2]    [1]
+birds     Sturnella magna              90.00     42.20     1.34       [1]    [2]    [1]
+birds     Sturnus vulgaris             72.00     41.50     0.95       [1]    [2]    [1]
+birds     Sylvia atricapilla           15.00     40.80     0.24       [1]    [2]    [1]
+birds     Thalurania furcata           5.00      39.60     0.13      [10]    [2]   [10]
+birds     Turdus merula                90.00     42.10     1.31       [1]    [2]    [1]
+birds     Turdus migratorius          100.00     43.20     1.34       [1]    [2]    [1]
+birds     Tyto alba                   500.00     39.80     3.00       [1]    [2]    [1]
+birds     Zonotrichia albicollis       21.00     43.40     0.21       [1]    [2]    [1]
+mammals   Acinonyx jubatus           70000.00    39.00    455.00      [1]    [2]    [1]
+mammals   Antechinus stuartii          22.00     35.10     0.21      [11]    [2]   [11]
+mammals   Apodemus sylvaticus          25.00     36.70     0.18      [12]    [2]   [12]
+mammals   Bettongia penicillata      1000.00     37.20     7.70      [11]    [2]   [11]
+mammals   Bradypus tridactylus       4280.00     32.60     10.64     [13]   [13]   [13]
+mammals   Capra hircus               40500.00    39.50    200.48     [12]    [2]   [12]
+mammals   Clethrionomys glareolus      30.00     37.70     0.18      [12]    [2]   [12]
+mammals   Crocidura russula            9.00      34.70     0.06      [12]    [2]   [12]
+mammals   Dasyuroides byrnei          134.00     35.20     1.49      [11]    [2]   [11]
+mammals   Dasyurus maculatus         2615.00     36.90     15.17     [11]    [2]   [11]
+mammals   Didelphis marsupialis      1197.00     35.00     5.21      [14]    [2]   [14]
+mammals   Erinaceus europaeus         350.00     35.60     2.10       [1]    [2]    [1]
+mammals   Galago senegalensis         700.00     37.90     2.87       [1]    [2]    [1]
+mammals   Homo sapiens               70000.00    37.00    329.00      [1]   [15]    [1]
+mammals   Lama guanicoe              30000.00    38.70    216.00      [1]    [2]    [1]
+mammals   Loxodonta africana        6654000.00   36.20   26080.00    [14]    [2]   [14]
+mammals   Macaca fuscata             3200.00     39.30     19.20      [1]    [2]    [1]
+mammals   Macaca mulatta             5720.00     39.30     28.60      [1]    [2]    [1]
+mammals   Macropus eugenii           4290.00     36.50     27.00     [11]    [2]   [11]
+mammals   Macropus robustus          49140.00    36.10    274.50     [11]    [2]   [11]
+mammals   Macropus rufus             35100.00    36.80    246.00     [16]    [2]   [16]
+
+
+                                                                51
+mammals    Meriones unguiculatus          87.00     38.20    0.52         [1]    [2]    [1]
+           Myrmecophaga
+mammals                                 40000.00    32.50   160.00        [1]    [2]    [1]
+           tridactyla
+mammals    Ondatra zibethicus            800.00     37.40    4.80          [1]    [2]    [1]
+mammals    Pan troglodytes              22600.00    36.00   128.82         [1]   [15]    [1]
+mammals    Panthera tigris              150000.00   37.50   885.00         [1]    [2]    [1]
+mammals    Perameles nasuta              837.00     36.10    5.99         [11]    [2]   [11]
+mammals    Rangifer tarandus            110000.00   39.20   781.00         [1]    [2]    [1]
+mammals    Rattus norvegicus             362.00     37.20    1.99         [17]    [2]   [17]
+mammals    Rattus rattus                 340.00     37.20    2.41          [1]    [2]    [1]
+mammals    Rousettus aegyptiacus         146.00     34.80    1.23         [12]    [2]   [12]
+mammals    Sarcophilus harrisii          4494.00    35.80   24.70         [11]    [2]   [11]
+           Sminthopsis
+mammals                                   18.00     35.20    0.16         [11]   [2]    [11]
+           crassicaudata
+mammals    Sorex araneus                   6.00     38.50    0.04         [18]    [2]   [18]
+mammals    Sorex araneus                   8.00     38.50    0.09          [1]    [2]    [1]
+mammals    Suncus etruscus                 2.00     36.00    0.03         [12]    [2]   [12]
+mammals    Tamias striatus                75.00     38.20    0.60          [1]    [2]    [1]
+mammals    Trichosurus vulpecula         3570.00    36.00    13.21        [19]    [2]   [19]
+mammals    Tupaia glis                   250.00     37.00    1.60          [1]    [2]    [1]
+mammals    Ursus arctos                 180000.00   38.00   1044.00        [1]    [2]    [1]
+mammals    Vicugna vicugna               5700.00    40.00    42.18         [1]   [15]    [1]
+mammals    Vulpes vulpes                 8000.00    38.70    72.00         [1]    [2]    [1]
+reptiles   Agkistrodon contortrix        728.00     26.60    4.66          [1]   [20]    [1]
+reptiles   Alligator mississippiensis   70000.00    33.50   105.00        [21]   [20]   [21]
+reptiles   Boa constrictor               2100.00    30.80    4.41          [1]   [22]    [1]
+reptiles   Chamaeleo calyptratus         113.00     32.90    0.79         [23]   [24]   [23]
+reptiles   Chamaeleo laevigatus           29.00     32.40    0.15         [23]   [25]   [23]
+reptiles   Chamaeleo oustaleti           214.00     32.40    0.89         [23]   [25]   [23]
+reptiles   Chelydra serpentina           5125.00    28.10    13.43        [14]   [26]   [14]
+reptiles   Clemmys guttata               185.00     24.00    0.57         [14]   [27]   [14]
+reptiles   Coluber constrictor           167.00     28.30    0.70         [28]   [20]   [28]
+reptiles   Crocodylus niloticus         54000.00    31.60    64.80         [1]   [29]    [1]
+
+                                                                     52
+reptiles     Crocodylus porosus       1009.00   30.00   2.82               [30]   [30]   [30]
+reptiles     Crotalus cerastes        125.00    31.50   0.60               [28]   [20]   [28]
+reptiles     Eremias grammica          19.00    35.00   0.05                [1]   [24]    [1]
+reptiles     Gekko gecko               57.00    27.90   0.13                [1]   [24]    [1]
+reptiles     Gekko sinensis            35.00    27.90   0.06                [1]   [24]    [1]
+reptiles     Iguana iguana            484.00    36.20   4.05               [23]   [24]   [23]
+reptiles     Lacerta viridis           26.00    31.70   0.09                [1]   [24]    [1]
+reptiles     Lampropeltis getula      216.00    28.10   0.70               [28]   [20]   [28]
+reptiles     Masticophis flagellum    348.00    31.60   1.40               [28]   [20]   [28]
+reptiles     Natrix natrix            108.00    27.50   0.22                [1]   [31]    [1]
+reptiles     Pituophis melanoleucus   723.00    28.40   3.20               [28]   [32]   [28]
+reptiles     Python brongersmai       861.00    30.00   2.57               [33]   [33]   [33]
+reptiles     Python molurus           769.00    30.00   2.06               [33]   [33]   [33]
+reptiles     Python regius            710.00    30.00   1.61               [33]   [33]   [33]
+reptiles     Python reticulatus       753.00    30.00   1.65               [33]   [33]   [33]
+reptiles     Python sebae             852.00    30.00   2.37               [33]   [33]   [33]
+reptiles     Sternotherus odoratus     66.00    26.20   0.25               [28]   [34]   [28]
+reptiles     Testudo graeca           534.00    29.80   1.40               [23]   [35]   [23]
+reptiles     Testudo hermanni         171.00    27.50   0.78               [23]   [20]   [23]
+reptiles     Trachemys scripta        700.00    25.50   1.75                [1]   [20]    [1]
+reptiles     Vipera berus             230.00    28.90   0.55                [1]   [36]    [1]
+amphibians   Ambystoma gracile         22.00    17.00   0.03                [1]   [37]    [1]
+amphibians   Ambystoma mexicanum       40.00    16.00   0.05                [1]   [37]    [1]
+amphibians   Ambystoma tigrinum       121.00    16.60   0.15                [1]   [37]    [1]
+amphibians   Amphiuma means           464.00    15.00   0.36        0.06   [38]   [39]   [40]
+amphibians   Bombina variegata          5.00    21.30   0.02                [1]   [41]    [1]
+amphibians   Bufo bufo                 51.00    17.30   0.23                [1]   [42]    [1]
+amphibians   Bufo marinus             160.00    25.20   0.96                [1]   [43]    [1]
+amphibians   Bufo viridis              35.00    24.00   0.13                [1]   [43]    [1]
+amphibians   Desmognathus fuscus        2.00    15.50   0.01                [1]   [43]    [1]
+amphibians   Hyla arborea               4.00    25.40   0.02                [1]   [44]    [1]
+amphibians   Hyla savignyi             35.00    23.70   0.25                [1]   [43]    [1]
+
+
+                                                               53
+amphibians   Necturus maculosus        280.00    12.00   0.28                 [1]   [45]    [1]
+amphibians   Rana catesbeiana          176.00    25.00   0.40                 [1]   [43]    [1]
+amphibians   Rana esculenta             66.00    28.00   0.18                 [1]   [46]    [1]
+amphibians   Rana pipiens               34.00    24.40   0.11                [47]   [43]   [47]
+amphibians   Triturus alpestris         3.00     16.50   0.01                 [1]   [48]    [1]
+amphibians   Triturus cristatus         4.00     16.50   0.01                 [1]   [48]    [1]
+amphibians   Triturus vulgaris          3.00     16.50   0.01                 [1]   [48]    [1]
+amphibians   Xenopus laevis            144.00    20.00   0.58                [49]   [49]   [49]
+             Acipenser
+fishes                                2700.00    12.50   2.31         0.04   [50]   [51]   [50]
+             transmontanus
+fishes       Anchoa januaria            2.00     24.00   0.01                [52]   [53]   [52]
+fishes       Carassius carassius       21.00     15.00   0.02                [54]   [54]   [54]
+fishes       Conger conger            435.00     18.00   0.37                [55]   [55]   [55]
+fishes       Coregonus clupeaformis   1000.00    14.50   0.72                [56]   [57]   [56]
+fishes       Cyprinus carpio          1408.00    11.00   1.41                [58]   [58]   [58]
+fishes       Dasyatis violacea        5300.00    17.80   4.09         0.05   [50]   [59]   [50]
+fishes       Gadus morhua             493.00     9.00    0.58                [60]   [60]   [60]
+             Hemitripterus
+fishes                                3900.00    11.00   4.50                [61]   [61]   [61]
+             americanus
+fishes       Isurus oxyrinchus        16900.00   19.50   26.84        0.11   [50]   [62]   [50]
+fishes       Katsuwonus pelamis       1320.00    25.00   5.22                [63]   [63]   [63]
+fishes       Oncorhynchus mykiss      1523.00    10.00   1.72                [64]   [65]   [64]
+             Oncorhynchus
+fishes                                3750.00    13.50   8.93                [66]   [66]   [66]
+             tshawytscha
+             Pleuronectes
+fishes                                 650.00    9.00    0.67                [60]   [60]   [60]
+             americanus
+fishes       Polyodon spathula        3280.00    20.50   4.10                [67]   [68]   [67]
+fishes       Prionace glauca          4300.00    16.50   5.54         0.10   [50]   [69]   [50]
+fishes       Salmo salar              568.00     9.00    0.63                [60]   [60]   [60]
+fishes       Scomber japonicus        231.00     20.00   0.57                [70]   [70]   [70]
+fishes       Scomber scombrus         500.00     7.50    0.98                [71]   [72]   [71]
+fishes       Squalus acanthias        1662.00    12.00   1.99         0.08   [73]   [73]   [73]
+fishes       Thunnus albacares        1960.00    25.00   5.72                [63]   [63]   [63]
+
+
+                                                                 54
+ fishes        Thunnus orientalis       14300.00    26.00      52.10                [70]           [74]          [70]
+ fishes        Triakis semifasciata      560.00     20.70      0.78         0.10    [75]           [75]          [75]
+
+
+
+References, Appendix 3.
+
+1.        Vinogradov, A.E. and O.V. Anatskaya. 2006. Genome size and metabolic intensity in
+          tetrapods: a tale of two lines. Proc. R. Soc. B 273: p. 27-32.
+
+2.        Clarke, A. and P. Rothery. 2008. Scaling of body temperature in mammals and birds. Functional Ecology 22(1): p. 58-67.
+
+3.        Hartman, F.A. 1955. Heart weight in birds. The Condor 57(4): p. 221-238.
+
+4.        Grubb, B., D.D. Jorgensen, and M. Conner. 1983. Cardiovascular changes in the exercising Emu. Journal of Experimental
+          Biology 104: p. 193-201.
+
+5.        Viscor, G., M.S. Marqués, and J. Palomeque. 1985. Cardiovascular and organ weight adaptations as related to flight activity in
+          birds. Comparative Biochemistry and Physiology Part A: Physiology 82(3): p. 597-599.
+
+6.        Alexander, B., et al.. 2002. Role of the domestic chicken (Gallus gallus) in the
+          epidemiology of urban visceral Leishmaniasis in Brazil. Emerging Infectious Diseases 8(12): p. 1480-1485.
+
+7.        Boulianne, M., et al. 1992. Cardiac muscle mass distribution in the domestic turkey and relationship to electrocardiogram.
+          Avian Diseases 36(3): p. 582-589.
+
+8.        Modrey, R. and M. Nichelmann. 1992. Development of autonomic and behavioural thermoregulation in turkeys (Meleagris
+          gallopavo). Journal of Thermal Biology 17(6): p. 287-292.
+
+9.        Drabek, C.M. and Y. Tremblay. 2000. Morphological aspects of the heart of the northern rockhopper penguin (Eudyptes
+          chrysocome moseleyi ): possible implication in diving behavior and ecology? Polar Biology 23(12): p. 812-816.
+
+10.       Gregory, T.R., et al. 2009. The smallest avian genomes are found in hummingbirds. Proc. R. Soc. B doi:
+          10.1098/rspb.2009.1004.
+
+
+                                                                       55
+11.   Dawson, T.J., et al. 2003. Functional capacities of marsupial hearts: size and mitochondrial parameters indicate higher aerobic
+      capabilities than generally seen in placental mammals. J Comp Physiol B 173: p. 583-590.
+
+12.   Jürgens, K.D., H. Bartels, and R. Bartels. 1981. Blood oxygen transport and organ weights of small bats and small non-flying
+      mammals. Respiration Physiology 45(3): p. 243-260.
+
+13.   Oliveira, L.H.A., C.P. Da Costa, and S.E. Huggins. 1980. Cardiac mass, blood temperature and ventricular fibrillation: A
+      study of the comparative physiology of the three-toed sloth and the domestic cat Comparative Biochemistry and Physiology
+      Part A: Physiology 67(A): p. 483-490.
+
+14.   Crile, G. and D.P. Quiring. 1940. A record of the body weight and certain organ and gland weights of 3690 animals. The Ohio
+      Journal of Science 40: p. 219-285.
+
+15.   Tacutu, R., et al. 2013. Human Ageing Genomic Resources: Integrated databases and tools for the biology and genetics of
+      ageing. Nucleic Acids Research 41(D1): p. D1027–D1033.
+
+16.   Campbell, T.J. 1989. Characteristics of cardiac action potentials in marsupials. J Comp Physiol B 159: p. 759-762.
+
+17.   Martin, R.R. and H. Haynes. 1970. Application of LaPlace's law to mammalian hearts. Comparative Biochemistry and
+      Physiology 34: p. 959-962.
+
+18.   Poupa, O. and L. Lindstrom. 1983. Comparative and scaling aspects of heart and body weights with reference to blood supply
+      of cardiac fibers. Comp Biochem Physiol A Comp Physiol. 76(3): p. 413-421.
+
+19.   Gilmore, D.P. 1984. Organ—body weight relationships in the common brushtail possum Trichosurus vulpecula. Aust.
+      Mammal. 7: p. 131-138.
+
+20.   Brattstrom, B.H. 1965. Body temperatures of reptiles. American Midland Naturalist 73(2): p. 376-422.
+
+21.   Coulson, R.D., J.D. Herbert, and T.D. Coulson. 1989. Biochemistry and physiology of alligator metabolism in vivo. American
+      Zoologist 29(3): p. 921-934.
+
+22.   McGinnis, S.M. and R.G. Moore. 1969. Thermoregulation in the boa constrictor. Herpetologica 25(1): p. 38-45.
+
+                                                                 56
+23.   Franz, R.G., et al. 2009. Allometry of visceral organs in living amniotes and its implications for sauropod dinosaurs. Proc. R.
+      Soc. B 276(1662): p. 1731-1736.
+
+24.   Clusella-Trullas, S., T.M. Blackburn, and S.L. Chown. 2011. Climatic predictors of temperature performance curve parameters
+      in ectothermy imply complex responses to climate change. American Naturalist 177(6): p. 738-751.
+
+25.   Bennett, A.F. 2004. Thermoregulation in African chameleons. International Congress Series 1275: p. 234-241.
+
+26.   Schuett, G.W. and R.E.J. Gatten. 1980. Thermal preference in snapping turtles (Chelydra serpentina). Copeia 1: p. 149-152.
+
+27.   Yagi, K.T. and J.D. Litzgus. 2013. Thermoregulation of spotted turtles (Clemmys guttata) in a beaver-flooded bog in Southern
+      Ontario, Canada. Journal of Thermal Biology 38(5): p. 205-213.
+
+28.   Secor, S.M. and J. Diamond. 1999. Maintenance of digestive performance in the turtles Chelydra serpentina, Sternotherus
+      odoratus, and Trachemys scripta. Copeia 1: p. 75-84.
+
+29.   Downs, C.T., C. Greaver, and R. Taylor. 2008. Body temperature and basking behaviour of Nile crocodiles (Crocodylus
+      niloticus) during winter. Journal of Thermal Biology 33: p. 185-192.
+
+30.   Franklin, C.E. and M. Axelsson. 1994. The intrinsic properties of an in situ perfused crocodile heart. J. Exp. Biol. 186: p. 269-
+      288.
+
+31.   Isaac, L.A. and P.T. Gregory. 2004. Thermoregulatory behaviour of gravid and non-gravid femalegrass snakes (Natrix natrix)
+      in a thermally limiting high-latitude environment. J. Zool., Lond. 264: p. 403-409.
+
+32.   Dawson, W.R. 1975. On the physiological significance of the preferred body temperatures of reptiles, in Perspectives of
+      Biophysical Ecology, D.M. Gates, Editor. Springer-Verlag: New York, NY. p. 443-473.
+
+33.   Ott, B.D. and S.M. Secor. 2007. Adaptive regulation of digestive performance in the genus python. Journal of Experimental
+      Biology 210: p. 340-356.
+
+
+
+
+                                                                 57
+34.   Picard, G., M.A. Carrière, and G. Blouin-Demers. 2011. Common musk turtles (Sternotherus odoratus) select habitats of high
+      thermal quality at the northern extreme of their range. Amphibia-Reptilia 32: p. 83-92.
+
+35.   Lapid, R., et al. 2004. Reproductive traits in the spur-thighed tortoise (Testudo graeca terrestris): new tools for the
+      enhancement of reproductive success and survivorship. Theriogenology 61(6): p. 1147-1162.
+
+36.   Forsman, A. 1995. Heating rates and body temperature variation in melanistic and zigzag Vipera berus, does colour make a
+      difference? Ann. Zool. Fennici 32: p. 365-374.
+
+37.   Feder, M.E., et al. 1982. Field body temperatures of tropical and temperature zone salamanders. Smithsonian Herpetological
+      Information Service 52: p. 1-22.
+
+38.   White, C.R., N.F. Phillips, and R.S. Seymour. 2006. The scaling and temperature dependence of vertebrate metabolism.
+      Biology Letters 2(1): p. 125-127.
+
+39.   Fontenot, C.L.J. and W.I. Lutterschmidt. 2011. Thermal selection and temperature preference of the aquatic salamander,
+      Amphiuma tridactylum. Herpetological Conservation and Biology 6(3): p. 395-399.
+
+40.   Kluthe, G.J. 2012. Relative Heart Ventricle and Cardiac Performance in Amphibians. Portland State University p. 36.
+
+41.   Sos, T. 2007. Thermoconformity even in hot small temporary water bodies: a case study in yellow-bellied toad (Bombina v.
+      variegata). Herpetologica Romanica 1: p. 1-11.
+
+42.   Denton, J.S. and T.J.C. Beebee. 1994. The basis of niche separation during terrestrial life between two species of toad (Bufo
+      bufo and Bufo calamita): Competition or specialisation? Oecologia 97(3): p. 390-398.
+
+43.   Brattstrom, B.H. 1963. A preliminary review of the thermal requirements of amphibians. Ecology 44(2): p. 238-255.
+
+44.   Meek, R. 2011. Aspects of the thermal ecology of the European tree frog Hyla arborea (Linnaeus, 1758) (Anura:Hylidae) in
+      Western France. Bull. Soc. Herp. Fr. 138: p. 1-11.
+
+45.   Hutchison, V.H. and D.J. Erskine. 1981. Thermal selection and prostaglandin e1 fever in the salamander Necturus maculosus.
+      Herpetologica 37(4): p. 195-198.
+
+                                                                  58
+46.   Hofer, R., et al. 1975. Relationship between the temperature preferenda of fishes, amphibians and reptiles, and the substrate
+      affinities of their trypsins. Journal of Comparative Physiology 99(4): p. 345-355.
+
+47.   Smith, V.D.E. and C.M. Jackson. 1931. The changes during desiccation and rehydration in the body and organs of the leopard
+      frog (Rana pipiens). The Biological Bulletin 60(1): p. 80-93.
+
+48.   Hadamová, M. and L. Gvoždík. 2011. Seasonal acclimation of preferred body temperatures improves the opportunity for
+      thermoregulation in newts. Physiological and Biochemical Zoology 84(2): p. 166-174.
+
+49.   Sabat, P., J.M. Riverosa, and C. Lopez-Pinto. 2005. Phenotypic flexibility in the intestinal enzymes of the African clawed frog
+      Xenopus laevis. Comparative Biochemistry and Physiology 140 p. 135-139.
+
+50.   Gregory, J.M., et al. 2004. Pericardial and pericardio peritoneal canal relationships to cardiac function in the white sturgeon
+      (Acipenser transmontanus). Comparative Biochemistry and Physiology, Part A 138: p. 203-213.
+
+51.   Wang, Y.L., F.P. Binkowski, and S.I. Doroshov. 1985. Effect of temperature on early development of white and lake sturgeon,
+      Acipenser transmontanus and A. fulvescens. Environmental Biology of Fishes 14(1): p. 43-50.
+
+52.   Santos, J.N.S., et al. 2007. Sex ratio and sexual dimorphism of the anchovy Anchoa januaria (Actinopterygii, Engraulidae) in
+      a tropical bay in south-eastern Brazil. Journal of Fish Biology 71(3): p. 877-888.
+
+53.   Araújo, F.G., et al. 2002. Environmental influences on the demersal fish assemblages in the Sepetiba Bay, Brazil. Estuaries
+      25(3): p. 441-450.
+
+54.   Matikainen, N. and M. Vornanen. 1992. Effect of season and temperature acclimation on the function of crucian carp
+      (Carassius carassius) heart. J. Exp. Biol. 167: p. 203-220.
+
+55.   Acierno, R., et al. 1990. Performance of the isolated and perfused working heart of the teleost Conger conger: study of the
+      inotropic effect of prostacyclin. Journal of Comparative Physiology B 160(4): p. 365-371.
+
+56.   Evans, M.L., et al. 2013. Variable extent of parallelism in respiratory, circulatory, and neurological traits across lake whitefish
+      species pairs. Ecology and Evolution 3(3): p. 546-557.
+
+                                                                  59
+57.   Lasenby, T.A., K.S. J., and G.W. Hooper. 2001. Lake whitefish culture and stocking: An annotated bibliography and literature
+      review. Fish and Wildlife Branch, Ontario Ministry of Natural Resources.
+
+58.   Bass, A., et al. 1973. Differences in weight parameters, myosin-ATPase activity and the enzyme pattern of energy supplying
+      metabolism between the compact and spongious cardiac musculature of carp (Cyprinus carpio) and turtle (Testudo horsfieldi).
+      Pflügers Archiv 343(1): p. 65-77.
+
+59.   Mollet, H.F. 2002. Distribution of the pelagic stingray, Dasyatis violacea (Bonaparte, 1832), off California, Central America,
+      and worldwide. Marine and Freshwater Research 53(2): p. 525-530.
+
+60.   Mendonca, P.C., et al. 2007. Mechanisms responsible for the enhanced pumping capacity of the in situ winter flounder heart
+      (Pseudopleuronectes americanus). Am J Physiol Regul Integr Comp Physiol 293: p. R2112–R2119.
+
+61.   Ewart, H.S., A.A. Canty, and W.R. Driedzic. 1988. Scaling of cardiac oxygen consumption and enzyme activity levels in sea
+      raven (Hemitripterus americanus). Physiological Zoology 61(1): p. 50-56.
+
+62.   Sepulveda, C.A., et al. 2004. Movement patterns, depth preferences, and stomach temperatures of free-swimming juvenile
+      mako sharks, Isurus oxyrinchus, in the Southern California Bight. Marine Biology 145: p. 191-199.
+
+63.   Farrell, A.P., et al. 1992. Cardiac physiology in tunas. I. In vitro perfused heart preparations from yellowfin and skipjack tunas.
+      Can. J. Zool. 70: p. 1200-1210.
+
+64.   Farrell, A.P., et al. 1988. Cardiac growth in rainbow trout, Salmo gairdneri. Can. J. Zool. 66: p. 2368-2373.
+
+65.   Johnson, J. and S. Kelsch. 1998. Effects of evolutionary thermal environment on temperature-preference relationships in
+      fishes. Environmental Biology of Fishes 53: p. 447-458.
+
+66.   Clark, T.D., et al. 2008. Circulatory limits to oxygen supply during an acute temperature increase in the Chinook salmon
+      (Oncorhynchus tshawytscha) Am J Physiol Regul Integr Comp Physiol, 295: p. R1631-R1639.
+
+67.   Simeanu, C., et al. 2011. Evaluation of quantitative particularities of meat production at Polyodon spathula species. Lucrari
+      Stiintifice 56: p. 312-315.
+
+                                                                  60
+68.   Crance, J.H. 1987. Habitat suitability index curves for paddlefish, developed by the Delphi technique. North American Journal
+      of Fisheries Management 7(1): p. 123-130.
+
+69.   Kohler, N.E., et al. 2002. Tag and recapture data for three pelagic shark species:
+      blue shark (Prionace glauca), shortfin mako (Isurus oxyrinchus), and porbeagle (Lamna nasus) in the North Atlantic ocean.
+      Col Vol. Sci Pat. ICCAT 54(4): p. 1231-1260.
+
+70.   Shiels, H.A., et al. 2004. Electrophysiological properties of the L-type Ca2+ current in cardiomyocytes from bluefin tuna and
+      Pacific mackerel. Am J Physiol Regul Integr Comp Physiol 286 (4): p. R659-R668
+
+71.   Santer, R.M., et al. 1983. On the morphology of the heart ventricle in marine teleost fish (teleostei). Comparative
+      Biochemistry and Physiology Part A: Physiology 76(3): p. 453-457.
+
+72.   Ware, D.M. and T.C. Lambert. 1985. Early Life History of Atlantic Mackerel (Scomber scombrus) in the Southern Gulf of St.
+      Lawrence. Can. J. Fish. Aquat. Sci. 42: p. 577-592.
+
+73.   Farrell, A.P., et al. 2007. A novel technique for estimating the compact myocardium in fishes reveals surprising results for an
+      athletic air-breathing fish, the Pacific tarpon. Journal of Fish Biology 71: p. 389-398.
+
+74.   Kitagawa, T., et al. 2001. Thermoconservation mechanisms inferred from peritoneal cavity temperature in free-swimming
+      Pacific bluefin tuna Thunnus thynnus orientalis. Marine Ecology Progress Series 220: p. 253-263.
+
+75.   Gruber, S.J. and K.A. Dickson. 1997. Effects of endurance training in the leopard shark, Triakis semifasciata. Physiological
+      Zoology 70(4): p. 481-492.
+
+
+
+
+                                                                 61
+Analyses of residuals for regression models shown in Tables 1 and 2 of Gillooly et al. “A Broad-Scale Comparison of Aerobic Activity Levels in
+Vertebrates: Endotherms versus Ectotherms”
+
+
+
+
+Supplementary Figure 1: Distribution of the residuals for the OLS and PGLS statistical models models shown in Table 1.
+
+
+
+
+                                                                       62
+63
+Supplementary Figure 2. Distribution of the residuals of the OLS and PGLS statistical models shown in Table 2.
+
+
+
+
+                                                                       64
+

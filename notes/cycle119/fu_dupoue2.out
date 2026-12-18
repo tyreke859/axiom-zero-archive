@@ -1,0 +1,16 @@
+rows 488 species 90 genera 54
+species retained 73 T Counter({30.0: 69, 25.0: 4}) state Counter({'SMR': 55, 'RMR': 18})
+A1 Dupoue adult (largest mass) nearest 30C SMR pref          n= 73 nk= 26 ng= 6 pooled=0.7587 within=0.8437 d=+0.0850 [-0.0822,+0.2559]
+A1 + trial T covariate                                       n= 73 nk= 26 ng= 6 pooled=0.6874 within=0.8121 d=+0.1247 [-0.0929,+0.3518]
+A1 no SMR preference                                         n= 73 nk= 31 ng= 7 pooled=0.7618 within=0.9086 d=+0.1468 [-0.0861,+0.3157]
+A1 nearest 25C (20-30)                                       n= 90 nk= 38 ng=10 pooled=0.7823 within=0.8282 d=+0.0459 [-0.0558,+0.3101]
+
+Qualifying genera:
+  Agkistrodon     nsp=2 range=0.58 slope=0.891 :: Agkistrodon contortrix 242g 30C RMR; Agkistrodon piscivorus 912g 30C SMR
+  Crotalus        nsp=7 range=1.39 slope=0.939 :: Crotalus adamanteus 2173g 30C SMR; Crotalus atrox 329g 30C SMR; Crotalus cerastes 161g 30C SMR; Crotalus durissus 93g 30C SMR; Crotalus horridus 341g 30C SMR; Crotalus lepidus 88g 30C SMR; Crotalus molossus 333g 30C SMR
+  Liasis          nsp=2 range=0.41 slope=1.430 :: Liasis fuscus 1307g 30C SMR; Liasis olivaceus 3323g 30C SMR
+  Nerodia         nsp=4 range=0.95 slope=0.982 :: Nerodia fasciata 50g 25C SMR; Nerodia rhombifer 355g 30C SMR; Nerodia sipedon 220g 30C SMR; Nerodia taxispilota 448g 30C SMR
+  Python          nsp=5 range=0.53 slope=0.788 :: Python brongersmai 763g 30C SMR; Python curtus 2374g 30C RMR; Python molurus 2394g 30C SMR; Python regius 868g 30C SMR; Python sebae 706g 30C SMR
+  Vipera          nsp=6 range=1.29 slope=0.634 :: Vipera ammodytes 279g 30C SMR; Vipera aspis 75g 30C SMR; Vipera berus 70g 30C SMR; Vipera latastei 269g 30C SMR; Vipera palaestinae 581g 30C SMR; Vipera seoanei 30g 30C SMR
+
+LOO genus: Acanthophis:0.844/+0.086  Acrantophis:0.844/+0.078  Agkistrodon:0.841/+0.082  Antaresia:0.844/+0.088  Aspidites:0.844/+0.093  Boa:0.844/+0.084  Bothrops:0.844/+0.085  Broghammerus:0.844/+0.084  Candoia:0.844/+0.080  Cerastes:0.844/+0.084  Coluber:0.844/+0.086  Corallus:0.844/+0.077  Coronella:0.844/+0.080  Crotalus:0.786/+0.028  Daboia:0.844/+0.079  Dasypeltis:0.844/+0.089  Diadophis:0.844/+0.084  Epicrates:0.844/+0.083  Gongylophis:0.844/+0.088  Hemorrhois:0.844/+0.085  Hierophis:0.844/+0.087  Lampropeltis:0.844/+0.085  Lamprophis:0.844/+0.101  Leptotyphlops:0.844/+0.108  Liasis:0.830/+0.070  Lichanura:0.844/+0.086  Liophis:0.844/+0.085  Malpolon:0.844/+0.082  Masticophis:0.844/+0.085  Morelia:0.844/+0.083  Natrix:0.844/+0.072  Nerodia:0.819/+0.065  Pantherophis:0.844/+0.089  Pituophis:0.844/+0.087  Platyceps:0.844/+0.081  Python:0.849/+0.067  Rhinechis:0.844/+0.087  Spalerosophis:0.844/+0.090  Thamnophis:0.844/+0.094  Vipera:0.944/+0.177  Viridovipera:0.844/+0.086  Zamenis:0.844/+0.086  

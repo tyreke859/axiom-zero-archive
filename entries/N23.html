@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N23: Direct observations (scripts and outputs in `notes/cycle119/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N23</p>
+<nav><a href="../index.html">Index</a> · <a href="E157.html">&larr; Previous (E157)</a> · <a href="N24.html">Next (N24) &rarr;</a> · <a href="N23.md">Raw markdown</a></nav>
+<h3>Direct observations (scripts and outputs in <code>notes/cycle119/</code>)</h3>
+<ol>
+<li>
+<p><strong>F1 — BAS data audit (<code>fu_bas_audit.py/.out</code>):</strong> E156 reproduced exactly: snakes n=59, within-genus n_k=17, 7 genera, pooled 0.7754, within 0.9963, d=+0.2210 [+0.1332, +0.4682]; +Tb: within 0.9804, d=+0.2342. Leave-one-row-out: the largest change in the within-genus slope from dropping any single row is +0.034 (Python regius) — no row exceeds the pre-set 0.10 flag. The two high-residual rows (Masticophis flagellum, studentized residual +4.56; Spalerosophis cliffordi +2.68) are singleton genera and barely move the snake slopes (dropping Masticophis: pooled 0.7771, d=+0.2192; <code>f3_white.out</code>). Masticophis flagellum: BAS 1200.13 mW at 262 g, 35 °C; White et al. list 222.70 ml O2/h for the same mass/temperature; Dupoué lists SMR 9.52 ml O2/h at 124 g, 35 °C (0.077 ml g−1 h−1), while BAS/White imply ~0.85 ml g−1 h−1. Qualifying snake genera are 6 two-species pairs plus Python (n=5).</p>
+</li>
+<li>
+<p><strong>F2 — independent compilation, Dupoué et al. 2017 (<code>fu_dupoue2.out</code>; averaging-rule variant <code>fu_dupoue.out</code>):</strong> adult rule, trial temperature nearest 30 °C within 25–35 °C, SMR preferred: 73 species, within-genus n_k=26, 6 genera; pooled 0.7587, <strong>within 0.8437</strong> (row-bootstrap 95% CI [0.627, 0.994], <code>boot_within.out</code>), <strong>d=+0.0850 [−0.0822, +0.2559]</strong>. With trial-T covariate: within 0.8121, d=+0.1247. No SMR preference: within 0.9086, d=+0.1468 [−0.0861, +0.3157]. Nearest 25 °C (20–30 °C): within 0.8282, d=+0.0459. Averaging rule (original): within 0.8443, d=+0.0673. Leave-one-genus-out: dropping Vipera raises within to 0.944 (d=+0.177); dropping Crotalus lowers it to 0.786 (d=+0.028). Qualifying-genus slopes: Crotalus 0.939 (7 spp), Nerodia 0.982 (4), Liasis 1.430 (2), Agkistrodon 0.891 (2), Python 0.788 (5), Vipera 0.634 (6).</p>
+</li>
+<li>
+<p><strong>F3 — White et al. 2006 original trial temperatures, uncorrected MR (<code>f3_white.out</code>, <code>white_genera.out</code>):</strong> snakes n=59: pooled 0.8264, within 0.9908, d=+0.1644 [+0.0459, +0.4226]; +T covariate within 0.9277, d=+0.1599. Lizards n=91: pooled 0.8601, within 0.6750, d=−0.1850 [−0.6078, +0.0168]; +T: within 0.8579, d=+0.0205. Genus detail: White lists Liasis fuscus at 33 °C (52.28 ml/h) and L. olivaceus at 30 °C (109.67 ml/h), genus slope 0.794; at a common 30 °C in Dupoué the same pair gives 1.430 (SMR) and BAS gives 1.434 (<code>liasis_natrix_check.out</code>). BAS "Tb" differs from White's trial temperature for 61 of 124 matched reptile rows, with BAS MR rescaled by factors whose implied Q10 is mostly ~2–3 (orientation matching, <code>match_white.txt</code>).</p>
+</li>
+<li>
+<p><strong>Post hoc (not pre-registered) sample-matched check (<code>posthoc_rmr.out</code>, <code>overlap.out</code>):</strong> 49/59 BAS snake species names occur in Dupoué. Taking Dupoué rows with the same species and mass (±5%) and trial temperature closest to BAS Tb gives 41 rows, 5 qualifying genera: pooled 0.7673, <strong>within 1.0624, d=+0.2951 [+0.1124, +0.9298]</strong>; the BAS values for the same 41 rows give within 1.0626, d=+0.2767. Restricting Dupoué adults to genera present among BAS snakes: within 0.8211, d=+0.1002 (this restriction kept Crotalus, Nerodia, Vipera, whose single BAS rows are singletons). Between-genus (genus-mean) slopes: BAS snakes 0.791 (44 genera), Dupoué adults 0.811 (40). Genus intercept vs genus mean log mass correlation: BAS snakes −0.458, Dupoué adults −0.140, BAS lizards +0.155 (<code>genus_intercepts.out</code>).</p>
+</li>
+<li>
+<p><strong>Finite-sample synthetic check (<code>synth_d.out</code>):</strong> with the real BAS snake design, true within = pooled slope, iid genus intercepts: simulated d mean −0.001, sd 0.071, 95% [−0.139, +0.141]; P(d ≥ +0.221) = 0.0014 (0.009 with genus sd 0.30). Dupoué adult design: sd 0.081; P(d ≥ +0.085) = 0.14.</p>
+</li>
+<li>
+<p><strong>LS-1 temperature heterogeneity (<code>ls1_temperature.out</code>):</strong> Dupoué species×temperature cells (318): d=+0.0256 [−0.068, +0.225]; +T: d=+0.0905; +T + state: d=+0.0949. Within-species grouping: d=−0.0458; +T: +0.0285. Species at exactly 30 °C (69): within 0.8121, d=+0.1243. Synthetic (T independent of mass): d mean −0.0006.</p>
+</li>
+<li>
+<p><strong>LS-2 within-species size series (<code>ls2_ontogenetic.out</code>):</strong> only 2 species meet ≥3 masses, same study/temperature/state, range ≥0.3 dex: Agkistrodon piscivorus (6 temperatures, slopes 0.811–1.050) and Crotalus durissus (0.785); 7 series, median 0.900.</p>
+</li>
+<li>
+<p><strong>LS-3 Eurostat beds (<code>ls3_beds.out</code>):</strong> NUTS2→NUTS1 beds drift reproduced: d=+0.0904 [+0.0193, +0.1855], 15 countries, 74 NUTS1, 15 of them single-NUTS2. Dropping single-NUTS2 NUTS1 units (59 left): d=+0.1016 [+0.0286, +0.1717]. Leave-one-country-out: dropping PT gives +0.0557, dropping FI +0.1328.</p>
+</li>
+<li>
+<p><strong>LS-4 word Zipf (<code>ls4_zipf_books.out</code>):</strong> 41 Project Gutenberg English books (3,428–583,368 tokens). Within-book rank-1000 log-log slope ζ mean 1.0686 (sd 0.061); pooled corpus (5,960,173 tokens) ζ=1.0868; difference +0.0183. Gabaix–Ibragimov variant: −0.0148. By cutoff k: +0.044 (k=100), +0.044 (k=300), −0.047 (k=3000).</p>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="E157.html">&larr; Previous (E157)</a> · <a href="N24.html">Next (N24) &rarr;</a> · <a href="N23.md">Raw markdown</a></nav>
+</body>
+</html>

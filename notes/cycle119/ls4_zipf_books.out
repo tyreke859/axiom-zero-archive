@@ -1,0 +1,51 @@
+pg1080.txt tokens=   3428 types=  1085 zeta_rank=0.834 zeta_GI=1.147
+pg11.txt tokens=  27427 types=  2575 zeta_rank=1.115 zeta_GI=0.894
+pg1184.txt tokens= 469261 types= 15756 zeta_rank=1.067 zeta_GI=0.943
+pg120.txt tokens=  70496 types=  5903 zeta_rank=1.081 zeta_GI=0.928
+pg1232.txt tokens=  49889 types=  5107 zeta_rank=1.062 zeta_GI=0.947
+pg1260.txt tokens= 189604 types= 12541 zeta_rank=1.075 zeta_GI=0.937
+pg1342.txt tokens= 128565 types=  6729 zeta_rank=1.091 zeta_GI=0.919
+pg135.txt tokens= 575614 types= 22677 zeta_rank=1.043 zeta_GI=0.968
+pg1400.txt tokens= 189051 types= 10758 zeta_rank=1.151 zeta_GI=0.870
+pg158.txt tokens= 162099 types=  7094 zeta_rank=1.136 zeta_GI=0.880
+pg16.txt tokens=  48036 types=  4819 zeta_rank=1.139 zeta_GI=0.877
+pg161.txt tokens= 120869 types=  6313 zeta_rank=1.107 zeta_GI=0.905
+pg1661.txt tokens= 105863 types=  7817 zeta_rank=1.079 zeta_GI=0.933
+pg174.txt tokens=  80485 types=  6818 zeta_rank=1.093 zeta_GI=0.918
+pg1952.txt tokens=   6251 types=  1223 zeta_rank=1.066 zeta_GI=0.921
+pg2097.txt tokens=  43883 types=  5367 zeta_rank=1.084 zeta_GI=0.926
+pg2148.txt tokens=  97012 types= 10199 zeta_rank=0.999 zeta_GI=1.009
+pg236.txt tokens=  52346 types=  4581 zeta_rank=1.055 zeta_GI=0.949
+pg244.txt tokens=  44128 types=  5655 zeta_rank=1.060 zeta_GI=0.949
+pg2554.txt tokens= 209130 types=  9396 zeta_rank=1.111 zeta_GI=0.902
+pg2600.txt tokens= 583368 types= 17445 zeta_rank=1.047 zeta_GI=0.962
+pg2701.txt tokens= 219054 types= 16956 zeta_rank=1.072 zeta_GI=0.938
+pg28054.txt tokens= 360337 types= 12013 zeta_rank=1.119 zeta_GI=0.896
+pg2814.txt tokens=  69264 types=  7157 zeta_rank=1.051 zeta_GI=0.957
+pg33.txt tokens=  84936 types=  8464 zeta_rank=1.046 zeta_GI=0.964
+pg345.txt tokens= 163401 types=  9270 zeta_rank=1.119 zeta_GI=0.896
+pg35.txt tokens=  32896 types=  4597 zeta_rank=1.029 zeta_GI=0.978
+pg36.txt tokens=  61005 types=  6741 zeta_rank=1.011 zeta_GI=0.998
+pg43.txt tokens=  25967 types=  3923 zeta_rank=1.066 zeta_GI=0.943
+pg4300.txt tokens= 268854 types= 28990 zeta_rank=1.020 zeta_GI=0.989
+pg45.txt tokens= 107151 types=  7419 zeta_rank=1.130 zeta_GI=0.885
+pg46.txt tokens=  28850 types=  4329 zeta_rank=1.082 zeta_GI=0.926
+pg5200.txt tokens=  22377 types=  2573 zeta_rank=1.115 zeta_GI=0.893
+pg6130.txt tokens= 194969 types= 12300 zeta_rank=0.906 zeta_GI=1.115
+pg74.txt tokens=  74383 types=  7295 zeta_rank=1.101 zeta_GI=0.910
+pg76.txt tokens= 117777 types=  6095 zeta_rank=1.158 zeta_GI=0.863
+pg768.txt tokens= 119368 types=  9195 zeta_rank=1.065 zeta_GI=0.945
+pg829.txt tokens= 105657 types=  8112 zeta_rank=1.033 zeta_GI=0.977
+pg84.txt tokens=  75328 types=  6977 zeta_rank=0.983 zeta_GI=1.026
+pg98.txt tokens= 138490 types=  9698 zeta_rank=1.093 zeta_GI=0.919
+pg996.txt tokens= 433304 types= 15574 zeta_rank=1.116 zeta_GI=0.901
+
+books n=41; within-book zeta_rank mean 1.0686 sd 0.0614; zeta_GI mean 0.9415
+pooled corpus tokens=5960173 types=67253 zeta_rank=1.0868 zeta_GI=0.9267
+drift pooled - mean within = +0.0183 (rank) ; -0.0148 (GI)
+token-weighted mean within zeta_rank = 1.0728
+corr(zeta_rank, log10 tokens) = 0.293
+k=100: mean within 0.9022, pooled 0.9460, diff +0.0439
+k=300: mean within 0.9946, pooled 1.0389, diff +0.0442
+k=3000: mean within 1.1285, pooled 1.0820, diff -0.0465
+books >300k tokens: 5 mean within 1.0783

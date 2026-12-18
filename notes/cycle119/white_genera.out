@@ -1,0 +1,27 @@
+rows 488 species 90 genera 54
+White rows 155 Counter({'L': 91, 'S': 59, 'X': 5})
+clade S
+  Boa             n=2 range=0.49 slope=0.856 :: Acrantophis dumerili 2549g 34C; Boa constrictor 7816g 34C
+  Eunectes        n=2 range=1.11 slope=0.868 :: Eunectes murinus 1130g 20C; Eunectes notaeus 14400g 20C
+  Liasis          n=2 range=0.41 slope=0.794 :: Liasis fuscus 1307g 33C; Liasis olivaceus 3323g 30C
+  Liophis         n=2 range=0.98 slope=1.296 :: Lampropeltis miliaris 401g 30C; Leimadophis poecilogyrus 42g 20C
+  Natrix          n=2 range=0.56 slope=1.368 :: Natrix maura 23g 35C; Natrix natrix 83g 35C
+  Philodryas      n=2 range=0.34 slope=1.340 :: Philodryas olfersii 176g 20C; Philodryas patagoniensis 388g 20C
+  Python          n=5 range=1.61 slope=0.901 :: Python curtis 2374g 34C; Python molurus 33955g 34C; Python regius 831g 34C; Python reticulatus 14326g 34C; Python sebae 16140g 34C
+  Thamnophis      n=3 range=0.30 slope=1.842 :: Thamnophis butleri 19g 25C; Thamnophis proximus 31g 30C; Thamnophis sirtalis 38g 30C
+clade L
+  Acanthodactylus n=6 range=0.57 slope=0.742 :: Acanthodactylus erythrurus 9g 35C; Acanthodactylus opheodurus 4g 35C; Acanthodactylus pardalis 10g 40C; Acanthodactylus schmidti 15g 35C; Acanthodactylus schreiberi 11g 40C; Acanthodactylus scutellatus 7g 40C
+  Amphibolurus    n=2 range=1.04 slope=0.847 :: Amphibolurus barbatus 373g 37C; Amphibolurus nuchalis 34g 37C
+  Anolis          n=4 range=1.08 slope=0.638 :: Anolis acutus 4g 30C; Anolis bonariensis 12g 33C; Anolis carolinensis 5g 30C; Anolis limifrons 1g 30C
+  Cnemidophorus   n=2 range=0.67 slope=0.750 :: Cnemidophorus murinus 85g 40C; Cnemidophorus tigris 18g 37C
+  Eumeces         n=3 range=0.63 slope=1.363 :: Eumeces fasciatus 7g 30C; Eumeces inexpectatus 10g 30C; Eumeces obsoletus 30g 37C
+  Lacerta         n=5 range=1.25 slope=-0.160 :: Lacerta sicula 9g 20C; Lacerta trilineata 71g 20C; Lacerta agilis 8g 35C; Lacerta viridis 31g 20C; Lacerta vivipara 4g 35C
+  Lepidophyma     n=2 range=0.70 slope=0.615 :: Lepidophyma gaigeae 5g 30C; Lepidophyma smithi 25g 30C
+  Phrynosoma      n=3 range=0.34 slope=0.316 :: Phrynosoma cornutum 35g 35C; Phrynosoma douglassi 28g 35C; Phrynosoma m'calli 16g 37C
+  Podarcis        n=3 range=0.30 slope=-0.274 :: Podarcis hispanica 4g 35C; Podarcis lilfordi 8g 30C; Podarcis muralis 6g 35C
+  Sauromalus      n=2 range=0.58 slope=1.381 :: Sauromalus hispidus 574g 40C; Sauromalus obesus 150g 30C
+  Sceloporus      n=4 range=0.78 slope=0.443 :: Sceloporus graciosus 5g 37C; Sceloporus olivaceus 24g 20C; Sceloporus undulatus 4g 35C; Sceloporus variabilis 12g 35C
+  Sphaerodactylus n=3 range=0.40 slope=0.844 :: Sphaerodactylus beattyi 0g 30C; Sphaerodactylus cinereus 0g 27C; Sphaerodactylus macrolepis 1g 30C
+  Uta             n=2 range=0.54 slope=-1.288 :: Uta mearnsi 14g 37C; Uta stansburiana 4g 40C
+  Varanus         n=9 range=2.20 slope=0.923 :: Varanus albigularis 963g 35C; Varanus bengalensis 3440g 30C; Varanus exanthematicus 3836g 35C; Varanus giganteus 2502g 35C; Varanus gilleni 28g 37C; Varanus gouldii 1086g 35C; Varanus mertensi 904g 35C; Varanus panoptes 2005g 20C; Varanus varius 4410g 30C
+  Xantusia        n=2 range=0.30 slope=1.000 :: Xantusia henshawi 4g 30C; Xantusia vigilis 2g 30C

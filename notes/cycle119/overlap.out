@@ -1,0 +1,61 @@
+rows 488 species 90 genera 54
+Acanthophis praelongus     BAS m=   105.5 Tb=30.0 MR=   4.79 ml/h | Dupoue same-mass rows: [(105.5, 24.0, 'RMR', 4.32), (105.5, 24.0, 'SMR', 3.83), (105.5, 27.0, 'RMR', 5.22), (105.5, 27.0, 'SMR', 5.4), (105.5, 30.0, 'RMR', 4.74), (105.5, 30.0, 'SMR', 5.04)]
+Boa dumerili               BAS m=  2548.5 Tb=30.0 MR=  46.55 ml/h | Dupoue same-mass rows: [(2548.5, 20.0, 'RMR', 19.39), (2548.5, 30.0, 'RMR', 48.22), (2548.5, 34.0, 'RMR', 75.32)]
+Acrochordus aradurae       BAS m=  1047.7 -- not in Dupoue by name
+Antaresia childreni        BAS m=   331.7 Tb=30.0 MR=  23.37 ml/h | Dupoue same-mass rows: [(331.7, 24.0, 'RMR', 16.98), (331.7, 24.0, 'SMR', 11.52), (331.7, 30.0, 'RMR', 21.9), (331.7, 30.0, 'SMR', 24.24)]
+Antaresia stimsoni         BAS m=   349.9 Tb=30.0 MR=  19.25 ml/h | Dupoue same-mass rows: [(349.9, 30.0, 'RMR', 17.64), (349.9, 30.0, 'SMR', 20.22), (360.7, 24.0, 'RMR', 14.1), (360.7, 24.0, 'SMR', 21.6), (360.7, 27.0, 'RMR', 18.36), (360.7, 27.0, 'SMR', 18.72)]
+Aspidites melanocephalus   BAS m=  1027.5 Tb=30.0 MR=  72.40 ml/h | Dupoue same-mass rows: [(1027.5, 24.0, 'RMR', 31.08), (1027.5, 24.0, 'SMR', 37.8), (1027.5, 27.0, 'RMR', 46.38), (1027.5, 27.0, 'SMR', 55.2), (1027.5, 30.0, 'RMR', 69.84), (1027.5, 30.0, 'SMR', 74.88)]
+Boa constrictor            BAS m=  7815.5 Tb=30.0 MR= 121.64 ml/h | Dupoue same-mass rows: [(7815.5, 20.0, 'RMR', 47.64), (7815.5, 30.0, 'RMR', 126.03), (7815.5, 34.0, 'RMR', 196.57)]
+Candoia carinata           BAS m=   521.9 Tb=30.0 MR=  10.05 ml/h | Dupoue same-mass rows: [(521.9, 20.0, 'RMR', 3.83), (521.9, 30.0, 'RMR', 10.41), (521.9, 34.0, 'RMR', 16.34)]
+Chironius quadricarinatus  BAS m=    61.0 Tb=20.0 MR=   2.00 ml/h | Dupoue same-mass rows: [(61.0, 20.0, 'SMR', 2.07)]
+Coluber constrictor        BAS m=   262.0 Tb=35.0 MR=  16.18 ml/h | Dupoue same-mass rows: []
+Corallus caninus           BAS m=   556.0 Tb=30.0 MR=  14.24 ml/h | Dupoue same-mass rows: [(556.0, 20.0, 'RMR', 4.91), (556.0, 30.0, 'RMR', 14.75), (556.0, 34.0, 'RMR', 19.26)]
+Corallus hortulanus        BAS m=   802.0 Tb=30.0 MR=  18.14 ml/h | Dupoue same-mass rows: [(802.0, 20.0, 'RMR', 7.85), (802.0, 30.0, 'RMR', 18.8), (802.0, 34.0, 'RMR', 27.0)]
+Crotalus viridis           BAS m=   301.0 Tb=35.0 MR=  20.92 ml/h | Dupoue same-mass rows: [(305.2, 24.0, 'RMR', 6.2)]
+Hydrodynastes gigas        BAS m=  2680.0 Tb=20.0 MR=  82.78 ml/h | Dupoue same-mass rows: [(2676.0, 20.0, 'SMR', 85.63)]
+Diadophis punctatus        BAS m=     4.4 Tb=30.0 MR=   0.56 ml/h | Dupoue same-mass rows: [(4.6, 30.0, 'SMR', 0.63)]
+Dipsas albifrons           BAS m=    22.0 Tb=20.0 MR=   0.76 ml/h | Dupoue same-mass rows: [(22.0, 20.0, 'SMR', 0.81)]
+Pantheropsis gutattus      BAS m=   800.0 Tb=25.0 MR=  87.25 ml/h | Dupoue same-mass rows: []
+Epicrates cenchria         BAS m=   416.0 Tb=30.0 MR=  11.74 ml/h | Dupoue same-mass rows: [(416.0, 20.0, 'RMR', 5.03), (416.0, 30.0, 'RMR', 12.16), (416.0, 34.0, 'RMR', 19.38)]
+Gonglyophis colubrinua     BAS m=    85.8 -- not in Dupoue by name
+Eunectes murinus           BAS m=  1130.0 Tb=20.0 MR=  22.90 ml/h | Dupoue same-mass rows: []
+Eunectes notaeus           BAS m= 14400.0 Tb=20.0 MR= 208.48 ml/h | Dupoue same-mass rows: [(14350.0, 20.0, 'SMR', 215.25)]
+Helicops modestus          BAS m=   196.0 -- not in Dupoue by name
+Lampropeltis getula        BAS m=  1217.0 Tb=26.0 MR=  32.89 ml/h | Dupoue same-mass rows: []
+Liophis miliaris           BAS m=   401.0 Tb=25.0 MR=  18.58 ml/h | Dupoue same-mass rows: []
+Liophis poecilogyrus       BAS m=    42.0 Tb=20.0 MR=   1.62 ml/h | Dupoue same-mass rows: [(42.0, 20.0, 'SMR', 1.68)]
+Liasis fuscus              BAS m=  1306.9 Tb=30.0 MR=  27.75 ml/h | Dupoue same-mass rows: [(1306.9, 24.0, 'RMR', 19.32), (1306.9, 24.0, 'SMR', 18.9), (1306.9, 27.0, 'RMR', 27.3), (1306.9, 27.0, 'SMR', 23.28), (1306.9, 30.0, 'RMR', 35.88), (1306.9, 30.0, 'SMR', 29.34)]
+Liasis olivaceus           BAS m=  3323.2 Tb=30.0 MR= 105.85 ml/h | Dupoue same-mass rows: [(3323.2, 30.0, 'RMR', 119.4), (3323.2, 30.0, 'SMR', 111.42)]
+Lichanura trivirgata       BAS m=   182.0 Tb=30.0 MR=   5.85 ml/h | Dupoue same-mass rows: [(182.0, 20.0, 'RMR', 2.38), (182.0, 30.0, 'RMR', 6.06), (182.0, 34.0, 'RMR', 10.09)]
+Mastigodryas bifossatus    BAS m=   735.0 Tb=20.0 MR=  30.50 ml/h | Dupoue same-mass rows: [(735.4, 20.0, 'SMR', 29.42)]
+Masticophis flagellum      BAS m=   262.0 Tb=35.0 MR= 214.95 ml/h | Dupoue same-mass rows: [(273.0, 30.0, 'SMR', 14.74)]
+Morelia spilota            BAS m=  1516.5 Tb=30.0 MR=  77.58 ml/h | Dupoue same-mass rows: [(1516.5, 24.0, 'RMR', 36.72), (1516.5, 24.0, 'SMR', 43.08), (1516.5, 27.0, 'RMR', 52.5), (1516.5, 27.0, 'SMR', 63.24), (1516.5, 30.0, 'RMR', 55.38), (1516.5, 30.0, 'SMR', 81.3)]
+Natrix maura               BAS m=    22.5 Tb=30.0 MR=   1.40 ml/h | Dupoue same-mass rows: [(22.5, 5.0, 'SMR', 0.32), (22.5, 10.0, 'SMR', 0.41), (22.5, 15.0, 'SMR', 0.88), (22.5, 20.0, 'SMR', 1.44), (22.5, 25.0, 'SMR', 2.25), (22.5, 30.0, 'SMR', 3.15)]
+Natrix natrix              BAS m=    82.5 Tb=30.0 MR=  10.83 ml/h | Dupoue same-mass rows: [(82.5, 5.0, 'SMR', 0.99), (82.5, 10.0, 'SMR', 3.71), (82.5, 15.0, 'SMR', 5.45), (82.5, 20.0, 'SMR', 10.73), (82.5, 25.0, 'SMR', 17.33), (82.5, 30.0, 'SMR', 33.83)]
+Nerodia rhombifer          BAS m=   238.0 Tb=30.0 MR=  21.82 ml/h | Dupoue same-mass rows: [(237.5, 10.0, 'RMR', 7.65), (237.5, 15.0, 'RMR', 9.76), (237.5, 20.0, 'RMR', 12.46), (237.5, 25.0, 'RMR', 15.91), (237.5, 30.0, 'RMR', 20.31), (237.5, 35.0, 'RMR', 25.92)]
+Oxyrhopus trigeminus       BAS m=    98.0 Tb=20.0 MR=   3.31 ml/h | Dupoue same-mass rows: [(97.7, 20.0, 'SMR', 3.42)]
+Pelamis platura            BAS m=   116.0 -- not in Dupoue by name
+Philodryas olfersii        BAS m=   176.0 Tb=20.0 MR=   6.63 ml/h | Dupoue same-mass rows: [(176.0, 20.0, 'SMR', 6.86)]
+Philodryas patagoniensis   BAS m=   388.0 Tb=20.0 MR=  19.10 ml/h | Dupoue same-mass rows: [(388.0, 20.0, 'SMR', 21.34)]
+Tropidodryas serra         BAS m=   135.0 Tb=20.0 MR=   4.56 ml/h | Dupoue same-mass rows: []
+Pituophis melanoleucus     BAS m=   548.0 Tb=30.0 MR=  37.02 ml/h | Dupoue same-mass rows: []
+Pitupophis catenifer       BAS m=   548.0 -- not in Dupoue by name
+Pseudonaja nuchalis        BAS m=   214.1 -- not in Dupoue by name
+Python curtus              BAS m=  2373.5 Tb=30.0 MR=  44.15 ml/h | Dupoue same-mass rows: [(2373.5, 20.0, 'RMR', 17.73), (2373.5, 30.0, 'RMR', 45.74), (2373.5, 34.0, 'RMR', 65.59)]
+Python molurus             BAS m= 23162.2 Tb=30.0 MR= 350.99 ml/h | Dupoue same-mass rows: []
+Python regius              BAS m=   883.5 Tb=30.0 MR=  19.55 ml/h | Dupoue same-mass rows: [(868.0, 30.0, 'SMR', 26.04), (883.5, 30.0, 'RMR', 20.26)]
+Python reticulatus         BAS m= 14326.0 Tb=30.0 MR= 322.86 ml/h | Dupoue same-mass rows: [(14326.0, 20.0, 'RMR', 128.53), (14326.0, 30.0, 'RMR', 334.51), (14326.0, 34.0, 'RMR', 486.86)]
+Python sebae               BAS m= 16140.0 Tb=30.0 MR= 276.69 ml/h | Dupoue same-mass rows: [(16140.0, 20.0, 'RMR', 112.41), (16140.0, 30.0, 'RMR', 286.67), (16140.0, 34.0, 'RMR', 394.28)]
+Salvadora hexalepis        BAS m=    65.0 -- not in Dupoue by name
+Sibynomorphus mikanii      BAS m=    11.0 Tb=20.0 MR=   1.31 ml/h | Dupoue same-mass rows: [(11.0, 20.0, 'SMR', 1.25)]
+Spalerosophis cliffordi    BAS m=   300.0 -- not in Dupoue by name
+Storeria dekayi            BAS m=     7.2 -- not in Dupoue by name
+Thamnodynastes strigatus   BAS m=    55.0 Tb=20.0 MR=   2.18 ml/h | Dupoue same-mass rows: [(55.3, 20.0, 'SMR', 2.27)]
+Thamnophis butleri         BAS m=    19.0 Tb=25.0 MR=   1.13 ml/h | Dupoue same-mass rows: [(19.0, 25.0, 'SMR', 1.13)]
+Thamnophis proximus        BAS m=    31.0 Tb=30.0 MR=   4.49 ml/h | Dupoue same-mass rows: [(30.5, 10.0, 'RMR', 0.89), (30.5, 15.0, 'RMR', 1.43), (30.5, 20.0, 'RMR', 2.3), (30.5, 25.0, 'RMR', 3.68), (30.5, 30.0, 'RMR', 5.91), (30.5, 35.0, 'RMR', 9.47)]
+Thamnophis sirtalis        BAS m=    25.0 Tb=25.0 MR=   2.65 ml/h | Dupoue same-mass rows: [(25.0, 5.0, 'RMR', 0.63), (25.0, 10.0, 'RMR', 1.13), (25.0, 15.0, 'SMR', 1.9), (25.0, 20.0, 'SMR', 2.0), (25.0, 25.0, 'SMR', 3.0), (25.0, 30.0, 'SMR', 4.25)]
+Vipera berus               BAS m=    63.0 Tb=25.0 MR=   5.47 ml/h | Dupoue same-mass rows: [(61.8, 10.0, 'SMR', 0.58), (61.8, 20.0, 'SMR', 3.08), (61.8, 30.0, 'SMR', 7.97)]
+Xenodon guentheri          BAS m=    50.0 Tb=20.0 MR=   1.69 ml/h | Dupoue same-mass rows: [(50.0, 20.0, 'SMR', 1.25)]
+Waglerophis merremii       BAS m=   502.0 -- not in Dupoue by name
+Xenodon neuwiedii          BAS m=    53.0 Tb=20.0 MR=   1.89 ml/h | Dupoue same-mass rows: [(53.0, 20.0, 'SMR', 1.96)]
+BAS snake rows with same species name in Dupoue: 49 / 59

@@ -1,0 +1,15 @@
+rows 488 species 90 genera 54
+White rows 155 Counter({'L': 91, 'S': 59, 'X': 5})
+White snakes, uncorrected MR, original T                     n= 59 nk= 20 ng= 8 pooled=0.8264 within=0.9908 d=+0.1644 [+0.0459,+0.4226]
+White snakes + T covariate                                   n= 59 nk= 20 ng= 8 pooled=0.7679 within=0.9277 d=+0.1599 [+0.0635,+0.4007]
+White lizards, uncorrected                                   n= 91 nk= 52 ng=15 pooled=0.8601 within=0.6750 d=-0.1850 [-0.6078,+0.0168]
+White lizards + T covariate                                  n= 91 nk= 52 ng=15 pooled=0.8374 within=0.8579 d=+0.0205 [-0.3244,+0.1840]
+White all reptiles                                           n=155 nk= 72 ng=23 pooled=0.7729 within=0.7711 d=-0.0018 [-0.2894,+0.1581]
+White all reptiles + T                                       n=155 nk= 72 ng=23 pooled=0.7752 within=0.8694 d=+0.0942 [-0.1292,+0.2116]
+White snakes excl. Masticophis flagellum                     n= 58 nk= 20 ng= 8 pooled=0.8284 within=0.9908 d=+0.1624 [+0.0495,+0.4387]
+BAS snakes excl. Masticophis flagellum           n= 58 nk= 17 ng= 7 pooled=0.7771 within=0.9963 d=+0.2192 [+0.1278,+0.5140]
+BAS reptiles excl. Masticophis flagellum         n=154 nk= 69 ng=22 pooled=0.7489 within=0.8581 d=+0.1092 [-0.0005,+0.2600]
+{'name': 'Masticophis flagellum', 'g': 'Masticophis', 'm': 262.0, 'T': 35.0, 'vo2': 222.7, 'g2': 'Masticophis', 'clade': 'S', 'lm': np.float64(2.4183012913197452), 'lv': np.float64(2.347720217034038)}
+{'name': 'Spalerosophis cliffordi', 'g': 'Spalerosophis', 'm': 351.0, 'T': 30.0, 'vo2': 47.74, 'g2': 'Spalerosophis', 'clade': 'S', 'lm': np.float64(2.545307116465824), 'lv': np.float64(1.6788824146707357)}
+S White T mean 28.66 sd 6.09 Counter({np.float64(20.0): 17, np.float64(34.0): 13, np.float64(30.0): 11, np.float64(33.0): 7, np.float64(35.0): 5, np.float64(25.0): 3, np.float64(26.0): 1, np.float64(32.0): 1, np.float64(40.0): 1})
+L White T mean 32.30 sd 5.48 Counter({np.float64(35.0): 26, np.float64(30.0): 25, np.float64(37.0): 11, np.float64(40.0): 8, np.float64(20.0): 7, np.float64(25.0): 5, np.float64(33.0): 3, np.float64(27.0): 2, np.float64(45.0): 1, np.float64(34.0): 1, np.float64(34.7): 1, np.float64(20.5): 1})

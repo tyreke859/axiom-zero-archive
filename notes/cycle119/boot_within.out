@@ -1,0 +1,3 @@
+rows 488 species 90 genera 54
+BAS snakes within-genus slope 0.9963, row-bootstrap 95% CI [0.8931 1.3033]
+Dupoue adults within-genus slope 0.8437, row-bootstrap 95% CI [0.6269 0.9942]

@@ -1,0 +1,25 @@
+BAS snakes (E156 reproduction)                   n= 59 nk= 17 ng= 7 pooled=0.7754 within=0.9963 d=+0.2210 [+0.1332,+0.4682]
+BAS snakes +Tb                                   n= 59 nk= 17 ng= 7 pooled=0.7463 within=0.9804 d=+0.2342 [+0.1156,+0.6888]
+BAS lizards                                      n= 91 nk= 52 ng=15 pooled=0.8681 within=0.7975 d=-0.0706 [-0.1463,+0.0504]
+
+Leave-one-row-out (snakes):
+  drop Python regius                within 1.0300 (Δ+0.0337)  pooled 0.7779  d change +0.0312
+  drop Eunectes murinus             within 1.0288 (Δ+0.0324)  pooled 0.7787  d change +0.0292
+  drop Eunectes notaeus             within 1.0288 (Δ+0.0324)  pooled 0.7809  d change +0.0269
+  drop Natrix maura                 within 0.9641 (Δ-0.0322)  pooled 0.7718  d change -0.0287
+  drop Natrix natrix                within 0.9641 (Δ-0.0322)  pooled 0.7800  d change -0.0369
+  drop Python molurus               within 1.0209 (Δ+0.0246)  pooled 0.7783  d change +0.0216
+  drop Liophis miliaris             within 0.9804 (Δ-0.0159)  pooled 0.7753  d change -0.0158
+  drop Liophis poecilogyrus         within 0.9804 (Δ-0.0159)  pooled 0.7696  d change -0.0101
+
+Qualifying snake genera:
+  Boa             n=2 range=0.49 slope=0.857 :: Boa dumerili 2548g Tb30; Boa constrictor 7816g Tb30
+  Eunectes        n=2 range=1.11 slope=0.868 :: Eunectes murinus 1130g Tb20; Eunectes notaeus 14400g Tb20
+  Liasis          n=2 range=0.41 slope=1.434 :: Liasis fuscus 1307g Tb30; Liasis olivaceus 3323g Tb30
+  Liophis         n=2 range=0.98 slope=1.081 :: Liophis miliaris 401g Tb25; Liophis poecilogyrus 42g Tb20
+  Natrix          n=2 range=0.56 slope=1.577 :: Natrix maura 22g Tb30; Natrix natrix 82g Tb30
+  Philodryas      n=2 range=0.34 slope=1.339 :: Philodryas olfersii 176g Tb20; Philodryas patagoniensis 388g Tb20
+  Python          n=5 range=1.42 slope=0.934 :: Python curtus 2374g Tb30; Python molurus 23162g Tb30; Python regius 883g Tb30; Python reticulatus 14326g Tb30; Python sebae 16140g Tb30
+
+corr(Tb, logM) snakes all 0.189
+corr(Tb, logM) snakes qualifying rows 0.291

@@ -1,0 +1,13 @@
+rows 488 species 90 genera 54
+species retained 73 T distribution Counter({30.0: 69, 25.0: 4}) state Counter({'SMR': 55, 'RMR': 18})
+F2 Dupoue species means, nearest 30C (25-35), SMR preferred  n= 73 nk= 24 ng= 5 pooled=0.7770 within=0.8443 d=+0.0673 [-0.0864,+0.3531]
+F2 + trial T covariate                                       n= 73 nk= 24 ng= 5 pooled=0.7041 within=0.7804 d=+0.0763 [-0.1214,+0.2922]
+F2 variant: no SMR preference                                n= 73 nk= 24 ng= 5 pooled=0.7764 within=0.8762 d=+0.0998 [-0.0581,+0.4246]
+F2 variant: nearest 25C (20-30)                              n= 90 nk= 31 ng= 8 pooled=0.7891 within=0.8215 d=+0.0324 [-0.0776,+0.3956]
+
+Qualifying genera in Dupoue:
+  Crotalus        nsp=7 range=1.59 slope=0.909 :: Crotalus adamanteus 2173g 30C SMR; Crotalus atrox 329g 30C SMR; Crotalus cerastes 125g 30C SMR; Crotalus durissus 56g 30C SMR; Crotalus horridus 341g 30C SMR; Crotalus lepidus 88g 30C SMR; Crotalus molossus 333g 30C SMR
+  Liasis          nsp=2 range=0.41 slope=1.430 :: Liasis fuscus 1307g 30C SMR; Liasis olivaceus 3323g 30C SMR
+  Nerodia         nsp=4 range=1.17 slope=1.172 :: Nerodia fasciata 30g 25C SMR; Nerodia rhombifer 355g 30C SMR; Nerodia sipedon 220g 30C SMR; Nerodia taxispilota 448g 30C SMR
+  Python          nsp=5 range=0.72 slope=0.598 :: Python brongersmai 763g 30C SMR; Python curtus 2374g 30C RMR; Python molurus 562g 30C SMR; Python regius 450g 30C SMR; Python sebae 706g 30C SMR
+  Vipera          nsp=6 range=1.70 slope=0.707 :: Vipera ammodytes 279g 30C SMR; Vipera aspis 20g 30C SMR; Vipera berus 28g 30C SMR; Vipera latastei 269g 30C SMR; Vipera palaestinae 581g 30C SMR; Vipera seoanei 11g 30C SMR

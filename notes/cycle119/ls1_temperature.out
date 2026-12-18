@@ -1,0 +1,11 @@
+rows 488 species 90 genera 54
+Dupoue species x temperature cells: 318
+LS1a Dupoue cells, no covariate                              n=318 nk=166 ng=14 pooled=0.8165 within=0.8422 d=+0.0256 [-0.0678,+0.2245]
+LS1a Dupoue cells + T                                        n=318 nk=166 ng=14 pooled=0.7479 within=0.8384 d=+0.0905 [-0.0387,+0.2886]
+LS1a Dupoue cells + T + RMR share                            n=318 nk=166 ng=14 pooled=0.7495 within=0.8443 d=+0.0949 [-0.0382,+0.2838]
+LS1a Dupoue cells, within-SPECIES (no cov)                   n=318 nk= 77 ng=15 pooled=0.8165 within=0.7708 d=-0.0458 [-0.2457,+0.1874]
+LS1a Dupoue cells, within-SPECIES + T                        n=318 nk= 77 ng=15 pooled=0.7479 within=0.7763 d=+0.0285 [-0.1064,+0.2285]
+species with a 30C row: 69
+LS1a Dupoue species at exactly 30C (adult, SMR pref)         n= 69 nk= 25 ng= 6 pooled=0.6877 within=0.8121 d=+0.1243 [-0.0849,+0.3447]
+synthetic Dupoue adult species (n=73), T independent of mass: d raw mean -0.0006 sd 0.1171; d after T-adjust mean +0.0013 sd 0.0641
+synthetic Simpson (genus intercept rises with genus mean mass, beta 0.3): d mean -0.2608 sd 0.0553

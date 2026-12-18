@@ -1,0 +1,21 @@
+rows 488 species 90 genera 54
+no-SMR-pref adult set:
+   Agkistrodon    n=2 slope=0.891 :: Agkistrodon contortrix 242g RMR; Agkistrodon piscivorus 912g SMR
+   Crotalus       n=7 slope=1.116 :: Crotalus adamanteus 2173g SMR; Crotalus atrox 665g RMR; Crotalus cerastes 161g SMR; Crotalus durissus 1390g RMR; Crotalus horridus 687g RMR; Crotalus lepidus 88g SMR; Crotalus molossus 333g SMR
+   Liasis         n=2 slope=1.359 :: Liasis fuscus 1307g RMR; Liasis olivaceus 3323g RMR
+   Nerodia        n=4 slope=0.982 :: Nerodia fasciata 50g SMR; Nerodia rhombifer 355g SMR; Nerodia sipedon 220g SMR; Nerodia taxispilota 448g SMR
+   Python         n=5 slope=0.890 :: Python brongersmai 763g SMR; Python curtus 2374g RMR; Python molurus 33954g RMR; Python regius 1552g RMR; Python sebae 16140g RMR
+   Thamnophis     n=5 slope=0.542 :: Thamnophis butleri 19g SMR; Thamnophis elegans 32g SMR; Thamnophis ordinoides 34g RMR; Thamnophis proximus 31g RMR; Thamnophis sirtalis 45g RMR
+   Vipera         n=6 slope=0.634 :: Vipera ammodytes 279g SMR; Vipera aspis 75g SMR; Vipera berus 70g SMR; Vipera latastei 269g SMR; Vipera palaestinae 581g SMR; Vipera seoanei 30g SMR
+
+BAS-like subset from Dupoue rows: 41 of 59; |dT|>0.5: 3
+POSTHOC Dupoue rows matched to BAS snake rows (same species & mass) n= 41 nk= 12 ng= 5 pooled=0.7673 within=1.0624 d=+0.2951 [+0.1124,+0.9298]
+
+matched subset detail:
+   Boa            n=2 slope=0.857 :: Boa dumerili 2548g T30 RMR; Boa constrictor 7816g T30 RMR
+   Liasis         n=2 slope=1.359 :: Liasis fuscus 1307g T30 RMR; Liasis olivaceus 3323g T30 RMR
+   Natrix         n=2 slope=1.827 :: Natrix maura 22g T30 SMR; Natrix natrix 82g T30 SMR
+   Philodryas     n=2 slope=1.436 :: Philodryas olfersii 176g T20 SMR; Philodryas patagoniensis 388g T20 SMR
+   Python         n=4 slope=0.936 :: Python curtus 2374g T30 RMR; Python regius 883g T30 RMR; Python reticulatus 14326g T30 RMR; Python sebae 16140g T30 RMR
+POSTHOC BAS values for the same matched snake rows           n= 41 nk= 12 ng= 5 pooled=0.7859 within=1.0626 d=+0.2767 [+0.1493,+0.7104]
+matched species: ['Acanthophis praelongus', 'Antaresia childreni', 'Antaresia stimsoni', 'Aspidites melanocephalus', 'Boa constrictor', 'Boa dumerili', 'Candoia carinata', 'Chironius quadricarinatus', 'Corallus caninus', 'Corallus hortulanus', 'Crotalus viridis', 'Diadophis punctatus', 'Dipsas albifrons', 'Epicrates cenchria', 'Eunectes notaeus', 'Hydrodynastes gigas', 'Liasis fuscus', 'Liasis olivaceus', 'Lichanura trivirgata', 'Liophis poecilogyrus', 'Masticophis flagellum', 'Mastigodryas bifossatus', 'Morelia spilota', 'Natrix maura', 'Natrix natrix', 'Nerodia rhombifer', 'Oxyrhopus trigeminus', 'Philodryas olfersii', 'Philodryas patagoniensis', 'Python curtus', 'Python regius', 'Python reticulatus', 'Python sebae', 'Sibynomorphus mikanii', 'Thamnodynastes strigatus', 'Thamnophis butleri', 'Thamnophis proximus', 'Thamnophis sirtalis', 'Vipera berus', 'Xenodon guentheri', 'Xenodon neuwiedii']

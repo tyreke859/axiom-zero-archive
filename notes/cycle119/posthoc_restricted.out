@@ -1,0 +1,12 @@
+rows 488 species 90 genera 54
+Dupoue adult species in BAS snake genera: 54 of 73
+POSTHOC Dupoue restricted to BAS snake genera                n= 54 nk= 27 ng= 6 pooled=0.7208 within=0.8211 d=+0.1002 [-0.0581,+0.2546]
+   Boa            n=2 slope=0.678 :: Acrantophis dumerili 2548g; Boa constrictor 346g
+   Crotalus       n=7 slope=0.939 :: Crotalus adamanteus 2173g; Crotalus atrox 329g; Crotalus cerastes 161g; Crotalus durissus 93g; Crotalus horridus 341g; Crotalus lepidus 88g; Crotalus molossus 333g
+   Liasis         n=2 slope=1.430 :: Liasis fuscus 1307g; Liasis olivaceus 3323g
+   Nerodia        n=4 slope=0.982 :: Nerodia fasciata 50g; Nerodia rhombifer 355g; Nerodia sipedon 220g; Nerodia taxispilota 448g
+   Python         n=6 slope=0.744 :: Broghammerus reticulatus 730g; Python brongersmai 763g; Python curtus 2374g; Python molurus 2394g; Python regius 868g; Python sebae 706g
+   Vipera         n=6 slope=0.634 :: Vipera ammodytes 279g; Vipera aspis 75g; Vipera berus 70g; Vipera latastei 269g; Vipera palaestinae 581g; Vipera seoanei 30g
+BAS snakes between-genus slope (genus means): 0.791 over 44 genera
+Dupoue adult between-genus slope: 0.811 over 40 genera
+POSTHOC Dupoue species in genera absent from BAS snakes      n= 20 nk=  0 ng= 0 pooled=0.9553 within=nan d=+nan [-0.1105,+0.1659]

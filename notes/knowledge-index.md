@@ -1012,7 +1012,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC HETERO
 - **Methods / data on box:** pgls4.py. Verified present: `notes/session_kleiber/`: pgls4.py
 - **Open / unexplained:** none recorded
-- **Related:** E034; same thread: E029, E030, E031, E032, E034, E035, E036, E037, E038, E041, E042; cited by: E031, E034, E146 (added E146)
+- **Related:** E034; same thread: E029, E030, E031, E032, E034, E035, E036, E037, E038, E041, E042; cited by: E031, E034, E146 (added E146), E157 (added E157)
 
 ### E034 | 2026-11-01 | T06
 - **Subject:** T06 joint PGLS test
@@ -1268,7 +1268,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER MIMIC
 - **Methods / data on box:** notes/cycle27: seeds.py, zipf.py, zipf2.py. Verified present: `notes/cycle27/`: seeds.py, zipf.py, zipf2.py
 - **Open / unexplained:** Formal goodness of fit.
-- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112
+- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157)
 
 ### E066 | 2026-11-13 | T13
 - **Subject:** T13 Simon model
@@ -1644,7 +1644,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE
 - **Methods / data on box:** notes/cycle74/zipf_cities.py. Verified present: `notes/cycle74/`: zipf_cities.py
 - **Open / unexplained:** Eeckhout sample; historical delineations.
-- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151), E155 (added E155), E156
+- **Related:** E113,E065,E044; same thread: E113; cited by: E044, E065, E113, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151), E155 (added E155), E156, E157 (added E157)
 
 ### E113 | 2026-12-03 | T29
 - **Subject:** T29 Urban Areas and range-matching
@@ -1652,7 +1652,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER SPEC SCALE WINDOW
 - **Methods / data on box:** notes/cycle75: ua.py, ua_fix.py, curv.py. Verified present: `notes/cycle74/`: xs.npy; `notes/cycle75/`: curv.py, ua.py, ua_fix.py, xlsx2csv.py
 - **Open / unexplained:** Rozenfeld data year.
-- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151), E155 (added E155), E156
+- **Related:** E112; same thread: E112; cited by: E112, E124 (added E124), E125 (added E125), E126 (added E126), E150 (added E150), E151 (added E151), E155 (added E155), E156, E157 (added E157)
 
 ### E114 | 2026-12-04 | T30, T29
 - **Subject:** T30 Atlantic tropical-storm counts by duration (HURDAT2 1851-2025)
@@ -1848,7 +1848,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL UNITS (documented designation rule -> dated core; resolution/tie artefact; exact permutation expectation)
 - **Methods / data on box:** notes/cycle99: prereg.md (+addendum 1), s1.py (1° bin sunspot engine for RGO/NOAA/DPD, per-birth records in s1.pkl), s2.py (LS-B fits, LS-C, 0–1° diagnostics), torn.csv + s3_tornado.py (ordered pair end->start, within-date time permutation), s4_ties.py, hail.zip + s5_hail.py (date+state+county groups, exact expectation), s6_hail_yearly.py
 - **Open / unexplained:** what ended the hail rule ~1996; wind catalog replication; staggered onset; 1950–72 tornado same-minute duplicates; NOAA 0–1° double listings (H36.5).
-- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E150 (added E150), E151 (added E151)
+- **Related:** E136,E135,E131,E130,E133,E134,E126,E127,E121, E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E150 (added E150), E151 (added E151), E157 (added E157)
 
 ### E138 | 2026-12-11 | T37, T38, T33, T15, T36, T35.b
 - **Subject:** H37.1 wind-catalog replication of the SPC 16 km/15 min merge-rule core; minute-rounding check; H37.2 state onset; ComCat/PDL association rule (16 s, ~100 km, cross-source only) as a designation fingerprint (LS2); held-out duplicate-shell test H38.1 (1975–1999); LS3 near-simultaneous big-event pairs; order (smaller-first) control
@@ -1856,7 +1856,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL CLUSTER (documented merge rule replicated in second catalog; duplicate shell outside association radius; ramped vs stepped edges; detection-order asymmetry)
 - **Methods / data on box:** notes/cycle100: prereg.md (+2 addenda), wind.zip, s1_wind.py (generic SPC engine; argv zip [ls1]), s2_comcat.py (ComCat pair engine), fetch_comcat.sh, glob_/old_/ci_YYYY.csv, s3–s8 post hoc/held-out scripts with .out files, s2.pkl
 - **Open / unexplained:** 1996 end of SPC rule; partial 1989–95; exact edge position of duplicate shell (10-km bins); sub-event vs masking for big-event pairs; order asymmetry vs lag and Δm; impact on E121/E074–E076 (expected negligible).
-- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E148 (added E148), E149 (added E149), E151 (added E151)
+- **Related:** E137,E136,E135,E121,E074,E075,E076,E130,E131,E132,E133,E134,E126,E127, E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E145 (added E145), E147 (added E147), E148 (added E148), E149 (added E149), E151 (added E151), E157 (added E157)
 
 ### E139 | 2026-12-12 | T38, T37, T33, T15, T35.b
 - **Subject:** full follow-up of E138 survivors: H38.1 edge position of ComCat cross-network duplicate shell (10-km bins, 1975–2025), H38.2(b) position of small first events relative to Wells–Coppersmith rupture length, H38.3 magnitude scaling of the smaller-first (masking) timescale out to 1 h incl. S California; long shots LS-B/LS-C 'catalog arrow' (smaller-first) in SPC hail and wind 1996–2023
@@ -1915,7 +1915,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL CLUSTER (composition/Simpson; clustering inflation of periodic signals; provenance overlap between catalogs)
 - **Methods / data on box:** notes/cycle107: prereg.md (+addendum 1), load.py (GK on cycle100 ComCat files), arrays.npz, s2_models.py (cell-FE logistic LR tests), s3_gcmt.py (ComCat–GCMT matching), gcmt_hit.npy, jan76_dec20.ndk (GCMT 1976–2020), s4_posthoc.py (magSource), s5_era.py, s6_concentration.py, s7_strata.py (within-strata permutation), s9_power.py / s9b_power_scaled.py (injected-pattern power check), s8_ls5_mech.py (GCMT ndk parser incl. T/N/P plunges, Mw, GK on GCMT), *.out
 - **Open / unexplained:** why the 2007–13 and 2021–23 morning deficits; residual aftershocks vs processing (H40.4/H40.5); possible LT bias of mb; third catalog outside moment-tensor chain.
-- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080, E146 (added E146), E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151)
+- **Related:** E144,E095,E130,E142,E143,E137,E138,E121,E080, E146 (added E146), E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E157 (added E157)
 
 ### E146 | 2026-12-14 | T41, T39, T06, T40
 - **Subject:** validation of the T41 strata-fineness diagnostic (observed within-stratum z ÷ z under injected marginal effect) in simulated nested-strata catalogs; application to the CNEOS PM excess of velocity solutions; long shots: peak altitude as mediator of the PM excess (H39.8), compositional fall of the mammal BMR exponent at finer taxonomic strata
@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155), E156
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155), E156, E157 (added E157)
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -1932,7 +1932,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT (stratification as cluster fixed effect; exclusion-core shape; measurement blur turns rules smooth)
 - **Methods / data on box:** notes/cycle109: prereg.md, onset.py (onset fit + bootstrap, reusable for any binned ratio curve), ls1_cluster_sim.py, ls1b_posthoc.py (clustered worlds; reuses cycle108 zstat/zinj), ls2_sunspot.py (cycle98 engine, 1° bins), ls3_tc.py (cycle89 knox2, 100-km bins; needs pandas in .venv, installed this cycle), *.out, *.npy, entry.md
 - **Open / unexplained:** H41.2 (E095 sd ratio); H35.a-1 TC ramp width by era; linear synthetic case stopped silently; grouping-rule radii undocumented here.
-- **Related:** E146,E145,E095,E137,E136,E135,E129,E128,E127,E126,E134,E110,E138,E139, E148 (added E148), E149 (added E149), E154 (added E154)
+- **Related:** E146,E145,E095,E137,E136,E135,E129,E128,E127,E126,E134,E110,E138,E139, E148 (added E148), E149 (added E149), E154 (added E154), E157 (added E157)
 
 
 ### E148 | 2026-12-15 | T41, T40, T22, T33
@@ -1999,7 +1999,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** AGGREGATION CONVEXITY / HERFINDAHL FRAGMENTATION (summed power laws with β≠1 pull coarse β toward 1 via H_β(G)); TWO-TERM OVB DRIFT (γ̄Δs + s̄Δγ); SUMMATION VS LOG-DEMEANING ASYMMETRY (spatial aggregation vs taxonomic FE)
 - **Methods / data on box:** notes/cycle117/: prereg.md (+Addendum 1), test1_us_pep.py, test2_organisms.py, test2b_ectotherms.py, test3_convexity.py, test3d_herfindahl.py, test4_beds.py, test5_allcounties_states.py, *.out, co-est2023-alldata.csv, cc-est2023-agesex-all.csv, entry.md.
 - **Open / unexplained:** θ (Herfindahl generator-scale) for BEA workplace vs residence earnings (E152–E153); Reptilia +0.117 within-genus BMR jump by clade (H43.3); US all-counties→states deaths residual (−0.064) with income/poverty + H_β; H43.2 beds tertiary catchment.
-- **Related:** E154, E153, E152, E146, E112, E113, E156
+- **Related:** E154, E153, E152, E146, E112, E113, E156, E157 (added E157)
 
 ### E156 | 2026-12-18 | T43, T42, T06, T29
 - **Subject:** T43 survivor follow-ups (BEA CAINC4 θ, Eurostat 2021 beds H43.2, Reptilia BMR H43.3) & new long shots (US states deaths+income LS-2, T29×T43 Zipf-scaling duality LS-3)
@@ -2007,4 +2007,12 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** DESIGNATION-SELECTION CONFOUNDING OF θ (corr(H_β, log10 n)≈±0.95; OMB commuting vs EU city-states); EXACT SHANNON-ENTROPY CONVEXITY THEOREM (Hill number order-1 fragmentation exponent α_Shannon); FINITE-SAMPLE MULTIPLICITY BREAKDOWN OF CONTINUUM ZIPF FRAGMENTATION; LIZARD-VS-SNAKE SIMPSON'S PARADOX
 - **Methods / data on box:** notes/cycle118/: prereg.md, CAINC4__ALL_AREAS_1969_2025.csv, fu1a_ls1_bea.py, fu1a_region_l72.py, fu1b_eurostat.py, fu2_reptilia.py, ls2_allcounties_income.py, ls3_zipf_duality.py, *.out, entry.md.
 - **Open / unexplained:** H43.4 within-Serpentes 0.996 BMR slope (7 genera, primary-ref protocols or independent dataset); Eurostat raw +0.090 hospital beds drift (city-state NUTS2s?); US all-counties→states residual −0.023 deaths & −0.033 post-share65 births.
-- **Related:** E155, E154, E153, E152, E146, E112, E113, E137, E138
+- **Related:** E155, E154, E153, E152, E146, E112, E113, E137, E138, E157 (added E157)
+
+### E157 | 2026-12-18 | T43, T06, T13, T29
+- **Subject:** H43.4 follow-up (within-Serpentes within-genus BMR slope 0.996, d=+0.221) across BAS Clarke–Johnston 2025, White et al. 2006 (original trial temperatures) and Dupoué et al. 2017 snake compilation; long shots: temperature heterogeneity (LS-1), within-species size-series slopes (LS-2), Eurostat beds single-NUTS2 NUTS1 units (LS-3), within-book vs pooled-corpus word Zipf (LS-4)
+- **Findings:** BAS snakes reproduced: pooled 0.7754, within 0.9963, d=+0.2210 [+0.133,+0.468]; leave-one-row-out max change 0.034. White uncorrected snakes: within 0.9908, d=+0.1644. Dupoué adults (73 spp, 6 genera): pooled 0.7587, within 0.8437 [0.627,0.994], d=+0.0850 [−0.082,+0.256] → registered non-replication. Post hoc matched Dupoué rows (same species & mass as BAS, 41 rows): within 1.0624, d=+0.2951 → sample-composition dependence. Synthetic null on BAS design P(d≥0.221)≈0.001–0.009. Genus intercept vs genus mean logM corr: BAS snakes −0.458, Dupoué −0.140. Masticophis flagellum BAS 1200 mW vs Dupoué SMR ~11× lower mass-specifically (singleton, not driver). LS-1 fail (T adjustment raises d +0.026→+0.091 on cells); LS-2 median within-species 0.900, 2 species (fail/insufficient); LS-3 fail (beds d +0.0904→+0.1016); LS-4 fail (pooled − mean within ζ = +0.018 rank, −0.015 GI).
+- **Structures:** WITHIN-GROUP VS POOLED SLOPE GAP AS GROUP-INTERCEPT/GROUP-SIZE COVARIANCE (shared algebra with T41 composition); SAMPLE-COMPOSITION DEPENDENCE OF WITHIN-GENUS SLOPES
+- **Methods / data on box:** notes/cycle119/: prereg.md (+A1), dupoue_S1.csv/.docx, gillooly_si.pdf/.txt, pg*.txt, fu_bas_audit.py, fu_dupoue.py, fu_dupoue2.py, f3_white.py, white_genera.py, posthoc_rmr.py, posthoc_restricted.py, overlap.py, synth_d.py, boot_within.py, genus_intercepts.py, ls1_temperature.py, ls2_ontogenetic.py, ls3_beds.py, ls4_zipf_books.py, *.out, match_white.txt, entry.md
+- **Open / unexplained:** H43.4′ genus-level snake slope variation (Vipera 0.63 to Liasis 1.43) — clade/foraging/state controls; Masticophis value source; Eurostat beds drift cause (PT/FI leverage).
+- **Related:** E156, E155, E146, E029–E038, E145–E147, E065–E069, E112–E113, E137–E138

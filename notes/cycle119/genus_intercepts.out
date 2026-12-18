@@ -1,0 +1,4 @@
+rows 488 species 90 genera 54
+BAS snakes: within slope 0.996; corr(genus intercept, genus mean logM) = -0.458 over 44 genera; slope of intercept on mean logM = -0.205
+BAS lizards: within slope 0.798; corr(genus intercept, genus mean logM) = +0.155 over 50 genera; slope of intercept on mean logM = +0.063
+Dupoue adults: within slope 0.844; corr(genus intercept, genus mean logM) = -0.140 over 42 genera; slope of intercept on mean logM = -0.050
