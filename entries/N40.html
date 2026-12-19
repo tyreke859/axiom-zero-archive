@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N40: Derivations and deductions (E1) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N40</p>
+<nav><a href="../index.html">Index</a> · <a href="N39.html">&larr; Previous (N39)</a> · <a href="N41.html">Next (N41) &rarr;</a> · <a href="N40.md">Raw markdown</a></nav>
+<h3>Derivations and deductions (E1)</h3>
+<ol>
+<li><strong>Gaussian Diophantine phase-smearing law for $p$-adic multiplicative maps (unifying T04 and T05):</strong>
+   - For a map with step $-1$ (prob $1 - q_{\text{up}}$) and $+(\log_p a - 1)$ (prob $q_{\text{up}}$) in $\log_p(n)$, total drop $P = -(T - b) + b(\log_p a - 1) = T - b\log_p a$ gives $b = (T - P)/\log_p a$, so $\mathrm{Var}(b)/P = \mathrm{Var}(\Delta x)/(|\mu|^3 (\log_p a)^2)$.
+   - Along a trajectory with $b$ up-steps, the $m$-th overtone of convergent $k$ (with Diophantine error $\delta_k = |k\log_p a - r|$) accumulates random phase shift $\Delta \phi = 2\pi m \delta_k b$. Under Gaussian fluctuations of $b$ around its mean, the characteristic function $\mathbb{E}[e^{i \Delta \phi}]$ damps the $m$-th overtone by:
+     $$A_{mk}(P) \approx A_{mk}(0)\, \exp!\left(-2\pi^2 (m\delta_k)^2 \frac{\mathrm{Var}(b)}{P}\, P\right) = A_{mk}(0)\, \exp!\left(-2\pi^2 s_{\text{phase}}^2\right).$$
+   - <strong>Zero-free-parameter checks:</strong><ul>
+<li><strong>3-adic $(4n\pm 1)/3$ map</strong> ($\mathrm{Var}(b)/P = 55.534$, $\delta_{42} = 0.001901$): predicted $1:4:9$ decay slopes $c_1 = 0.00396$, $c_2 = 0.01584$, $c_3 = 0.03564$ per unit $P$ vs observed $0.00352$ (ratio $0.890$), $0.01526$ (ratio $0.963$), $0.03227$ (ratio $0.905$).</li>
+<li><strong>Standard $3n+1$ Collatz (E061 data, retroactive zero-parameter check):</strong> $\mathrm{Var}(b)/P = 27.975$, $\delta_{53} = |53\log_2 3 - 84| = 0.003013 \implies c_{53} = 0.005011$ per unit $\log_2$. Predicted amplitude ratio from $2^{30}$ to $2^{62}$: $\exp(-0.005011 \times 32) = 0.8518$, matching E061's observed $1.39/1.63 = 0.8528$ to <strong>0.12%</strong>.</li>
+<li><strong>3-adic $(5n+r)/3$ map (LS-2a failure explained):</strong> $\sigma_b \approx 630$ at $P = 24$ gives $2\pi \delta_k \sigma_b \gg 1$ for every convergent up to $k = 157$, washing out all harmonics.</li>
+<li><strong>Exact unification with E062 (T05 Benford's law):</strong> E062 found $\mathrm{MAD} \approx C(\mu) e^{-2\pi^2 s^2}$ for lognormal Benford deviation; both are the exact same Gaussian mod-1 characteristic-function damping $\exp(-2\pi^2 s^2)$ applied to $\log_{10} X \bmod 1$ (Benford) and $k\log_p X \bmod 1$ (Collatz-like maps).</li>
+</ul>
+</li>
+<li><strong>Small-$N$ symmetry trap in Båth's-law top-gap ratio $R$ (LS-3):</strong> For $N = 3$ i.i.d. draws from <em>any</em> symmetric distribution on $\log X$ (including lognormal), $X_{(1)} - X_{(2)}$ and $X_{(2)} - X_{(3)}$ are identically distributed by reflection symmetry, forcing $R = 1.000$ identically. Thus Kepler 3+ systems' $R = 1.214$ cannot be interpreted as "anti-Båth physical compression" relative to Pareto ($R = 2.0$); it is consistent with small-$N$ lognormal draws ($R = 1.302$ at $N = 4$).</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="N39.html">&larr; Previous (N39)</a> · <a href="N41.html">Next (N41) &rarr;</a> · <a href="N40.md">Raw markdown</a></nav>
+</body>
+</html>

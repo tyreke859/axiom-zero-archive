@@ -1,0 +1,10 @@
+Synthetic i.i.d. Pareto(a=1.0, N=100)  | N=2000 | E[G12]=0.9703 | E[G23]=0.5182 | R=1.873 [1.759, 1.993] | mean(G12/(G12+G23))=0.599
+Synthetic i.i.d. Pareto(a=2.0, N=100)  | N=2000 | E[G12]=0.4793 | E[G23]=0.2515 | R=1.906 [1.795, 2.028] | mean(G12/(G12+G23))=0.612
+Synthetic i.i.d. Lognorm(0,1, N=4)     | N=2000 | E[G12]=0.7522 | E[G23]=0.5776 | R=1.302 [1.236, 1.372] | mean(G12/(G12+G23))=0.548
+Synthetic i.i.d. Lognorm(0,1, N=20)    | N=2000 | E[G12]=0.4736 | E[G23]=0.2841 | R=1.667 [1.573, 1.765] | mean(G12/(G12+G23))=0.586
+Synthetic i.i.d. Lognorm(0,1, N=100)   | N=2000 | E[G12]=0.3498 | E[G23]=0.2069 | R=1.691 [1.600, 1.793] | mean(G12/(G12+G23))=0.586
+Kepler 3+ systems (planet radii)       | N= 249 | E[G12]=0.3282 | E[G23]=0.2703 | R=1.214 [0.996, 1.482] | mean(G12/(G12+G23))=0.541
+Kepler 4+ systems (planet radii)       | N=  84 | E[G12]=0.3113 | E[G23]=0.1994 | R=1.561 [1.030, 2.333] | mean(G12/(G12+G23))=0.575
+Gutenberg 40 books (raw top words)     | N=  41 | E[G12]=0.4227 | E[G23]=0.1690 | R=2.501 [1.867, 3.487] | mean(G12/(G12+G23))=0.672
+Gutenberg 40 books (content words)     | N=  41 | E[G12]=0.3543 | E[G23]=0.1876 | R=1.889 [1.105, 3.267] | mean(G12/(G12+G23))=0.620
+US states (incorporated places, 2023)  | N=  49 | E[G12]=0.8103 | E[G23]=0.3838 | R=2.111 [1.452, 3.190] | mean(G12/(G12+G23))=0.665

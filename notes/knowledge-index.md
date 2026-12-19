@@ -1236,7 +1236,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SCALE
 - **Methods / data on box:** notes/cycle23/h47.c, cycle22/analyze_fine.py. Verified present: `notes/cycle22/`: analyze_fine.py; `notes/cycle23/`: h47.c
 - **Open / unexplained:** Amplitude law; harmonic 306.
-- **Related:** E060; same thread: E046, E051, E060; cited by: E046, E060
+- **Related:** E060; same thread: E046, E051, E060; cited by: E046, E060, E158 (added E158)
 
 ### E062 | 2026-11-11 | T05
 - **Subject:** T05 lognormal Benford rate
@@ -1244,7 +1244,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE POWER
 - **Methods / data on box:** h56.py, bh.txt. Verified present: `notes/cycle24/`: bh.txt, h56.json, h56.out, h56.py; `tools/`: README.md
 - **Open / unexplained:** none recorded
-- **Related:** E053; same thread: E044, E045, E053; cited by: E044, E053
+- **Related:** E053; same thread: E044, E045, E053; cited by: E044, E053, E158 (added E158)
 
 ### E063 | 2026-11-12 | T02
 - **Subject:** T02 intensity-noise model
@@ -1532,7 +1532,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT POWER SPEC
 - **Methods / data on box:** (inline). Verified present: `notes/cycle60/`: peas.py, peas2.py, peas3.py
 - **Open / unexplained:** DR25 completeness.
-- **Related:** E099; same thread: E099; cited by: E099, E127 (added E127), E128 (added E128)
+- **Related:** E099; same thread: E099; cited by: E099, E127 (added E127), E128 (added E128), E158 (added E158)
 
 ### E099 | 2026-11-27 | T24
 - **Subject:** T24 flexible radius distribution, soft threshold
@@ -1540,7 +1540,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC
 - **Methods / data on box:** notes/cycle60/koi.csv. Verified present: `notes/cycle60/`: koi.csv
 - **Open / unexplained:** True completeness for multis.
-- **Related:** E098; same thread: E098; cited by: E098, E127 (added E127), E128 (added E128)
+- **Related:** E098; same thread: E098; cited by: E098, E127 (added E127), E128 (added E128), E158 (added E158)
 
 ### E100 | 2026-11-28 | T25
 - **Subject:** T25 record-breaking temperatures, Central England
@@ -1596,7 +1596,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD LONGMEM
 - **Methods / data on box:** notes/cycle68/dicke.py. Verified present: `notes/cycle68/`: checks.py, dicke.py, silso_minmax.csv
 - **Open / unexplained:** Random-walk formula 4-9% below sim.
-- **Related:** E107,E077,E122; same thread: E107; cited by: E077, E107, E122, E132 (added E132)
+- **Related:** E107,E077,E122; same thread: E107; cited by: E077, E107, E122, E132 (added E132), E158 (added E158)
 
 ### E107 | 2026-11-30 | T27
 - **Subject:** T27 clock with correlated jitter
@@ -1636,7 +1636,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE LONGMEM
 - **Methods / data on box:** notes/cycle73/h284_marginal.py. Verified present: `notes/cycle72/`: zeros6.gz; `notes/cycle73/`: h284_marginal.py
 - **Open / unexplained:** Stationary high-t sample.
-- **Related:** E110; same thread: E108, E109, E110; cited by: E108, E110, E123 (added E123), E124 (added E124), E128 (added E128), E129 (added E129)
+- **Related:** E110; same thread: E108, E109, E110; cited by: E108, E110, E123 (added E123), E124 (added E124), E128 (added E128), E129 (added E129), E158 (added E158)
 
 ### E112 | 2026-12-02 | T29, T13, T05, T28
 - **Subject:** T29 Zipf exponent for US cities depends on unit
@@ -1758,7 +1758,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE (anti-clustering / short-range exclusion)
 - **Methods / data on box:** notes/cycle88: prereg.md, nepac.txt (HURDAT2 NE Pacific 1949–2025), ls1.py (HURDAT2 parser with first-HU time; Poisson GLM dispersion; within-season spacing null), ls3.py (near/far pairs, pooled and year-shifted nulls, haversine), ls3b.py (lag ranges via argv), ls4.py (distance bins; argv hu|ts), knox.py (Knox test with within-season permutation), ls2.py (largest non-core vs MSA; reuses cycle87 join)
 - **Open / unexplained:** physical vs best-track origin of the genesis exclusion; direction dependence; NE Pacific far-pair deficit at 6–20 d under pooled null; multi-core metros in LS2.
-- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147)
+- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158)
 - **Addendum (E126, 7:58 PM):** knox_lags.py: zero TS-genesis pairs <750 km within 1 d in both basins (expected 4.0 AT, 18.6 EP); deficit 0–2 d, excess 3–7 d (EP 5–7 d 76 vs 57.8); same-day absence raises weight of best-track/definitional explanation.
 
 ### E127 | 2026-12-08 | T35, T35.a, T33, T15, T28, T24, T30
@@ -2016,3 +2016,10 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle119/: prereg.md (+A1), dupoue_S1.csv/.docx, gillooly_si.pdf/.txt, pg*.txt, fu_bas_audit.py, fu_dupoue.py, fu_dupoue2.py, f3_white.py, white_genera.py, posthoc_rmr.py, posthoc_restricted.py, overlap.py, synth_d.py, boot_within.py, genus_intercepts.py, ls1_temperature.py, ls2_ontogenetic.py, ls3_beds.py, ls4_zipf_books.py, *.out, match_white.txt, entry.md
 - **Open / unexplained:** H43.4′ genus-level snake slope variation (Vipera 0.63 to Liasis 1.43) — clade/foraging/state controls; Masticophis value source; Eurostat beds drift cause (PT/FI leverage).
 - **Related:** E156, E155, E146, E029–E038, E145–E147, E065–E069, E112–E113, E137–E138
+### E158 | 2026-12-18 | T44, T04, T05, T24, T27, T28, T15, T35
+- **Subject:** Four cross-archive long shots: 3-adic Collatz-like convergent harmonic locking & Gaussian phase-smearing law (T04×T05), Kepler spacing repulsion (T24×T28), Båth top-gap ratio (T15×T24×T13×T29), and 1D spectral rigidity Fano factor (T28×T27×T35)
+- **Findings:** LS-2a slow 3-adic (5n+r)/3 fails (Φ_k≫1 washes out harmonics). LS-2b 3-adic (4n±1)/3 locks onto log_3(4) convergent k=42 (amp 4.04–4.42, 118–127× noise; overtones k=84, 126; unique cycle [1], 100% entry via {5,7,9}; continuous-threshold Markov walk 0.0255 = 1× noise). Zero-parameter Gaussian phase-smearing law exp(−2π²(mδ_k)²Var(b)) matches 1:4:9 decay slopes across P=12..36 within 4–11% (0.00352/0.01526/0.03227 vs 0.00396/0.01584/0.03564) and reproduces E061 Collatz 2^30→2^62 ratio to 0.12% (0.8518 vs 0.8528) → **H44.1 SURVIVOR**. LS-1 Kepler 3+ ⟨r̃⟩=0.657 [0.629,0.684] (confirmed 0.688) > GUE & renewal null, but within-system 4+ lag-1 r=−0.392 matches permutation null −0.423 (p=0.674) and radius–spacing coupling vanishes controlling mean_s (p=0.287). LS-3 Kepler 3+ Båth R=1.214 [0.996,1.482] = small-N lognormal symmetry trap (N=3 symmetric R=1, N=4 lognormal 1.302); US states cities R=2.111 [1.452,3.190] matches Pareto 2.0. LS-4 Fano F(L): Riemann 0.551→0.020; Atlantic TC 0.950→2.235 (super-Poisson L≥5); solar minima 0.511→0.024 indistinguishable from i.i.d. RW null (p=0.53–0.61).
+- **Structures:** GAUSSIAN MOD-1 CHARACTERISTIC-FUNCTION DAMPING exp(−2π²s²) (unifies T04 Collatz decay & T05 Benford); BETWEEN-VS-WITHIN-SYSTEM SCALE HETEROGENEITY (T24×T41/T43); SMALL-N ORDER-STATISTIC SYMMETRY TRAP; RENEWAL CV² FLOOR IN FANO FACTOR
+- **Methods / data on box:** notes/cycle120/: prereg.md, ls1_kepler_spacing.py, ls1.out, ls2_3adic.c, ls2_analyze.py, ls2.out, ls2b_4map.c, ls2b_analyze.py, ls2b.out, ls2b_diag.py, ls2c_narrow.c, ls2c_analyze.py, ls3_bath_gaps.py, ls3.out, ls4_rigidity.py, ls4.out, entry.md
+- **Open / unexplained:** H44.1 out-of-sample third p-adic map & k=42→527 (Collatz 53→306) convergent jump at high P; quantitative model of small-n funnel prefactor A_k(0).
+- **Related:** E061, E062, E098, E099, E106, E107, E111, E126, E129, E074–E076, E065–E069, E112–E113, E146, E154–E157

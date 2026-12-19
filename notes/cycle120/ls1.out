@@ -1,0 +1,19 @@
+3+ planet systems (CONF+CAND): 249 (4+: 84); CONFIRMED-only 3+: 185
+
+--- ALL 3+ KOIs (CONF+CAND) (N_sys=249, N_pairs=364) ---
+s = ln(P_i+1/P_i): min=0.0376 (P_ratio=1.038), median=0.6570, mean=0.8007, std=0.5298
+mean(r_tilde) = 0.6571 [95% sys-boot CI: 0.6293, 0.6843]
+  vs Poisson=0.3863, GOE=0.5307, GUE=0.5996
+  vs Empirical-marginal i.i.d. renewal null: 0.5879 (sd=0.0129), P_null(>=obs)=0.0000
+Raw adjacent spacing corr: Pearson r=0.0988 (p=5.97e-02), Spearman rho=0.2933 (p=1.18e-08)
+Within-system demeaned lag-1 (4+ pl, N_sys=84, N_pairs=199): r=-0.3915 vs perm-null mean=-0.4226 (sd=0.0666), two-sided p=0.6742
+Spacing regularity vs radius similarity: Spearman rho=0.1349 (p=0.0333); partial (ctrl mean_s) r=0.0678 (p=0.2865)
+
+--- CONFIRMED-ONLY 3+ KOIs (N_sys=185, N_pairs=268) ---
+s = ln(P_i+1/P_i): min=0.0376 (P_ratio=1.038), median=0.6865, mean=0.7805, std=0.4643
+mean(r_tilde) = 0.6876 [95% sys-boot CI: 0.6587, 0.7153]
+  vs Poisson=0.3863, GOE=0.5307, GUE=0.5996
+  vs Empirical-marginal i.i.d. renewal null: 0.6136 (sd=0.0145), P_null(>=obs)=0.0000
+Raw adjacent spacing corr: Pearson r=0.2181 (p=3.22e-04), Spearman rho=0.3671 (p=5.64e-10)
+Within-system demeaned lag-1 (4+ pl, N_sys=62, N_pairs=145): r=-0.2956 vs perm-null mean=-0.4130 (sd=0.0854), two-sided p=0.1834
+Spacing regularity vs radius similarity: Spearman rho=0.1265 (p=0.0863); partial (ctrl mean_s) r=0.0625 (p=0.3977)
