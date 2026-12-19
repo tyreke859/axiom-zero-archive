@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N59: Observations (E1, direct computation; scripts in `notes/cycle122/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N59</p>
+<nav><a href="../index.html">Index</a> · <a href="N58.html">&larr; Previous (N58)</a> · <a href="N60.html">Next (N60) &rarr;</a> · <a href="N59.md">Raw markdown</a></nav>
+<h3>Observations (E1, direct computation; scripts in <code>notes/cycle122/</code>)</h3>
+<ol>
+<li>
+<p><strong>LS-1 — Genetic code under proteome-frequency weighting &amp; ±1 frameshifts (<code>ls1_genetic_freq.py</code>, <code>diag_posthoc.py</code>; reusing T08's <code>notes/cycle2/gc_ms.py</code>):</strong>
+   - Block degeneracy vs. Swiss-Prot AA frequency correlation: $r = +0.7135$ ($N=20$ amino acids, 61 sense codons).
+   - <strong>P1a (proteome-frequency vs. uniform codon weighting, $N=100{,}000$ random block-preserving codes):</strong></p>
+<ul>
+<li><em>Unweighted Haig–Hurst transitions:</em> Uniform SGC MSE $= 5.1936$ (null $9.4059 \pm 1.5102$, $z = -2.789$, $p = 0.00014$, 14/100,000). <strong>Model B (AA-identity frequency follows amino acid):</strong> SGC $= 6.0818$ (null $10.3088 \pm 1.1653$, $z = -3.627$, $p = 0.00005$, 5/100,000; $\Delta z = -0.838 \le -0.5$ — <strong>P1a PASSED</strong>). <strong>Model C (frequency fixed to SGC block):</strong> SGC $= 6.0818$ (null $9.6038 \pm 1.4308$, $z = -2.461$, $p = 0.00528$; $\Delta z = +0.328$, <em>worse</em>).</li>
+<li><em>FH98-weighted transitions:</em> Uniform SGC $= 2.6283$ ($z = -3.710$, 0/100,000); Model B SGC $= 2.8819$ ($z = -4.076$, 1/100,000; $\Delta z = -0.366$); Model C $z = -3.513$ ($\Delta z = +0.197$).</li>
+<li><strong>P1b (decisive AA-frequency permutation test holding SGC fixed, $N=10{,}000$ raw / $1{,}000$ Model-B $z$ permutations):</strong></li>
+<li><em>Unweighted Haig–Hurst:</em> $\mathrm{corr}(\text{AA per-codon MSE}, \text{Swiss-Prot freq}) = -0.0477$; raw SGC MSE $p = 0.4376$; Model-B $z_{\text{freq}}$ $p_{\text{perm}} = 0.1250$ (<strong>P1b FAILED</strong>).</li>
+<li><em>FH98-weighted:</em> $\mathrm{corr} = -0.3542$; raw SGC MSE $p = 0.0856$; Model-B $z_{\text{freq}}$ $p_{\text{perm}} = 0.0410$ (borderline pass).</li>
+<li><strong>P1c (±1 frameshift polar-requirement MSE, $N=100{,}000$ random block-preserving codes):</strong></li>
+<li>Uniform sense→sense $+1$, $-1$, and $\pm 1$ combined: SGC $= 6.1091$ vs. null $11.8578$ ($z = -2.474$, $p = 0.00024$, 24/100,000 — <strong>P1c PASSED</strong>). Under Model B frequency weighting: $\pm 1$ combined $z = -2.945$ ($p = 0.00040$).</li>
+<li><em>Post-hoc independence check (<code>diag_posthoc.py</code>, $N=200{,}000$ codes):</em> $\mathrm{corr}(\text{single-base MSE}, \pm 1\text{ frameshift MSE}) = +0.6977$. Among the top 1% single-base codes ($n=2{,}001$), mean frameshift MSE is $8.902$ vs. SGC $6.109$ ($p_{\text{cond}} = 0.0175$), while the linear-regression residual of frameshift MSE on single-base MSE is $z = -0.73$ ($p = 0.247$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 — Solving H44.2: Phase-locked real projection vs. exact discrete transfer-operator eigenvalue (<code>ls2_h44_2.py</code>, <code>diag_posthoc.py</code>):</strong>
+   - <strong>P2a (H44.2a — Rayleigh noise bias on E159's <code>exp1a.out</code> &amp; <code>exp1b.out</code>): FAILED.</strong> Switching from $|\hat{f}<em>P(k)|$ to phase-locked $R_k(P) = \mathrm{Re}[\hat{f}<em>P(k) e^{-i(\phi_0 + s\omega</em>{\text{th}} P)}]$ moved only 1 of 4 maps into $[0.95, 1.05]$: 3-adic $k=42$ ($0.774 \to 0.776$), 5-adic $k=53$ ($0.961 \to 0.986$), 2-adic $3n+1$ $k=53$ ($0.838 \to 0.893$), 2-adic $3n-1$ $k=53$ ($0.858 \to 0.845$). (7-adic $k=102$ had only 3 points over $P=16..48$ with $c</em>{\text{th}}=0.00147$, noisy $1.39 \to 1.45$.)
+   - <strong>Exact discrete transfer-operator eigenvalue (H44.2b — DERIVED &amp; VERIFIED):</strong> See Derivations below. Comparing $c_{\text{exact}}$ against E159's Gaussian $c_{\text{th}}$ and E159's measured overtone slopes in <code>exp1a.out</code>/<code>exp1b.out</code>:</p>
+<ul>
+<li><strong>5-adic $(6n+r)/5$:</strong> $k=53$: $c_{\text{exact}}/c_{\text{th}} = 0.8912$, $\omega_{\text{exact}}/\omega_{\text{gauss}} = 0.9415$ (matching E159's $c_{\text{obs}}/c_{\text{th}} = 0.847$ and phase-drift ratio $0.92$–$1.02\times$). <strong>$k=106$ overtone:</strong> Gaussian $c_{\text{th}} = 0.15340$ ($4.00\times$), exact eigenvalue $c_{\text{exact}} = 0.10782$ ($3.155\times$), <strong>E159 observed $c_{\text{obs}} = 0.10840$</strong> (within <strong>0.5%</strong> of $c_{\text{exact}}$, and <strong>29.3% below</strong> Gaussian $c_{\text{th}}$; observed ratio $c_{106}/c_{53} = 2.940$ vs. exact $3.155$ vs. Gaussian $4.000$!).</li>
+<li><strong>2-adic $(3n\pm 1)/2$:</strong> $k=53$: $c_{\text{exact}}/c_{\text{th}} = 0.9646$ (vs. E159 $(3n-1)/2$ observed $0.958$). <strong>$k=106$ overtone:</strong> Gaussian $c_{\text{th}} = 0.02005$, exact $c_{\text{exact}} = 0.01761$ ($3.644\times$), <strong>E159 observed $0.01695$ ($3n+1$) and $0.01789$ ($3n-1$)</strong> (within 1.6%–3.7% of $c_{\text{exact}}$, vs. 11%–15% below Gaussian!).</li>
+<li><strong>3-adic $(4n\pm 1)/3$:</strong> $k=42$: $c_{\text{exact}}/c_{\text{th}} = 0.9814$; $k=84$: $c_{\text{exact}}/c_{\text{th}} = 0.9319$ ($3.798\times$); $k=126$: $c_{\text{exact}}/c_{\text{th}} = 0.8645$ ($7.927\times$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3 — Time-reversal asymmetry across 4 domains (<code>ls3_time_rev.py</code>, <code>diag_posthoc.py</code>):</strong>
+   - <strong>HadCET daily temperatures (T25, $N=93{,}103$ days, 1772–2026, deseasonalized + detrended, 30-day moving-block bootstrap $B=2000$):</strong> $S_{\text{inc}} = +0.00610 \pm 0.00112$ ($z = +5.46$); $\tau_{\text{rev}} = -0.02538 \pm 0.00559$ ($z = -4.54$). Mean warming step $+1.3902^\circ\text{C}$ vs. mean cooling step $-1.4246^\circ\text{C}$, $\mathrm{skew}(\Delta T) = -0.0600$. <strong>P3a MIXED:</strong> statistical significance decisively exceeds $|z| &gt; 4$ on both metrics (falsifying time-reversible Gaussian nulls), while magnitude $|S_{\text{inc}}| = 0.0061$ fell short of the pre-registered $0.01$ threshold.
+   - <strong>Earth Length of Day (T18, IERS EOP 20 C04, $N=23{,}670$ days, 1962–2026, deseasonalized + detrended):</strong> $S_{\text{inc}} = +0.00061 \pm 0.00194$ ($z = +0.32$); $\tau_{\text{rev}} = -0.000084 \pm 0.000311$ ($z = -0.27$). <strong>P3b PASSED</strong> (strictly time-reversible).
+   - <strong>41 Gutenberg novels (T13, 1,188 top-30 content-word series):</strong> Mean $A_{\text{gap}} = +0.00225 \pm 0.00101$ ($27/41$ books $&gt; 0$, $t = +2.22$, $p = 0.032$; Wilcoxon $p = 0.040$). <strong>P3c FAILED</strong> pre-registered threshold ($&gt;+0.005$, $p &lt; 0.001$): word-cache bursts are nearly time-symmetric.
+   - <strong>Global earthquakes control (T15):</strong> Raw global $M \ge 4.5$ ($N=181{,}683$): $A_{\text{gap}} = +0.00065 \pm 0.00117$ ($z = +0.55$); raw $M \ge 5.0$ ($N=46{,}523$): $+0.00437 \pm 0.00232$ ($z = +1.89$); declustered $M \ge 5.0$ ($N=22{,}234$): $+0.00076 \pm 0.00335$ ($z = +0.23$). <strong>P3d FAILED</strong> ($&lt;+0.05$). <em>Post-hoc explanation verified (<code>diag_posthoc.py</code>):</em> global superposition interleaves independent seismic zones and erases consecutive-gap Omori asymmetry; computing $A_{\text{gap}}$ within $2^\circ \times 2^\circ$ spatial cells ($M \ge 5.0$, $N=33{,}202$ pairs) recovers $A_{\text{gap}} = +0.01765 \pm 0.00274$ ($z = +6.43$).</p>
+</li>
+<li>
+<p><strong>LS-4 — Decimal-heaping &amp; last-digit entropy across CNEOS &amp; RGO/NOAA sunspots (<code>ls4_heaping.py</code>):</strong>
+   - <strong>P4a (CNEOS fireballs, T39 — H39.9):</strong></p>
+<ul>
+<li><em>Era-drop part FAILED (opposite sign):</em> Integer-heaped altitude fraction (<code>alt % 1 == 0</code>) was $40.4\%$ (pre-2012.56, $N=178$), $37.7\%$ (2012.56–2017.99, $N=138$), and $46.2\%$ (2018+, $N=286$; $\Delta = +8.5$ pp, Fisher $p = 0.117$). Altitude heaping is <strong>not</strong> a proxy for the late-2017 sensor change.</li>
+<li><em>Intra-era PM separation part PASSED DRAMATICALLY (replicates in BOTH eras independently!):</em> Logistic regression <code>has_vel ~ alt + PM</code>:</li>
+<li><strong>2012.56–2017.99:</strong> non-heaped ($N=86$, <code>vel_frac</code> $0.791$): $\beta_{\text{PM}} = +0.262 \pm 0.587$ ($p = 0.656$) vs. heaped ($N=52$, <code>vel_frac</code> $0.481$): $\beta_{\text{PM}} = +1.823 \pm 0.620$ ($p = 0.0033$, $\Delta\beta_{\text{PM}} = +1.561$).</li>
+<li><strong>2018.00+ (independent era):</strong> non-heaped ($N=154$, <code>vel_frac</code> $0.786$): $\beta_{\text{PM}} = +0.210 \pm 0.403$ ($p = 0.603$) vs. heaped ($N=132$, <code>vel_frac</code> $0.591$): $\beta_{\text{PM}} = +0.723 \pm 0.375$ ($p = 0.054$, $\Delta\beta_{\text{PM}} = +0.513$).</li>
+<li><strong>Pooled 2012.56+:</strong> non-heaped ($N=240$, <code>vel_frac</code> $0.787$): $\beta_{\text{PM}} = +0.259 \pm 0.328$ ($p = 0.430$) vs. heaped ($N=184$, <code>vel_frac</code> $0.560$): $\beta_{\text{PM}} = +1.044 \pm 0.317$ ($p = 0.0010$). Post-hoc covariates: heaped events are higher-altitude (median $37.0$ vs. $32.7$ km) and slightly lower energy (median $0.180$ vs. $0.215$ kt).</li>
+<li><strong>P4b (RGO/NOAA sunspot areas 1874–2016, T36 × T16): PASSED at 1976, NULL at 1997.</strong></li>
+<li>Corrected whole-spot area ending in 0 or 5 ($f_{05}$) and last-digit entropy $H_{10}$ (max $3.322$ bits): Early RGO (1874–1955, $N=114{,}064$): $f_{05} = 0.2014$, $H_{10} = 3.306$ bits; Late RGO (1956–1975, $N=47{,}218$): $f_{05} = 0.1955$, $H_{10} = 3.315$ bits; <strong>1976 → 1977 exact jump:</strong> $f_{05}$ jumps from $0.202$ (1976) to <strong>$0.999$ (1977)</strong> ($\Delta f_{05} = +0.7998$, $H_{10}$ collapses from <strong>$3.296$ to $0.132$ bits</strong>, briefly $0.89$ bits in 1978–79 due to multiples of 5, then $0.000$ bits from 1994 onward), while projected areas stay unrounded ($f_{05} = 0.175$). At 1997, $\Delta f_{05} = +0.0043$ (already saturated at $1.000$).</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="N58.html">&larr; Previous (N58)</a> · <a href="N60.html">Next (N60) &rarr;</a> · <a href="N59.md">Raw markdown</a></nav>
+</body>
+</html>

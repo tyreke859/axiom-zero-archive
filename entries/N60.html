@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N60: Derivations and deductions · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N60</p>
+<nav><a href="../index.html">Index</a> · <a href="N59.html">&larr; Previous (N59)</a> · <a href="N61.html">Next (N61) &rarr;</a> · <a href="N60.md">Raw markdown</a></nav>
+<h3>Derivations and deductions</h3>
+<ul>
+<li><strong>Exact discrete transfer-operator eigenvalue for $p$-adic Collatz stopping-time harmonics (H44.2b):</strong> In log-$p$ space $x = \log_p n$, the stochasticized $p$-adic stopping time obeys the discrete renewal equation $T(x) = 1 + (1-q_{\text{up}})T(x-1) + q_{\text{up}}T(x+L-1)$ for $x &gt; x_{\text{stop}}$, where $L = \log_p a$. Subtracting the linear drift $x/|\mu|$, the homogeneous periodic residual $h(x) = e^{(2\pi i k + \lambda)x}$ (with $k \in \mathbb{Z}$ and $\lambda = -c_{\text{exact}} + i\omega_{\text{exact}}$) satisfies the <strong>exact transcendental characteristic equation</strong>:
+  $$(1 - q_{\text{up}}) e^{-\lambda} + q_{\text{up}} e^{(L - 1)\lambda + 2\pi i \tilde{\delta}_k} = 1, \quad \tilde{\delta}<em>k = k L - \mathrm{round}(k L).$$
+  Expanding to second order in $\tilde{\delta}<em>k$ recovers E159's Gaussian propagator $\lambda</em>{\text{gauss}} = -2\pi^2 \tilde{\delta}<em>k^2 \mathrm{Var}(b) - 2\pi i \tilde{\delta}<em>k (q</em>{\text{up}}/|\mu|)$; keeping all orders yields strictly sub-Gaussian decay ($c</em>{\text{exact}} &lt; c</em>{\text{th}}$) and sub-quadratic overtone ratios ($1 : 3.155 : 5.542$ for 5-adic; $1 : 3.644 : 7.249$ for 2-adic; $1 : 3.798 : 7.927$ for 3-adic instead of $1 : 4 : 9$).</li>
+</ul>
+<nav><a href="../index.html">Index</a> · <a href="N59.html">&larr; Previous (N59)</a> · <a href="N61.html">Next (N61) &rarr;</a> · <a href="N60.md">Raw markdown</a></nav>
+</body>
+</html>

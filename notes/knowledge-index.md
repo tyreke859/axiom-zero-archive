@@ -908,7 +908,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC
 - **Methods / data on box:** Own simulation (null: block permutations; cost = single-base error).
 - **Open / unexplained:** FH98 weights; true optimum.
-- **Related:** E021-E028,E039,E040; same thread: E021, E022, E023, E024, E025, E026, E027, E028, E039, E040; cited by: E021
+- **Related:** E021-E028,E039,E040; same thread: E021, E022, E023, E024, E025, E026, E027, E028, E039, E040; cited by: E021, E160 (added E160)
 
 ### E021 | 2026-11-01 | T08, T01, T02
 - **Subject:** T08 non-selective 'grow by similarity' codes
@@ -1300,7 +1300,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER POWER
 - **Methods / data on box:** notes/cycle30/lexicon.py. Verified present: `notes/cycle30/`: lexicon.py
 - **Open / unexplained:** Heterogeneous per-word cache.
-- **Related:** E068,E095; same thread: E065, E066, E067, E068; cited by: E065, E068, E126 (added E126), E127 (added E127)
+- **Related:** E068,E095; same thread: E065, E066, E067, E068; cited by: E065, E068, E126 (added E126), E127 (added E127), E160 (added E160)
 
 ### E070 | 2026-11-14 | T03
 - **Subject:** T03 CCHP subset matched on host distance
@@ -1340,7 +1340,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** WINDOW SPEC CLUSTER POWER
 - **Methods / data on box:** notes/cycle36/bath.py. Verified present: `notes/cycle36/`: bath.py
 - **Open / unexplained:** none recorded
-- **Related:** E075,E076,E121; same thread: E075, E076; cited by: E075, E121, E126 (added E126), E127 (added E127), E128 (added E128), E134 (added E134), E138 (added E138), E139 (added E139), E159 (added E159)
+- **Related:** E075,E076,E121; same thread: E075, E076; cited by: E075, E121, E126 (added E126), E127 (added E127), E128 (added E128), E134 (added E134), E138 (added E138), E139 (added E139), E159 (added E159), E160 (added E160)
 
 ### E075 | 2026-11-16 | T15
 - **Subject:** T15 GR+productivity prediction vs Båth gap
@@ -1380,7 +1380,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SPEC
 - **Methods / data on box:** notes/cycle41: splice.py, humps.py. Verified present: `notes/cycle41/`: async.py, flip.py, hemi.py, humpresample.py, humps.py, splice.py
 - **Open / unexplained:** 1976 splice.
-- **Related:** E078; same thread: E077, E078; cited by: E078, E135 (added E135)
+- **Related:** E078; same thread: E077, E078; cited by: E078, E135 (added E135), E160 (added E160)
 
 ### E080 | 2026-11-20 | T17
 - **Subject:** T17 lunar phase vs US daily births
@@ -1396,7 +1396,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE
 - **Methods / data on box:** data/html/bulletinc-072.html; notes/cycle43/a1.py. Verified present: `notes/cycle43/`: a1.py
 - **Open / unexplained:** Agnew curve digitisation.
-- **Related:** E082,E122; same thread: E082, E083, E084, E085; cited by: E122
+- **Related:** E082,E122; same thread: E082, E083, E084, E085; cited by: E122, E160 (added E160)
 
 ### E082 | 2026-11-20 | T18
 - **Subject:** T18 cause of 2026 LOD rise
@@ -1548,7 +1548,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE WINDOW POWER
 - **Methods / data on box:** notes/cycle62: records.py, drift_null.py; data/meantemp_daily_totals.txt. Verified present: `notes/cycle62/`: cet_daily.txt
 - **Open / unexplained:** HadCET homogeneity.
-- **Related:** E101,E102,E122; same thread: E101, E102; cited by: E101, E122, E131 (added E131)
+- **Related:** E101,E102,E122; same thread: E101, E102; cited by: E101, E122, E131 (added E131), E160 (added E160)
 
 ### E101 | 2026-11-28 | T25
 - **Subject:** T25 empirical vs Gaussian drift, out-of-sample trend
@@ -1840,7 +1840,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC NULL SELECT (catalog-set core on identical days; renumbering; raw-vs-conditional null)
 - **Methods / data on box:** notes/cycle98: gDPD1977–2016.txt (group lines: id, Up, Wp, U, W, B, L, LCM), dpd.py (prep/analyse engine for any catalog arrays; matched days; suffix strip), diag.py (core-birth timing/id diagnostics), ls2.py (reuses cycle88 knox()), ls3.py (recent-decay proximity with same-date null), prereg.md. Fetch: httpFetch with Range header in 250,000-byte chunks (new host honours Range).
 - **Open / unexplained:** NOAA practice change ~1997; DPD merge rule vs NOAA-number dependence; shell position vs merge radius (H36.4); instrument vs rules.
-- **Related:** E135,E131,E130,E126,E127,E133,E134,E128,E129, E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147)
+- **Related:** E135,E131,E130,E126,E127,E133,E134,E128,E129, E137 (added E137), E138 (added E138), E139 (added E139), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147), E160 (added E160)
 
 ### E137 | 2026-12-11 | T36, T37, T35, T35.a, T33
 - **Subject:** documented report-merging rule (SPC hail, 16 km/15 min within county, Grenier & Halmstead 1986) as a test of "core = designation fingerprint"; tornado catalog core audit; T36 follow-ups H36.3 (renumbering), H36.4 (1° shell position), LS-B (abrupt NOAA step), LS-C (DPD absorption)
@@ -1907,7 +1907,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL UNITS (era/format confound = Simpson structure; staged reporting history; geometric anisotropy of ECEF components; local-time vs office-time discrimination)
 - **Methods / data on box:** notes/cycle106: prereg.md (+addenda 1–2), fireball_velcomp.json, arxiv2508.01454.pdf + paper.txt, s1.py (LS1–LS5; reuses cycle104 loader), s2_posthoc.py, s3_digits.out, s4_changepoint.py (single-step binomial change-point, reusable for any catalog field), s5_era2012.py, s6_comcat.py (ComCat magType vs UT/LT harmonics), s7_comcat_posthoc.py (per-year signs, crude declustering), s8_ls5_posthoc.py (radiant dec and ecliptic latitude), *.out; global-land-mask installed in .venv
 - **Open / unexplained:** mechanism of CNEOS PM excess (H39.7 terminator, H39.8 duration); why fields changed in 2005/2009/2012; ComCat LT effect vs clustering (T40, cf. E095); third catalog for H40.1.
-- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146), E148 (added E148), E149 (added E149)
+- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146), E148 (added E148), E149 (added E149), E160 (added E160)
 
 ### E145 | 2026-12-14 | T40, T41 (new), T39, T38, T33, T22, T37
 - **Subject:** T40 survivor follow-up: ComCat local-time dependence of Mw assignment with GK declustering and fine controls; mechanism long shots (detection artefact, land/ocean station noise, GCMT inclusion, Denver office clock); bold long shot on solar-time modulation of focal-mechanism mix (GCMT 1976–2020)
@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155), E156, E157 (added E157)
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155), E156, E157 (added E157), E160 (added E160)
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -2022,11 +2022,18 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** GAUSSIAN MOD-1 CHARACTERISTIC-FUNCTION DAMPING exp(−2π²s²) (unifies T04 Collatz decay & T05 Benford); BETWEEN-VS-WITHIN-SYSTEM SCALE HETEROGENEITY (T24×T41/T43); SMALL-N ORDER-STATISTIC SYMMETRY TRAP; RENEWAL CV² FLOOR IN FANO FACTOR
 - **Methods / data on box:** notes/cycle120/: prereg.md, ls1_kepler_spacing.py, ls1.out, ls2_3adic.c, ls2_analyze.py, ls2.out, ls2b_4map.c, ls2b_analyze.py, ls2b.out, ls2b_diag.py, ls2c_narrow.c, ls2c_analyze.py, ls3_bath_gaps.py, ls3.out, ls4_rigidity.py, ls4.out, entry.md
 - **Open / unexplained:** H44.1 out-of-sample third p-adic map & k=42→527 (Collatz 53→306) convergent jump at high P; quantitative model of small-n funnel prefactor A_k(0).
-- **Related:** E061, E062, E098, E099, E106, E107, E111, E126, E129, E074–E076, E065–E069, E112–E113, E146, E154–E157, E159 (added E159)
+- **Related:** E061, E062, E098, E099, E106, E107, E111, E126, E129, E074–E076, E065–E069, E112–E113, E146, E154–E157, E159 (added E159), E160 (added E160)
 ### E159 | 2026-12-19 | T44, T04, T05, T13, T15, T24, T28, T29, T35
 - **Subject:** H44.1 full follow-up: complex Gaussian backward-convolution law across 5 p-adic maps (p=2,3,5,7), convergent jumps (k=53→256, k=42→527), exact prefactor A_k(P0) & signed phase drift; LS-1 Benford Gaussian vs Zipf cutoff; LS-2 global earthquake F(L)
 - **Key findings (final):** Complex Gaussian backward-convolution propagator f̂_P(k)=f̂_{P0}(k)exp(−2πiδ̃_k(q_up/|μ|)ΔP−2π²δ̃_k²(Var(b)/P)ΔP) confirmed out-of-sample with zero free parameters across 5 maps: 5-adic (6n+r)/5 locks k=53 (c_obs/c_th=0.847) & jumps to k=256 (flat P=12–125); 7-adic (8n+r)/7 locks k=102,204,306; 2-adic (3n−1)/2 matches c_53 to 4.2% (0.958); 3-adic high-P confirms k=42→527 jump at P=350–500 (P*≈249); exact deterministic A_k(P0) solves E061 prefactor puzzle (pred/obs 0.93–1.11) & signed phase drift matches 0.92–1.02×; unbinned Collatz reveals k=306 (2.88) > k=53 (1.68) already at P=30. Naive gate-phasor P-C1 falsified. LS-1 Benford |c1| vs exp(−2π²σ²) separates lognormal US cities (1.22×) from sharp-cutoff Gutenberg words (72×) & bimodal Kepler radii (6.0×). LS-2 raw global quakes (N=181,683) F(L)=1.52→10.54 collapse to near-Poisson 1.04–1.22 after 30d/200km declustering.
 - **Structures:** PERIOD SCALE POWER FLUCTUATION
 - **Methods / data on box:** notes/cycle121/prereg.md, padic_big.c, exp1a.out, exp1b.out, analyze_1ab.py, exp1c_backward_conv.py, ls1_benford.py, ls2_quake_rigidity.py; datasets notes/cycle60/koi.csv, notes/cycle74/sub-est2023.csv, notes/cycle100/glob_*.csv, notes/cycle119/pg*.txt.
 - **Open / unexplained:** H44.2 (4–15% c_obs/c_th shortfall: exact inverse-Gaussian cumulants + phase-locked real projection); Collatz k=306→665 jump at P~1000–2000; what sets small-n deterministic spectrum A_k(P0) from the p-adic cycle tree.
-- **Related:** E158, E061, E062, E065, E074, E098, E111, E112, E126
+- **Related:** E158, E061, E062, E065, E074, E098, E111, E112, E126, E160 (added E160)
+### E160 | 2026-12-19 | T44, T39, T08, T13, T15, T16, T18, T25, T36, T41
+- **Subject:** Four cross-archive long shots: exact discrete renewal eigenvalue solving H44.2 & sub-quadratic overtones (T44); CNEOS heaped-altitude PM excess H39.9 across eras & RGO→NOAA 1976 sunspot-area rounding (T39×T36); time-reversal asymmetry across HadCET, LOD, 41 Gutenberg novels, and global earthquakes (T25×T18×T13×T15); genetic-code proteome-frequency & ±1 frameshift optimality (T08×T13)
+- **Key findings (final):** LS-2 (T44): Rayleigh bias P2a failed, while exact discrete renewal eigenvalue (1−q)e^{−λ}+q e^{(L−1)λ+2πiδ̃_k}=1 solves E159's 4–15% shortfall with zero free parameters — matching 5-adic k=106 to 0.5% (0.1078 vs 0.1084 obs vs 0.1534 Gauss) & 2-adic k=106 to 1.6–3.7%, and predicting sub-quadratic overtone ratios 1:3.155:5.542 (5-adic) & 1:3.644:7.249 (2-adic) (H44.3 SURVIVOR). LS-4 (T39×T36): CNEOS heaped-altitude fraction rose slightly post-2017 (37.7%→46.2%, P4a-era failed), yet integer-heaped altitudes carry the PM velocity-solution excess in BOTH 2012.56–2017.99 (+1.82±0.62, p=0.0033) and 2018+ (+0.72±0.38, p=0.054), while non-heaped altitudes have no PM excess (+0.26±0.33, p=0.43; H39.9 SURVIVOR); RGO→NOAA 1976 splice collapses corrected sunspot-area H10 from 3.30 to 0.13 bits (f05: 0.202→0.999, 1997 null). LS-3 (T25×T18×T13×T15): HadCET daily temps break time-reversibility at 5.5σ (S_inc=+0.0061, τ_rev z=−4.54; falsifying Gaussian nulls), LOD is reversible (z=+0.32), 41 Gutenberg novels nearly symmetric (+0.0023, p=0.032, P3c failed), global quakes fail globally (+0.00065) due to spatial superposition but recover +0.0177 (z=+6.43) within 2°×2° cells. LS-1 (T08×T13): Swiss-Prot proteome-frequency Model B gain (Δz=−0.84) is mostly codon-degeneracy correlation (r=0.7135; AA-freq perm p=0.125 unweighted, 0.041 FH98); ±1 frameshift optimality (p=0.00024) is largely inherited from single-base layout (r=0.6977, linear resid z=−0.73).
+- **Structures:** PERIOD SCALE SELECT NULL CLUSTER UNITS
+- **Methods / data on box:** notes/cycle122/: prereg.md, ls1_genetic_freq.py, ls2_h44_2.py, ls3_time_rev.py, ls4_heaping.py, diag_posthoc.py, entry.md, update_archive.py; reuses notes/cycle2/gc_ms.py, cycle43/eopc04.txt, cycle62/cet_daily.txt, cycle97/g*.txt, cycle100/glob_*.csv, cycle102/fireball_all.json, cycle119/pg*.txt, cycle121/exp1a.out & exp1b.out.
+- **Open / unexplained:** H44.3 high-N unbinned test of sub-quadratic overtone ratios (1:3.155:5.542 & 1:3.644:7.249) and 3-adic k=42 residual; H39.9 physical/pipeline origin of CNEOS integer-heaped altitudes (lat/lon rounding, energy, UT, velocity precision).
+- **Related:** E159, E158, E146, E144, E136, E100, E081, E079, E074, E069, E020
