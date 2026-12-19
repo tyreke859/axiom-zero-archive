@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N48: Observations (E1, direct computation; scripts in `notes/cycle121/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N48</p>
+<nav><a href="../index.html">Index</a> · <a href="E159.html">&larr; Previous (E159)</a> · <a href="N49.html">Next (N49) &rarr;</a> · <a href="N48.md">Raw markdown</a></nav>
+<h3>Observations (E1, direct computation; scripts in <code>notes/cycle121/</code>)</h3>
+<ol>
+<li>
+<p><strong>H44.1-A — Out-of-sample third, fourth, and fifth $p$-adic maps (<code>padic_big.c</code> 1280-bit C integer arithmetic with unbinned exact Fourier projection + 4096-bin global FFT, <code>exp1a.out</code>, <code>analyze_1ab.py</code>):</strong>
+   - <strong>Small-$n$ cycle audit ($n le 3000$):</strong> 3-adic $(4npm 1)/3$ has unique cycle $(1)$; 5-adic $(6n+r)/5$ ($rin{-2,-1,+1,+2}$) has cycles $(1), (2), (22,26,31,37,44,53,64,77,92,110)$ (stop threshold $n le 22$); 7-adic $(8n+r)/7$ ($rin{-3,dots,+3}$) has cycles $(1), (2), (3)$ (stop $n le 3$); 2-adic $(3n+1)/2$ has $(1,2)$ (stop $n le 1$); 2-adic $(3n-1)/2$ has $(1), (5,7,10), (17,dots,34)$ (stop $n le 20$). Zero timeouts across all runs.
+   - <strong>5-adic $(6n+r)/5$ ($log_5 6$ convergents $k = 53$ [$c_{53} = 0.038349/P$] and $k = 256$ [$c_{256} = 0.000357/P$], $N = 250{,}000$/height, $P in {12, 20, 28, 36, 50, 75, 100, 125}$):</strong></p>
+<ul>
+<li><strong>P-A1a / P-A1b PASSED:</strong> At $P = 12$, $k = 53$ locks at $A = 3.808$ (SNR $26.3$, vs control $k = 100$ at $0.193$, SNR $1.3$), with overtone $k = 106$ at $A = 1.372$ (SNR $9.5$). Across $P = 12    o 36$, $A_{53}(P) = 3.808   o 2.944     o 2.428     o 1.519$, fitted slope $c_{ ext{obs}} = 0.03246/P$ vs zero-parameter $c_{53} = 0.03835/P$ (<strong>ratio $0.847$</strong>, inside $pm 20%$ threshold). Overtone $k = 106$ drops $1.372   o 0.576$ over $P = 12   o 20$ (slope $0.1085/P$ vs $4c_{53} = 0.1534/P$) and vanishes into noise by $P = 28$.</li>
+<li><strong>P-A1c PASSED (Convergent jump $k = 53  o k = 256$):</strong> While $k = 53$ decays into noise by $P = 50$–$125$ ($0.867   o 0.590$, SNR $1.2$), <strong>$k = 256$ stays flat across the entire 10× height range</strong> ($3.555, 3.435, 3.560, 3.949, 3.552, 3.674, 3.288, 3.569$; SNR $7.3$–$24.5$; $c_{ ext{obs}} = -0.00007/P$ vs $0.000357/P$), overtaking $k = 53$ between $P = 12$ and $P = 20$. In the global 4096-bin FFT at $P = 100$, the top 3 harmonics across $k in [2, 2048]$ are exclusively the $k = 256$ family: $k = 512$ ($8.7 imes$ median), $k = 768$ ($8.6  imes$), and $k = 256$ ($8.1 imes$).</li>
+<li><strong>7-adic $(8n+r)/7$ ($log_7 8$ convergent $k = 102$ [$c_{102} = 0.001470/P$], $P in {16, 32, 48, 64}$):</strong></li>
+<li><strong>P-A2a PARTIAL PASS (locking confirmed, funnel interference discovered):</strong> Convergent $k = 102$ and overtones $k = 204, 306$ lock strongly out-of-sample (at $P = 16$: $A_{102} = 1.413$ [SNR $7.0$], $A_{204} = 4.045$ [SNR $19.9$], $A_{306} = 2.585$ [SNR $12.7$], vs control $k = 100$ at $0.047$ [SNR $0.2$]). Strikingly, overtone $k = 204$ is $2.9  imes$ stronger than fundamental $k = 102$ (destructive funnel interference at $k = 102$). Decay ordering matches ($k = 306$ decays fastest, $c_{    ext{obs}} = 0.01897$ vs $0.01323$, ratio $1.43$; $k = 204$ slower, $0.00219$ vs $0.00588$, ratio $0.37$ — noisy over $Delta P = 48$ where expected drop is only $25%$).</li>
+<li><strong>2-adic $(3n-1)/2$ vs standard Collatz $(3n+1)/2$ ($log_2 3$ convergents $k = 53$ [$c_{53} = 0.005011/P$], $k = 306$ [$c_{306} = 0.001201/P$], $P in {30, 60, 90, 120}$):</strong></li>
+<li><strong>P-A3a PASSED:</strong> On $(3n-1)/2$, $k = 53$ locks at $A = 3.119$ (SNR $21.8$ at $P = 30$, nearly $2    imes$ stronger than Collatz $(3n+1)/2$'s $1.681$) and decays across $P = 30     o 120$ ($3.119  o 2.481     o 2.413     o 2.047$) at <strong>$c_{ ext{obs}} = 0.004802/P$ vs $c_{53} = 0.005011/P$ (ratio $0.958$, within 4.2%)</strong>, with $k = 106$ at $0.01789/P$ vs $0.02004/P$ (ratio $0.893$). This confirms universality of $c_k$ independent of the $+1/-1$ funnel.</li>
+<li><strong>Unbinned discovery on standard Collatz $(3n+1)/2$:</strong> Removing E061's bin-averaging/Nyquist cutoff reveals that convergent <strong>$k = 306$ is already $A_{306} = 2.878$ (SNR $18.2$) at $P = 30$ — stronger than $k = 53$ ($1.681$)</strong> — and remains flat at $2.88   o 2.75  o 2.87  o 2.76$ through $P = 120$.</li>
+</ul>
+</li>
+<li>
+<p><strong>H44.1-B — High-$P$ convergent jump on 3-adic $(4npm 1)/3$ ($P = 20     o 600$, <code>exp1b.out</code> + high-$N$ verification at $P = 350, 500$):</strong>
+   - At $P = 20$, unbinned projection detects both $k = 42$ ($A = 4.578$, SNR $23.5$) and next convergent $k = 527$ ($A = 1.853$, SNR $9.5$), fixing a parameter-free crossover prediction $P^* = 20 + ln(4.578/1.853)/(0.003960 - 0.0000017) approx mathbf{249}$.
+   - Over $P = 20, 50, 100, 150$, $A_{42}(P) = 4.578    o 4.160     o 3.648     o 2.573$ gives $c_{ ext{obs}} = 0.003566/P$ vs $c_{42} = 0.003960/P$ (<strong>ratio $0.901$</strong>, inside $pm 15%$).
+   - High-$N$ runs at $P = 350$ ($N = 250{,}000$, noise $0.621$) and $P = 500$ ($N = 200{,}000$, noise $0.830$) resolve the noisy $N = 80{,}000$ sweep cleanly: at $P = 350$, $k = 42$ drops to $1.722$ (SNR $2.8$, theory $1.23$) while <strong>$k = 527$ overtakes it at $1.868$ (SNR $3.0$; $k = 1054$ at $1.952$, SNR $3.1$)</strong>. At $P = 500$, <strong>$k = 42$ decays into noise ($0.990$, SNR $1.2$, theory $0.68$) while $k = 527$ remains flat at $2.095$ (SNR $2.5$, $&gt;2    imes$ stronger than $k = 42$)</strong>. Empirical $mathrm{Var}(T)/P = 87.5$ at $P = 400$ matches i.i.d. theory $88.4$ to $1.1%$. <strong>P-B1 &amp; P-B2 PASSED.</strong></p>
+</li>
+<li>
+<p><strong>H44.1-C — Small-$n$ funnel prefactor $A_k(0)$ &amp; exact backward-convolution law (<code>exp1c_backward_conv.py</code>):</strong>
+   - <strong>P-C1 (naive gate-phasor hypothesis) FALSIFIED &amp; DIAGNOSED:</strong> Splitting $T = T_{  ext{hi}}(n  o g) + T_{  ext{lo}}(g  o 1)$ at small-$n$ entry gates $g le M$ shows that <strong>90%–99% of the harmonic amplitude is already in $T_{   ext{hi}}$</strong>, not $T_{   ext{lo}}$ (e.g., 3-adic $M = 10$: $A_{  ext{tot}} = 4.055, A_{  ext{hi}} = 3.679, A_{   ext{lo}} = 0.462$), so the naive gate phasor $2|sum pi_g W(g) e^{-2pi i k log_p g}|$ misses by $2   imes$–$8    imes$.
+   - <strong>Exact backward-convolution test (zero free parameters):</strong> Computing the exact deterministic Fourier amplitude $A_{   ext{exact}}(P_0)$ over <em>all</em> integers $n in [p^{P_0}, p^{P_0+1})$ (log-uniform weight $1/n$) and multiplying by $exp(-c_k(P - P_0))$ predicts $A_k(P)$ across <strong>all 5 maps ($p = 2, 3, 5, 7$)</strong>:</p>
+<ul>
+<li>3-adic ($P_0 = 9     o P = 20$): pred/obs $= mathbf{0.937}$ ($k=42$), $mathbf{0.959}$ ($84$), $mathbf{1.015}$ ($126$), $mathbf{0.926}$ ($485$), $mathbf{0.969}$ ($527$).</li>
+<li>5-adic ($P_0 = 6     o P = 12$): pred/obs $= mathbf{0.991}$ ($k=53$), $mathbf{0.736}$ ($106$), $mathbf{0.973}$ ($256$), $mathbf{0.955}$ ($512$).</li>
+<li>7-adic ($P_0 = 5     o P = 16$): pred/obs $= mathbf{1.089}$ ($k=102$), $mathbf{1.011}$ ($204$, quantitatively explaining why $204 &gt; 102$), $mathbf{0.942}$ ($306$).</li>
+<li>2-adic $(3n+1)/2$ ($P_0 = 15     o P = 30$): pred/obs $= mathbf{0.781}$ ($53$), $mathbf{0.942}$ ($106$), $mathbf{0.831}$ ($159$), $mathbf{1.087}$ ($306$).</li>
+<li>2-adic $(3n-1)/2$ ($P_0 = 15     o P = 30$): pred/obs $= mathbf{1.109}$ ($53$), $mathbf{1.106}$ ($106$), $mathbf{1.074}$ ($306$).</li>
+<li><strong>Complex phase-drift verification (zero free parameters):</strong> Predicted linear phase drift $d   heta_k/dP = -2pi    ilde{delta}<em>k (q</em>{  ext{up}}/|mu|)$ (where $    ilde{delta}_k = klog_p a - mathrm{round}(klog_p a)$ is <em>signed</em>) matches observed unwrapped phases in both <strong>magnitude and sign</strong>:</li>
+<li>3-adic $k = 42$: obs $+0.05001$ vs th $+0.05015$ (<strong>ratio $0.997$</strong>).</li>
+<li>2-adic $(3n-1)/2$, $k = 53$: obs $-0.04471$ vs th $-0.04561$ (<strong>ratio $0.980$</strong>).</li>
+<li>5-adic $k = 256$: obs $-0.01811$ vs th $-0.01768$ (<strong>ratio $1.024$</strong>); $k = 53$: obs $-0.16807$ vs th $-0.18318$ (<strong>ratio $0.918$</strong>).</li>
+</ul>
+</li>
+<li>
+<p><strong>Bold Cross-Archive Long Shots (<code>ls1_benford.py</code>, <code>ls2_quake_rigidity.py</code>):</strong>
+   - <strong>LS-1 (T44/T05 × T29/T24/T13 — Gaussian Benford damping vs sharp-cutoff Zipf floor):</strong></p>
+<ul>
+<li><strong>P-LS1a PASSED:</strong> US incorporated places 2023 ($N = 19{,}476$, $sigma = 0.832$) have $|c_1| = 0.00872$ vs $1/sqrt{N} = 0.00717$ ($G_1 = 1.17    imes 10^{-6}$), ratio <strong>$1.22   imes$</strong> (MAD $0.0028$, consistent with Gaussian/lognormal damping). Gutenberg word counts ($N = 67{,}239$, $sigma = 0.753$) have $|c_1| = 0.27818$ (<strong>$72.1 imes$</strong> violation; even for $X ge 10$, $N = 19{,}431$, $|c_1| = 0.17946$, <strong>$25.0   imes$</strong> violation), matching synthetic lower-truncated Pareto($alpha=1, X ge 1$) ($|c_1| = 0.3457$, $13.3   imes$ violation).</li>
+<li><strong>P-LS1b FAILED (informative astrophysics):</strong> Kepler KOI radii ($N = 4{,}619$, $sigma = 0.379$) give $|c_1| = 0.3541$ vs $G_1 = 0.0587$ (<strong>$6.03 imes$</strong> violation, MAD $0.0523$), and KOI orbital periods ($N = 4{,}725$, $sigma = 0.684$) give $|c_1| = 0.0454$ vs $1/sqrt{N} = 0.0146$ ($3.12 imes$).</li>
+<li><strong>LS-2 (T15 × T35 × T28 — Global earthquake spectral rigidity $F(L)$, 2000–2025, <code>notes/cycle100/glob_*.csv</code>):</strong></li>
+<li><strong>P-LS2a &amp; P-LS2b PASSED:</strong> Raw global earthquakes ($N = 181{,}683$, $M = 3.38$–$9.10$) are strongly super-Poisson at every scale: $F(L) = mathbf{1.518, 1.948, 2.685, 4.545, 7.045, 10.535}$ at $L = 0.5, 1, 2, 5, 10, 20$. After 30-day / 200-km space-time declustering ($N = 57{,}098$ mainshocks, $31.4%$), $F(L)$ collapses squarely into the Poisson band: <strong>$1.042, 1.058, 1.084, 1.098, 1.154, 1.222$</strong> ($M ge 6.0$: raw $1.736     o 3.229$, declustered $1.061    o 1.322$), with zero Riemann-like exclusion.</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="E159.html">&larr; Previous (E159)</a> · <a href="N49.html">Next (N49) &rarr;</a> · <a href="N48.md">Raw markdown</a></nav>
+</body>
+</html>
