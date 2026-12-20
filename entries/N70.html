@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N70: Observations (E1, direct computation; scripts in `notes/cycle123/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N70</p>
+<nav><a href="../index.html">Index</a> · <a href="N69.html">&larr; Previous (N69)</a> · <a href="N71.html">Next (N71) &rarr;</a> · <a href="N70.md">Raw markdown</a></nav>
+<h3>Observations (E1, direct computation; scripts in <code>notes/cycle123/</code>)</h3>
+<ol>
+<li>
+<p><strong>Follow-up 1 — H44.3 Full Follow-Up (<code>fu1_h44_3.py</code>, <code>fu1_raw.out</code>; reusing <code>notes/cycle121/padic_big</code>, $N=2{,}000{,}000$ unbinned trajectories per $P$, 29 runs):</strong>
+   - Exact discrete renewal eigenvalue $(1-q_{\text{up}})e^{-\lambda} + q_{\text{up}} e^{(L-1)\lambda + 2\pi i \tilde{\delta}<em>k} = 1$ ($\lambda = -c</em>{\text{exact}} + i\omega_{\text{exact}}$) tested across 4 maps and 3 overtones each (12 complex modes total, SNR $\ge 5$ weighted phase-locked fits):
+   - <strong>5-adic $(6n+r)/5$ ($P \in {10,14,18,22,26,30,35,40}$ — P1a):</strong></p>
+<ul>
+<li>$k=53$ ($n=8$, SNR $40.2$–$111.7$): $c_{\text{obs}} = 0.03484 \pm 0.00056$ vs. $c_{\text{exact}} = 0.03418$ ($1.019\times, z=+1.18$) vs. $c_{\text{gauss}} = 0.03835$ ($z=-6.27$); $|\omega_{\text{obs}}| = 0.17228 \pm 0.00056$ vs. $|\omega_{\text{exact}}| = 0.17247$ ($0.9989\times$) vs. $|\omega_{\text{gauss}}| = 0.18318$ ($z=-19.5$).</li>
+<li>$k=106$ ($n=5$, SNR $6.3$–$37.0$): $c_{\text{obs}} = 0.1168 \pm 0.0057$ vs. $c_{\text{exact}} = 0.1078$ ($1.083\times, z=+1.57$) vs. $c_{\text{gauss}} = 0.1534$ ($z=-6.39$); $|\omega_{\text{obs}}| = 0.2969 \pm 0.0057$ vs. $|\omega_{\text{exact}}| = 0.3043$ ($0.9756\times$) vs. $|\omega_{\text{gauss}}| = 0.3664$ ($z=-12.1$).</li>
+<li>$k=159$ ($n=3$, SNR $8.1$–$39.4$): $c_{\text{obs}} = 0.1966 \pm 0.0114$ vs. $c_{\text{exact}} = 0.1894$ ($1.038\times, z=+0.64$) vs. $c_{\text{gauss}} = 0.3451$ ($z=-13.06$); $|\omega_{\text{obs}}| = 0.3905 \pm 0.0144$ vs. $|\omega_{\text{exact}}| = 0.3997$ ($0.9769\times$) vs. $|\omega_{\text{gauss}}| = 0.5495$ ($z=-11.0$).</li>
+<li><strong>Overtone ratios:</strong> $c_{106}/c_{53} = 3.353 \pm 0.173$ (exact $3.155, z=+1.14$; Gaussian $4.000, z=-3.74$); $c_{159}/c_{53} = 5.645 \pm 0.339$ (exact $5.542, z=+0.30$; Gaussian $9.000, z=-9.90$). <em>Pre-reg check:</em> $k=53, 159$ and $c_{159}/c_{53}$ pass strictly; $k=106$ point estimate ($1.083\times$, ratio $3.353$) sits just outside the $\pm 3\%$ point window while remaining within $1.57\sigma$ of exact and rejecting Gaussian at $-6.39\sigma$.</li>
+<li><strong>2-adic $(3n+1)/2$ &amp; $(3n-1)/2$ ($P \in {24,36,48,60,72,90,110}$ — P1b):</strong></li>
+<li>$(3n+1)/2$: $c_{53} = 0.00472 \pm 0.00080$ ($0.977\times$ exact, $z=-0.14$), $c_{106} = 0.01701 \pm 0.00175$ ($0.966\times, z=-0.35$), $c_{159} = 0.03463 \pm 0.00286$ ($0.988\times, z=-0.14$; vs. Gaussian $0.04510, z=-3.66$). Ratios: <strong>$3.600 \pm 0.712$</strong> (exact $3.644, z=-0.06$) and <strong>$7.330 \pm 1.377$</strong> (exact $7.249, z=+0.06$). Phase drifts $|\omega_{\text{obs}}|/|\omega_{\text{exact}}| = 0.9854, 1.0042, 0.9835$ ($k=159$ rejects Gaussian $0.13682$ at $-4.12\sigma$).</li>
+<li>$(3n-1)/2$: $c_{53} = 0.00447 \pm 0.00039$ ($0.924\times, z=-0.95$), $c_{106} = 0.01677 \pm 0.00133$ ($0.952\times, z=-0.63$; vs. Gaussian $z=-2.47$), $c_{159} = 0.03222 \pm 0.00480$ ($0.920\times, z=-0.59$; vs. Gaussian $z=-2.69$). Ratios: <strong>$3.756 \pm 0.440$</strong> (exact $3.644, z=+0.26$) and <strong>$7.216 \pm 1.242$</strong> (exact $7.249, z=-0.03$). Phase drifts $|\omega_{\text{obs}}|/|\omega_{\text{exact}}| = 0.9863, 0.9821, 0.9583$ ($k=106, 159$ reject Gaussian at $-5.55\sigma, -4.51\sigma$).</li>
+<li><strong>3-adic $(4n\pm 1)/3$ ($P \in {20,40,60,80,100,130,160}$ — P1c, resolving E160's 0.776 anomaly):</strong></li>
+<li>$k=42$ ($n=7$, SNR $17.4$–$94.1$): $c_{42} = 0.003514 \pm 0.000233$ vs. $c_{\text{exact}} = 0.003887$ ($0.904\times, z=-1.60$) — E160's $0.776$ anomaly was MC sampling noise on 5 noisy points; $|\omega_{42}| = 0.049610 \pm 0.000233$ vs. exact $0.049668$ ($0.9988\times$).</li>
+<li>$k=84$ ($n=6$): $c_{84} = 0.01483 \pm 0.00081$ vs. exact $0.01476$ ($1.005\times, z=+0.08$); $k=126$ ($n=4$): $c_{126} = 0.02996 \pm 0.00120$ vs. exact $0.03081$ ($0.973\times, z=-0.71$; vs. Gaussian $0.03564, z=-4.72$), $|\omega_{126}| = 0.13814 \pm 0.00120$ vs. exact $0.13955$ ($0.9899\times$) vs. Gaussian $0.15045$ ($z=-10.2$).</li>
+<li><strong>Global summary across all 12 complex modes (P1d PASSED 12/12):</strong> Every single decay rate $c_k$ sits within $1.60\sigma$ of $c_{\text{exact}}$ (0/12 exceed $2\sigma$), and every single phase drift $|\omega_k|$ matches $|\omega_{\text{exact}}|$ within $0.1\%$–$4.2\%$ while rejecting Gaussian $\omega_{\text{gauss}}$ by $4.1\sigma$–$19.5\sigma$.</li>
+</ul>
+</li>
+<li>
+<p><strong>Follow-up 2 — H39.9 Full Follow-Up (<code>fu2_h39_9.py</code>, <code>diag_posthoc.py</code>; live CNEOS 2012.56+, $N=424$):</strong>
+   - <strong>P2a (Precision-heaping fingerprint):</strong> Exact fractional-digit distribution of <code>alt</code> (<code>.0...9</code>): <code>{0: 184, 1: 21, 2: 26, 3: 36, 4: 27, 5: 54, 6: 22, 7: 27, 8: 22, 9: 5}</code>. <code>.0</code> is $43.4\%$ (expected $10\%$), AND <code>.1...9</code> is strongly non-uniform ($\chi^2 = 51.75, p &lt; 10^{-7}$): <strong><code>.5</code> is also heaped</strong> ($54/424 = 12.7\%$; rising from $8.7\%$ in 2012.56–2017.99 to $14.7\%$ in 2018+) and <strong><code>.9</code> is severely depleted</strong> ($5/424 = 1.2\%$). No co-heaping with <code>lat</code> integer ($p=0.46$), <code>lon</code> integer ($p=0.73$), or weekend ($p=0.83$); no difference between string <code>"37"</code> ($N=30$, <code>vel_frac</code> $0.533$) and <code>"37.0"</code> ($N=154$, <code>vel_frac</code> $0.565$). Heaped events are higher-altitude (med $37.0$ vs. $32.65$ km, MW $p=0.0005$), slightly lower impact energy ($0.18$ vs. $0.21$ kt, $p=0.042$), and shifted westward in longitude (med $-17.2^\circ$ vs. $+24.0^\circ$, $p=0.016$).
+   - <strong>P2b (Multivariable logistic regression <code>has_vel ~ alt + log10_ie + abs_lat + PM + cos_UT + sin_UT + wknd</code>):</strong></p>
+<ul>
+<li><strong>Heaped 2012.56+ ($N=184$, <code>vel_frac</code> $0.560$):</strong> Adjusted <strong>$\beta_{\text{PM}} = +0.9884 \pm 0.3212$ ($z=+3.08, p=0.0021$)</strong> — <strong>PASSED</strong> ($&gt; +0.70, p &lt; 0.01$). None of <code>cos_UT</code> ($p=0.98$), <code>sin_UT</code> ($p=0.46$), <code>wknd</code> ($p=0.19$), or <code>abs_lat</code> ($p=0.80$) explains it. Era-split heaped: 2012.56–2017.99 ($N=52$): $\beta_{\text{PM}} = +2.193 \pm 0.728$ ($p=0.0026$); 2018+ ($N=132$): $+0.670 \pm 0.384$ ($p=0.081$). Continuous LT harmonic in heaped: $\beta_{\sin\text{LT}} = -0.657 \pm 0.250$ ($p=0.0085$, peak near 18:00 LT, trough near 06:00 LT).</li>
+<li><strong>Non-heaped 2012.56+ ($N=240$, <code>vel_frac</code> $0.787$):</strong> Adjusted $\beta_{\text{PM}} = +0.299 \pm 0.339$ ($p=0.378$); $\beta_{\sin\text{LT}} = -0.335 \pm 0.256$ ($p=0.192$).</li>
+<li><strong>Pooled interaction model ($N=424$):</strong> <code>heaped</code> main effect $\beta = -1.259 \pm 0.317$ ($p = 7\times 10^{-5}$), while <code>heaped x PM</code> $= +0.746 \pm 0.463$ ($z=+1.61, p=0.107$) — <strong>missed</strong> pre-registered $p &lt; 0.05$ interaction threshold (underpowered at $N=424$).</li>
+<li><em>Post-hoc 0.5-km heaping check (<code>.0</code> or <code>.5</code>):</em> <code>.5</code>-ending altitudes ($N=54$) share the same depressed completeness ($0.648$ vs. $0.828$ for non-0.5-heaped) and PM excess ($0.724$ vs. $0.560$, $+16.4$ pp). Stratifying by <code>alt % 0.5 == 0</code> gives: 0.5-heaped ($N=238$): <code>vel_frac</code> $0.580$, AM $0.462$ vs. PM $0.697$ ($+23.5$ pp); non-0.5-heaped ($N=186$): <code>vel_frac</code> $0.828$, AM $0.810$ vs. PM $0.843$ ($+3.4$ pp, adjusted $\beta_{\text{PM}} = +0.154 \pm 0.403, p=0.703$); <code>half_heaped</code> $\beta = -1.523 \pm 0.346$ ($p = 1.1\times 10^{-5}$), <code>half_x_PM</code> $= +0.812 \pm 0.493$ ($p = 0.100$). Altitude breakdown shows the sharpest PM jump at <code>alt &gt;= 35 km</code> heaped (AM $37.5\%$ vs. PM $67.9\%$, $+30.4$ pp).</li>
+<li><strong>P2c (Out-of-sample 2025–2026 events):</strong> 0 newly added events beyond the cycle 102 snapshot (cannot test yet).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3 — Scale-Dependent &amp; Seasonal Time-Irreversibility (<code>ls3_timerev_scale.py</code>, <code>diag_posthoc.py</code>):</strong>
+   - <strong>P3a (HadCET daily 1772–2026, $N=93{,}103$, deseasonalized + detrended, 30-day block bootstrap):</strong></p>
+<ul>
+<li><em>Lag localization PASSED:</em> $S_{\text{inc}}(\Delta t)$ peaks at $\Delta t = 1\text{ d}$ ($+0.00610 \pm 0.00115, z=+5.32$; $\tau_{\text{rev}} = -0.02538, z=-4.53$), drops to $+0.00153$ ($z=+1.25$) at $2\text{ d}$, briefly turns weakly negative at $3$–$7\text{ d}$ ($-0.0027$ to $-0.0043, z=-2.0$ to $-2.4$), and vanishes at $14$–$60\text{ d}$ ($|z| \le 0.85$).</li>
+<li><em>Seasonal contrast FAILED:</em> DJF ($+0.00738 \pm 0.00244, z=+3.03$) and JJA ($+0.00904 \pm 0.00228, z=+3.96$) have the <strong>same sign and magnitude</strong> ($\Delta = -0.00166 \pm 0.00334, p=0.619$; MAM $+0.00541, z=+2.37$; SON $+0.00256, z=+1.07$).</li>
+<li><strong>UNEXPECTED SURVIVOR DISCOVERY (H46.4 — century &amp; epoch split):</strong> In 1772–1899 ($N=46{,}751$), <strong>$S_{\text{inc}} = -0.00022 \pm 0.00165$ ($z=-0.14$, exact zero!)</strong>; in 1900–2026 ($N=46{,}351$), <strong>$S_{\text{inc}} = +0.01248 \pm 0.00163$ ($z=+7.67$!)</strong>. Epoch breakdown (unchanged by year-demeaning, ruling out nonlinear warming, and with uniform decimal digits <code>raw_f0 = 0.098–0.103</code> in every epoch, ruling out rounding):</li>
+<li>1772–1813: $S_{\text{yrd}} = -0.0025$, $\tau_{\text{rev}} = -0.0224$</li>
+<li>1814–1850: $S_{\text{yrd}} = +0.0007$, $\tau_{\text{rev}} = -0.0400$ ($z=-2.7$)</li>
+<li>1851–1877: $S_{\text{yrd}} = +0.0020$, $\tau_{\text{rev}} = -0.0398$ ($z=-2.3$)</li>
+<li>1878–1899: $S_{\text{yrd}} = -0.0003$, $\tau_{\text{rev}} = -0.0214$</li>
+<li>1900–1919 (5-yr windows): $S_{\text{yrd}} \approx 0.000$ ($-0.0030, +0.0014, +0.0014, +0.0008$)</li>
+<li>1920–1949 / 1950–1989 / 1990–2026: $S_{\text{yrd}}$ jumps to <strong>$+0.0080$ (1900–49), $+0.0168$ ($z=+4.1$, 1950–89), $+0.0136$ ($z=+3.2$, 1990–2026)</strong>, while <strong>$\tau_{\text{rev}}$ stays stationary at $-0.018$ to $-0.040$ across all 254 years</strong>!</li>
+<li><strong>P3b (Monthly geophysical oscillators — FAILED $z &lt; -3$ / $|z| &gt; 3$ thresholds due to block-bootstrap SE at long autocorrelation):</strong></li>
+<li>SILSO sunspots ($N=3{,}335$ mo): Waldmeier sign is negative as predicted ($S_{\text{inc}} = -0.046$ at $12\text{ m}$, $-0.070$ at $24\text{ m}$), but 36-month block-bootstrap SE gives $z = -1.83$ (and $\tau_{\text{rev}}$ reaches $z = -2.90$ at $36\text{ m}$).</li>
+<li>Niño 3.4 ($N=918$ mo): positive $S_{\text{inc}} = +0.052 \pm 0.031$ ($z=+1.66$) and $\tau_{\text{rev}} = +0.116 \pm 0.041$ ($z=+2.85$, borderline) at $9\text{ m}$.</li>
+<li>GISTEMP monthly detrended ($N=1{,}762$ mo): strictly null ($|z| \le 1.44$). Arctic Sep sea ice ($N=48$ yr): null ($|z| \le 0.76$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-4 — Spatial Superposition Erasing of Point-Process Time-Irreversibility (<code>ls4_superpos.py</code>):</strong>
+   - <strong>P4a (Global earthquakes $M \ge 5.0$, 2000–2025, $N=46{,}523$): PASSED DECISIVELY.</strong></p>
+<ul>
+<li><em>Raw catalog:</em> $A_{\text{gap}}(R)$ falls <strong>strictly monotonically</strong> with grid size $R$: <strong>$+0.04145 \pm 0.00349$ ($z=+11.87$)</strong> at $0.25^\circ$, $+0.03135$ ($+11.05$) at $0.5^\circ$, $+0.02416$ ($+9.47$) at $1^\circ$, $+0.01707$ ($+7.04$) at $2^\circ$, $+0.01318$ ($+5.59$) at $5^\circ$, $+0.01041$ ($+4.46$) at $10^\circ$, $+0.01037$ ($+4.47$) at $30^\circ$, $+0.00675$ ($+2.91$) at $90^\circ$, and <strong>$+0.00437 \pm 0.00232$ ($z=+1.89$)</strong> globally.</li>
+<li><em>Declustered (30d/200km, $N=22{,}151$):</em> Collapses to <strong>exact zero at ALL 9 scales</strong> ($A_{\text{gap}} \in [-0.0005, +0.0033]$, $|z| \le 0.62$).</li>
+<li><strong>P4b (Tropical Cyclones — HURDAT2 Atlantic 1966+ $N=796$ &amp; NE Pacific 1971+ $N=926$, within-season consecutive geneses): PASSED.</strong></li>
+<li>Strictly time-symmetric at every spatial scale ($5^\circ, 10^\circ, 20^\circ$, basin/yr): Atlantic basin/yr $-0.0112 \pm 0.0194$ ($z=-0.58$), NE Pacific basin/yr $-0.0138 \pm 0.0177$ ($z=-0.78$); all $|z| \le 1.63$.</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="N69.html">&larr; Previous (N69)</a> · <a href="N71.html">Next (N71) &rarr;</a> · <a href="N70.md">Raw markdown</a></nav>
+</body>
+</html>
