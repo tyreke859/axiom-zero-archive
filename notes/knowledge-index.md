@@ -1092,7 +1092,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** tos_full.py (HL integrals); notes under notes/cycle*? see paths.
 - **Open / unexplained:** Beyond 1e9 (E058); phase-transition preprint arXiv 2605.23014.
-- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124), E129 (added E129)
+- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124), E129 (added E129), E162 (added E162)
 
 ### E044 | 2026-11-05 | T05, T10, T06, T08
 - **Subject:** T05 Benford: which datasets conform
@@ -1116,7 +1116,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SCALE
 - **Methods / data on box:** notes/cycle8/collatz_stopping.py. Verified present: `notes/cycle8/`: collatz_stopping.py, lagarias_overview.pdf
 - **Open / unexplained:** none recorded
-- **Related:** E051,E060,E061; same thread: E051, E060, E061; cited by: E051
+- **Related:** E051,E060,E061; same thread: E051, E060, E061; cited by: E051, E162 (added E162)
 
 ### E047 | 2026-11-06 | T09, T04
 - **Subject:** T09 Landauer bound confirmation
@@ -1212,7 +1212,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle20/wsieve.c. Verified present: `notes/cycle20/`: wsieve.c
 - **Open / unexplained:** Spot-check near 1e18.
-- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124), E129 (added E129)
+- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124), E129 (added E129), E162 (added E162)
 
 ### E059 | 2026-11-10 | T12
 - **Subject:** T12 Kopparapu coefficients and error-bar MC
@@ -1236,7 +1236,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SCALE
 - **Methods / data on box:** notes/cycle23/h47.c, cycle22/analyze_fine.py. Verified present: `notes/cycle22/`: analyze_fine.py; `notes/cycle23/`: h47.c
 - **Open / unexplained:** Amplitude law; harmonic 306.
-- **Related:** E060; same thread: E046, E051, E060; cited by: E046, E060, E158 (added E158), E159 (added E159)
+- **Related:** E060; same thread: E046, E051, E060; cited by: E046, E060, E158 (added E158), E159 (added E159), E162 (added E162)
 
 ### E062 | 2026-11-11 | T05
 - **Subject:** T05 lognormal Benford rate
@@ -1548,7 +1548,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE WINDOW POWER
 - **Methods / data on box:** notes/cycle62: records.py, drift_null.py; data/meantemp_daily_totals.txt. Verified present: `notes/cycle62/`: cet_daily.txt
 - **Open / unexplained:** HadCET homogeneity.
-- **Related:** E101,E102,E122; same thread: E101, E102; cited by: E101, E122, E131 (added E131), E160 (added E160), E161 (added E161)
+- **Related:** E101,E102,E122; same thread: E101, E102; cited by: E101, E122, E131 (added E131), E160 (added E160), E161 (added E161), E162 (added E162)
 
 ### E101 | 2026-11-28 | T25
 - **Subject:** T25 empirical vs Gaussian drift, out-of-sample trend
@@ -1758,7 +1758,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE (anti-clustering / short-range exclusion)
 - **Methods / data on box:** notes/cycle88: prereg.md, nepac.txt (HURDAT2 NE Pacific 1949–2025), ls1.py (HURDAT2 parser with first-HU time; Poisson GLM dispersion; within-season spacing null), ls3.py (near/far pairs, pooled and year-shifted nulls, haversine), ls3b.py (lag ranges via argv), ls4.py (distance bins; argv hu|ts), knox.py (Knox test with within-season permutation), ls2.py (largest non-core vs MSA; reuses cycle87 join)
 - **Open / unexplained:** physical vs best-track origin of the genesis exclusion; direction dependence; NE Pacific far-pair deficit at 6–20 d under pooled null; multi-core metros in LS2.
-- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158), E159 (added E159), E161 (added E161)
+- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158), E159 (added E159), E161 (added E161), E162 (added E162)
 - **Addendum (E126, 7:58 PM):** knox_lags.py: zero TS-genesis pairs <750 km within 1 d in both basins (expected 4.0 AT, 18.6 EP); deficit 0–2 d, excess 3–7 d (EP 5–7 d 76 vs 57.8); same-day absence raises weight of best-track/definitional explanation.
 
 ### E127 | 2026-12-08 | T35, T35.a, T33, T15, T28, T24, T30
@@ -1832,7 +1832,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL SPEC SELECT DUALITY (designation/merge-rule core; office natural experiment; core+shell shape; sublinear size scaling of exclusion)
 - **Methods / data on box:** notes/cycle97: g1874–g2016.txt (MSFC Hathaway reformat; fixed columns: group id cols 13–20, last 9 numeric fields), parse.py → groups.npz (R: day since 1874-01-01, area, Carrington lon, lat, CMD; ep episode ids, 30 d gap), lsabc.py (run(sel, live_filter) shell ratios with same-date/latitude CMD-redraw null; LS-B; LS-C), follow.py (era split, rounding, size-scaled), prereg.md (+3 addenda)
 - **Open / unexplained:** DPD (H36.1) data access; HMI objective patches (H36.2); actual grouping rules; RGO shell nests vs displaced merges; whether 1977 change is office rules vs SOON instrument resolution vs solar era.
-- **Related:** E131,E130,E133,E127,E128,E129,E134,E125,E112,E113,E079,E106,E107, E136 (added E136), E137 (added E137), E138 (added E138), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147)
+- **Related:** E131,E130,E133,E127,E128,E129,E134,E125,E112,E113,E079,E106,E107, E136 (added E136), E137 (added E137), E138 (added E138), E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147), E162 (added E162)
 
 ### E136 | 2026-12-11 | T36, T35, T35.a
 - **Subject:** H36.1 test: Debrecen DPD vs USAF/NOAA new-sunspot-group exclusion core on identical days (1977–2016); suffix-stripped control; era halves; renumbering diagnostic; long shots: Atlantic TC genesis core pre-satellite (1900–1965) vs satellite era; RGO 6–10° shell as nest births
@@ -1907,7 +1907,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL UNITS (era/format confound = Simpson structure; staged reporting history; geometric anisotropy of ECEF components; local-time vs office-time discrimination)
 - **Methods / data on box:** notes/cycle106: prereg.md (+addenda 1–2), fireball_velcomp.json, arxiv2508.01454.pdf + paper.txt, s1.py (LS1–LS5; reuses cycle104 loader), s2_posthoc.py, s3_digits.out, s4_changepoint.py (single-step binomial change-point, reusable for any catalog field), s5_era2012.py, s6_comcat.py (ComCat magType vs UT/LT harmonics), s7_comcat_posthoc.py (per-year signs, crude declustering), s8_ls5_posthoc.py (radiant dec and ecliptic latitude), *.out; global-land-mask installed in .venv
 - **Open / unexplained:** mechanism of CNEOS PM excess (H39.7 terminator, H39.8 duration); why fields changed in 2005/2009/2012; ComCat LT effect vs clustering (T40, cf. E095); third catalog for H40.1.
-- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146), E148 (added E148), E149 (added E149), E160 (added E160), E161 (added E161)
+- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146), E148 (added E148), E149 (added E149), E160 (added E160), E161 (added E161), E162 (added E162)
 
 ### E145 | 2026-12-14 | T40, T41 (new), T39, T38, T33, T22, T37
 - **Subject:** T40 survivor follow-up: ComCat local-time dependence of Mw assignment with GK declustering and fine controls; mechanism long shots (detection artefact, land/ocean station noise, GCMT inclusion, Denver office clock); bold long shot on solar-time modulation of focal-mechanism mix (GCMT 1976–2020)
@@ -2036,11 +2036,18 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SCALE SELECT NULL CLUSTER UNITS
 - **Methods / data on box:** notes/cycle122/: prereg.md, ls1_genetic_freq.py, ls2_h44_2.py, ls3_time_rev.py, ls4_heaping.py, diag_posthoc.py, entry.md, update_archive.py; reuses notes/cycle2/gc_ms.py, cycle43/eopc04.txt, cycle62/cet_daily.txt, cycle97/g*.txt, cycle100/glob_*.csv, cycle102/fireball_all.json, cycle119/pg*.txt, cycle121/exp1a.out & exp1b.out.
 - **Open / unexplained:** H44.3 high-N unbinned test of sub-quadratic overtone ratios (1:3.155:5.542 & 1:3.644:7.249) and 3-adic k=42 residual; H39.9 physical/pipeline origin of CNEOS integer-heaped altitudes (lat/lon rounding, energy, UT, velocity precision).
-- **Related:** E159, E158, E146, E144, E136, E100, E081, E079, E074, E069, E020, E161 (added E161)
+- **Related:** E159, E158, E146, E144, E136, E100, E081, E079, E074, E069, E020, E161 (added E161), E162 (added E162)
 ### E161 | 2026-12-19 | T44, T39, T45, T25, T15, T35, T36, T38, T41
 - **Subject:** Full follow-ups of H44.3 (exact discrete renewal eigenvalue across 4 p-adic maps) & H39.9 (CNEOS heaped-altitude PM excess); scale/seasonal time-irreversibility across HadCET & geophysical oscillators (H46.2/H46.4); spatial superposition erasing of earthquake vs TC time-irreversibility (H46.3)
 - **Key findings (final):** (1) T44 CONCLUDED: exact discrete renewal eigenvalue (1−q)e^{−λ}+q e^{(L−1)λ+2πiδ̃_k}=1 confirmed across 12/12 complex overtone modes on 5-adic, 2-adic (3n±1)/2, and 3-adic (4n±1)/3 (N=2e6/P): all 12 c_k within 1.6σ of exact, all 12 |ω_k| within 0.1–4.2% of exact, Gaussian rejected 4–19.5σ (5-adic c_159/c_53=5.645±0.339 vs exact 5.542 vs Gaussian 9.000; 2-adic 7.330/7.216 vs exact 7.249); 3-adic k=42 E160 anomaly resolved as MC noise (0.904× exact, −1.6σ). (2) T39 H39.9: CNEOS heaped-altitude PM excess survives UT, energy, lat, alt & weekend controls (β_PM=+0.988±0.321, p=0.0021; sin_LT p=0.0085), extends to .5-km heaping (alt%0.5==0 N=238: vel 58%, PM−AM +23.5 pp vs non-0.5-heaped N=186: vel 83%, +3.4 pp, p=0.70; .9 depleted 5/424), pooled interaction underpowered p=0.10. (3) T45/T25 H46.4 SURVIVOR: HadCET daily S_inc peaks at 1d (+5.3σ), shows no seasonal DJF−JJA contrast (p=0.62), and is ZERO in 1772–1919 (−0.00022) before jumping to +0.015 in 1920–2026 (+7.7σ), while τ_rev stays stationary (−0.025) across all 254 years (not warming or rounding); monthly sunspots (−1.83σ S_inc, −2.90σ τ_rev) & Niño 3.4 (+2.85σ τ_rev) miss |z|>3. (4) T15×T35 H46.3: spatial superposition monotonically erases global M≥5.0 earthquake Omori A_gap from +0.0415 (+11.9σ at 0.25°) to +0.0044 (+1.89σ global; declustered |z|≤0.62 at all 9 scales), while Atlantic/NE Pacific TC genesis is strictly time-symmetric (|z|≤1.63).
 - **Structures:** DISCRETE RENEWAL TRANSFER-OPERATOR EIGENVALUE (T44); HALF-INTEGER HEAPING & PRECISION FINGERPRINT (T39×T36); NON-STATIONARY S_INC vs STATIONARY TAU_REV SPLIT (T25×T45); SPATIAL SUPERPOSITION ERASING OF EXCITATORY vs REPULSIVE POINT-PROCESS IRREVERSIBILITY (T15×T35)
 - **Methods / data on box:** notes/cycle123/: prereg.md, fireball_live_20261219.json, fu1_h44_3.py, fu1_raw.out, fu2_h39_9.py, ls3_timerev_scale.py, ls4_superpos.py, diag_posthoc.py, entry.md, update_archive.py
 - **Open / unexplained:** H46.4 cause of HadCET ~1920 S_inc jump (Time-of-Observation Bias vs 20th-century synoptic shift); CNEOS .9 altitude deficit (5/424) & sensor metadata; minor 3-adic k=42 −1.6σ offset at P>160.
-- **Related:** E158, E159, E160, E144, E146, E100, E074, E126, E138, E061
+- **Related:** E158, E159, E160, E144, E146, E100, E074, E126, E138, E061, E162 (added E162)
+### E162 | 2026-12-20 | T45, T25, T04, T10, T35.a, T36, T15, T38, T39
+- **Subject:** Full follow-up of H46.4 (HadCET ~1920 S_inc jump vs 270-yr Stockholm series & HadCET Tmax/Tmin decomposition); time-reversal asymmetry in primes, Riemann zeros & Collatz 3n±1 (H45.2); sunspot-group emergence & earthquake multivariate irreversibility (H45.3/H45.4); CNEOS .9-km deficit unit-conversion test (H39.10)
+- **Key findings (final):** (1) T45/H46.4 SOLVED: 270-yr Stockholm daily temperature (1756–2026, N=98,969) is completely stationary across 1920 (S_inc +0.00855 → +0.00718, Δ=−0.00137, z=−0.55; τ_rev −0.0466 → −0.0510, z=−0.29), refuting a European synoptic shift; HadCET's jump is localized to Tmin flipping from −0.0156 (−5.65σ, 1878–1919) to +0.0062 (+3.66σ, 1920–2026; Δ=+0.0218, +6.73σ), accompanied by a Tmax–Tmin lag cross-correlation shift (+0.171 → +0.290) and post-1940 DJF/JJA contrast; reversible AR(1)+diurnal simulation proves asymmetric thermometer reset hours break T-symmetry (S=−0.050 before min vs +0.046 after min). (2) T45×T04×T10 H45.2 CONFIRMED: raw prime gaps (p≤10^7, +1.68σ) & Odlyzko zeta zeros (N=10^5, +0.60σ) are time-symmetric, while raw Collatz 3n+1 τ(n) (N=9e5) has S_inc=+0.00132 (+5.07σ), τ_rev=+0.193 (+7.37σ) and flips sign under 3n−1 (S_inc=−0.00493 −18.89σ, τ_rev=−0.291 −13.13σ) via parity-coalescence mirroring (even→odd ties 61%/35% vs 37%/62%); continuous detrending of tied discrete series injects −f_0/2 bias. (3) T45×T36 H45.3a FALSIFIED: disk-interior sunspot emergence (|CMD|<60°, N=23,887) is time-symmetric (|z|≤1.10 at 3°–30°; raw +9.5σ at 60° is east-limb rotation). (4) T45×T15 H45.3b→H45.4 SURVIVOR: raw M≥5.0 earthquake S_inc(M)=−0.0183 (−5.40σ at 0.25°, persists at M≥5.5 −3.59σ) is monotonically erased by superposition (τ_rev(M) & local A_dist null), while one-sided larger-preceding declustering injects +8.19σ at 5°. (5) T39 H39.10 FALSIFIED: all 12 standard unit conversions fail to match CNEOS's .9-km deficit (5/424; persists in vel=True 4/154, p=1.2e-4).
+- **Structures:** RESET-BOUNDARY TIME-REVERSAL SYMMETRY BREAKING (T25×T45); PARITY-COALESCENCE MIRRORING IN 3n±1 (T04×T45); DISCRETE-TIE DETRENDING & ONE-SIDED DECLUSTERING IRREVERSIBILITY BIASES (T45×T10×T15); EAST-LIMB ROTATION VISIBILITY ARTIFACT (T36×T45)
+- **Methods / data on box:** notes/cycle124/: prereg.md, hadcet_mean.txt, hadcet_max.txt, hadcet_min.txt, stockholm_daily.csv, fu1_h46_4.py, ls1_arith_timerev.py, ls23_tests.py, ls2b_eq_full.py, entry.md, update_archive.py
+- **Open / unexplained:** H45.4 STAI vs. physical magnitude decay in local earthquake S_inc(M); individual UK station 21:00→09:00 switch dates in Parker & Horton (2005); why HadCET Tmin τ_rev stayed +0.059 in 1878–1919 while S_inc was −0.0156.
+- **Related:** E160, E161, E046, E061, E043, E058, E135, E126, E100, E144
