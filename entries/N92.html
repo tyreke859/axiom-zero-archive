@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N92: Observations (E1 — Direct) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N92</p>
+<nav><a href="../index.html">Index</a> · <a href="E163.html">&larr; Previous (E163)</a> · <a href="N93.html">Next (N93) &rarr;</a> · <a href="N92.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct)</h3>
+<ol>
+<li>
+<p><strong>FU-1 — Full follow-up of H45.4 (T45 SURVIVOR from E162; <code>notes/cycle125/fu1_h45_4_eq.py</code>, <code>fu1_diag.py</code>, <code>ls123.py</code>):</strong>
+   - <strong>ComCat 2000–2025 ($M \ge 5.0$, $N=46{,}523$, $R=0.25^\circ$, <code>notes/cycle100/glob_*.csv</code>):</strong></p>
+<ul>
+<li>Overall $S_{\text{inc}}(M) = -0.02439$ ($z = -7.66$, $n_z = 24{,}640$). <em>(Note: E162 reported $-0.0183$, $-5.40\sigma$ on its loaded subset; our full 2000–2025 load is even stronger, while the stationary 2005–2025 sub-era gives $-0.01729$, $z = -4.88$.)</em></li>
+<li><strong>Cell-$N$ gradient (P1a):</strong> $N \in [2,4]$: $-0.04220$ ($z=-7.61, n_z=8{,}128$); $[5,9]$: $-0.02130$ ($z=-3.74, n_z=7{,}698$); $[10,19]$: $-0.01057$ ($z=-1.64, n_z=6{,}007$); $[20,49]$: $-0.01072$ ($z=-1.11, n_z=2{,}659$); $\ge 50$: $-0.01351$ ($z=-0.33, n_z=148$). <strong>P1a's high-$N$ persistence prediction FAILED</strong> — the effect vanishes in high-$N$ cells!</li>
+<li><strong>Inter-event lag profile (P2a):</strong> $\Delta t &lt; 10$ min: $-0.13029$ ($z=-7.05, n_z=733$); $10$–$60$ min: $-0.14842$ ($z=-10.31, n_z=1{,}206$); $1$–$24$ hr: $-0.07717$ ($z=-8.40, n_z=2{,}961$); $1$–$7$ d: $-0.05347$ ($z=-4.55, n_z=1{,}814$); $7$–$30$ d: $+0.00553$ ($z=+0.39$); $&gt;30$ d: $-0.00048$ ($z=-0.12, n_z=16{,}660$).</li>
+<li><strong>Held-out ComCat 1975–1999 ($M \ge 5.0$, $N=38{,}955$, <code>notes/cycle100/old_*.csv</code>, P2b):</strong></li>
+<li><strong>P2b FAILED on overall sign:</strong> overall $S_{\text{inc}}(M) = +0.00417$ ($z = +1.17$, n.s., $n_z = 19{,}805$), yet short lags are <em>equally negative</em> ($10$–$60$ min: $-0.16469, z=-8.55$; $1$–$24$ hr: $-0.08199, z=-6.96$; $1$–$7$ d: $-0.06118, z=-4.21$) while long lags <strong>flip strongly POSITIVE</strong>: $\Delta t &gt; 30$ d gives $S_{\text{inc}}(M) = +0.03173$ ($z = +7.74, n_z = 14{,}861$)!</li>
+<li><strong>Secular magnitude-scale drift (<code>fu1_diag.py</code>):</strong></li>
+<li>In 1975–1999, ComCat mean $M$ rose from $5.3245$ (1975–79) to $5.4485$ (1995–99) as $\text{frac}(M \le 5.1)$ fell $0.400 \to 0.269$; random global pairs with $\Delta t &gt; 1$ yr give $S_{\text{inc}} = +0.04386$ ($z = +17.62, n_z = 40{,}369$).</li>
+<li>In 2000–2025, ComCat mean $M$ fell from $5.4174$ (2000–04, $\text{frac}(M \le 5.1) = 0.300$) to $5.336$–$5.312$ (2005–25, $\text{frac} = 0.425$–$0.451$); random global pairs with $\Delta t &gt; 1$ yr give $S_{\text{inc}} = -0.02990$ ($z = -12.00, n_z = 40{,}249$).</li>
+<li>This explains <strong>P3b</strong> (time-symmetric declustering, $W=30$ d): in 2000–2025 at $R=0.25^\circ$, symmetric declustering removes E162's one-sided $+4.83\sigma$ ($+10.91\sigma$ at $5^\circ$) upward bias and yields $S = -0.02056$ ($z = -4.80$), directly reflecting the 2000–2004 $\to$ 2005–2025 catalog shift.</li>
+<li><strong>Stationary ComCat 2005–2025 sub-era (excluding 2000–2004 jump; <code>ls123.py</code>):</strong></li>
+<li>Overall $S = -0.01729$ ($z=-4.88, n_z=19{,}958$); $N \le 9$: $-0.02100$ ($z=-4.88$) vs. $N \ge 20$: $-0.00859$ ($z=-0.76$, n.s.).</li>
+<li>Lag profile shows the <strong>exact sign flip</strong>: $&lt;1$ h: $-0.14723$ ($z=-12.13$); $1$–$24$ h: $-0.07925$ ($z=-8.07$); $1$–$7$ d: $-0.05003$ ($z=-3.89$); <strong>$&gt;7$ d: $+0.01314$ ($z=+3.13, n_z=14{,}158$); $&gt;30$ d: $+0.01449$ ($z=+3.31, n_z=13{,}075$)</strong>.</li>
+<li><strong>Strictly post-mainshock pairs excluding $M_{\text{main}} \ge 6.5$ (P3a):</strong> Null ($M \ge 5.0$: $S = -0.03333, z = -1.59, n_z = 570$; $\Delta t_{\text{from main}} &gt; 1$ d: $S = -0.03425, z = -0.83$; $M \ge 5.5$: $S = -0.03947, z = -0.69$; $\Delta t &gt; 1$ d: $+0.167, z = +1.15$). Mean $M$ after $M \ge 6.5$ shows at most a $+0.05$ mag bump at $&lt;1$ h for $M \ge 5.0$ ($5.336$ vs $5.286$–$5.314$) and zero trend at $M \ge 5.5$ ($5.732, 5.763, 5.795, 5.711, 5.766$). <strong>M3 (physical magnitude decay) FALSIFIED.</strong></li>
+<li><strong>Exact i.i.d.-GR ETAS simulation (ZERO STAI; $b=1.0, \alpha=0.8, p=1.1, c=0.01$ d, $n=0.7$, 0.1-mag rounded):</strong></li>
+<li>Matched to ComCat $0.25^\circ$ cell-$N$ ($T=26$ yr, 4,000 cells): <strong>ALL $S = -0.02243$ ($z=-2.69$)</strong>; $N \le 9$: $-0.03794$ ($z=-3.32$) vs. $N \ge 20$: $-0.00267$ ($z=-0.18$); lags: $&lt;1$ h $-0.11946$ ($z=-6.32$), $1$–$24$ h $-0.09065$ ($z=-4.82$), $&gt;7$ d <strong>$+0.04088$ ($z=+3.51$)</strong>.</li>
+<li><strong>Finite-window cancellation proof (<code>fu1_diag.py</code>, constant bg $0.15$/yr):</strong> At $T=26$ yr: ALL $S = -0.00836$ ($z=-2.97$), $&lt;1$ h $-0.12000$ ($z=-16.58$), $&gt;7$ d $+0.04098$ ($z=+11.50$). At $T=260$ yr ($10\times$ longer): <strong>ALL $S = -0.00088$ ($z=-0.48$, exact zero!)</strong> while $&lt;1$ h stays $-0.13430$ ($z=-25.89$) and $&gt;7$ d stays $+0.04476$ ($z=+20.50$).</li>
+<li>Adding Helmstetter–Kagan STAI ($G=4.5, H=0.75$) only nudges $&lt;1$ h from $-0.119 \to -0.148$ and ALL from $-0.0224 \to -0.0250$ (minor secondary contribution).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-1 — Exact $n \mapsto -n$ 2-adic Conjugation Theorem (T45 × T04 × T44; <code>notes/cycle125/ls123.py</code>):</strong>
+   - On the full exact $2$-adic period $\mathbb{Z}/2^{14}\mathbb{Z}$ ($N=16{,}384$) for $V_K(n) =$ count of odd steps in $K=14$ compressed Syracuse steps of $T_{a,b}$:</p>
+<ul>
+<li>All 6 pairs $(a, b) \in {3,5,7} \times {1,5}$ satisfy $S_{\text{inc}}(V_K; a,+b) + S_{\text{inc}}(V_K; a,-b) = 0.00 \times 10^0$ and $\tau_{\text{rev}}(V_K; a,+b) + \tau_{\text{rev}}(V_K; a,-b) = 0.00 \times 10^0$ <strong>exactly</strong> (<strong>P-LS1a CONFIRMED</strong>).</li>
+<li>Crucially, $(5n+5 \text{ vs } 5n-5)$ has the <em>opposite</em> sign from $(5n+1 \text{ vs } 5n-1)$ ($S(+5) = -0.00855540, S(-5) = +0.00855540$), proving the sign flip is pure algebraic conjugation $T_{a,b}(-n) = -T_{a,-b}(n)$, not a fixed "$+b \implies S&gt;0$" rule.</li>
+<li>On positive integers $n \in [1, 200{,}000]$ with $K=20$ steps (<strong>P-LS1b CONFIRMED</strong>): $3n+1$ ($S=+0.01304, +8.66\sigma$) vs $3n-1$ ($S=-0.01285, -8.53\sigma$) gives $|S_-/S_+| = 0.9848$ (vs. E162's $3.73$ on total stopping time $\tau(n)$); $5n\pm 1$ gives $1.0234$; $7n\pm 1$ gives $0.8942$.</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 — Syntactic Zipf Log-Rank Time-Irreversibility in 41 Gutenberg Novels (T45 × T13; <code>notes/cycle125/ls123.py</code>, <code>ls2_verify.py</code>):</strong>
+   - <strong>P-LS2a FALSIFIED ON SIGN — revealing a 100%-consistent opposite-sign law:</strong> across all 41 novels (<code>notes/cycle119/pg*.txt</code>), raw sequential Zipf log-rank increments $\Delta \log r_t$ have $S_{\text{inc}}(\log r) = -0.00967 \pm 0.00097$ ($t=-9.99, p=1.98\times 10^{-12}$, negative in $36/41$ books), $\text{skew}(\Delta \log r) = +0.06966$ (<strong>positive in $41/41$ books</strong>), and $\tau_{\text{rev}}(\log r) = -0.12179 \pm 0.00812$ ($t=-15.00, p=5.07\times 10^{-18}$, <strong>negative in $41/41$ books</strong>).
+   - <strong>Lag-$L$ damped period-3 oscillation:</strong> $L=1$: $-0.00967$ ($5/41 &gt; 0$); <strong>$L=2$: $+0.00779$ ($41/41 &gt; 0$!)</strong>; $L=3$: $-0.00139$ ($7/41 &gt; 0$); $L=5$: $+0.00019$ (null); $L=10$: $-0.00039$ (null).
+   - <strong>P-LS2b &amp; P-LS2c CONFIRMED:</strong> Removing top-50 function words reduces $|S_{\text{inc}}|$ by $83.1\%$ (to $-0.00163$). A Markov-1 (bigram) surrogate reproduces $99.1\%$ of $S_{\text{inc}}$ ($-0.00958$) and $94.8\%$ of $\tau_{\text{rev}}$ ($-0.11549$).
+   - <strong>Post-hoc mechanistic verification (<code>ls2_verify.py</code>):</strong> Removing <strong>ONLY the single rank-1 word (<code>"the"</code>)</strong> flips $S_{\text{inc}}$ from $-0.00967$ to <strong>$+0.00662$</strong> ($168.5\%$ shift!). Aggregating words into 3 Zipf tiers ($0=$ rank $1$–$3$, $1=$ rank $4$–$50$, $2=$ rank $&gt;50$) exposes an <strong>exact conserved non-equilibrium probability current (broken detailed balance)</strong> circulating around the rank triangle: $J(1 \to 0) = +92{,}191$, $J(0 \to 2) = +92{,}232$, $J(2 \to 1) = +92{,}191$ net transitions (e.g., <code>Prep/Conj (mid) → "the" (low) → Content (high) → Prep/Conj</code>: two downward rank steps and one large upward jump per cycle!).</p>
+</li>
+<li>
+<p><strong>LS-3 — CNEOS <code>.9</code>-km Deficit Stratification (T39; <code>notes/cycle125/ls123.py</code>, <code>ls2_verify.py</code>):</strong>
+   - Post-2012.56 ($N=424$): tenths $0..9 = [184, 21, 26, 36, 27, 54, 22, 27, 22, 5]$.
+   - <strong>P-LS3a PASSED:</strong> <code>.0</code> has $+141.6$ excess, while <code>.9</code> ($5$) is selectively depleted against <code>.1</code> ($21$, exact two-sided binomial $p=0.00249$), against <code>.8</code> ($22, p=0.00151$), and against uniform non-{<code>.0</code>,<code>.5</code>} ($5/186$, $p=3.71\times 10^{-6}$).
+   - <strong>P-LS3b (stratification):</strong> The <code>.9</code> deficit is <strong>not</strong> localized to any altitude band ($&lt;30$ km: $2/110$; $30$–$45$ km: $3/257$; $&gt;45$ km: $0/57$) or calendar era (2012.56–16: $2/113$; 2017–20: $0/122$; 2021–26: $3/189$), and even appears in pre-2012.56 ($4/178$, alongside <code>.8</code> $=3/178$).</p>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="E163.html">&larr; Previous (E163)</a> · <a href="N93.html">Next (N93) &rarr;</a> · <a href="N92.md">Raw markdown</a></nav>
+</body>
+</html>
