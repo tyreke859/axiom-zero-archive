@@ -9,8 +9,7 @@ idx_row = (
     "H45.7 full follow-up — 300 pre-tonal JRP Renaissance 4-voice works show melodic Bass S_pitch=-12.57σ vs Bach harmonic Bass -0.23σ, while octave-unfolding rank shifts hold (p=7.8e-19); "
     "H45.6 closure corrects E165 Claim 2 — masking 4-mer SD cores strengthens prokaryotic Same-AA S>0 (E. coli +26.7σ, B. subtilis +36.9σ, M. jannaschii +9.3σ) and beyond-3-1 residuals (-11σ to +13σ); "
     "LS-2: raw prime gaps (N=5.22M) strictly reversible (χ²=24.45, df=45; g_n/ln p_n -66.4σ is tie-breaking artifact), yet mod-10 residues carry +190.8σ winding current decaying as (ln p)^-2.24 with composite-shield positive 3→7 (+20.7σ); "
-    "LS-3: univariate S(dt) is blind to Omori aftershocks even in single-region Southern California (+0.25σ), while bivariate (M, dt) separates ComCat (p=8.9e-31) from CNEOS fireballs (z=0.00) | T45, T04, T05, T08, T13, T38, T39, T44 |
-"
+    "LS-3: univariate S(dt) is blind to Omori aftershocks even in single-region Southern California (+0.25σ), while bivariate (M, dt) separates ComCat (p=8.9e-31) from CNEOS fireballs (z=0.00) | T45, T04, T05, T08, T13, T38, T39, T44 |\n"
 )
 assert "<!-- INDEX END -->" in j
 if "| E166 |" not in j:
@@ -22,8 +21,7 @@ for l in lines:
     if l.startswith("| T45 |"):
         new_lines.append(
             "| T45 | Cross-investigation (T25 × T15 × T35 × T36 × T04 × T05 × T10 × T13 × T08 × T24 × T38 × T39 × T44): time-reversal asymmetry across geophysical, point-process, linguistic, biological, musical & arithmetic systems, spatial superposition erasing, and boundary-induced irreversibility | active (**H45.6 CORRECTED E166; H45.7 & H45.8 RESOLVED E166; H45.9 & H45.10 open**) | 2026-12-21 (E160–E166) | "
-            "**Cycle 128 (E166, notes/cycle128/):** H45.8 full follow-up: Nakada α-CF digits reversible ONLY at α=1 (χ²=18.5) & broken at every α<1 (forbidden 1→8+ up to +91.4σ, sign flip 0.5↔0.618); Lüroth matches exact S(x)=-0.11897 (-0.06σ) with reversible a_n. H45.7 full follow-up: 300 JRP Renaissance 4-voice works show melodic Bass S_pitch=-12.57σ vs Bach harmonic Bass -0.23σ; octave-unfolding holds (p=7.8e-19). H45.6 closure corrects E165 Claim 2: 4-mer SD masking strengthens prokaryotic Same-AA S>0 (+26.7σ to +36.9σ). LS-2 (H45.9): prime gaps strictly reversible (χ²=24.45) while mod-10 residues carry +190.8σ winding current ~ (ln p)^-2.24. LS-3 (H45.10): univariate S(dt) blind to Omori even in single-region SoCal (+0.25σ), bivariate (M,dt) separates ComCat (p=8.9e-31) from CNEOS (z=0.00). **Next:** scan Nakada α∈[0.5,0.62], test GK declustering on bivariate ComCat (M,dt), or branch outside T45. |
-"
+            "**Cycle 128 (E166, notes/cycle128/):** H45.8 full follow-up: Nakada α-CF digits reversible ONLY at α=1 (χ²=18.5) & broken at every α<1 (forbidden 1→8+ up to +91.4σ, sign flip 0.5↔0.618); Lüroth matches exact S(x)=-0.11897 (-0.06σ) with reversible a_n. H45.7 full follow-up: 300 JRP Renaissance 4-voice works show melodic Bass S_pitch=-12.57σ vs Bach harmonic Bass -0.23σ; octave-unfolding holds (p=7.8e-19). H45.6 closure corrects E165 Claim 2: 4-mer SD masking strengthens prokaryotic Same-AA S>0 (+26.7σ to +36.9σ). LS-2 (H45.9): prime gaps strictly reversible (χ²=24.45) while mod-10 residues carry +190.8σ winding current ~ (ln p)^-2.24. LS-3 (H45.10): univariate S(dt) blind to Omori even in single-region SoCal (+0.25σ), bivariate (M,dt) separates ComCat (p=8.9e-31) from CNEOS (z=0.00). **Next:** scan Nakada α∈[0.5,0.62], test GK declustering on bivariate ComCat (M,dt), or branch outside T45. |\n"
         )
     else:
         new_lines.append(l)
@@ -32,10 +30,7 @@ j = "".join(new_lines)
 with open("/workspace/axiom-zero/notes/cycle128/entry.md") as f:
     e166_text = f.read().strip()
 if "## E166 —" not in j:
-    j = j.rstrip() + "
-
-" + e166_text + "
-"
+    j = j.rstrip() + "\n\n" + e166_text + "\n"
 with open("/workspace/axiom-zero/journal.md", "w") as f:
     f.write(j)
 print("Updated journal.md successfully.")
@@ -47,13 +42,11 @@ targets = ["E165", "E164", "E163", "E162"]
 ki_lines = ki.splitlines(keepends=True)
 cur_entry = None
 for i, line in enumerate(ki_lines):
-    m = re.match(r"^### (Ed+)s*|", line)
+    m = re.match(r"^### (E\d+)\s*\|", line)
     if m:
         cur_entry = m.group(1)
     elif cur_entry in targets and line.startswith("- **Related:**") and "E166" not in line:
-        ki_lines[i] = line.rstrip("
-") + ", E166 (added E166)
-"
+        ki_lines[i] = line.rstrip("\n") + ", E166 (added E166)\n"
 ki = "".join(ki_lines)
 
 ki_rec = """### E166 | 2026-12-21 | T45, T04, T05, T08, T13, T38, T39, T44
@@ -71,9 +64,7 @@ ki_rec = """### E166 | 2026-12-21 | T45, T04, T05, T08, T13, T38, T39, T44
 """
 
 if "### E166 |" not in ki:
-    ki = ki.rstrip() + "
-
-" + ki_rec
+    ki = ki.rstrip() + "\n\n" + ki_rec
 with open("/workspace/axiom-zero/notes/knowledge-index.md", "w") as f:
     f.write(ki)
 print("Updated knowledge-index.md successfully.")
