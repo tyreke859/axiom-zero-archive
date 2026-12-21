@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N124: Observations (E1 — Direct) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N124</p>
+<nav><a href="../index.html">Index</a> · <a href="E166.html">&larr; Previous (E166)</a> · <a href="N125.html">Next (N125) &rarr;</a> · <a href="N124.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct)</h3>
+<ol>
+<li>
+<p><strong>FU-1 (H45.8 FULL FOLLOW-UP) — Natural-Extension Symmetry in Nakada $\alpha$-Continued Fractions &amp; Exact Analytical Lüroth Map (T04 × T44 × T45; <code>notes/cycle128/fu1_nakada_luroth.py</code>):</strong>
+   - <strong>Nakada $\alpha$-continued fractions</strong> $T_\alpha(x) = |1/x| - \lfloor |1/x| + 1 - \alpha \rfloor$ (200 independent random 600-digit <code>Decimal</code> seeds × 500 steps = $N = 100{,}000$ per $\alpha$, <code>prec = 650</code>, 30-step burn-in):</p>
+<ul>
+<li><strong>$\alpha = 1.0000$ (Gauss, symmetric natural extension):</strong> $x_n$ strongly irreversible ($S = +0.02956, z = +18.68$), while unsigned digits $a_n$ are <strong>strictly time-reversible</strong>: $S = -0.00020$ ($z = -0.14$), $J_{10} = -156$ ($z = -0.61$), 8-state pair-symmetry $\chi^2 = 18.5$ ($\text{df} = 28$), $\text{KL} = 0.000372$ nats/step.</li>
+<li><strong>$\alpha = 0.9500$:</strong> $a_n$ breaks reversibility strongly: $S = +0.01671$ ($z = +11.72$), $J_{10} = +3{,}376$ ($z = +13.34$), $\chi^2 = 1{,}371.7$ ($\text{df}=28$), $\text{KL} = 0.02783$.</li>
+<li><strong>$\alpha = 0.8500$:</strong> $S = +0.03836$ ($z = +26.58$), $J_{10} = +11{,}528$ ($z = +47.55$), $\chi^2 = 12{,}491.9$, $\text{KL} = 0.09386$, with a <strong>one-way forbidden transition</strong> $M(1 \to 8^+) = 0$ vs $M(8^+ \to 1) = 6{,}208$ ($z = -78.79$).</li>
+<li><strong>$\alpha = 0.7500$:</strong> $S = +0.04174$ ($z = +28.45$), $J_{10} = +20{,}939$ ($z = +91.43$), $\chi^2 = 13{,}400.8$, $\text{KL} = 0.12427$, forbidden transition $M(1 \to 8^+) = 0$ vs $M(8^+ \to 1) = 3{,}890$ ($z = -62.37$).</li>
+<li><strong>$\alpha = g = (\sqrt{5}-1)/2 \approx 0.6180$:</strong> $S = +0.00537$ ($z = +3.61$), $J_{10} = +2{,}159$ ($z = +8.94$), $\chi^2 = 133.2$, $\text{KL} = 0.002674$, max pair $(2,3)$ $4{,}776$ vs $4{,}055$ ($z = +7.67$).</li>
+<li><strong>$\alpha = 0.5000$ (Hurwitz nearest-integer CF):</strong> <strong>Unexpected sign flip!</strong> $S = -0.00437$ ($z = -2.94$), $J_{10} = -2{,}083$ ($z = -8.62$), $\chi^2 = 149.0$, $\text{KL} = 0.002990$, max pair $(2,3)$ $4{,}053$ vs $4{,}749$ ($z = -7.42$), signed $d_n$ $S = +0.03837$ ($z = +24.99$).</li>
+<li><strong>P-FU1a PASSED:</strong> Every $\alpha &lt; 1$ tested is strongly irreversible in $a_n$; reversibility holds exclusively at $\alpha = 1$.</li>
+<li><strong>Lüroth map</strong> $T_L(x) = a(a-1)x - (a-1)$ ($a = \lfloor 1/x \rfloor + 1 \ge 2$; 200 seeds × 500 steps, <code>prec = 650</code>):</li>
+<li>Exact analytical derivation gives $P(x_{n+1} &gt; x_n) = \sum_{k=3}^\infty \frac{k-2}{(k-1)(k^2-k-1)} = 0.38102728 \implies S_{\text{inc}}(x) = -0.11897272$.</li>
+<li>Observed ($N = 99{,}800$): $S(x_n) = -0.119058$ (<strong>$z = -75.22$</strong>, <strong>$z_{\text{vs exact}} = -0.06$</strong>), while coarse-grained digits $a_n$ are strictly reversible: $S = +0.000025$ ($z = +0.02$), $J_{10} = +50$ ($z = +0.20$), $\chi^2 = 19.7$ ($\text{df} = 28$). <strong>P-FU1b PASSED.</strong></li>
+</ul>
+</li>
+<li>
+<p><strong>FU-2 (H45.7 FULL FOLLOW-UP) — Pre-Tonal Renaissance 4-Voice Polyphony (JRP) vs Bach 370 Chorales (T13 × T45; <code>notes/cycle128/fu2_jrp.py</code>):</strong>
+   - Parsed 300 strictly 4-voice Renaissance <code>.krn</code> works from the Josquin Research Project (<code>josquin-research-project/jrp-scores</code>, Josquin + Dufay, ~1450–1520) alongside 369 valid 4-voice Bach chorales (<code>bach370</code>, replication):</p>
+<ul>
+<li><strong>Pitch-height asymmetry $S_{\text{pitch}}$ (P-FU2a PASSED):</strong></li>
+<li><strong>JRP Renaissance:</strong> Bass $S = -0.02050$ (<strong>$z = -12.57$</strong>, $N = 83{,}249$), Tenor $-0.02288$ ($-13.11\sigma$), Alto $-0.01805$ ($-12.25\sigma$), Soprano $-0.03655$ ($-24.14\sigma$). In modal counterpoint, <strong>Bass behaves like an upper melodic voice.</strong></li>
+<li><strong>Bach 370 (replication):</strong> Bass $S = -0.00076$ (<strong>$z = -0.23$</strong>, flat!), Tenor $-0.02772$ ($-9.00\sigma$), Alto $-0.03073$ ($-9.96\sigma$), Soprano $-0.03594$ ($-10.49\sigma$).</li>
+<li><strong>Final-transposed Scale-Degree <code>SD(12)</code>:</strong> JRP Soprano has null monotonic $S = -0.00210$ ($-1.39\sigma$) yet strong cyclic current $J_{10} = +1{,}808$ ($z = +7.28$), while JRP Bass has $S = -0.00748$ ($-4.63\sigma$), $\tau = -0.01905$ ($-11.45\sigma$), $J_{10} = -1{,}795$ ($-7.28\sigma$).</li>
+<li><strong>Octave-unfolding rank shift <code>PC(12)</code> $\to$ <code>MIDI</code> (P-FU2b PASSED):</strong> Paired Wilcoxon across 300 JRP works: Soprano $S: +0.0009 \to +0.0120$ (<strong>$p = 7.77 \times 10^{-19}$</strong>), Alto $-0.0040 \to -0.0087$ (<strong>$p = 7.97 \times 10^{-7}$</strong>), Bass $-0.0008 \to -0.0054$ (<strong>$p = 3.32 \times 10^{-5}$</strong>), Tenor $+0.0004 \to -0.0006$ ($p = 0.307$, n.s.).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-1 (H45.6 CLOSURE) — Non-SD Bacterium (<em>B. thetaiotaomicron</em>) &amp; 4-mer Shine-Dalgarno Masking (T08 × T45; <code>notes/cycle128/ls1_sd_mask.py</code>):</strong>
+   - Primary NCBI RefSeq CDS (<code>btheta_cds.fna</code>, $n = 4{,}645$ clean interior genes, $1{,}651{,}101$ codon pairs) plus 5 Cycle 127 genomes, masking all codon pairs whose 6-nt sequence contains any canonical 4-mer SD core (<code>GGAG</code>, <code>GAGG</code>, <code>AGGA</code>, <code>GGGA</code>; 2.1%–6.5% of pairs):</p>
+<ul>
+<li><strong><code>GAA→GAG</code> vs <code>GAG→GAA</code> (P-LS1a PASSED WITH CAVEAT):</strong> <em>E. coli</em> (SD+ Gram−) 1,831 vs 353 (<strong>5.19:1</strong>, $+31.63\sigma$) drops 72% in non-SD <em>B. thetaiotaomicron</em> to 1,943 vs 1,325 (<strong>1.47:1</strong>, $+10.81\sigma$), while non-SD <code>GGC→GGG</code> stays at <strong>3.23:1</strong> ($+7.82\sigma$). <em>Crucial caveat:</em> SD+ Gram+ <em>B. subtilis</em> is even lower (<strong>1.28:1</strong>, $+6.86\sigma$), <em>H. volcanii</em> is reversed (<strong>0.88:1</strong>, $-2.98\sigma$), and <em>H. sapiens</em> is 1.16:1 ($+5.31\sigma$).</li>
+<li><strong>4-mer SD masking on Same-AA &amp; 3–1 residuals (P-LS1b FALSIFIED FOR SAME-AA / PASSED FOR BEYOND-3–1):</strong></li>
+<li>Masking all 4-mer SD cores <strong>increases</strong> prokaryotic Same-AA $S &gt; 0$: <em>E. coli</em> $+0.03381$ ($+24.34\sigma$) $\to$ <strong>$+0.03723$ ($+26.68\sigma$)</strong>; <em>B. subtilis</em> $+0.04101$ ($+27.44\sigma$) $\to$ <strong>$+0.05644$ ($+36.94\sigma$)</strong>; <em>M. jannaschii</em> $+0.01039$ ($+4.97\sigma$) $\to$ <strong>$+0.02036$ ($+9.28\sigma$)</strong>; <em>B. thetaiotaomicron</em> $+0.00594 \to +0.00567$ ($+4.50\sigma$). Only high-GC <em>H. volcanii</em> collapses ($+0.00626 \to -0.00108, z = -0.87$).</li>
+<li>Beyond-3–1 residuals (10 exact per-gene 3–1 shuffles) <strong>strengthen</strong> after SD masking: <em>M. jannaschii</em> $z_{31} = -6.93 \to -11.33$; <em>H. volcanii</em> $-2.33 \to -15.06$; <em>B. thetaiotaomicron</em> $+10.40 \to +12.71$.</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 — Prime Gaps vs Mod-$q$ Prime Residues: Topological Winding Current on $\mathbb{Z}/q\mathbb{Z}$ (T04 × T05 × T45; <code>notes/cycle128/ls2_primes.py</code>):</strong>
+   - Exact sieve of all $N = 5{,}216{,}951$ primes $5 &lt; p \le 90{,}000{,}000$:</p>
+<ul>
+<li><strong>Prime gaps (P-LS2a PASSED + methodological catch):</strong> Raw gaps $g_n$ are strictly time-reversible: $S = +0.0000377$ ($z = +0.17$), $J_{10} = -1{,}127$ ($z = -0.60$), 10-bin pair-symmetry $\chi^2 = 24.45$ ($\text{df} = 45$). Naive detrending $g_n / \ln p_n$ yields a spurious $S = -0.01453$ ($z = -66.39$) caused entirely by breaking the 3.15% exact integer ties ($g_n = g_{n+1}$) monotonically downward; excluding raw ties restores $S = +0.000159$ ($z = +0.35$).</li>
+<li><strong>Mod-$q$ residues (P-LS2b PARTIALLY PASSED / $3 \to 7$ SIGN FALSIFIED):</strong></li>
+<li>$q = 4, 6$ ($\phi = 2$): $\text{KL}_{\text{EP}} = 0.00000000$, $\chi^2 = 0.0$.</li>
+<li>$q = 10$ ($\phi = 4$): $\text{KL}_{\text{EP}} = 0.028287$ nats/step, $\chi^2 = 72{,}974.7$ ($\text{df} = 6$). Full antisymmetric current matrix $J(a \to b)$ (Kirchhoff node flow $[0, 0, +1, -1]$):<ul>
+<li>$1 \to 3$: $+88{,}483$ ($+105.37\sigma$); $7 \to 9$: $+89{,}284$ ($+106.36\sigma$); $9 \to 1$: $+160{,}064$ ($+190.83\sigma$).</li>
+<li>Diagonal sexy-prime ($g=6$) bypasses: $1 \to 7$: $+71{,}581$ ($+83.27\sigma$); $3 \to 9$: $+70{,}781$ ($+82.33\sigma$).</li>
+<li><strong>$3 \to 7$: $+17{,}702$ ($+20.70\sigma$, POSITIVE — falsifying pre-registered negative sign!)</strong></li>
+</ul>
+</li>
+<li>$q = 12$ ($\phi = 4$): $\text{KL}<em>{\text{EP}} = 0.020106$, $\chi^2 = 52{,}130.4$; $q = 30$ ($\phi = 8$): $\text{KL}</em>{\text{EP}} = 0.382083$ nats/step, $\chi^2 = 896{,}013.2$ ($\text{df} = 28$).</li>
+<li><strong>Scaling (P-LS2c PASSED):</strong> Across 7 disjoint blocks ($N = 10^4$ to $5.22 \times 10^6$, $\overline{\ln p} \in [10.44, 17.97]$), $\log(\text{KL}_{\text{EP}})$ vs $\log(\ln p)$ fits a power law with exponent <strong>$-2.2418$</strong> (predicted $-2.0$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3 — Geophysical Arrow of Time: CNEOS Fireballs vs ComCat Earthquakes (T38 × T39 × T45; <code>notes/cycle128/ls3_geophys.py</code>):</strong>
+   - <strong>CNEOS fireballs (<code>fireball_live_20261219.json</code>, $N = 1{,}074$; P-LS3a PASSED):</strong> Strictly time-reversible in $\Delta t$ ($S = +0.01679, z = +1.10, z_\tau = +1.87, z_J = -0.34$), radiated energy $E$ ($z_S = +0.58, z_\tau = +1.11, z_J = +0.64$), and bivariate top-10% $(E, \Delta t)$ ($\text{shorter_after} = 54/108, z = +0.00$, Wilcoxon $p = 0.273$).
+   - <strong>ComCat earthquakes — Univariate $S_{\text{inc}}$ FALSIFIED (P-LS3b):</strong></p>
+<ul>
+<li>Global 1975–1999 ($M \ge 5.0, N = 38{,}558$): $S(\Delta t) = -0.00183$ ($z = -0.72$), $S(M) = -0.00121$ ($z = -0.51$).</li>
+<li>Global 2023–2025 ($M \ge 5.0, N = 46{,}462$): $S(\Delta t) = +0.00444$ ($z = +1.92, z_\tau = +3.27$), $S(M) = -0.00264$ ($z = -1.22$).</li>
+<li><strong>Single-region Southern California (<code>ci_*.csv</code>, $M \ge 2.0, N = 20{,}251$):</strong> STILL NULL — $S(\Delta t) = +0.00089$ ($z = +0.25$), $S(M) = -0.00279$ ($z = -0.80$)!</li>
+<li><strong>Bivariate $(M, \Delta t)$ cross-asymmetry $\log_{10}(\Delta t_{\text{after}} / \Delta t_{\text{before}})$ conditioned on top-10% magnitude:</strong></li>
+<li>Southern California ($M \ge 2.0$, top 10% $M \ge 3.53$, $n = 2{,}054$): $\text{med} = -0.1054$, shorter after $= 1{,}144/2{,}054$ (<strong>$z = +5.16$, Wilcoxon $p = 7.39 \times 10^{-15}$</strong>).</li>
+<li>Global 1975–1999 ($M \ge 5.0$, $M \ge 5.90$, $n = 4{,}149$): $\text{med} = -0.0898$, <strong>$z = +6.13$ ($p = 5.33 \times 10^{-14}$)</strong>.</li>
+<li>Global 2023–2025 ($M \ge 5.0$, $M \ge 5.90$, $n = 4{,}953$): $\text{med} = -0.1268$, <strong>$z = +8.68$ ($p = 8.88 \times 10^{-31}$)</strong>.</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="E166.html">&larr; Previous (E166)</a> · <a href="N125.html">Next (N125) &rarr;</a> · <a href="N124.md">Raw markdown</a></nav>
+</body>
+</html>
