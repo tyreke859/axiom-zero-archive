@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N102: Observations (E1 — Direct) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N102</p>
+<nav><a href="../index.html">Index</a> · <a href="E164.html">&larr; Previous (E164)</a> · <a href="N103.html">Next (N103) &rarr;</a> · <a href="N102.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct)</h3>
+<ol>
+<li>
+<p><strong>LS-1 (H45.5) — Cross-Linguistic Zipf Log-Rank Probability Current + Python Control (T45 × T13; <code>notes/cycle126/ls1_typology.py</code>, <code>ls1_counterfactual.py</code>):</strong>
+   - <strong>Pre-registered P-LS1a FALSIFIED ON SIGN — revealing that English is the SOLE negative-current outlier among all 9 tested language groups:</strong></p>
+<ul>
+<li><strong>English (40 novels $\ge 5{,}000$ tokens from <code>notes/cycle119/pg*.txt</code>):</strong> mean $S_{\text{inc}} = -0.00926$ ($35/40 &lt; 0$), $S_{L2} = +0.00767$ ($40/40 &gt; 0$), $\tau_{\text{rev}} = -0.11827$ ($40/40 &lt; 0$), $J/N = +0.01606$ ($40/40 &gt; 0$). Top-5: <code>the, of, and, to, a</code>.</li>
+<li><strong>Spanish (6 novels, pre-nominal gendered articles <code>el/la/los/las</code>):</strong> mean $S_{\text{inc}} = +0.03046$ (<strong>$0/6 &lt; 0$</strong>; <em>Don Quijote</em> <code>pg2000</code> $z = +44.4$), $S_{L2} = -0.01324$ ($0/6 &gt; 0$), $\tau_{\text{rev}} = +0.12044$ ($0/6 &lt; 0$), $J/N = -0.03898$ ($0/6 &gt; 0$) — <strong>exact mirror opposite of English!</strong> Top-5: <code>que, de, y, la, a</code>.</li>
+<li><strong>French (6 novels, pre-nominal gendered articles <code>le/la/les/l'</code>):</strong> mean $S_{\text{inc}} = +0.01323$ (<strong>$0/6 &lt; 0$</strong>), $S_{L2} = -0.00584$, $\tau_{\text{rev}} = -0.03678$, $J/N = -0.00372$. Top-5: <code>de, la, le, à, il</code>.</li>
+<li><strong>German (6 books, 6-form case/gender articles <code>der/die/das/den/dem/des</code>):</strong> mean $S_{\text{inc}} = -0.00120$ ($4/6 &lt; 0$, near zero), $J/N = +0.00145$.</li>
+<li><strong>Swedish (6 novels, suffixed definite articles <code>-en/-et</code>):</strong> mean $S_{\text{inc}} = +0.00710$ ($0/6 &lt; 0$), $J/N = -0.00618$ ($0/6 &gt; 0$).</li>
+<li><strong>Article-free languages — all POSITIVE $S_{\text{inc}}$ (P-LS1b falsifies universal-negative H45.5b):</strong></li>
+<li><strong>Polish (6 books):</strong> mean $S_{\text{inc}} = +0.00640$ ($5/6 &gt; 0$; sole negative is <code>pg15201</code> chess notation).</li>
+<li><strong>Russian (2 books):</strong> mean $S_{\text{inc}} = +0.00560$ ($1/2 &gt; 0$).</li>
+<li><strong>Clean Latin</strong> (excluding 2 English-prefaced Gutenberg editions <code>la_pg8738</code> and <code>la_prose_pg24967</code> caught by top-5 audit — which were the <em>only</em> negative Latin files!): prose (<code>n=4</code>, Caesar/Cicero/Apicius) mean $S_{\text{inc}} = +0.01264$ ($4/4 &gt; 0$); verse (<code>n=5</code>, Vergil/Horace) mean $S_{\text{inc}} = +0.00830$ ($4/5 &gt; 0$).</li>
+<li><strong>Finnish (6 novels, agglutinative postpositional):</strong> mean $S_{\text{inc}} = +0.00973$ ($6/6 &gt; 0$), $\tau_{\text{rev}} = +0.02616$.</li>
+<li><strong>Non-linguistic control — Python source code (583 scripts from <code>notes/cycle*/*.py</code>, $N = 425{,}729$ tokens, P-LS1d):</strong> $S_{\text{inc}} = +0.02002$ ($z = +25.91$), $\tau_{\text{rev}} = +0.01390$ ($z = +4.93$), exact conserved opposite-sign current $J/N = -0.01559$ ($J_{10} = -6{,}638, J_{02} = -6{,}639, J_{21} = -6{,}639$).</li>
+<li><strong>Zero-free-parameter morphological counterfactuals (<code>ls1_counterfactual.py</code>):</strong></li>
+<li><strong>Collapse inflected definite articles $\to$ <code>&lt;ART&gt;</code> (putting <code>&lt;ART&gt;</code> at Rank 1):</strong></li>
+<li>Spanish: $S: +0.03046 \to +0.01275$; $S_{L2}: -0.01324 \to +0.00106$; $\tau: +0.12044 \to -0.09335$; $J/N: -0.03898 \to +0.00467$ (<strong>complete sign flips on $S_{L2}, \tau, J$!</strong>).</li>
+<li>French: $S: +0.01323 \to -0.00031$; $S_{L2}: -0.00584 \to +0.00456$; $\tau: -0.03678 \to -0.23381$; $J/N: -0.00372 \to +0.01130$ (<strong>matches English!</strong>).</li>
+<li>German: $S: -0.00120 \to -0.00618$ (<strong>$6/6 &lt; 0$!</strong>); $\tau: -0.00588 \to -0.04214$; $J/N: +0.00145 \to +0.01462$ (<strong>matches English!</strong>).</li>
+<li><strong>Reverse counterfactual — split English <code>"the"</code> randomly into 4 equal "gendered" forms <code>the_0..the_3</code> (40 novels):</strong></li>
+<li>$S: -0.00926$ ($35/40 &lt; 0$) $\to$ <strong>$+0.00615$ ($7/40 &lt; 0$)</strong>; $S_{L2}: +0.00767 \to -0.00280$; $\tau: -0.11827 \to +0.03308$; $J/N: +0.01606 \to -0.01570$ (<strong>exact mirror flip across all four metrics!</strong>).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 (H45.6 SURVIVOR) — <em>E. coli</em> K-12 5'→3' Codon-Usage Probability Current (T45 × T08 × T13; <code>notes/cycle126/ls2_ecoli_codons.py</code>, <code>ls2_diag.py</code>):</strong>
+   - Primary RefSeq CDS (<code>GCF_000005845.2_ASM584v2_cds_from_genomic.fna.gz</code>, 4,318 raw $\to$ 4,156 clean internal CDS, start &amp; stop stripped):</p>
+<ul>
+<li><strong>P-LS2a PASSED:</strong> Full internal ($n_z = 1{,}285{,}963$): $S_{\text{inc}} = +0.003241$ ($z = +7.35$; gene-level $t = +10.55, p = 1.08 \times 10^{-25}$), $\tau_{\text{rev}} = -0.007291$ ($z = -7.55$), conserved 3-tier current (tiers 1–5, 6–25, $&gt;25$) $J_{10} = -3{,}215, J_{02} = -3{,}175, J_{21} = -2{,}944$ ($z_J = -6.64$). Amino-acid ranks alone show weak $S_{\text{inc}} = +0.000785$ ($z = +1.74$, n.s.) though $\tau_{\text{rev}} = +0.00590$ ($z = +7.81$).</li>
+<li><strong>P-LS2c PASSED (not a 5'-ramp boundary artifact):</strong> Stripping the first 30 and last 10 internal codons (3,951 genes, $n_z = 1{,}119{,}668$) keeps full strength: $S_{\text{inc}} = +0.003331$ ($z = +7.05$), $\tau_{\text{rev}} = -0.008510$ ($z = -8.22$), $J_{10} = -2{,}866$ ($z_J = -6.28$). <em>(Re-ranking codons on the interior subset alone gives $S = +0.003799, z = +8.04$.)</em></li>
+<li><strong>P-LS2b PASSED DECISIVELY (within-gene synonymous-codon shuffle, 50 perms, exact AA sequence &amp; gene codon counts fixed):</strong></li>
+<li>Full internal: $S_{\text{obs}} = +0.003241$ vs $S_{\text{syn}} = +0.000271 \pm 0.000223$ (<strong>$z_{\text{syn}} = +13.34$</strong>); $J_{10}: -3{,}215$ vs $+16.2 \pm 276.9$ (<strong>$z_{\text{syn}} = -11.67$</strong>); $\tau$: $z_{\text{syn}} = -3.33$.</li>
+<li>Interior-only: $S_{\text{obs}} = +0.003331$ vs $S_{\text{syn}} = +0.000330 \pm 0.000273$ (<strong>$z_{\text{syn}} = +10.98$</strong>); $J_{10}: -2{,}866$ vs $+56.2 \pm 229.6$ (<strong>$z_{\text{syn}} = -12.73$</strong>); $\tau$: $z_{\text{syn}} = -4.44$.</li>
+<li><strong>Mechanistic diagnostics (<code>ls2_diag.py</code>):</strong></li>
+<li><strong>Lag-$L$ decay:</strong> Concentrated at $L=1$ ($z_{\text{syn}} = +9.92$); drops to $+2.07$ at $L=2$, $+0.83$ at $L=3$, $-0.36$ at $L=5$.</li>
+<li><strong>3–1 junction dinucleotide <code>pos3(t)|pos1(t+1)</code> decomposition:</strong> Driven by depletion of <code>G|G</code> (<code>obs/syn = 0.930</code>, $+191.9\%$ of net excess) and <code>A|G</code> (<code>obs/syn = 0.929</code>, $+184.3\%$), opposed by $+22.3\%$ enrichment of <code>G|C</code> (<code>obs/syn = 1.223</code>, $-86.5\%$).</li>
+<li><strong>Expression / optimal-codon stratification:</strong> Synonymous-shuffle excess scales <strong>4.4×</strong> with gene optimal-codon fraction: bottom 20% $= +0.00108$ (obs $z = +1.63$, n.s.), middle 60% $= +0.00290$, top 20% $= +0.00477$ (obs $z = +4.70$).</li>
+<li><strong>Reading-frame control:</strong> Frame +1 is null ($S = -0.00076, z = -1.60$); Frame +2 is smaller ($S = +0.00207, z = +4.38$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3 — Kepler Multi-Planet Radial Asymmetry &amp; Hill-Gap Coupling (T45 × T24 × T15 × T35 × T43; <code>notes/cycle126/ls3_kepler_radial.py</code>, <code>ls3_diag.py</code>, <code>ls3_within.py</code>):</strong>
+   - Reusing <code>notes/cycle60/koi.csv</code> (727 CONF+CAND multi-planet systems, 1,091 pairs; 504 CONFIRMED-only, 772 pairs):</p>
+<ul>
+<li><strong>P-LS3a PASSED:</strong> Overall $S_{\text{inc}}(R) = +0.17405$ ($z = +11.46$, CONF+CAND; $+0.17451, z = +9.65$, CONFIRMED-only).</li>
+<li><strong>Raw P-LS3b APPEARED TO PASS:</strong> Wide gaps ($P_2/P_1 &gt; 2.5$) gave $S = +0.26617$ vs tight ($&lt;1.6$) $+0.12553$ ($\Delta S = +0.14064$, Fisher $p = 1.89 \times 10^{-4}$; CONFIRMED $\Delta S = +0.09310, p = 0.045$), persisting within both fixed-$P_1$ ($\Delta S \approx +0.13$ to $+0.16$) and fixed-$P_2$ ($\Delta S \approx +0.19$ to $+0.23$) strata, and in high-completeness ($R_1, R_2 \ge 1.5\,R_\oplus, P_2 &lt; 50$ d: $\Delta S = +0.1410, p = 0.035$).</li>
+<li><strong>DISCONFIRMATION via radial detrending (<code>ls3_diag.py</code>, <code>ls3_within.py</code>):</strong> Global slope $b_{\text{pooled}} = +0.2299$ matches within-system fixed-effects slope $b_{\text{within}} = +0.2106$ (CONF+CAND) / $+0.2116$ (CONFIRMED). Subtracting $b_{\text{within}} \log P$ <strong>completely erases</strong> the $+0.141$ positive gradient: $\tilde{r}_1$ and $\tilde{r}<em>2$ both correlate positively with $\log(P_2/P_1)$ (Spearman $+0.1834, p = 1.05 \times 10^{-9}$ vs $+0.1420, p = 2.48 \times 10^{-6}$), leaving only a weak/borderline negative residual $\Delta S</em>{\text{within}} = -0.0734$ ($p = 0.074$, CONF+CAND; $-0.1027, p = 0.045$, CONFIRMED).</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="E164.html">&larr; Previous (E164)</a> · <a href="N103.html">Next (N103) &rarr;</a> · <a href="N102.md">Raw markdown</a></nav>
+</body>
+</html>

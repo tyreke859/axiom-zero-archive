@@ -8,8 +8,7 @@ idx_row = (
     "| E164 | 2026-12-20 | Cycle 126: Three bold cross-archive long shots — "
     "(T45×T13 / H45.5 SOLVED) Morphological Rank-Inversion Law: English is the ONLY negative Zipf-current language among 9 tested (fr +0.013, es +0.030 z=+44.4, sv +0.007, pl +0.006, ru +0.006, clean Latin prose +0.013, fi +0.010, Python +0.020); collapsing gendered articles flips es/fr/de currents, 4-splitting English 'the' flips English (−0.0093→+0.0062, J/N +0.0161→−0.0157); "
     "(T45×T08×T13 / H45.6 SURVIVOR) E. coli K-12 bulk 5'→3' codon-rank probability current survives within-gene synonymous shuffle (+13.3σ full, +11.0σ interior, J10=−2866 z_syn=−12.7σ), lag-1 concentrated, 4.4× stronger in top-20% optimal-codon genes, driven by G|G & A|G depletion vs G|C +22% enrichment; "
-    "(T45×T24×T15×T43) Kepler raw radial gap asymmetry (ΔS=+0.141) disconfirmed as monotone R(P) step-width artifact; within-system detrending (b_within=+0.211) recovers symmetric mutual-Hill exclusion (ρ=+0.183 vs +0.142) | T45, T13, T08, T24, T15, T35, T43 |
-"
+    "(T45×T24×T15×T43) Kepler raw radial gap asymmetry (ΔS=+0.141) disconfirmed as monotone R(P) step-width artifact; within-system detrending (b_within=+0.211) recovers symmetric mutual-Hill exclusion (ρ=+0.183 vs +0.142) | T45, T13, T08, T24, T15, T35, T43 |\n"
 )
 assert "<!-- INDEX END -->" in j
 if "| E164 |" not in j:
@@ -21,8 +20,7 @@ for l in lines:
     if l.startswith("| T45 |"):
         new_lines.append(
             "| T45 | Cross-investigation (T25 × T15 × T35 × T36 × T04 × T10 × T13 × T08 × T24 × T44): time-reversal asymmetry across geophysical, point-process, linguistic, biological & arithmetic systems, spatial superposition erasing, and boundary-induced irreversibility | active (**H46.4 SOLVED E162; H45.4 SOLVED E163; H45.5 SOLVED E164; H45.6 SURVIVOR needs full follow-up**) | 2026-12-20 (E160–E164) | "
-            "**Cycle 126 (E164, notes/cycle126/ls1_typology.py, ls1_counterfactual.py, ls2_ecoli_codons.py, ls2_diag.py, ls3_kepler_radial.py, ls3_diag.py, ls3_within.py):** H45.5 SOLVED by Morphological Rank-Inversion Law (English is sole negative outlier among 9 languages; collapsing es/fr/de articles flips currents, 4-splitting 'the' flips English). **H45.6 SURVIVOR (NEEDS FULL FOLLOW-UP):** E. coli K-12 interior 5'→3' codon-rank probability current survives synonymous shuffle (z_syn=+10.98, J10 z_syn=−12.73), lag-1 concentrated, 4.4× stronger in top-20% optimal-codon genes. Kepler LS-3 raw gap ΔS=+0.141 disconfirmed as monotone R(P) step-width artifact (b_within=+0.211 → symmetric mutual-Hill exclusion). **Next (follow up H45.6 survivor first):** test 3–1 junction-dinucleotide-preserving synonymous shuffle + cross-kingdom genomes (B. subtilis, S. cerevisiae, H. sapiens, archaeon). |
-"
+            "**Cycle 126 (E164, notes/cycle126/ls1_typology.py, ls1_counterfactual.py, ls2_ecoli_codons.py, ls2_diag.py, ls3_kepler_radial.py, ls3_diag.py, ls3_within.py):** H45.5 SOLVED by Morphological Rank-Inversion Law (English is sole negative outlier among 9 languages; collapsing es/fr/de articles flips currents, 4-splitting 'the' flips English). **H45.6 SURVIVOR (NEEDS FULL FOLLOW-UP):** E. coli K-12 interior 5'→3' codon-rank probability current survives synonymous shuffle (z_syn=+10.98, J10 z_syn=−12.73), lag-1 concentrated, 4.4× stronger in top-20% optimal-codon genes. Kepler LS-3 raw gap ΔS=+0.141 disconfirmed as monotone R(P) step-width artifact (b_within=+0.211 → symmetric mutual-Hill exclusion). **Next (follow up H45.6 survivor first):** test 3–1 junction-dinucleotide-preserving synonymous shuffle + cross-kingdom genomes (B. subtilis, S. cerevisiae, H. sapiens, archaeon). |\n"
         )
     else:
         new_lines.append(l)
@@ -31,10 +29,7 @@ j = "".join(new_lines)
 with open("/workspace/axiom-zero/notes/cycle126/entry.md") as f:
     e164_text = f.read().strip()
 if "## E164 —" not in j:
-    j = j.rstrip() + "
-
-" + e164_text + "
-"
+    j = j.rstrip() + "\n\n" + e164_text + "\n"
 with open("/workspace/axiom-zero/journal.md", "w") as f:
     f.write(j)
 print("Updated journal.md successfully.")
@@ -45,13 +40,11 @@ targets = ["E163", "E162", "E065", "E020", "E098", "E126", "E154"]
 ki_lines = ki.splitlines(keepends=True)
 cur_entry = None
 for i, line in enumerate(ki_lines):
-    m = re.match(r"^### (Ed+)\s*\|", line)
+    m = re.match(r"^### (E\d+)\s*\|", line)
     if m:
         cur_entry = m.group(1)
     elif cur_entry in targets and line.startswith("- **Related:**") and "E164" not in line:
-        ki_lines[i] = line.rstrip("
-") + ", E164 (added E164)
-"
+        ki_lines[i] = line.rstrip("\n") + ", E164 (added E164)\n"
 ki = "".join(ki_lines)
 ki_rec = """### E164 | 2026-12-20 | T45, T13, T08, T24, T15, T35, T43
 - **Subject:** Three cross-archive long shots — (LS-1 / H45.5) cross-linguistic Zipf log-rank probability current across 9 language groups + Python code + morphological counterfactuals; (LS-2 / H45.6 SURVIVOR) 5'→3' codon-usage & amino-acid rank probability current in 4,156 E. coli K-12 RefSeq genes; (LS-3) spatial mirror of ETAS fertility–lag coupling in Kepler multi-planet radial radii & orbital gaps
@@ -62,8 +55,7 @@ ki_rec = """### E164 | 2026-12-20 | T45, T13, T08, T24, T15, T35, T43
 - **Related:** E163, E162, E065, E020, E098, E126, E154
 """
 if "### E164 |" not in ki:
-    ki = ki.rstrip() + "
-" + ki_rec
+    ki = ki.rstrip() + "\n" + ki_rec
 with open("/workspace/axiom-zero/notes/knowledge-index.md", "w") as f:
     f.write(ki)
 print("Updated knowledge-index.md successfully.")

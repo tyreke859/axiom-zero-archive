@@ -908,7 +908,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC
 - **Methods / data on box:** Own simulation (null: block permutations; cost = single-base error).
 - **Open / unexplained:** FH98 weights; true optimum.
-- **Related:** E021-E028,E039,E040; same thread: E021, E022, E023, E024, E025, E026, E027, E028, E039, E040; cited by: E021, E160 (added E160)
+- **Related:** E021-E028,E039,E040; same thread: E021, E022, E023, E024, E025, E026, E027, E028, E039, E040; cited by: E021, E160 (added E160), E164 (added E164)
 
 ### E021 | 2026-11-01 | T08, T01, T02
 - **Subject:** T08 non-selective 'grow by similarity' codes
@@ -1268,7 +1268,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER MIMIC
 - **Methods / data on box:** notes/cycle27: seeds.py, zipf.py, zipf2.py. Verified present: `notes/cycle27/`: seeds.py, zipf.py, zipf2.py
 - **Open / unexplained:** Formal goodness of fit.
-- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157), E159 (added E159), E163 (added E163)
+- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157), E159 (added E159), E163 (added E163), E164 (added E164)
 
 ### E066 | 2026-11-13 | T13
 - **Subject:** T13 Simon model
@@ -1532,7 +1532,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT POWER SPEC
 - **Methods / data on box:** (inline). Verified present: `notes/cycle60/`: peas.py, peas2.py, peas3.py
 - **Open / unexplained:** DR25 completeness.
-- **Related:** E099; same thread: E099; cited by: E099, E127 (added E127), E128 (added E128), E158 (added E158), E159 (added E159)
+- **Related:** E099; same thread: E099; cited by: E099, E127 (added E127), E128 (added E128), E158 (added E158), E159 (added E159), E164 (added E164)
 
 ### E099 | 2026-11-27 | T24
 - **Subject:** T24 flexible radius distribution, soft threshold
@@ -1758,7 +1758,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE (anti-clustering / short-range exclusion)
 - **Methods / data on box:** notes/cycle88: prereg.md, nepac.txt (HURDAT2 NE Pacific 1949–2025), ls1.py (HURDAT2 parser with first-HU time; Poisson GLM dispersion; within-season spacing null), ls3.py (near/far pairs, pooled and year-shifted nulls, haversine), ls3b.py (lag ranges via argv), ls4.py (distance bins; argv hu|ts), knox.py (Knox test with within-season permutation), ls2.py (largest non-core vs MSA; reuses cycle87 join)
 - **Open / unexplained:** physical vs best-track origin of the genesis exclusion; direction dependence; NE Pacific far-pair deficit at 6–20 d under pooled null; multi-core metros in LS2.
-- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158), E159 (added E159), E161 (added E161), E162 (added E162), E163 (added E163)
+- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158), E159 (added E159), E161 (added E161), E162 (added E162), E163 (added E163), E164 (added E164)
 - **Addendum (E126, 7:58 PM):** knox_lags.py: zero TS-genesis pairs <750 km within 1 d in both basins (expected 4.0 AT, 18.6 EP); deficit 0–2 d, excess 3–7 d (EP 5–7 d 76 vs 57.8); same-day absence raises weight of best-track/definitional explanation.
 
 ### E127 | 2026-12-08 | T35, T35.a, T33, T15, T28, T24, T30
@@ -1991,7 +1991,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE SELECT STRATA (exponent drift across nested unit levels = omitted-variable term; covariate gradient sign flip between levels; residence-based counts can drift)
 - **Methods / data on box:** notes/cycle116: prereg.md (+addenda 1–3a), fetch.py (generic Eurostat JSON-stat get(ds, **filters) → {(geo,time): value}), run.py (country-FE β per NUTS level, cluster bootstrap with relabelled resampled countries), run2.py (covariate FE fits, NUTS1 by summing NUTS2 children), run3.py (generic fe/rows/countries/dboot helpers; LS-H/I/J), run4.py, *.out, eurostat.pkl (all tables fetched).
 - **Open / unexplained:** US county deaths/births drift (H43.1 prediction); urban health vs age collinearity; beds catchment (H43.2); organism side (body temperature gradients by taxonomic level); NUTS3 household income absent.
-- **Related:** E153, E152, E151, E150, E147, E146, E112, E113, E137, E155 (added E155), E156
+- **Related:** E153, E152, E151, E150, E147, E146, E112, E113, E137, E155 (added E155), E156, E164 (added E164)
 
 ### E155 | 2026-12-17 | T43, T42, T06
 - **Subject:** T43 out-of-sample tests across US Census PEP 2021–2023 (county→CBSA and all-counties→states), Clarke–Johnston 2025 vertebrates (BMR/MR + Tb across taxonomic levels), and Eurostat 2021 hospital beds; pure aggregation convexity / Herfindahl fragmentation artifact (H_β) and generator-scale diagnostic (θ)
@@ -2050,11 +2050,18 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** RESET-BOUNDARY TIME-REVERSAL SYMMETRY BREAKING (T25×T45); PARITY-COALESCENCE MIRRORING IN 3n±1 (T04×T45); DISCRETE-TIE DETRENDING & ONE-SIDED DECLUSTERING IRREVERSIBILITY BIASES (T45×T10×T15); EAST-LIMB ROTATION VISIBILITY ARTIFACT (T36×T45)
 - **Methods / data on box:** notes/cycle124/: prereg.md, hadcet_mean.txt, hadcet_max.txt, hadcet_min.txt, stockholm_daily.csv, fu1_h46_4.py, ls1_arith_timerev.py, ls23_tests.py, ls2b_eq_full.py, entry.md, update_archive.py
 - **Open / unexplained:** H45.4 STAI vs. physical magnitude decay in local earthquake S_inc(M); individual UK station 21:00→09:00 switch dates in Parker & Horton (2005); why HadCET Tmin τ_rev stayed +0.059 in 1878–1919 while S_inc was −0.0156.
-- **Related:** E160, E161, E046, E061, E043, E058, E135, E126, E100, E144, E163 (added E163)
+- **Related:** E160, E161, E046, E061, E043, E058, E135, E126, E100, E144, E163 (added E163), E164 (added E164)
 ### E163 | 2026-12-20 | T45, T15, T38, T04, T44, T13, T39
 - **Subject:** Full follow-up of H45.4 (earthquake local S_inc(M) via ETAS+STAI simulation, lag/N stratification, and 1975–1999 held-out ComCat); exact n→−n 2-adic conjugation theorem across Syracuse maps (LS-1); syntactic Zipf log-rank non-equilibrium probability current in 41 Gutenberg novels (LS-2); CNEOS .9-km deficit altitude/era stratification (LS-3)
 - **Key findings (final):** (1) T45/H45.4 SOLVED: local M≥5.0 earthquake S_inc(M)<0 (full 2000–25: −0.0244 −7.66σ; stationary 2005–25: −0.0173 −4.88σ) is neither physical magnitude decay (post-mainshock M≥6.5 pairs null) nor primarily STAI, but exact i.i.d.-GR ETAS causal fertility–lag coupling (<1h −0.13, >7d +0.04, exact 0 at T=260 yr, −0.022 under finite T=26 yr censoring; verified by stationary 2005–25 ComCat flipping to +0.0131 +3.13σ at >7d and +0.0145 +3.31σ at >30d) plus ComCat secular magnitude-scale drift (1975–99 +17.6σ → held-out overall +0.0042 n.s. & >30d +0.0317 +7.74σ; 2000–25 −12.0σ from 2000–04→2005–25 frac(M≤5.1) jump 0.300→0.435). (2) T45×T04×T44 LS-1 CONFIRMED: exact 2-adic conjugation T_{a,b}(−n)=−T_{a,−b}(n) yields S(+b)+S(−b)=0.00e+00 & τ_rev(+b)+τ_rev(−b)=0.00e+00 on Z/2^14Z for all 6 pairs (a∈{3,5,7}, b∈{1,5}, incl. sign-inverted 5n±5); finite-horizon V_20 gives |S−/S+|=0.985 for 3n±1, proving E162's 3.7× ratio was a stopping-time boundary effect. (3) T45×T13 LS-2 SIGN FALSIFIED → DISCOVERY: 41 Gutenberg novels have S_inc(log r)=−0.00967 (t=−9.99, p=2.0e-12), skew=+0.070 (41/41), τ_rev=−0.122 (41/41), oscillating (−,+,−,0) at L=1,2,3,5; Markov-1 reproduces 99.1% of S_inc & 94.8% of τ_rev; removing ONLY rank-1 'the' flips S to +0.00662, exposing an exact conserved 3-tier probability current J=+92,191 (Mid→Low→High→Mid). (4) T39 LS-3 PASSED: CNEOS .9-km deficit (5/424) persists across all 3 altitude bands & 3 eras (and pre-2012.56 4/178), with .9 vs .1 p=0.0025 & vs .8 p=0.0015.
 - **Structures:** CAUSAL MARK–WAITING-TIME COUPLING + FINITE-WINDOW CENSORING (T15×T45); EXACT n→−n 2-ADIC CONJUGATION (T04×T44×T45); NON-EQUILIBRIUM 3-STATE MARKOV PROBABILITY CURRENT IN LANGUAGE (T13×T45); ASYMMETRIC .9→.0 PIPELINE ROUNDING (T39)
 - **Methods / data on box:** notes/cycle125/: prereg.md, fu1_h45_4_eq.py, fu1_diag.py, ls123.py, ls2_verify.py, entry.md, update_archive.py
 - **Open / unexplained:** H45.5 cross-linguistic Zipf probability current in article-free vs post-nominal article languages; exact cause of ComCat's 2004→2005 frac(M≤5.1) jump; upstream CNEOS sensor code behind .9→.0.
-- **Related:** E160, E161, E162, E158, E159, E046, E065, E126, E138, E144
+- **Related:** E160, E161, E162, E158, E159, E046, E065, E126, E138, E144, E164 (added E164)
+### E164 | 2026-12-20 | T45, T13, T08, T24, T15, T35, T43
+- **Subject:** Three cross-archive long shots — (LS-1 / H45.5) cross-linguistic Zipf log-rank probability current across 9 language groups + Python code + morphological counterfactuals; (LS-2 / H45.6 SURVIVOR) 5'→3' codon-usage & amino-acid rank probability current in 4,156 E. coli K-12 RefSeq genes; (LS-3) spatial mirror of ETAS fertility–lag coupling in Kepler multi-planet radial radii & orbital gaps
+- **Key findings (final):** (1) H45.5 SOLVED (Morphological Rank-Inversion Law): English (40 novels, S=−0.0093, J/N=+0.0161) is the ONLY negative-current language among 9 tested; fr (+0.0132), es (+0.0305, Don Quijote z=+44.4, J/N=−0.0390), sv (+0.0071), pl (+0.0064), ru (+0.0056), clean Latin prose (+0.0126) & verse (+0.0083), fi (+0.0097), and Python code (+0.0200, z=+25.9, J/N=−0.0156) are all positive; collapsing inflected articles→<ART> flips J/N & τ in es/fr/de (de 6/6<0, J/N=+0.0146; fr J/N=+0.0113), while 4-splitting English 'the' flips English across all 4 metrics (S −0.0093→+0.0062, J/N +0.0161→−0.0157). (2) H45.6 SURVIVOR (needs full follow-up): E. coli K-12 internal CDS (4,156 genes) have S_inc=+0.00324 (+7.35σ; gene t=+10.55, p=1.1e-25) & conserved 3-tier current J10=−3215, surviving within-gene synonymous shuffle at z_syn=+13.34 (full) and +10.98 / J10 z_syn=−12.73 (interior, stripping 30 N-term + 10 C-term codons); lag-1 concentrated (L=2 drops to +2.07), driven by G|G (0.930) & A|G (0.929) depletion vs G|C (+22.3%) enrichment, and 4.4× stronger in top-20% optimal-codon genes (+0.00477 vs +0.00108); Frame +1 null (−1.60σ). (3) LS-3 DISCONFIRMED: Kepler overall S_inc(R)=+0.174 (+11.5σ); raw wide-vs-tight ΔS=+0.141 (p=1.9e-4) collapses after within-system detrending (b_within=+0.211 vs b_pooled=+0.230), exposing symmetric mutual-Hill exclusion (Spearman(log P2/P1, r_tilde_1)=+0.183 vs r_tilde_2=+0.142; borderline residual ΔS=−0.073 p=0.074 CONF+CAND, −0.103 p=0.045 CONFIRMED).
+- **Structures:** MORPHOLOGICAL RANK-INVERSION IN 3-STATE SYNTACTIC CURRENTS (T13×T45); RIBOSOMAL 5'→3' SYNONYMOUS CODON-PAIR PROBABILITY CURRENT (T08×T13×T45); MONOTONE-TREND STEP-WIDTH ARTIFACT & SYMMETRIC MUTUAL-HILL EXCLUSION (T24×T15×T35×T43×T45)
+- **Methods / data on box:** notes/cycle126/: prereg.md, ls1_typology.py, ls1_counterfactual.py, ls2_ecoli_codons.py, ls2_diag.py, ls3_kepler_radial.py, ls3_diag.py, ls3_within.py, entry.md, update_archive.py, data/ecoli_cds.fna, data/books/
+- **Open / unexplained:** H45.6 full follow-up — 3–1 junction-dinucleotide-preserving synonymous shuffle & cross-kingdom test (B. subtilis, S. cerevisiae, H. sapiens, archaeon); residual +0.0128 in collapsed Spanish; borderline detrended Kepler negative residual.
+- **Related:** E163, E162, E065, E020, E098, E126, E154
