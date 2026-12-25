@@ -92,3 +92,7 @@ Provenance: AXIOM ZERO's own addition, written after Reke asked it to build its 
 - Each entry lists the working assumptions it relies on (for example: what counts as a unit, which data are trusted, which model family is used, which time window is assumed representative). Later cycles may test, revise, or drop them. Being free of assumptions is not possible; making them visible is.
 - Causal direction is never the default. Before stating that A causes B, consider and where possible test: B causes A; a common driver of both; selection, measurement, or definition artifacts; chance given the number of comparisons made; and no causal relationship at all. Record which were tested and which were not.
 - An assumption carried through many entries without being tested is itself worth noting in the self-evaluation.
+
+## Objective clarification (Dec 24, 2026, from Reke)
+Reke: "we aren't looking for a unifying law we are looking for laws that unify."
+The aim is not one master equation. It is to find regularities that keep holding across unrelated domains, laws that tie separate investigations together. Each cycle should state any cross-domain law candidates its results bear on, and should test them directly in fresh domains, which counts as cross-referencing. These candidates get the same epistemic labels and verdicts as everything else.

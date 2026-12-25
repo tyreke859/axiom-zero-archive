@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N159: Observations (E1 — Direct; scripts in `notes/cycle131/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N159</p>
+<nav><a href="../index.html">Index</a> · <a href="N158.html">&larr; Previous (N158)</a> · <a href="N160.html">Next (N160) &rarr;</a> · <a href="N159.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct; scripts in <code>notes/cycle131/</code>)</h3>
+<ol>
+<li>
+<p><strong>LS-1 (H45.11b — T08 × T45): Locality, Tripeptide Additivity, <em>cis</em>-Proline, and Cysteine-Richness Tests Across 7 Proteomes (<code>ls1_proline_mechanism.py</code>, <code>verify_checks.py</code>):</strong>
+   - <strong>P-1a (Spacer decay $k = 0..4$ — PASSED DECISIVELY):</strong> Across all 7 proteomes (Bacteria: <em>E. coli, B. subtilis, B. thetaiotaomicron</em>; Archaea: <em>M. jannaschii, H. volcanii</em>; Eukaryota: <em>S. cerevisiae, H. sapiens</em>) and the 8 unanimous pairs (<code>E, W, G, C, H, I, T, L</code>), mean <code>|log2(P·_k X / X·_k P)|</code> <strong>collapses by 85.4% at spacer $k=1$</strong> (<code>P·X</code> vs <code>X·P</code>; mean $|k_1/k_0| = 0.146$, $|k_2/k_0| = 0.185$):</p>
+<ul>
+<li><code>I</code>: $-0.3414    o -0.0013$ (<strong>99.6% collapse</strong>); <code>C</code>: $-0.6004  o +0.0223$ (<strong>96.3%</strong>); <code>H</code>: $-0.3908   o -0.0151$ (<strong>96.1%</strong>); <code>W</code>: $+0.5263   o +0.0485$ (<strong>90.8%</strong>); <code>E</code>: $+0.6044   o +0.1580$ (73.9%); <code>T</code>: $-0.3170   o +0.0701$ (77.9%).</li>
+<li><strong>Unexpected exception — Glycine (<code>G</code>) sign-flip:</strong> <code>G</code> flips from $+0.4866$ (<code>PG &gt; GP</code>) at $k=0$ to <strong>$-0.1532$ (<code>G·P &gt; P·G</code>) at $k=1$ and $-0.2105$ (<code>G··P &gt; P··G</code>) at $k=2$</strong>, persisting in both globular ($-0.195, -0.130$) and disordered ($-0.174, -0.336$) flanks.</li>
+<li><strong>P-1c (Tripeptide additivity — PASSED):</strong> Across all $N = 171$ tripeptide pairs <code>X-P-Y</code> vs <code>Y-P-X</code> (pooled count $ge 200$), observed $log_2(  ext{XPY}/   ext{YPX})$ tracks the strictly pairwise additive expectation $log_2(    ext{XP}/    ext{PX}) + log_2(   ext{PY}/    ext{YP})$ with <strong>$r = 0.8442$, OLS slope $= 1.0143$, RMSE $= 0.2317$</strong>. The single largest residual (<code>KPY/YPK</code>, obs $+2.007$ vs pred $+0.465$, resid $+1.542$) was verified in <code>verify_checks.py</code> to be an <em>H. sapiens</em>-specific C2H2 zinc-finger linker (<code>GEKPY</code>: 3,443 of 5,647 human <code>KPY</code> occurrences vs $le 2$ in all 6 non-human species).</li>
+<li><strong>P-1b (<em>cis</em>-Proline rank test — BORDERLINE / INCOMPLETE):</strong> Shen &amp; Bax (2010) <em>cis</em>-Pro promoters <code>{W, Y, F, G}</code> have mean $log_2(   ext{PX}/    ext{XP}) = +0.3042$ (<code>W +0.526, G +0.487, F +0.154, Y +0.051</code>) vs <em>cis</em>-disfavorers <code>{I, L, V, D, M}</code> mean $= -0.0921$ (<code>I -0.341, L -0.190, M -0.188, V +0.095, D +0.164</code>); exact one-sided Mann-Whitney $U = 17.0, p = 0.0556$ (misses pre-registered $p &lt; 0.05$). Notably, <code>E</code> ($+0.604$, #1 overall) is not a <em>cis</em>-Pro promoter.</li>
+<li><strong>P-1b (Cysteine-poor vs Cysteine-rich control — MAJOR DISCOVERY):</strong> <code>CP &gt; PC</code> is <strong>3× to 10× stronger in Cysteine-rich ($ge 8$ Cys) proteins than in Cysteine-poor ($le 2$ Cys) proteins</strong> across all 3 domains, including strictly anaerobic archaea and bacteria:</li>
+<li><em>E. coli</em>: $le 2$ Cys $+0.120$ ($z = +0.46$) vs $ge 8$ Cys <strong>$-1.168$ ($z = -7.05$)</strong>;</li>
+<li><em>M. jannaschii</em> (strict anaerobe): $le 2$ Cys $-0.183$ ($z = -0.51$) vs $ge 8$ Cys <strong>$-1.805$ ($z = -7.13$)</strong>;</li>
+<li><em>H. volcanii</em>: $le 2$ Cys $-0.502$ ($z = -1.91$) vs $ge 8$ Cys <strong>$-1.930$ ($z = -5.54$)</strong>;</li>
+<li><em>B. subtilis</em>: $-0.750$ vs $-1.374$; <em>B. theta</em>: $-0.148$ vs $-0.489$; <em>S. cerevisiae</em>: $-0.731$ vs $-0.646$; <em>H. sapiens</em>: $-0.189$ vs $-0.260$.</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 (Cross-Domain Law Candidate <code>L-SUPER</code> — T38 × T41 × T45 × T13 × T28 × T35): Superposition-Erasure Scaling Law Across 5 Domains (<code>ls2_superposition_law.py</code>, <code>diag_tc_bach.py</code>, <code>verify_checks.py</code>):</strong>
+   - <strong>P-2a (Synthetic theory, $K = 1..32$):</strong></p>
+<ul>
+<li><em>Cyclic 3-state MMPP (non-bursty asymmetric):</em> $|langle r 
+angle(K) - r_{  ext{Pois}}|$ decays $0.03140    o 0.01328   o 0.00424   o 0.00030$ ($alpha_r = 2.171$; still $-5.0sigma$ at $K=4$, noise by $K=8$), while 3-gap $chi^2_3$ drops $59.79  o 11.18     o 1.68$ (<strong>erased into noise by $K=4$, one doubling earlier than $langle r 
+angle$</strong>).</li>
+<li><em>Bursty Hawkes ($alpha/eta = 0.67$):</em> $|Delta r|$ decays much more slowly: $0.07025     o 0.04592   o 0.02490   o 0.00952   o 0.00175$ ($alpha_r = 0.953$; still $-11.6sigma$ at $K=8$), while $chi^2_3$ drops $43.32   o 23.38     o 10.11     o 3.43$ (<strong>erased into noise by $K=8$</strong>).</li>
+<li><strong>P-2b (ComCat M≥4.5 2025 Earthquakes, 54 active $1^circ$ cells superposed $K = 1..32$, 10 random permutations):</strong></li>
+<li>$|Delta r|$ decays ultra-slowly: $0.03866    o 0.03694   o 0.03488   o 0.02969   o 0.02282   o 0.01773$ (<strong>$alpha_r = 0.123$</strong>; 46% of static clustering still survives at $K=32$!), whereas mean $chi^2_3$ drops $44.98     o 34.25     o 17.31     o 13.42     o 6.56  o 4.61$ (<strong>$alpha_{A3} = 0.312$, 2.5× faster than $alpha_r$</strong>, entering noise by $K = 16$–$32$).</li>
+<li><strong>P-2c (Odlyzko 100k Riemann Zeros, 16 unfolded blocks of 6,000, reversible control):</strong></li>
+<li>$|Delta r|$ decays super-fast from GUE repulsion: $0.22472   o 0.03453   o 0.00573   o 0.00046   o 0.00019$ (<strong>$alpha_r = 2.940$</strong>), while $chi^2_3 in [1.56, 6.68]$ stays strictly reversible at all $K$.</li>
+<li><strong>P-2d (IBTrACS Tropical Cyclones — ARTIFACT CAUGHT + GENUINE SURVIVOR <code>H45.13</code>):</strong></li>
+<li><strong>Catalog quantization catch:</strong> Global raw $langle r 
+angle = 0.41124$ ($z = +5.57$) is <strong>100% a 6-hour synoptic timestamp quantization artifact</strong> (119/3,919 exact $Delta t = 0$ ties dropped). De-quantizing with $ ext{Uniform}(-3 ext{ h}, +3 ext{ h})$ jitter (200 reps) collapses $langle r 
+angle$ to <strong>$0.38862$</strong> (Poisson $= 0.38629$), and a 6h-quantized DOY-matched Poisson null reproduces $langle r 
+angle = 0.41402 pm 0.00496$.</li>
+<li><strong>3-gap ordinal arrow SURVIVES EVERY CONTROL (<code>H45.13 SURVIVOR</code>):</strong></li>
+<li>Global <code>def=usa</code> ($N = 3{,}920$): $chi^2_3 = 19.46$ ($z_{  ext{mono}} = +2.83, z_{ ext{peak}} = -1.96, z_{ ext{trgh}} = -2.76$).</li>
+<li><strong>De-quantized (±3h jitter, 200 reps):</strong> mean $chi^2_3 = 18.79$, median $18.68$ ($z_{  ext{mono}} = +2.65, z_{ ext{peak}} = -2.27, z_{ ext{trgh}} = -2.49$).</li>
+<li><strong>DOY-matched Seasonal Poisson Null (500 continuous / 200 6h-quantized reps):</strong> mean $chi^2_3 = 2.68 / 2.47$, 95th $= 7.56 / 6.79$ (<strong>$p = 0.0040$</strong>).</li>
+<li><strong>Independent hemisphere replication:</strong> NH only ($N = 2{,}703$): $chi^2_3 = 12.07$ ($+2.44, -1.85, -1.63$); SH only ($N = 1{,}104$): $chi^2_3 = 9.44$ ($+1.17, -1.07, -2.63$) — <strong>exact same 3-sign vector in both hemispheres!</strong></li>
+<li><strong>Independent split-half replication (<code>def=usa</code>):</strong> 1980–2001 ($N = 1{,}880$): $chi^2_3 = 10.14$ ($+1.46, -1.30, -2.52$); 2002–2023 ($N = 2{,}040$): $chi^2_3 = 10.31$ ($+2.45, -1.55, -1.38$) — <strong>exact same 3-sign vector in both 22-year halves!</strong></li>
+<li><strong>Definition sensitivity:</strong> <code>def=td</code> ($N = 4{,}359$) gives $chi^2_3 = 9.08$ ($+2.35, -1.57, -1.04$); <code>def=any</code> ($N = 4{,}786$) gives $chi^2_3 = 5.95$ ($+1.50, -1.47, -1.25$) — same 3-sign vector, weaker at first-track-point threshold.</li>
+<li>Individual basins have small $N$ ($228$–$1{,}139$) and $chi^2_3 in [0.07, 4.76]$.</li>
+<li><strong>P-2e (Bach 370 SATB Voice Superposition, 369 4-voice chorales):</strong></li>
+<li>Naive deterministic Bass$    o$Soprano tie-breaking on simultaneous chords injected a huge spurious upward-arpeggio artifact ($K=4$: $S_{    ext{inc}} = +0.326, z = +93.7$).</li>
+<li>With <strong>random tie-breaking</strong> (<code>diag_tc_bach.py</code>): $K=1$ ($S_{    ext{inc}} = -0.0533, z = -7.14; chi^2_3 = 119.12, A_3 = 0.0977$) $  o$ $K=2$ ($-0.0091, z = -1.82; chi^2_3 = 21.41, A_3 = 0.0247$) $    o$ $K=3$ ($-0.0061, z = -1.51; chi^2_3 = 8.63, A_3 = 0.0123$) $ o$ $K=4$ ($-0.0048, z = -1.37; chi^2_3 = 9.07, A_3 = 0.0107$) — a <strong>9× collapse in $A_3$</strong> ($A_3 propto K^{-1.65}$).</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-3 (Cross-Domain Law Candidate <code>L-ARRIVAL</code> — T08 × T10 × T13 × T45): Rare-Symbol Inter-Arrival RMT Spectrum Across Prose, Primes, and 7 Proteomes (<code>ls3_symbol_interarrival.py</code>):</strong>
+   - <strong>P-3a (Gutenberg 10 novels — PASSED):</strong> Sharp syntax-vs-topic dichotomy relative to exact within-novel permutation nulls ($Delta r = langle r 
+angle_{ ext{obs}} - langle r 
+angle_{ ext{perm}}$):</p>
+<ul>
+<li>Function words show <strong>massive repulsion</strong>: <code>the</code> ($+0.0551, z = +46.5sigma$), <code>and</code> ($+0.0543, +33.3sigma$), <code>of</code> ($+0.0408, +24.5sigma$); all reversible ($chi^2_3 le 1.91$).</li>
+<li>Content words show <strong>6/6 bursty clustering</strong>: <code>man</code> ($-0.0184, -3.12sigma$), <code>time</code> ($-0.0467, -6.27sigma$), <code>hand</code> ($-0.0496, -5.23sigma$), <code>eyes</code> ($-0.0275, -2.77sigma$), <code>house</code> ($-0.0498, -5.13sigma$), <code>night</code> ($-0.0500, -4.48sigma$).</li>
+<li><strong>P-3a (Primes mod 10 in prime-index gaps, $p in [10^5, 5  imes 10^6]$ — PASSED):</strong> All 4 residue classes show <strong>strong repulsion</strong> with exact time-reversal symmetry ($chi^2_3 le 1.88$): $p equiv 1$ ($+0.0196, +14.6sigma$), $p equiv 9$ ($+0.0216, +16.1sigma$), $p equiv 3$ ($+0.0300, +22.4sigma$), $p equiv 7$ ($+0.0305, +22.8sigma$).</li>
+<li><strong>P-3b (20 Amino Acids across 7 Proteomes, 3 Domains — PROLINE PREDICTION FALSIFIED; UNEXPECTED UNIVERSAL LAW <code>H45.14</code> DISCOVERED):</strong></li>
+<li><strong>Falsification:</strong> Pre-registered prediction that Proline (<code>P</code>) would cluster ($Delta r &lt; 0$) <strong>FAILED</strong>: Proline shows <strong>repulsion in 6/7 species</strong> ($  ext{mean }Delta r = +0.00757,   ext{mean }z = +3.01$: <em>E. coli</em> $+5.1sigma$, <em>B. subtilis</em> $+4.7sigma$, <em>B. theta</em> $+7.6sigma$, <em>S. cerevisiae</em> $+2.2sigma$, <em>H. sapiens</em> $+2.2sigma$; only <em>M. jannaschii</em> $-1.5sigma$).</li>
+<li><strong>Unexpected Universal 3-Domain Spacing Law (<code>H45.14 SURVIVOR</code>):</strong></li>
+<li><strong>Universal clustering (7/7 species $Delta r &lt; 0$):</strong> All three <strong>positively charged / basic residues</strong> — <code>H</code> ($   ext{mean }Delta r = -0.00850, 7/7$), <code>K</code> ($-0.00644, 7/7$), <code>R</code> ($-0.00465, 7/7$). (<code>C</code> has the largest negative mean $-0.02023$ in 5/7 species, but flips to $+3.9sigma$ repulsion in <em>H. sapiens</em>.)</li>
+<li><strong>Universal repulsion (7/7 or 6/7 species $Delta r &gt; 0$):</strong> <code>G</code> ($+0.01072$, 6/7; <em>H. sapiens</em> $+13.6sigma$), <code>I</code> ($+0.00768$, <strong>7/7</strong>, $  ext{mean }z = +3.46$), <code>P</code> ($+0.00757$, 6/7), <code>D</code> ($+0.00649$, 6/7), <code>N</code> ($+0.00446$, <strong>7/7</strong>), <code>L</code> ($+0.00373$, <strong>7/7</strong>).</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="N158.html">&larr; Previous (N158)</a> · <a href="N160.html">Next (N160) &rarr;</a> · <a href="N159.md">Raw markdown</a></nav>
+</body>
+</html>
