@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N149: Observations (E1 — Direct; scripts in `notes/cycle130/`) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N149</p>
+<nav><a href="../index.html">Index</a> · <a href="N148.html">&larr; Previous (N148)</a> · <a href="N150.html">Next (N150) &rarr;</a> · <a href="N149.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct; scripts in <code>notes/cycle130/</code>)</h3>
+<ol>
+<li>
+<p><strong>Full Follow-Up of Survivor H45.11 (T08 × T45) — Five Discriminative Tests Across 7 Proteomes Spanning All 3 Domains (<code>notes/cycle130/followup_h45_11.py</code>):</strong>
+   - <strong>Test 0 (Full 19-AA <code>log2(PX/XP)</code> spectrum across 7 species):</strong> Unanimous 7/7 <code>PX &gt; XP</code>: <code>E</code> (+0.605), <code>W</code> (+0.528), <code>G</code> (+0.487). Unanimous 7/7 <code>XP &gt; PX</code>: <code>C</code> (−0.601), <code>H</code> (−0.391), <code>I</code> (−0.341), <code>T</code> (−0.317), <code>L</code> (−0.190). Linear correlations of mean <code>log2(PX/XP)</code> across the 19 amino acids with standard bulk scales are weak: Chou–Fasman $P_\alpha - P_\beta$ $r = +0.339$, charge $r = -0.364$, $P_\alpha$ $r = +0.278$, $P_\beta$ $r = -0.241$, Kyte–Doolittle $r = -0.171$, volume $r = +0.058$, TOP-IDP $r = +0.006$.
+   - <strong>Test 1 (Gene-GC Quartiles &amp; Exact Proline Codons — M3 GC-Simpson FALSIFIED, 3–1 CpG/CpA Codon Modulation Exposed):</strong></p>
+<ul>
+<li><strong>Gene-GC quartiles:</strong> <code>PE&gt;EP</code>, <code>PG&gt;GP</code>, <code>PW&gt;WP</code>, <code>IP&gt;PI</code> keep the exact same sign in <strong>28/28</strong> quartiles (4 quartiles × 7 species); <code>TP&gt;PT</code> and <code>CP&gt;PC</code> in <strong>27/28</strong>.</li>
+<li><strong>Per-Proline-codon (<code>CCT, CCC, CCA, CCG</code>):</strong> <code>PE/EP</code> 20/28, <code>PG/GP</code> 22/28, <code>PI/IP</code> 22/28, <code>PT/TP</code> 24/28. Crucially, in <em>H. sapiens</em>, <strong><code>CCC</code> uniquely flips sign on 5/5 pairs</strong> (<code>PE/EP</code>: <code>CCT=+0.84, CCC=-0.77, CCA=+0.88, CCG=+0.51</code>; <code>PG/GP</code>: <code>+0.79, -1.13, +0.81, +0.63</code>; <code>PI/IP</code>: <code>-1.11, +0.45, -0.90, -1.10</code>; <code>PT/TP</code>: <code>-0.90, +0.59, -0.61, -0.93</code>; <code>PC/CP</code>: <code>-0.57, +0.28, -0.75, -0.35</code>), and in <em>S. cerevisiae</em> on 3/5 pairs — matching 3–1 dinucleotide <strong>CpG depletion</strong> (<code>CCC-G</code> in <code>PE, PG</code>) and <strong>CpA enrichment</strong> (<code>CCC-A</code> in <code>PI, PT</code>), while the other 3 codons preserve the universal amino-acid sign.</li>
+<li><strong>Test 2 (Polyproline Exclusion — <code>PPX</code>/<code>XPP</code> Stalling RULED OUT):</strong> Removing all <code>PP</code>-adjacent sites retains <strong>100.6%–113.2%</strong> of mean <code>log2(PX/XP)</code> across all 7 universal pairs (<code>PE/EP</code>: +0.605 → +0.628 [103.9%]; <code>PG/GP</code>: +0.487 → +0.493 [101.3%]; <code>PW/WP</code>: +0.528 → +0.542 [102.7%]; <code>PI/IP</code>: −0.341 → −0.344 [100.6%]; <code>PT/TP</code>: −0.317 → −0.336 [106.1%]; <code>PH/HP</code>: −0.391 → −0.443 [113.2%]; <code>PC/CP</code>: −0.601 → −0.610 [101.5%]).</li>
+<li><strong>Test 3 (CAI / Expression Stratification — M1 Translational Speed Selection FALSIFIED):</strong></li>
+<li><strong>Positive control SUCCEEDED in 6/6 ribosomal-referenced species:</strong> <code>PP</code> frequency (per $10^4$ dipeptides) drops sharply in top-15% high-CAI vs bottom-50% low-CAI genes: <em>E. coli</em> 0.584×, <em>B. subtilis</em> 0.816×, <em>B. theta</em> 0.625×, <em>M. jannaschii</em> 0.899×, <em>H. volcanii</em> 0.679×, <em>S. cerevisiae</em> 0.694×. (Note: <em>H. sapiens</em> CCDS lacks ribosomal headers, so the syn-entropy proxy gave 1.349×.)</li>
+<li><strong>Yet NO systematic high-CAI strengthening occurs for the 7 universal Proline pairs (P-3a FALSIFIED):</strong> <code>PE/EP</code> hi=+0.661 vs lo=+0.589 (no prokaryote or yeast reaches $|z|\ge 2.5$); <code>PG/GP</code> weakens +0.474 → +0.389 (<em>E. coli</em> $z=-3.6$); <code>PW/WP</code> weakens +0.547 → +0.398; <code>PI/IP</code> −0.366 → −0.333; <code>PT/TP</code> weakens −0.346 → −0.243 (<em>E. coli</em> $z=+4.0$); <code>PH/HP</code> −0.403 → −0.350; <code>PD/DP</code> collapses +0.202 → −0.006 (<em>E. coli</em> −3.2, <em>B. theta</em> −4.8).</li>
+<li><strong>Test 4 (Structured vs. Disordered Non-Proline Flanks — M2 Globular-Only 3D Folding FALSIFIED):</strong></li>
+<li>Scoring TOP-IDP disorder and Kyte–Doolittle hydropathy strictly on non-Proline flanks <code>res[i-15:i] + res[i+2:i+17]</code>, the asymmetry is <strong>full-strength — and for 5/7 universal pairs STRONGER — in intrinsically disordered / hydrophilic flanks (P-4a FALSIFIED for globular-only M2):</strong></li>
+<li><code>PE/EP</code>: structured +0.631 vs disordered <strong>+0.590</strong> (only eukaryotes higher in structured: <em>H. sapiens</em> $+18.7\sigma$, <em>S. cerevisiae</em> $+4.9\sigma$; prokaryotes equal or higher in disordered).</li>
+<li><code>PG/GP</code>: structured +0.375 vs disordered <strong>+0.549</strong> (stronger in disordered in 6/7 species).</li>
+<li><code>PW/WP</code>: structured +0.611 vs disordered <strong>+0.547</strong> (0/7 significant).</li>
+<li><code>PI/IP</code>: structured −0.313 vs disordered <strong>−0.333</strong> (0/7 significant).</li>
+<li><code>PT/TP</code>: structured −0.274 vs disordered <strong>−0.416</strong> (stronger in disordered 6/7; stronger in hydrophilic flanks <strong>7/7</strong>).</li>
+<li><code>PH/HP</code>: structured −0.246 vs disordered <strong>−0.452</strong>.</li>
+<li><code>PC/CP</code>: structured −0.404 vs disordered <strong>−0.779</strong> (nearly 2× stronger in disordered!).</li>
+<li><code>PL/LP</code>: structured −0.100 vs disordered <strong>−0.233</strong> (stronger in disordered <strong>7/7</strong>!).</li>
+<li><strong>Test 5 (Flanking α-Helix N-cap vs C-cap Boundary Polarity — Simple N-cap FALSIFIED):</strong></li>
+<li><code>PE/EP</code>: N-cap (<code>coil→helix</code>) +0.673 vs <strong>C-cap (<code>helix→coil</code>) +0.554</strong> ($\Delta = +0.119$, modest boost led by <em>H. sapiens</em> $+7.7\sigma$; baseline 1.47× asymmetry persists even where N-capping is structurally absent). <code>PG/GP</code> is stronger at C-cap (+0.511 vs +0.396); <code>PI/IP</code> (−0.336 vs −0.325) and <code>PH/HP</code> (−0.424 vs −0.416) are invariant.</li>
+</ul>
+</li>
+<li>
+<p><strong>LS-2 (H45.12 — T45 × T08 × Music × Prose) — Scale Spectrum of Time-Irreversibility (<code>notes/cycle130/ls2_scale_spectrum.py</code>):</strong>
+   - <strong>Proteins (7 proteomes, lag $\ell = 1..10$):</strong> $KL_{\text{EP}}(\ell)$ drops 3–5× from $\ell=1$ ($19.8$–$66.0\times 10^{-4}$) to $\ell=2$ ($7.2$–$27.1\times 10^{-4}$), shows <strong>no $\ell=3,4$ α-helix resurgence</strong> above $\ell=2$ (<code>l4/l2</code> = 0.56×–0.83×; <code>l3/l2</code> = 0.63×–1.00×), and decays ~85–90% by $\ell=5$–$10$ (P-LS2a confirmed on decay, negative on resurgence).
+   - <strong>Gutenberg 10 Novels (word length):</strong> Ultra-local grammatical arrow: $\ell=1$ $KL_{\text{EP}} = 0.02252$ ($\chi^2 = 41{,}383$), drops <strong>99.5%</strong> by $\ell=3$ ($0.000116$). Coarse-grained $S_{\text{inc}}(w)$: $w=1$ <strong>$+27.98\sigma$</strong> ($+0.0216$), <strong>sign-flips at $w=2$ to $-9.97\sigma$</strong> ($-0.0078$), and hits <strong>exact zero</strong> for $w \ge 4$ ($w=4: +1.65\sigma$; $w=8: +0.10\sigma$; $w=16: +0.58\sigma$; $w=32: -0.08\sigma$) (P-LS2c confirmed).
+   - <strong>Musical Polyphony (Bach 370 chorales [1,290 voices], Josquin 476 works [1,963 voices], Dufay 37 works [128 voices]):</strong> <strong>Multi-scale phrase-persistent arrow</strong> — all 3 corpora show negative pitch $S_{\text{inc}}(w)$ (rapid upward leaps, gradual downward descents) peaking at $w=2$ (Bach $-16.74\sigma$, Josquin $-41.41\sigma$, Dufay $-10.66\sigma$), and <strong>persisting out to $w=32$ notes</strong> in Bach ($S=-0.0452, z=-8.06$) and Josquin ($S=-0.0067, z=-4.15$; Dufay decays to $-0.86\sigma$ by $w=32$) (P-LS2b confirmed). Unexpected stylistic contrast: <code>leapUp→stepDn</code> vs reverse is $+29.10\sigma$ in Josquin (28,727 vs 22,162) and $+10.13\sigma$ in Bach (3,219 vs 2,456), but <strong>absent ($z=-1.56$, 2,300 vs 2,407) in Dufay</strong>.</p>
+</li>
+<li>
+<p><strong>LS-3 (H28.x — T28 × T10 × T38 × T39 × T35 × T24 × T13) — Signed Log-Gap-Ratio $u_n$ &amp; 3-Gap Ordinal Motif Irreversibility (<code>notes/cycle130/ls3_signed_gap_motifs.py</code>):</strong>
+   - <strong>Strict 3-gap ordinal time-reversal symmetry</strong> ($\chi^2_3 = z_{\text{mono}}^2 + z_{\text{peak}}^2 + z_{\text{trgh}}^2$, df=3):</p>
+<ul>
+<li><strong>Prime gaps $[10^6, 9\times 10^7]$</strong> ($N_u = 5{,}138{,}454$, $N_3 = 4{,}525{,}775$): $z_u = +0.15$, skew $-0.000$, $z_{\text{mono}} = +0.11$, $z_{\text{peak}} = -0.46$, $z_{\text{trgh}} = -0.84$, <strong>$\chi^2_3 = 0.93$ ($p = 0.82$)</strong>!</li>
+<li><strong>Riemann zeros</strong> ($N_u = 99{,}998$): $z_u = +0.31$, $\chi^2_3 = 1.71$.</li>
+<li><strong>Gutenberg <code>"the"</code> gaps</strong> ($N_u = 106{,}276$): $z_u = -0.66$, $\chi^2_3 = 1.75$.</li>
+<li><strong>CNEOS fireballs</strong> ($N_u = 1{,}072$): $z_u = +1.10$, $\chi^2_3 = 4.01$.</li>
+<li><strong>Kepler $\ge 4$-planet $\Delta \ln P$</strong> ($N_u = 205$): $z_u = +0.21$, $\chi^2_3 = 4.06$.</li>
+<li><strong>Earthquake Omori 3-gap asymmetry &amp; spatial-superposition erasure:</strong> Global ComCat M$\ge$4.5 2025 ($N_u = 8{,}559$) is completely reversible ($z_u = +0.03, \chi^2_3 = 1.37$, falsifying naive global P-LS3b), whereas <strong>local $1^\circ$ spatial cells</strong> ($N_u = 5{,}285, N_3 = 4{,}782$) jump to <strong>$z_u = +4.47, z_{\text{mono}} = +6.97, \chi^2_3 = 50.47$ ($p &lt; 10^{-10}$)</strong> — with 100% of the signal in the monotonic expansion channel ($s_1 &lt; s_2 &lt; s_3$ over $s_1 &gt; s_2 &gt; s_3$; peak $-0.39\sigma$, trough $+1.31\sigma$).</li>
+<li><strong>Unexplained Tropical Cyclone 3-gap anomaly:</strong> Global TC genesis (<code>usa</code>, $N_u = 3{,}799$) has non-significant lag-1 $z_u = +1.54$ yet <strong>$\chi^2_3 = 19.46$ ($p = 2.2\times 10^{-4}$; $z_{\text{mono}} = +2.83, z_{\text{peak}} = -1.96, z_{\text{trgh}} = -2.76$)</strong>.</li>
+</ul>
+</li>
+</ol>
+<nav><a href="../index.html">Index</a> · <a href="N148.html">&larr; Previous (N148)</a> · <a href="N150.html">Next (N150) &rarr;</a> · <a href="N149.md">Raw markdown</a></nav>
+</body>
+</html>
