@@ -1436,7 +1436,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE SYSCORR
 - **Methods / data on box:** notes/cycle48/fit1.py. Verified present: `notes/cycle48/`: fit1.py
 - **Open / unexplained:** NOAA TOPEX handling; post-Feb-2025 data.
-- **Related:** E087; same thread: E087; cited by: E087
+- **Related:** E087; same thread: E087; cited by: E087, E173
 
 ### E087 | 2026-11-22 | T19
 - **Subject:** T19 hinge vs quadratic null
@@ -1816,7 +1816,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL UNITS SELECT (held-out era replication; directional vs symmetric anti-coupling; common driver manufacturing direction; era/office split at 1988)
 - **Methods / data on box:** notes/cycle95: omi.era5.1x.txt (1940–2023), olr.day.mean.nc (PSL interp OLR, HDF5; read with h5py in .venv), s1.py (reusable run() GLM with arbitrary state columns, trigger filters, lag sets; vectorised Poisson sims), s3_kelvin.py (Kelvin filter → kelvin_100W.csv dn,kw,kv), s3b_ls2b.py, ls.py (IBTrACS daily-count GLM test(label,trig,target))
 - **Open / unexplained:** pre-1988 symmetric deficit (H35.11: timing noise vs shared driver); why Kelvin index shows no modulation; OMI-ERA5 vs satellite OMI agreement; best-track genesis definition untested since E126.
-- **Related:** E132,E131,E130,E129,E126,E127,E128,E085,E122,E123,E124, E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139)
+- **Related:** E132,E131,E130,E129,E126,E127,E128,E085,E122,E123,E124, E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E139 (added E139), E173
 
 ### E134 | 2026-12-10 | T35, T35.a, T35.b, T15
 - **Subject:** genesis-definition robustness of T35/T35.b (G0 first >=34 kt; G1 track start; G2 first TD/TS/HU/SD/SS; G3 first TS/HU/SS >=34 kt; G4 first >=64 kt); long shots: season 'Bath law' (top-two max-wind gap), basin-wide temporal regularity (time-rescaled CV), NA->EP dwell dose-response, pooled EP x NA(W75) 2 d exclusion
@@ -1864,7 +1864,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL CLUSTER SPEC (association radius hole vs offset-set peak; opposing order processes masking vs triggering; underspecified registration)
 - **Methods / data on box:** notes/cycle101: prereg.md (+addendum 1), s1.py (vectorised ComCat loader with depth/net and pairs(E,tmax) via k-offset loop; modes P1 P2 P3 LSB), s2_posthoc.py (leaks, ak split), s3_wind.py (LSB on wind), *.out, entry.md; data reused from notes/cycle100 (ComCat CSVs, wind.zip) and notes/cycle99/hail.zip
 - **Open / unexplained:** offsets of associated origins (H38.1′); masking timescale separated from triggering (H38.3′); nature of small first events (H38.2); leak review status (H38.5); hail-specific order asymmetry (H37.4).
-- **Related:** E138,E137,E121,E074,E075,E076,E130,E136,E131,E132,E133,E134, E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147), E148 (added E148), E149 (added E149), E151 (added E151)
+- **Related:** E138,E137,E121,E074,E075,E076,E130,E136,E131,E132,E133,E134, E140 (added E140), E141 (added E141), E142 (added E142), E143 (added E143), E144 (added E144), E147 (added E147), E148 (added E148), E149 (added E149), E151 (added E151), E173
 
 ### E140 | 2026-12-12 | T39 (new), T37, T38, T36, T05, T22
 - **Subject:** NASA/JPL CNEOS fireball catalog (1,074 events; 888 located; 363 with speed + ECEF velocity vector): velocity-split local mean solar time (apex/antapex geometry), radiant-elevation integrity, entry-elevation distribution vs isotropic, impact-energy formula drift, stability of the noon/midnight 2nd harmonic across the late-2017 sensor change; post hoc speed vs vector-norm consistency
@@ -2137,7 +2137,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** UNIVERSAL RATE-RESOLUTION LAW L-RES (T45×T35×T38); 3–7D CROSS-BASIN CYCLOGENESIS RESONANCE H45.13c (T35×T45); POLYPHONIC FERMATA-CADENCE ARROW H45.15c (T13×T45); MARGINAL REPULSION VS LOCAL CONSECUTIVE-GAP CORRELATION Δr_ord H45.17 (T08×T45)
 - **Methods / data on box:** notes/cycle133/: prereg.md, f1_h45_13b_ibtracs.py, f2_h45_15b_music.py, ls1_h45_17_glycine.py, ls2_h45_18_envelope_antilsuper.py, verify_checks.py, verify_deep.py, entry.md, update_archive.py
 - **Open / unexplained:** H45.13c test against RMM MJO / Kelvin-wave OLR index & objective reanalysis tracks + L-RES thinning of NH Peak (Aug–Oct); structural split of prokaryotic Glycine local Δr_ord (TM GxxxG vs Rossmann vs β-turn); p* optimal thinning as non-parametric burst-multiplicity estimator.
-- **Related:** E170, E169, E168, E167, E161, E172
+- **Related:** E170, E169, E168, E167, E161, E172, E173
 ### E172 (2026-12-26) — Cycle 134: Austral-Summer MJO Concentration of IBTrACS 34-kt Arrow & Pressure Null (H45.13d), Gutenberg–Richter p*(M) Scaling Under L-RES (H45.19), 2D (Δr_marg, Δr_ord) Phase Plane & Mod-210 Prime Control (H45.20), and TM-Zipper Falsification (H45.21)
 - **Threads:** T45 (**H45.13d**, **H45.19**, **H45.20**, **H45.21**), T35, T38, T36, T24, T04, T08, T13
 - **Core findings:**
@@ -2148,4 +2148,15 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** GUTENBERG–RICHTER p*(M)*N(M) INVARIANCE UNDER L-RES (H45.19); 2D (Δr_marg, Δr_ord) POINT-PROCESS PHASE PLANE & 1D CANCELLATION (H45.20); AUSTRAL-SUMMER MJO WIND LOCK VS PRESSURE NULL (H45.13d)
 - **Methods / data on box:** notes/cycle134/: prereg.md, omi_7921.txt, omi_9126.txt, romi.txt, f1_h45_13c_ibtracs_mjo.py, ls1_h45_19_lres_scaling.py, ls2_h45_20_phase_plane.py, ls3_h45_21_glycine_tm.py, verify_cycle134.py, entry.md, update_archive.py
 - **Open / unexplained:** Pressure-drop anomaly (ΔP / dP/dt) test of H45.13d; why NH Peak inverts on OMI (10.60 Quiet vs 1.03 Active); specific soluble-protein motif driving E. coli StrictSol Glycine (4,4) O/E=1.62.
-- **Related:** E171, E170, E169, E161, E139, E137, E133
+- **Related:** E171, E170, E169, E161, E139, E137, E133, E173
+### E173 (2026-12-26 PT, Cycle 135) — T45 (cross-cutting T35, T08, T38, T24, T04)
+- **Subject:** IBTrACS SH-basin MJO lock & NH-Quiet non-replication (H45.13e); soluble Glycine bulk persistence & hydropathy-collider catch on Cysteine (H45.22); SPC Tornadoes 2D Q2 twin of ComCat that fails L-RES (H45.23); 100% Eratosthenes sieve convergence of Primes & first Quadrant-III dynamical system (H45.24).
+- **Key findings:**
+  - **F1 (H45.13e):** Unbroken-stream SH basins (SI+SP only) replicate MJO-Active 34-kt arrow in both USA (χ²=12.15 vs 0.51) and WMO (15.63 vs 1.22), while NH-Peak Quiet inversion fails in WMO (0.88), 3-7d Eastward sweep is null (76 vs 70, z=+0.50), and dynamic dP/24h<=-5/-8 fails (WMO 2.73-5.46).
+  - **LS-1 (H45.22):** Soluble Glycine Δr_ord is bulk proteome-wide across 3 prokaryotes (85-97% survives unbiased symmetric 2-5% trim; frac>0 = 53-55%). StrictSol Cysteine Δr_ord = -0.023 to -0.036 exposed as a max_kd19<1.0 selection-collider bias (unfiltered proteome C is -0.008 / +0.002 / -0.0001).
+  - **LS-2 (H45.23):** SPC Tornadoes (N=68,998) sit at (-0.162, +0.085) — 2D Q2 twins of ComCat (-0.149, +0.090) — yet are time-reversible under L-RES at all EF thresholds & p (mean χ²=2.0-4.3). Pure daily >=10/day outbreaks (N=1,906) show borderline negative arrow (χ²=12.17, s_inc=-0.0329, p=0.010 vs 300-rep DOY seasonal null).
+  - **LS-3 (H45.24):** Cramér–Eratosthenes sieve up to q<=50 (15 primes) explains 100.7% of Primes' Q4 Δr_ord (-0.01920 vs -0.01906) on [10^4, 1.5e6] (q<=300 matches ρ_1=-0.0493 vs -0.0476). Chirikov Standard Map K=1.5 chaotic sea near (0,0) populates Q3 (-0.0687, -0.0409) — first dynamical system in Q3.
+- **Structures:** 2+1D (Δr_marg, Δr_ord, L-RES) SEPARATION OF OMORI VS SYNOPTIC OUTBREAKS (H45.23); 100% ERATOSTHENES SIEVE CONVERGENCE OF PRIMES Q4 (H45.24); QUADRANT-III INTERMITTENT HYPERBOLIC REENTRY (H45.24b); HYDROPATHY-COLLIDER BIAS ON Δr_ord (H45.22)
+- **Methods / data on box:** notes/cycle135/: prereg.md, f1_h45_13e_ibtracs_deep.py, ls1_h45_22_glycine_soluble.py, ls2_h45_23_tornado_lres.py, ls3_h45_24_primorial_chaos.py, verify_cycle135.py, entry.md, update_archive.py
+- **Open / unexplained:** Out-of-sample 1950-1989 vs 1990-2024 split of H45.23b (>=10 tornadoes/day negative arrow); bulk soluble-protein feature driving Glycine Δr_ord=+0.009; why 34-kt wind onset shows SH MJO-Active arrow while pressure/dPdt do not; Q3 intermittent-chaos generality (Pomeau-Manneville).
+- **Related:** E172, E171, E139, E133, E086

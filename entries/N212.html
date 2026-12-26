@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N212: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N212</p>
+<nav><a href="../index.html">Index</a> · <a href="E173.html">&larr; Previous (E173)</a> · <a href="N213.html">Next (N213) &rarr;</a> · <a href="N212.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>1. Survivor Follow-Up (F1) — H45.13e (T35 × T45): IBTrACS SH-Peak MJO Wind Lock, Basin Directionality, Deepening Rate <code>dP/dt</code>, and NH-Peak Inversion Check</h4>
+<p>Using the exact unbroken-stream triplet-conditioning convention of E172 (<code>verify_cycle135.py</code>, <code>M = 80</code> jitter reps, NOAA PSL OMI 1980–2025, IBTrACS v04r01):
+- <strong>SH-basin (<code>SI + SP</code>) isolation:</strong> Restricting strictly to Southern Hemisphere basins (<code>SI + SP</code>, excluding Dec–Mar NH storms) <strong>retains the SH-Peak MJO-Active lock in both independent wind agencies</strong>:
+  - <code>USA&gt;=34kt (SI+SP only)</code>: SH Peak Active <code>n_3 = 594, χ² = 12.15 (s_inc = +0.044)</code> vs Quiet <code>0.51</code> (global unbroken: <code>22.79 (+0.070)</code> vs <code>0.17</code>).
+  - <code>WMO&gt;=34kt (SI+SP only)</code>: SH Peak Active <code>n_3 = 564, χ² = 15.63 (s_inc = +0.068)</code> vs Quiet <code>1.22</code> (global unbroken: <code>17.70 (+0.068)</code> vs <code>1.03</code>).
+  <em>(Methodological note: subsetting events BEFORE differencing in <code>f1_h45_13e_ibtracs_deep.py</code> cut global SH Active <code>χ²</code> from <code>22.79</code> to <code>11.18</code> and <code>SI+SP</code> to <code>3.09</code> by inserting artificial gaps across Quiet intervals; unbroken-stream triplet conditioning is required for apples-to-apples comparison with E172.)</em>
+- <strong>NH Peak (Aug–Oct) MJO-Quiet inversion FAILS to replicate in <code>WMO&gt;=34kt</code>:</strong>
+  - Global <code>USA&gt;=34kt</code> NH Quiet: <code>χ² = 11.39 (+0.046)</code> vs NH Active <code>1.04</code>.
+  - Global <code>WMO&gt;=34kt</code> NH Quiet: <strong><code>χ² = 0.88 (+0.001)</code></strong> vs NH Active <code>2.98</code>. The NH-Peak Quiet inversion is <code>USA</code>-agency-specific.
+- <strong>Directional cross-basin <code>3–7d</code> transitions &amp; OMI phase quadrants:</strong>
+  - SH Peak MJO-Active <code>3–7d</code> pairs: <code>same-basin = 148</code>, <code>Eastward = 76</code>, <code>Westward = 70</code> (<code>z_{E-W} = +0.50</code>) — <strong>zero eastward &gt; westward propagation excess</strong>.
+  - Unbroken SH Peak MJO-Active by WH04-aligned OMI onset phase: <code>P1–2 (W.Hemi/Africa): χ² = 10.57 (+0.026)</code>, <code>P3–4 (IndOc/MC): 13.84 (+0.148)</code>, <code>P5–6 (MC/WPac): 1.30 (-0.062)</code>, <code>P7–8 (WPac/WHem): 21.72 (+0.159)</code>.
+- <strong>Dynamic deepening rate <code>dP/24h</code> FAILS our pre-registered <code>χ² &gt;= 8</code> prediction:</strong>
+  - <code>USA dP/24h &lt;= -5 mb</code>: SH Active <code>χ² = 7.61 (+0.068)</code> vs Quiet <code>3.59</code> (borderline, below <code>8</code>); <code>&lt;= -8 mb</code>: <code>1.33</code>.
+  - <code>WMO dP/24h &lt;= -5 mb</code>: SH Active <code>χ² = 2.73 (+0.016)</code> vs Quiet <code>2.99</code>; <code>&lt;= -8 mb</code>: <code>5.46 (+0.044)</code>.</p>
+<h4>2. Bold Long Shot 1 (LS-1) — H45.22 (T08 × T45): Soluble Prokaryotic Glycine Bulk vs Tail &amp; Hydropathy-Collider Trap on Cysteine</h4>
+<ul>
+<li><strong>Leave-top-k%-out &amp; unbiased symmetric trim on Glycine (<code>G</code>) (<code>ls1_h45_22_glycine_soluble.py</code>):</strong></li>
+<li>Across all 3 prokaryotes, bulk soluble Glycine <code>Δr_ord &gt; 0</code> is <strong>not</strong> a repeat-protein tail hijack: under unbiased <strong>symmetric 2% / 5% trimming</strong> (dropping equal tails from both ends), <code>E. coli</code> Soluble (<code>N = 1,518</code>) retains <strong><code>97.5% / 93.2%</code></strong> (<code>+0.00882 / +0.00843</code>, <code>frac &gt; 0 = 0.539</code>, <code>med = +0.00504</code>); <code>B. subtilis</code> Soluble (<code>N = 1,538</code>) retains <strong><code>93.1% / 84.9%</code></strong> (<code>+0.00994 / +0.00906</code>, <code>frac &gt; 0 = 0.537</code>); <code>M. jannaschii</code> Soluble (<code>N = 1,068</code>) retains <strong><code>90.8% / 84.4%</code></strong> (<code>+0.00721 / +0.00670</code>, <code>frac &gt; 0 = 0.525</code>).</li>
+<li>In <code>E. coli StrictSol</code> (<code>KD19 &lt; 1.0</code>, <code>N = 372</code>, <code>(4,4) O/E = 1.68</code>, <code>n = 38</code>), two RHS polymorphic toxin proteins (<code>rhsD</code>, <code>5/1.5</code> and <code>rhsC</code>, <code>4/1.1</code>) account for <code>9/38</code> (<code>24%</code>) of <code>(4,4)</code> pairs; removing the top 1% (<code>4</code> proteins) reduces <code>(4,4) O/E</code> from <code>1.68</code> to <code>1.45</code> while retaining <code>81.7%</code> of <code>Δr_ord</code> (<code>SYM trim 2%</code> retains <code>94.0%</code>).</li>
+<li><strong>20-AA <code>StrictSol</code> spectrum &amp; hydropathy-collider catch (<code>V2</code>):</strong></li>
+<li>In <code>StrictSol</code> (<code>max_kd19 &lt; 1.0</code>), Cysteine (<code>C</code>) ranked #20/20 in all 3 species with huge negative <code>Δr_ord</code>: <code>-0.0233</code> (<em>E. coli</em>), <code>-0.0329</code> (<em>B. subtilis</em>), <code>-0.0359</code> (<em>M. jannaschii</em>), alongside hydrophobic <code>I, V</code> in the bottom 5 of all 3 species.</li>
+<li><strong>Verification <code>V2</code> on unfiltered proteomes (<code>ALL</code> proteins, no <code>KD19</code> filter) caught a selection-collider artifact:</strong> unfiltered Cysteine <code>Δr_ord</code> drops to <code>-0.00825</code> (<em>E. coli</em>), <code>+0.00177</code> (<em>B. subtilis</em>), and <code>-0.00010</code> (<em>M. jannaschii</em>), and collapsing <code>CxxC</code> (<code>g &lt;= 3</code>) does not remove it. Conditioning on <code>max_kd19 &lt; 1.0</code> (a sliding-window cap on hydrophobic residues including <code>C = +2.5</code>, <code>I = +4.5</code>, <code>V = +4.2</code>) induces an artificial negative <code>Δr_ord</code> on hydrophobic amino acids.</li>
+</ul>
+<h4>3. Bold Long Shot 2 (LS-2) — H45.23 (T45 × Meteorology/Outbreaks): SPC Tornadoes (1950–2024) in 2D <code>(Δr_marg, Δr_ord)</code> &amp; <code>L-RES</code> Blind Thinning</h4>
+<p>Using <code>notes/cycle99/torn.csv</code> (<code>N = 68,998</code> tornadoes with <code>mag &gt;= 0</code>, <code>±30s</code> tie-breaking jitter):
+- <strong>2D <code>(Δr_marg, Δr_ord)</code> phase plane — virtual twin of ComCat earthquakes:</strong>
+  - <code>EF &gt;= 0</code> (<code>68,998</code>): <code>Δr_marg = -0.1620, Δr_ord = +0.0850, ρ_1 = +0.2041</code> (compare E172 ComCat <code>M &gt;= 4.5</code>: <code>-0.149, +0.090</code>).
+  - <code>EF &gt;= 1</code> (<code>36,780</code>): <code>-0.1731, +0.0852</code>; <code>EF &gt;= 2</code> (<code>12,998</code>): <code>-0.1890, +0.0825</code>; <code>EF &gt;= 3</code> (<code>3,231</code>): <code>-0.2082, +0.0724</code>.
+- <strong><code>L-RES</code> blind thinning (<code>p ∈ [0.001, 1.0]</code>) — FALSIFIED (time-reversible at all scales):</strong>
+  - Across ALL four EF thresholds and ALL thinning probabilities <code>p</code>, <code>mean_chi2</code> stays flat at the 3-dof null noise floor (<code>1.98–4.33</code> for <code>p &lt;= 0.5</code>; <code>6.46</code> at <code>p = 1.0</code> for <code>EF &gt;= 0</code>), with <code>mean_A3</code> rising purely as <code>sqrt(3 / n_3)</code>. There is <strong>no</strong> <code>L-RES</code> bell curve and <strong>no</strong> <code>p*(EF) × N(EF)</code> scaling law on raw tornado timestamps.
+- <strong>Pure daily outbreak scale (<code>&gt;= K</code> tornadoes/day, zero diurnal timing, <code>V3</code>):</strong>
+  - <code>&gt;= 5/day</code> (<code>4,295</code> days): <code>χ² = 2.00</code>; <strong><code>&gt;= 10/day</code> (<code>1,906</code> days): <code>χ² = 12.17, s_inc = -0.0329</code></strong> (negative sign — gaps shrinking before cutoff, opposite to Omori decay); <code>&gt;= 20/day</code> (<code>604</code> days): <code>χ² = 3.20, s_inc = -0.0335</code>.
+  - Against a 300-rep <strong>DOY-matched seasonal null</strong> (preserving exact calendar day-of-year envelope while shuffling years): null <code>mean χ² = 2.45 ± 2.76, mean s_inc = 0.0000</code>, <strong><code>p = 0.010</code></strong> (borderline single-threshold survivor <code>H45.23b</code>).</p>
+<h4>4. Bold Long Shot 3 (LS-3) — H45.24 (T45 × T24 × T04): 100% Eratosthenes Sieve Convergence of Primes &amp; First Quadrant-III Dynamical System</h4>
+<ul>
+<li><strong>Part A — Primorial &amp; Eratosthenes sieve convergence on <code>[10^4, 1.5×10^6]</code> (<code>N = 112,926</code> primes):</strong></li>
+<li>True Primes: <code>Δr_ord = -0.01906, ρ_1 = -0.04759</code>.</li>
+<li>Cramér–Primorial progression (<code>ls3_h45_24_primorial_chaos.py</code>): <code>mod 1: +0.00038 (-2.0%)</code> → <code>mod 2: +0.00097 (-5.0%)</code> → <code>mod 6: -0.01365 (71.2%)</code> → <code>mod 30: -0.01487 (77.6%)</code> → <code>mod 210: -0.01566 (81.8%)</code> → <code>mod 2310: -0.01599 (83.5%)</code> → <code>mod 30030: -0.01717 (89.6%)</code> → <code>mod 510510 (q &lt;= 17): -0.01774 ± 0.00023 (92.6%)</code>.</li>
+<li>Extended sieve (<code>V4a</code>): <strong><code>q &lt;= 50</code> (just 15 primes) reaches <code>Δr_ord = -0.01920 ± 0.00016</code> (<code>100.7%</code> of true primes!)</strong>, and <code>q &lt;= 300</code> (62 primes) gives <code>Δr_ord = -0.01970 ± 0.00025</code> (<code>103.3%</code>) and <code>ρ_1 = -0.04926</code> (matching true primes' <code>-0.04759</code>).</li>
+<li><strong>Part B — Chaotic map return times in 2D <code>(Δr_marg, Δr_ord)</code> (<code>ls3_h45_24</code> &amp; <code>V4b</code>):</strong></li>
+<li>Hyperbolic / strongly chaotic maps sit near the <code>Δr_ord = 0</code> renewal axis: Logistic <code>r = 4</code> (<code>x &gt; 0.95</code>: <code>+0.202, -0.0009</code>; interior <code>0.45–0.55</code>: <code>+0.139, -0.0033</code>), Skew Tent <code>a = 0.37</code> (<code>+0.124, -0.0065</code>), Hénon (<code>+0.268, -0.0021</code>), Standard Map <code>K = 5.0</code> (<code>-0.081, +0.0059</code>).</li>
+<li><strong>Chirikov Standard Map <code>K = 0.971635</code> &amp; <code>K = 1.5</code> (<code>V4b</code>):</strong><ul>
+<li>Quasiperiodic KAM torus (<code>p_0 = 0.5, θ_0 = π</code>, <code>K = 0.971635</code>): <code>uniq_g = 3, max_g = 6</code> (Three-Distance alternation) → extreme <strong>Q4</strong> (<code>+0.348, -0.0647, ρ_1 = -0.243</code>).</li>
+<li>Chaotic sea near hyperbolic fixed point <code>(0,0)</code> at <code>K = 0.971635</code> (<code>uniq_g = 282, max_g = 279,413</code>): <strong>Q4</strong> (<code>+0.0757, -0.0712, ρ_1 = -0.0002</code>).</li>
+<li><strong>Chaotic sea near <code>(0,0)</code> at <code>K = 1.5</code> (<code>uniq_g = 540, max_g = 17,531</code>): <code>Δr_marg = -0.0687, Δr_ord = -0.0409</code> — the FIRST physical/dynamical system observed in Quadrant III <code>(-,-)</code></strong>, falsifying our prediction that sticky Hamiltonian chaos would land in Q2!</li>
+</ul>
+</li>
+</ul>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E173.html">&larr; Previous (E173)</a> · <a href="N213.html">Next (N213) &rarr;</a> · <a href="N212.md">Raw markdown</a></nav>
+</body>
+</html>
