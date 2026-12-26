@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N198: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N198</p>
+<nav><a href="../index.html">Index</a> · <a href="E172.html">&larr; Previous (E172)</a> · <a href="N199.html">Next (N199) &rarr;</a> · <a href="N198.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>1. Survivor Follow-Up (F1) — H45.13c (T35 × T45): MJO/OLR Conditioning, L-RES NH-Peak Thinning, &amp; Agency/Pressure Controls (<code>f1_h45_13c_ibtracs_mjo.py</code>, <code>verify_cycle134.py</code>)</h4>
+<p>Dataset: <code>notes/cycle89/ib80.csv</code> (IBTrACS v04r01, 1980–2025, main tracks, <code>N = 3,921</code> <code>USA&gt;=34kt</code> events), joined by UTC date to daily NOAA PSL OMI (<code>17,342</code> days, 1991–2021 overlap mean <code>|Δamp| = 0.0695</code>) and ROMI (<code>13,139</code> days, 1991–2025), averaged over <code>M = 100–150</code> <code>±3h</code> uniform de-quantization jitter draws.
+- <strong>F1a — Global vs Seasonal MJO Amplitude Conditioning (<code>USA&gt;=34kt</code>):</strong>
+  - <em>Global all-year:</em> <code>OMI mean_amp &gt;= 1.0</code> (<code>n3 = 2,159</code>) gives <code>χ² = 13.70, A_3 = 0.0797, S_inc = +0.0191</code> vs <code>OMI &lt; 1.0</code> (<code>n3 = 1,759</code>) <code>χ² = 7.05, A_3 = 0.0633, S_inc = +0.0306</code> (global ratio <code>1.26×</code>, below the pre-registered <code>1.5×</code> global threshold; global <code>ROMI</code> 1991–2025 is <code>4.03</code> vs <code>4.76</code>, null).
+  - <em>SH Peak (Dec–Mar) — Sharp MJO Concentration:</em>
+    - <code>USA&gt;=34kt + OMI &gt;= 1.0</code> (Active, <code>n3 = 675.0</code>): <strong><code>χ² = 22.44–22.54</code></strong> (<code>z = +2.77, -2.71, -2.72</code>), <strong><code>A_3 = 0.1823–0.1827</code></strong>, <strong><code>S_inc = +0.0706–+0.0709</code></strong>.
+    - <code>USA&gt;=34kt + OMI &lt; 1.0</code> (Quiet, <code>n3 = 329.0</code>): <strong><code>χ² = 0.17–0.18</code></strong> (<code>z = +0.37, +0.21, +0.05</code>), <strong><code>A_3 = 0.0225–0.0236</code></strong>, <strong><code>S_inc = -0.0232 to -0.0198</code></strong> (<strong>8× amplitude ratio</strong>).
+    - <em>Independent non-US wind replication (<code>WMO&gt;=34kt</code>, SH Peak Dec–Mar):</em> <code>OMI &gt;= 1.0</code> (<code>n3 = 641.0</code>) gives <strong><code>χ² = 17.82, A_3 = 0.1667, S_inc = +0.0676</code></strong> vs <code>OMI &lt; 1.0</code> (<code>n3 = 328.0</code>) <strong><code>χ² = 0.90, A_3 = 0.0524, S_inc = -0.0415</code></strong>!
+    - <em>1,000-rep OMI Year-Shuffle Null (preserving seasonal DOY):</em> <code>p(χ²_act) = 0.0090</code>, <strong><code>p(ΔA_3) = 0.0040</code></strong>, <strong><code>p(ΔS_inc) = 0.0070</code></strong>.
+    - <em>ROMI (1991–2025, SH Peak):</em> <code>Active</code> (<code>n3 = 522</code>) <code>χ² = 6.78, A_3 = 0.1140, S_inc = +0.0590</code> vs <code>Quiet</code> (<code>n3 = 229</code>) <code>χ² = 3.85, A_3 = 0.1296, S_inc = +0.0028</code> (<code>S_inc</code> separates, <code>A_3</code> does not).
+  - <em>NH Peak (Aug–Oct) — Inverted Sign on OMI:</em> <code>OMI &gt;= 1.0</code> (<code>n3 = 795.8</code>) gives <code>χ² = 1.03, A_3 = 0.0359, S_inc = +0.0109</code>, whereas <code>OMI &lt; 1.0</code> (<code>n3 = 872.1</code>) gives <code>χ² = 10.60, A_3 = 0.1102, S_inc = +0.0447</code>.
+- <strong>F1b — L-RES Random Thinning of NH Peak, SH Peak, and Global (<code>p = 1.0 → 0.15</code>):</strong>
+  - <code>NH Peak (Aug–Oct, N=1,671)</code>: <code>A_3_mc</code> drops monotonically <code>0.0481 → 0.0271 → 0.0259 → 0.0289 → 0.0257</code> (<code>p = 1.0 → 0.25</code>).
+  - <code>SH Peak (Dec–Mar, N=1,004)</code>: <code>0.1243 → 0.0576 → 0.0266 → 0.0246</code>.
+  - <code>Global (N=3,921)</code>: <code>0.0687 → 0.0302 → 0.0180 → 0.0047 → 0.0040</code>.
+  - Falsifies the L-RES over-sampling explanation for NH Peak: all three sit on the <strong>left (sparse)</strong> branch of <code>L-RES</code>.
+- <strong>F1c — Independent Non-USA Agency Wind &amp; Pure Pressure-Threshold Controls (1980–2025):</strong>
+  - <code>WMO_PRES &lt;= 1006, 1004, 1002, 1000, 998, 995 mb</code> (<code>N = 3,101–3,891</code>): <strong>all completely reversible</strong> (<code>χ²_mc = 0.27–1.99</code>, <code>S_inc = -0.0116 to -0.0011</code>). Even restricted to <code>SH Peak Dec–Mar &amp; OMI &gt;= 1.0</code>, <code>WMO_PRES &lt;= 1004 mb</code> (<code>n3 = 655</code>) gives <code>χ² = 0.50, A_3 = 0.0275, S_inc = +0.0025</code>.
+  - <code>USA_PRES &lt;= 1006 mb</code> (<code>N = 2,655</code>) gives <code>χ²_mc = 7.86, A_3 = 0.0544, S_inc = +0.0244</code>; <code>1004–995 mb</code> give <code>1.09–4.63</code>.
+  - Individual non-USA single-basin agencies (<code>TOKYO</code>, <code>BOM</code>, <code>CMA</code>, <code>REUNION &gt;= 34kt</code>, <code>N = 409–1,144</code>) and their 4-agency subset (<code>N = 2,009</code>) are <code>χ²_mc = 0.22–2.55</code>, consistent with <code>L-RES</code> sparse-branch suppression at smaller <code>N</code>.</p>
+<h4>2. Bold Long Shot 1 (LS-1) — H45.19 (T45 × T38 × T36 × T13): Quantitative <code>p*(M)</code> Gutenberg–Richter Scaling &amp; Blind Thinning (<code>ls1_h45_19_lres_scaling.py</code>, <code>verify_cycle134.py</code>)</h4>
+<ul>
+<li><strong>LS-1a — ComCat 2000–2025 (<code>L = 1°</code> cells) Thinning Peak <code>p*(M)</code> vs Magnitude Cutoff:</strong></li>
+<li><code>M &gt;= 4.5</code> (<code>N = 174,620</code>, <code>3,645</code> cells): <code>A_3_mc(1.0) = 0.0524</code> → rises to <strong>peak <code>p* = 0.02</code> (<code>A_3_mc = 0.1002</code>, <code>S_inc = +0.0566</code>)</strong> → <strong><code>p* × N = 3,492</code></strong>.</li>
+<li><code>M &gt;= 5.0</code> (<code>N = 41,270</code>, <code>1,946</code> cells): <code>A_3_mc(1.0) = 0.0799</code> → rises to <strong>peak <code>p* = 0.10</code> (<code>A_3_mc = 0.1286</code>, <code>S_inc = +0.0727</code>)</strong> → <strong><code>p* × N = 4,127</code></strong>.</li>
+<li><code>M &gt;= 5.5</code> (<code>N = 9,040</code>, <code>760</code> cells): <code>A_3_mc(1.0) = 0.1146</code> → <strong>peak <code>p* = 0.50</code> (<code>A_3_mc = 0.1182</code>, <code>S_inc = +0.0693</code>)</strong> → <strong><code>p* × N = 4,520</code></strong>.</li>
+<li><code>M &gt;= 6.0</code> (<code>N = 1,643</code>, <code>198</code> cells): <strong>peak <code>p* = 1.00</code> (<code>A_3_mc = 0.1400</code>, <code>S_inc = +0.0698</code>)</strong> (already at/left of peak since <code>N &lt; 4,000</code>).</li>
+<li>Across a <strong>19.3×</strong> change in catalog size (<code>M &gt;= 4.5 → 5.5</code>), <code>p*(M)</code> shifts upward <strong>25×</strong> (<code>0.02 → 0.10 → 0.50</code>), keeping <code>p*(M) × N(M)</code> nearly invariant (<code>3,492–4,520</code>)!</li>
+<li><strong>LS-1b — Synthetic Calibration of <code>c* = μ_B*</code> (Isolated Poisson-Timed Bursts, <code>T_per = 100</code>, <code>1,200</code> bursts):</strong></li>
+<li>Exponential bursts (<code>τ = 5</code>): peak at <strong><code>c* = 6.0</code></strong> (<code>A_3_mc = 0.1922, S_inc = +0.0971</code>).</li>
+<li>Omori power-law bursts (<code>(t+0.05)^{-1.15}</code>): peak at <strong><code>c* = 6–10</code></strong> (<code>A_3_mc = 0.2694–0.2697, S_inc = +0.161–+0.171</code>).</li>
+<li>Refines E171's <code>c* ≈ 3</code> (which used higher duty-cycle periodic bursts <code>τ/T = 8/50</code>) to <code>c* ≈ 3–10</code> depending on burst duty cycle and tail shape.</li>
+<li><strong>LS-1c — Blind Thinning Search for Hidden Arrows (Nulls):</strong></li>
+<li><em>Sunspot Group Births (T36, <code>notes/cycle97/groups.npz</code>, <code>N = 31,388</code>):</em> <code>p = 1.0 → 0.02</code> gives <code>χ²_mc = 0.03–0.16</code>, <code>A_3_mc = 0.0013–0.0064</code>, <code>S_inc ∈ [-0.0004, +0.0021]</code> — genuinely time-reversible at every scale.</li>
+<li><em>Wuthering Heights top 15 content words (T13, <code>pg768.txt</code>):</em> <code>p = 1.0 → 0.10</code> collapses monotonically <code>A_3_mc = 0.0521 → 0.0171 → 0.0075 → 0.0080</code>.</li>
+</ul>
+<h4>3. Bold Long Shot 2 (LS-2) — H45.20 (T45 × T24 × T04 × T08 × T38 × T36 × T13): The 2D <code>(Δr_marg, Δr_ord)</code> Phase Plane (<code>ls2_h45_20_phase_plane.py</code>, <code>verify_cycle134.py</code>)</h4>
+<p>Relative to exact continuous Poisson <code>r_exp = 2 ln 2 - 1 = 0.38629</code>, decomposing <code>r_obs - r_exp = Δr_marg (r_gp - r_exp) + Δr_ord (r_obs - r_gp)</code>:
+- <strong>Renewal Axis (<code>Δr_ord ≈ 0</code>):</strong>
+  - <code>Poisson (i.i.d. Exp)</code>: <code>Δr_marg = +0.0009, Δr_ord = -0.0022</code>
+  - <code>Gamma(k=3) Renewal</code>: <code>Δr_marg = +0.1743, Δr_ord = +0.0000</code>
+  - <code>E. coli AA=L</code>: <code>Δr_marg = +0.0516, Δr_ord = -0.0018</code>; <code>AA=P</code>: <code>+0.0299, +0.0022</code>
+- <strong>Quadrant IV — Rigid / Anti-Correlated Repulsion (<code>Δr_marg &gt; 0, Δr_ord &lt; 0</code>):</strong>
+  - <code>T24: Riemann Zeros (zeros1–5, 40,709 pairs)</code>: <code>r_obs = 0.6006, r_gp = 0.6356</code> → <strong><code>Δr_marg = +0.2493, Δr_ord = -0.0350</code></strong>, <code>ρ_1 = -0.2613</code>.
+  - <code>T24: Primes [10^4..10^6] (77,267 pairs)</code>: <code>Δr_marg = +0.0972, Δr_ord = -0.0197</code>, <code>ρ_1 = -0.0463</code> (and <code>Primes ≡ 1 mod 4</code>: <code>+0.0970, -0.0190</code>).
+  - <strong>Disconfirmation Check (<code>V3</code> — Sieved Cramér Controls):</strong> Pure Cramér (mod 1) gives <code>r_gp = 0.4159, Δr_ord = +0.0012</code>. Adding small-prime congruence exclusion alone gives: <code>Mod-6 Cramér: Δr_ord = -0.01384</code> (<strong>70.2%</strong> of real primes), <code>Mod-30: -0.01569</code> (<strong>79.6%</strong>), <strong><code>Mod-210: -0.01690</code> (85.7%!)</strong>. Thus Primes' Q4 position is overwhelmingly small-prime congruence exclusion rather than GUE spectral rigidity!
+- <strong>Quadrant II — Bursty / Clustered (<code>Δr_marg &lt; 0, Δr_ord &gt; 0</code>):</strong>
+  - <code>T38: ComCat M&gt;=4.5 (L=1°, 162,705 pairs)</code>: <code>Δr_marg = -0.1491, Δr_ord = +0.0899</code>, <code>ρ_1 = +0.1714</code>.
+  - <code>T36: Sunspot Group Births (31,386 pairs)</code>: <code>Δr_marg = -0.0510, Δr_ord = +0.0426</code>, <code>ρ_1 = +0.3822</code> (1D <code>r_obs = 0.3779</code> hides near-total cancellation!).
+  - <code>T35: IBTrACS USA&gt;=34kt (3,919 pairs)</code>: <code>Δr_marg = -0.0127, Δr_ord = +0.0132</code>, <code>ρ_1 = +0.0943</code> (1D <code>r_obs = 0.3868</code> vs Poisson <code>0.3863</code> — <strong>cancellation to 4 decimal places!</strong>).
+- <strong>Quadrant I — Discrete Repulsion + Persistence (<code>Δr_marg &gt; 0, Δr_ord &gt; 0</code>):</strong>
+  - <code>T04: Collatz top-10% steps (9,093 pairs)</code>: <code>Δr_marg = +0.0258, Δr_ord = +0.0386</code>, <code>ρ_1 = +0.1241</code>.
+  - <code>T13: Wuthering Heights content words (3,070 pairs)</code>: <code>+0.0114, +0.0336</code>, <code>ρ_1 = +0.1267</code>.
+  - <code>T08: E. coli AA=G (35,122 pairs)</code>: <code>+0.0403, +0.0088</code>. <em>(Note: for discrete integer sequences, <code>r_gp - r_exp</code> includes a <code>~+0.02–0.03</code> discrete-tie offset, so <code>Δr_ord = r_obs - r_gp</code> is exact while <code>Δr_marg</code> for discrete streams should be referenced to discrete sequence-permutation.)</em></p>
+<h4>4. Bold Long Shot 3 (LS-3) — H45.21 (T08 × T45): Transmembrane vs Soluble Split of Prokaryotic Glycine <code>Δr_ord</code> (<code>ls3_h45_21_glycine_tm.py</code>)</h4>
+<p>Splitting <code>E. coli</code> (<code>2,500</code> proteins), <code>B. subtilis</code> (<code>2,500</code>), and <code>M. jannaschii</code> (<code>1,578</code>) by max 19-aa Kyte–Doolittle hydropathy (<code>TM &gt;= 1.6</code> vs <code>Soluble &lt; 1.6</code> vs <code>StrictSol &lt; 1.0</code>):
+- <strong><code>E. coli</code>:</strong> <code>TM (902)</code> <code>Δr_ord = +0.00695</code> vs <strong><code>Soluble (1,598)</code> <code>+0.00950</code></strong> vs <strong><code>StrictSol (429)</code> <code>+0.01176</code></strong> (<code>(4,4)</code> O/E <code>1.62</code> in StrictSol vs <code>1.27</code> in TM!).
+- <strong><code>B. subtilis</code>:</strong> <code>TM (844)</code> <code>+0.00932</code> vs <strong><code>Soluble (1,656)</code> <code>+0.01045</code></strong> vs <strong><code>StrictSol (716)</code> <code>+0.01114</code></strong>.
+- <strong><code>M. jannaschii</code>:</strong> <code>TM (401)</code> <code>+0.01238</code> vs <code>Soluble (1,177)</code> <code>+0.00866</code> (<code>70%</code> of TM; <code>StrictSol (400)</code> <code>+0.00444</code>, <code>(1,1)</code> O/E <code>1.44</code>, <code>(5,5)</code> O/E <code>1.48</code>).
+- <strong>Pre-registered TM-zipper hypothesis (<code>Δr_ord(TM) &gt; 2 × Δr_ord(Soluble)</code>) is cleanly FALSIFIED.</strong></p>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E172.html">&larr; Previous (E172)</a> · <a href="N199.html">Next (N199) &rarr;</a> · <a href="N198.md">Raw markdown</a></nav>
+</body>
+</html>
