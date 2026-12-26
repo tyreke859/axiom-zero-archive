@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N184: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N184</p>
+<nav><a href="../index.html">Index</a> · <a href="E171.html">&larr; Previous (E171)</a> · <a href="N185.html">Next (N185) &rarr;</a> · <a href="N184.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>1. Survivor Follow-Up 1 — H45.13b (T35 × T45): IBTrACS Cross-Basin 34-kt Coupling (<code>f1_h45_13b_ibtracs.py</code>, <code>verify_deep.py</code>)</h4>
+<p>Dataset: raw <code>notes/cycle89/ib80.csv</code> (IBTrACS v04r01, 1980–2025, main tracks), averaged over M=150–200 <code>±3h</code> uniform de-quantization jitter draws.
+- <strong>Fine Wind-Threshold Sweep (<code>D2</code>):</strong> The global 3-gap burst-relaxation arrow is <strong>sharply localized to cyclogenesis / TS-onset (<code>25–34 kt</code>)</strong> and vanishes completely at <code>&gt;= 45 kt</code>:
+  - <code>USA&gt;=25kt</code> (N=4,359): <code>χ²_mc = 9.58</code> (<code>z = +2.35, -1.73, -1.03</code>, <code>A_3 = 0.0469</code>, <code>S_inc = +0.0199</code>)
+  - <code>USA&gt;=30kt</code> (N=4,274): <code>χ²_mc = 9.34</code> (<code>z = +2.03, -2.06, -0.99</code>, <code>A_3 = 0.0468</code>, <code>S_inc = +0.0175</code>)
+  - <code>USA&gt;=34kt</code> (N=3,921): <code>χ²_mc = 18.24</code> (M=200) / <code>19.18</code> (M=150; <code>z = +2.67, -2.39, -2.52</code>, <code>A_3 = 0.0700</code>, <code>S_inc = +0.0242</code>) — <strong>peak</strong>
+  - <code>USA&gt;=40kt</code> (N=3,579): <code>χ²_mc = 5.76</code> (<code>A_3 = 0.0401</code>, <code>S_inc = +0.0144</code>)
+  - <code>USA&gt;=45kt</code> (N=3,316): <code>χ²_mc = 0.60</code> (<code>A_3 = 0.0135</code>, <code>S_inc = +0.0074</code>)
+  - <code>USA&gt;=50kt</code> (N=2,907): <code>χ²_mc = 0.38–0.40</code> (<code>A_3 = 0.0115</code>)
+  - <code>USA&gt;=64kt</code> (N=2,136): <code>χ²_mc = 3.58–3.76</code> (<code>S_inc = -0.0098</code>); <code>USA_PRES&lt;=995mb</code> (N=1,946): <code>χ²_mc = 1.04</code>.
+  - <code>WMO&gt;=34kt</code> (N=3,805): <code>χ²_mc = 5.87</code> (<code>z = +1.56, -1.25, -1.37</code>, <code>A_3 = 0.0393</code>, <code>S_inc = +0.0144</code>) — matching <code>USA&gt;=40kt</code> (<code>5.76</code>) closely, consistent with WMO non-US RSMCs reporting 10-min sustained winds (<code>34 kt 10-min ≈ 39–42 kt 1-min</code>).
+- <strong>Era, Hemisphere, Agency &amp; Season Decomposition (<code>F1a</code>):</strong>
+  - <strong>Era replication (<code>USA&gt;=34kt</code>):</strong> Both halves of the 46-yr record show the same burst-relaxation sign and amplitude: <code>1980–2002</code> (N=1,968): <code>χ²_mc = 11.06</code> (<code>A_3 = 0.0750</code>, <code>S_inc = +0.0181</code>); <code>2003–2025</code> (N=1,953): <code>χ²_mc = 8.89</code> (<code>A_3 = 0.0675</code>, <code>S_inc = +0.0291</code>). (<code>WMO&gt;=34kt</code>: <code>1980–2002</code> <code>9.76</code>, <code>2003–2025</code> <code>1.42</code>.)
+  - <strong>Agency/Basin groups (<code>USA&gt;=34kt</code>):</strong> <code>NHC-only (NA+EP)</code> <code>3.18</code> (N=1,443); <code>JTWC-only (WP+SI+SP+NI)</code> <code>9.79</code> (N=2,475); <code>JTWC-NH (WP+NI)</code> <code>1.14</code>; <code>JTWC-SH (SI+SP)</code> <code>7.46</code> (<code>A_3 = 0.0815</code>); <code>NH-all (NA+EP+WP+NI)</code> <code>11.43</code> (N=2,793); <code>EP+WP (Pacific)</code> <code>8.83</code>; <code>NA+WP</code> <code>3.01</code>.
+  - <strong>Season phase (<code>USA&gt;=34kt</code>):</strong> <code>SH Peak (Dec–Mar)</code> carries <code>χ²_mc = 15.07</code> (<code>A_3 = 0.1227</code>, <code>S_inc = +0.0382</code>, N=1,004); <code>NH Peak (Aug–Oct)</code> <code>3.63</code> (N=1,671); <code>NH Shoulder</code> <code>0.96</code> (N=1,088).
+- <strong>Exact Coupling Timescale via 3 Null Shuffles &amp; Gap-Scale Decomposition (<code>F1b</code>, <code>F1c</code>, <code>F1d</code>):</strong>
+  - <code>Global whole-year shuffle</code> (50 reps, preserves within-year cross-basin alignment, destroys multi-year ENSO): <code>mean χ²_mc = 20.52 ± 1.81</code> (<code>p &gt;= obs = 0.940</code>).
+  - <code>Independent basin-year shuffle</code> (50 reps, preserves each basin's seasonal DOY, breaks cross-basin same-year alignment): <code>mean χ²_mc = 2.11 ± 1.96</code> (<code>p &gt;= obs = 0.000</code>).
+  - <code>Uniform jitter ±3d / ±7d / ±15d / ±30d</code> (50 reps each): <code>mean χ²_mc = 2.21 / 2.36 / 2.41 / 1.91</code> (<code>p &gt;= obs = 0.000</code> for ALL four!).
+  - <strong>Gap-scale decomposition (<code>F1c</code>):</strong> Entire burst-relaxation excess sits at <strong><code>mean gap 3–7 days</code></strong> (<code>inc = 926.3 vs dec = 732.0</code>, <code>diff = +194.3</code>, <strong><code>z = +4.77</code></strong>); <code>1–3d</code> <code>+1.54</code>; <code>0–1d</code> <code>-0.07</code>; <code>7–15d</code> <code>+0.60</code>; <code>&gt;15d</code> <code>-0.75</code>. <code>Cross-basin 4-tuples</code>: <strong><code>z = +4.01</code></strong> (<code>2015.1 vs 1768.6</code>); <code>Same-basin</code>: <code>+1.38</code>.
+  - <strong>Directional basin ordering (<code>F1d</code>, gap 0.5–10d):</strong> No east/west asymmetry (<code>WP→EP 265 vs 275 z=-0.43</code>; <code>EP→NA 157 vs 148 z=+0.52</code>; <code>WP→NA 184 vs 197 z=-0.67</code>; <code>SI→SP 159 vs 146 z=+0.74</code>; <code>NI→WP 54 vs 59 z=-0.47</code>).
+- <strong><code>C(6, K)</code> Anti-L-SUPER Subset Curve (<code>F1e</code>):</strong> Superposing <code>K = 1 → 6</code> basins monotonically raises both <code>mean χ²_mc</code> and <code>mean S_inc</code>:
+  - <code>K=1</code>: <code>χ²_mc = 2.49</code>, <code>S_inc = +0.0041</code>
+  - <code>K=2</code>: <code>2.94</code>, <code>+0.0115</code>
+  - <code>K=3</code>: <code>4.71</code>, <code>+0.0142</code>
+  - <code>K=4</code>: <code>7.61</code>, <code>+0.0170</code>
+  - <code>K=5</code>: <code>12.07</code>, <code>+0.0206</code>
+  - <code>K=6</code>: <code>17.70</code>, <code>+0.0231</code>.</p>
+<h4>2. Survivor Follow-Up 2 — H45.15b (T13 × T45): Bach 370 vs Josquin &amp; Dufay (<code>f2_h45_15b_music.py</code>, <code>verify_checks.py</code>, <code>verify_deep.py</code>)</h4>
+<p>Corpora: Bach 370 (<code>367</code> chorales with &gt;=40 steps), Josquin JRP (<code>463</code> works), Dufay JRP (<code>36</code> works), with tied continuations (<code>_</code> or <code>]</code> without <code>[</code>) excluded so only genuine note onsets are counted.
+- <strong>Chord-Collapsed Representation Control (unique pitch-class onsets per <code>t_step</code>, NO 4-voice interleaving!):</strong>
+  - <strong>Bach 370 Interior 15–85%:</strong> <code>0:Tonic</code> collapses from E170's interleaved <code>49.92</code> down to <strong><code>6.57</code></strong> (<code>A_3 = 0.0483</code>, null — E170's Tonic signal was 87% simultaneous 4-voice doubling!). However, <strong><code>7:Dom</code> survives at <code>χ²_3 = 32.32</code></strong> (<code>z = +4.0, -3.1, -2.5</code>, <code>A_3 = 0.1057</code>, <code>S_inc = +0.0290</code>, <code>N3 = 2,893</code>) and <strong><code>4:Maj3</code> survives at <code>χ²_3 = 21.30</code></strong> (<code>z = +3.3, -1.9, -2.7</code>, <code>A_3 = 0.1144</code>, <code>N3 = 1,627</code>)!
+  - <strong>Modal Polyphony Control (Interior 15–85%, chord-collapsed):</strong> <strong>Josquin (<code>463</code> works)</strong> is completely reversible across all 7 diatonic pitch classes (<code>χ²_3 = 0.25–5.63</code>, <code>Dom = 2.12</code>, <code>Maj3 = 0.25</code>, <code>N3 = 5,596–25,802</code>); <strong>Dufay (<code>36</code> works)</strong> is completely reversible (<code>χ²_3 = 0.25–6.02</code>, <code>Dom = 2.07</code>, <code>Maj3 = 1.14</code>).
+- <strong>Single-Voice Control (Bach 370 Interior 15–85%):</strong> Every individual voice alone is reversible for Dominant: Bass <code>0.86</code>, Tenor <code>1.20</code>, Alto <code>0.48</code>, Soprano <code>2.75</code> (all 16 voice×PC tests <code>&lt;= 8.31</code>). The <code>Dom = 32.32</code> arrow is <strong>100% polyphonic</strong>.
+- <strong>Proper Intra-Phrase Fermata Segment-Split Control (<code>D1</code>, NO bridged gaps!):</strong> Splitting each chorale at internal <code>;</code> fermatas into separate contiguous phrase segments (vs 20 reps of matched-count random cutpoints):
+  - <strong><code>7:Dom</code>:</strong> Matched random-split <code>mean χ²_3 = 19.51 ± 6.46</code> (<code>A_3 = 0.1201</code>, <code>N3 = 1,309</code>) vs <strong>Fermata-split (incl fermata) <code>χ²_3 = 4.01</code></strong> (<code>A_3 = 0.0619</code>, <code>N3 = 1,047</code>) vs <strong>Fermata-split (excl fermata) <code>χ²_3 = 0.96</code></strong> (<code>A_3 = 0.0365</code>, <code>N3 = 720</code> — <strong>95% erasure, 2.9σ below matched random split!</strong>).
+  - <strong><code>4:Maj3</code>:</strong> Matched random-split <code>11.50 ± 5.39</code> (<code>A_3 = 0.1292</code>) vs Fermata-split (incl fermata) <code>12.19</code> (<code>A_3 = 0.1678</code>) vs Fermata-split (excl fermata) <code>3.99</code> (<code>A_3 = 0.1112</code>).</p>
+<h4>3. Bold Long Shot 1 — H45.17 (T08 × T45): The Glycine <code>+6σ</code> Repulsion Paradox Solved (<code>ls1_h45_17_glycine.py</code>, <code>verify_checks.py</code>)</h4>
+<p>Dataset: 7 proteomes across all 3 domains of life (<code>E. coli</code>, <code>B. subtilis</code>, <code>B. theta</code>, <code>M. jannaschii</code>, <code>H. volcanii</code>, <code>S. cerevisiae</code>, <code>H. sapiens</code>; up to 1,500 proteins <code>&gt;= 100 aa</code> per species). Exact decomposition <code>Δr_tot = (r_obs - r_seq_perm) = Δr_marg (r_gap_perm - r_seq_perm) + Δr_ord (r_obs - r_gap_perm)</code>.
+- <strong>Glycine (<code>G</code>) 7-species mean:</strong> <code>Δr_tot = +0.01208</code> = <strong><code>Δr_marg (+0.00128, 11%)</code> + <code>Δr_ord (+0.01080, 89%)</code></strong>, <code>ρ_1 = +0.0841</code>, <code>CV/CV_0 = 1.0439</code>, <code>P(g&gt;2μ)/P_0 = 0.9826</code>, <code>O/E(g=1..4) = 1.03, 1.05, 1.07, 1.04</code>.
+  - <code>Δr_ord</code> is <strong>strictly positive in 7/7 species</strong> (<code>+0.00569</code> in <code>B. theta</code> to <code>+0.01719</code> in <code>H. sapiens</code>), whereas <code>Δr_marg</code> is <em>negative</em> in <code>M. jannaschii</code> (<code>-0.00454</code>) and <code>S. cerevisiae</code> (<code>-0.01225</code>).
+- <strong>Contrast with True Marginal Repellers (<code>I</code>, <code>L</code>):</strong>
+  - <code>I</code>: <code>Δr_tot = +0.00683</code> = <strong><code>Δr_marg (+0.00829, 121%)</code> + <code>Δr_ord (-0.00146, -21%)</code></strong> (<code>O/E(g=2) = 0.85</code>).
+  - <code>L</code>: <code>Δr_tot = +0.00386</code> = <strong><code>Δr_marg (+0.00385, 100%)</code> + <code>Δr_ord (0.00000, 0%)</code></strong> (<code>O/E(g=2) = 0.88</code>).
+  - <code>P</code>: <code>Δr_tot = +0.01005</code> = <code>Δr_marg (+0.00366, 36%)</code> + <code>Δr_ord (+0.00639, 64%)</code> (<code>O/E(g=1) = 0.93</code>).
+  - <code>C</code>: <code>Δr_tot = -0.01714</code> = <code>Δr_marg (-0.01218)</code> + <code>Δr_ord (-0.00496)</code> (<code>O/E(g=3) = 3.99</code>, CXXC).
+- <strong>Local vs Macro-Heterogeneity Decomposition of Glycine <code>Δr_ord</code> (<code>V2</code>):</strong> Comparing <code>Δr_ord(full)</code> against <code>Δr_ord(BLK25-only)</code> (after 25-aa block shuffling, which preserves &gt;25-aa compositional heterogeneity and destroys &lt;25-aa local motif order):
+  - <code>E. coli</code>: <code>Δr_ord(full) = +0.01008</code> vs <code>BLK25-only = +0.00085</code> (<strong><code>8.4%</code> macro-het, <code>91.6%</code> local &lt;25-aa</strong>); exact <code>(k,k)</code> consecutive-equal-gap <code>O/E</code> vs gap-perm: <code>k=4: 1.17</code>, <code>k=5: 1.31</code>.
+  - <code>B. subtilis</code>: <code>+0.00993</code> vs <code>+0.00164</code> (<strong><code>16.5%</code> macro, <code>83.5%</code> local</strong>); <code>(k,k) O/E</code>: <code>k=2: 1.27</code>, <code>k=3: 1.26</code>, <code>k=5: 1.30</code>.
+  - <code>M. jannaschii</code>: <code>+0.01118</code> vs <code>-0.00067</code> (<strong><code>-6.0%</code> macro, <code>106%</code> local</strong>); <code>(k,k) O/E</code>: <code>k=1: 1.42</code>, <code>k=2: 1.15</code>, <code>k=5: 1.32</code>.
+  - <code>H. sapiens</code>: <code>+0.01699</code> vs <code>+0.00894</code> (<strong><code>52.7%</code> macro-het [collagen/IDRs], <code>47.3%</code> local</strong>); <code>(k,k) O/E</code>: <code>k=1: 1.29</code>, <code>k=2: 1.14</code>, <code>k=3: 1.10</code>.</p>
+<h4>4. Bold Long Shot 2 — H45.18 (T45 × T35 × T38): Universal Rate-Resolution Law <code>L-RES</code> (<code>ls2_h45_18_envelope_antilsuper.py</code>, <code>verify_deep.py</code>)</h4>
+<ul>
+<li><strong>Synthetic Verification (<code>P-E1</code>):</strong> <code>K</code> conditionally-independent inhomogeneous Poisson streams sharing <code>800</code> fast-rise / slow-decay exponential bursts (<code>τ_dec = 8</code>, <code>T_per = 50</code>, <code>0.40</code> events/burst at <code>K=1</code>):</li>
+<li><code>K = 1, 2, 3</code> (<code>0.40–1.20</code> ev/burst): <code>χ²_3 = 0.84, 0.55, 2.72</code>, <code>A_3 = 0.0410, 0.0230, 0.0419</code>, <code>S_inc = -0.0060 → +0.0103</code>.</li>
+<li><code>K = 5</code> (<code>2.00</code> ev/burst): <code>χ²_3 = 15.04</code>, <code>A_3 = 0.0772</code>, <code>S_inc = +0.0360</code> (<strong>Anti-L-SUPER jump</strong>).</li>
+<li><code>K = 8</code> (<code>3.20</code> ev/burst): <code>χ²_3 = 30.38</code>, <strong><code>A_3 = 0.0860</code></strong>, <code>S_inc = +0.0426</code> (<strong>PEAK</strong>).</li>
+<li><code>K = 12 → 20 → 40 → 80</code> (<code>4.8 → 32</code> ev/burst): <code>A_3</code> decays monotonically <strong><code>0.0860 → 0.0486 → 0.0460 → 0.0374 → 0.0172</code></strong> (<code>S_inc: +0.0426 → +0.0085</code>, <strong>L-SUPER decay</strong>).</li>
+<li><strong>Real-Data Deep Thinning on ComCat 26-Yr M&gt;=4.5 Earthquakes (<code>N = 181,683</code>, <code>L = 1°</code>, <code>D3</code>):</strong> Using pooled-count <code>A_3_mc</code> across 10–30 reps to eliminate small-<code>N</code> upward bias:</li>
+<li><code>p = 1.000</code> (<code>N3 = 150,489</code>): <code>A_3_mc = 0.0509</code>, <code>S_inc = +0.0304</code></li>
+<li><code>p = 0.500</code>: <code>0.0570</code>, <code>+0.0329</code></li>
+<li><code>p = 0.250</code>: <code>0.0690</code>, <code>+0.0396</code></li>
+<li><code>p = 0.100</code>: <code>0.0817</code>, <code>+0.0480</code></li>
+<li><code>p = 0.050</code>: <code>0.0882</code>, <code>+0.0498</code></li>
+<li><strong><code>p = 0.020</code> (<code>N3 = 852.7</code>): <code>A_3_mc = 0.0981</code>, <code>S_inc = +0.0570</code> — PEAK (1.93× higher than <code>p=1.0</code>!)</strong></li>
+<li><code>p = 0.010</code> (<code>N3 = 194.4</code>): <code>A_3_mc = 0.0492</code>, <code>S_inc = +0.0327</code> (<strong>TURNOVER</strong>)</li>
+<li><code>p = 0.005</code> (<code>N3 = 27.0</code>): <code>A_3_mc = 0.0166</code>, <code>S_inc = -0.0072</code> (<strong>COLLAPSE</strong>).</li>
+<li><strong>IBTrACS Symmetric Gaussian Envelope Null (<code>P-E3</code>):</strong> Drawing inhomogeneous Poisson realizations from a Gaussian-smoothed daily IBTrACS rate <code>λ_hat(t)</code> at <code>σ = 3d, 7d, 15d, 30d</code> yields <code>mean χ²_3 = 2.48–2.93</code> (<code>p &gt;= 17.7 = 0.000</code>, <code>S_inc = -0.0017 to -0.0008</code>).</li>
+</ul>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E171.html">&larr; Previous (E171)</a> · <a href="N185.html">Next (N185) &rarr;</a> · <a href="N184.md">Raw markdown</a></nav>
+</body>
+</html>
