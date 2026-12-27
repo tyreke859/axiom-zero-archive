@@ -87,7 +87,8 @@ nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.
 </li>
 <li>
 <p><strong>LS-3 — Reversible Coarse-Graining of an Irreversible Chaotic Map: Gauss Continued-Fraction Map $T(x)={1/x}$ vs $T_epsilon(x)={(1+epsilon)/x}$ (T04 × T44 × T45; <code>notes/cycle127/ls3_gauss_map.py</code>):</strong>
-   - <strong>P-LS3a PASSED:</strong> Analytical derivation under Gauss measure $dmu = rac{dx}{(1+x)ln 2}$ gives $P(x_{n+1} &gt; x_n) = 0.53018944 implies S_{  ext{inc}}(x) = +0.03018944$.
+   - <strong>P-LS3a PASSED:</strong> Analytical derivation under Gauss measure $dmu = 
+rac{dx}{(1+x)ln 2}$ gives $P(x_{n+1} &gt; x_n) = 0.53018944 implies S_{    ext{inc}}(x) = +0.03018944$.
    - Ensemble of 200 independent 500-digit random reals × 400 steps ($N=80{,}000$, <code>Decimal</code> prec=550, $epsilon=0$): $x_n$ yields $S = +0.03044$ (<strong>$z=+17.20$</strong>, $+0.14sigma$ from exact), while coarse-grained partial quotients $a_n = lfloor 1/x_{n-1} 
 floor$ yield <strong>$S = -0.00016$ ($z=-0.08$)</strong>, $  au = -0.83sigma$, $J_{10} = +4$ ($z_J = +0.03$).
    - Famous constants ($N=4{,}000$ steps, prec=4500): $pi$ ($x_n$ $-0.54sigma$ from exact; $a_n$ $z_S=+0.53, z_J=-0.07$), $2^{1/3}$ ($+0.69sigma$; $a_n$ $-0.20, +0.10$), $ln 2$ ($+0.28sigma$; $a_n$ $-0.16, +0.17$), whereas quasi-periodic $e$ ($[2;1,2,1,1,4,1,1,6,dots]$) is $+10.02sigma$ non-generic in $x_n$ ($S=+0.10940$) yet reversible in $a_n$ ($z_S=-0.43, z_J=+0.35$).

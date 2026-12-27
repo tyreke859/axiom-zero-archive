@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N221: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N221</p>
+<nav><a href="../index.html">Index</a> · <a href="E174.html">&larr; Previous (E174)</a> · <a href="N222.html">Next (N222) &rarr;</a> · <a href="N221.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>1. Survivor Follow-Up (F1) — H45.23b (T37 × T45): SPC Daily <code>&gt;=10 Tornadoes/Day</code> Negative Arrow FAILS Out-of-Sample &amp; Controls (RETIRED)</h4>
+<p>Using SPC Tornadoes (1950–2024, <code>notes/cycle99/torn.csv</code>) and SPC Hail (1955–2024, <code>notes/cycle99/hail.zip</code>, <code>1955-2025_hail.csv</code>), tested against 300-rep DOY+annual-count-preserving seasonal nulls (<code>f1_h45_23b_tornado_followup.py</code>):
+- <strong>Out-of-sample era split (<code>ALL &gt;=10/day</code>):</strong>
+  - Full 1950–2024 (<code>N=1,906</code>): <code>χ² = 12.50</code> (null <code>2.53</code>, <code>p = 0.013</code>), <code>s_inc = -0.0341</code> (<code>p_neg = 0.003</code>, <code>z_m = -2.51</code>).
+  - Early 1950–1989 (<code>N=685</code>): <code>χ² = 10.67</code> (<code>p = 0.017</code>), <code>s_inc = -0.0412</code> (<code>p_neg = 0.047</code>); Early 1950–1979 (<code>N=467</code>): <code>χ² = 14.55</code> (<code>p = 0.003</code>), <code>s_inc = -0.0706</code> (<code>p_neg = 0.010</code>).
+  - <strong>Late 1990–2024 (<code>N=1,221</code>): <code>χ² = 4.74</code> (<code>p = 0.113</code>), <code>s_inc = -0.0267</code> (<code>p_neg = 0.053</code>).</strong>
+  - <strong>Late 1980–2024 (<code>N=1,439</code>): <code>χ² = 3.18</code> (<code>p = 0.253</code>), <code>s_inc = -0.0168</code> (<code>p_neg = 0.127</code>).</strong>
+- <strong>Intensity &amp; detrending controls:</strong>
+  - <code>EF&gt;=1 &gt;=5/day</code> (immune to EF0 Doppler inflation, <code>N=2,225</code>): <code>χ² = 3.58</code> (<code>p = 0.260</code>), <code>s_inc = -0.0117</code> (<code>p_neg = 0.173</code>); Early <code>3.10</code>, Late <code>1.84</code>.
+  - Year-detrended top-<code>K</code> days/year: Top 15 (<code>N=1,110</code>, <code>χ² = 1.74, p = 0.553</code>), Top 25 (<code>N=1,850</code>, <code>χ² = 5.89, p = 0.090</code>), Top 40 (<code>N=2,960</code>, <code>χ² = 2.76, p = 0.340</code>).
+- <strong>Independent severe-convective catalog (SPC Hail 1955–2024):</strong> <code>&gt;=50/day</code> (<code>N=2,554, χ² = 2.06</code>), <code>&gt;=100/day</code> (<code>N=1,021, χ² = 3.16</code>), <code>&gt;=150/day</code> (<code>N=478, χ² = 3.46</code>) — all strictly time-reversible.</p>
+<h4>2. Survivor Follow-Up (F2) — H45.24b / H45.25 (T45): Quadrant-III Intermittent Chaos &amp; Symplectic Involution Reversibility</h4>
+<p>Using <code>f2_h45_25_q3_chaos.py</code> and <code>verify_cycle136.py</code> (V1):
+- <strong>Pomeau–Manneville map <code>x_{n+1} = (x_n + x_n^z) mod 1</code> (800,000 steps):</strong>
+  - Turbulent target (<code>x &gt; 0.7</code>): <code>z=1.5</code> lands in Q4 <code>(+0.0828, -0.0016)</code>, <code>χ² = 106.89</code>; <code>z=2.0</code> in Q1 <code>(+0.0244, +0.0032)</code>; <code>z=2.5</code> in Q3 <code>(-0.0385, -0.0069)</code> (falsifying our P1 prediction that turbulent target lands in Q2).
+  - Mid-laminar target (<code>0.25 &lt; x &lt; 0.35</code>) at <code>z=2.0</code> lands in <strong>Q3 <code>(-0.0010, -0.1030)</code></strong> with a massive dissipative time-reversal arrow (<strong><code>χ² = 281.89, s_inc = -0.0391</code></strong>).
+- <strong>Chirikov Standard Map target geometry (1,000,000 steps):</strong>
+  - Hyperbolic saddle <code>(|θ|&lt;0.35, |p|&lt;0.35)</code> stays in <strong>Q3 <code>(-, -)</code></strong> across <code>K = 1.2, 1.5, 2.0, 5.0</code>: e.g. <code>K=1.2 (-0.0206, -0.0517)</code>, <code>K=1.5 (-0.0701, -0.0412)</code>, <code>K=2.0 (-0.0895, -0.0246)</code>, <code>K=5.0 (-0.0833, -0.0046)</code>.
+  - Interior sea <code>(1.2 &lt; θ, p &lt; 1.9)</code> moves across quadrants: Q1 at <code>K=1.2 (+0.0743, +0.0179)</code>, Q2 at <code>K=1.5 (-0.0321, +0.0017)</code>, weak Q3 at <code>K=2.0, 5.0</code>; near <code>(π, 0)</code> at <code>K=5.0</code> lands in Q2 <code>(-0.1002, +0.0323)</code>.
+- <strong>Symplectic time-reversal involution catch (V1):</strong> The unsymmetric kick-drift box <code>|θ|&lt;0.35, |p|&lt;0.35</code> broke the exact involution <code>R(θ, p) = (-θ, p + K sin θ)</code>, producing spurious <code>χ² = 12.73</code> (<code>K=1.2</code>) and <code>12.26</code> (<code>K=2.0</code>). Replacing it with the <strong>exact <code>R</code>-invariant box <code>|θ|&lt;0.35, |p + 0.5 K sin θ|&lt;0.35</code></strong> collapses <code>χ²</code> to <strong><code>1.86</code> (<code>K=1.2</code>), <code>2.10</code> (<code>K=1.5</code>), <code>0.38</code> (<code>K=2.0</code>), <code>0.36</code> (<code>K=5.0</code>)</strong> (<code>|s_inc| &lt;= 0.0050</code>).</p>
+<h4>3. Bold Long Shot 1 (LS-1) — H45.26 (T08 × T45): 20-Amino-Acid <code>Δr_ord</code> Spectrum Across 3 Prokaryotes</h4>
+<p>On unfiltered proteomes (<code>ls1_h45_26_aa20_phase.py</code>; <code>E. coli</code> 4,157 proteins / 1.33M aa; <code>B. subtilis</code> 4,119 / 1.23M aa; <code>M. jannaschii</code> 1,809 / 0.50M aa), computing strictly within-protein <code>Δr_ord</code> for all 20 amino acids:
+- <strong>Both pre-registered hypotheses FAILED:</strong> Chou–Fasman <code>P_turn</code> gives <code>r = +0.226, +0.220, +0.133</code> (all n.s., <code>|t| &lt; 1</code>); <code>|KD|</code> gives <em>negative</em> <code>r = -0.394, -0.407, -0.352</code> (n.s.); V2 also rules out side-chain volume (<code>r = -0.199</code>) and TOP-IDP disorder (<code>r = +0.133</code>).
+- <strong>Unexpected strong survivor — deep cross-domain conservation of the 20-AA <code>Δr_ord</code> profile:</strong>
+  - <code>r(E. coli, B. subtilis) = +0.886</code>, <code>r(B. subtilis, M. jannaschii) = +0.825</code>, <code>r(E. coli, M. jannaschii) = +0.713</code>.
+  - Consistently <strong>highest (<code>Δr_ord &gt; 0</code>)</strong> across Bacteria &amp; Archaea: <strong><code>G</code> (<code>+0.0069, +0.0087, +0.0105</code>), <code>A</code> (<code>+0.0037, +0.0052, +0.0080</code>), <code>Q</code> (<code>+0.0040, +0.0051, +0.0135</code>)</strong>.
+  - Consistently <strong>lowest (<code>Δr_ord &lt; 0</code>)</strong>: <strong><code>C</code> (<code>-0.0092, -0.0059, -0.0066</code>; local <code>&lt;25 aa</code> = <code>-0.0222, -0.0448, -0.0374</code>), <code>I</code> (<code>-0.0025, -0.0015, -0.0068</code>), <code>V</code> (<code>-0.0031, -0.0019, -0.0017</code>), <code>L</code> (<code>-0.0015, -0.0021, -0.0004</code>)</strong>.</p>
+<h4>4. Bold Long Shot 2 (LS-2) — H45.27 (T04 × T44 × T45): Collatz <code>3n+1</code> Stopping-Time Exceedances in 2+1D (MAJOR SURVIVOR)</h4>
+<p>Computing total stopping times <code>T(n)</code> for <code>n in [10^4, 10^6]</code> (<code>ls2_h45_27_collatz_2d1d.py</code>, <code>verify_cycle136.py</code> V3):
+- <strong>2D Q2 placement (P1 confirmed):</strong> Top 2% (<code>K=263, N=19,801</code>) lands at <code>(-0.0750, +0.0402)</code>, top 0.5% (<code>K=305, N=4,976</code>) at <code>(-0.1301, +0.0480)</code>; Odd-only Syracuse top 2% (<code>N=10,212</code>) at <code>(-0.1053, +0.0647)</code>, top 0.5% (<code>N=2,673</code>) at <code>(-0.1390, +0.0617)</code>.
+- <strong>Positive "arrow of the number line" (P2 SURVIVED detrending &amp; out-of-sample split!):</strong>
+  - Raw top 2% full <code>n</code>: <code>χ² = 32.31, z_m = +4.51, s_inc = +0.0089</code>; odd <code>m</code>: <code>χ² = 17.97, z_m = +4.09, s_inc = +0.0241</code> (top 10% odd: <code>χ² = 32.36, z_m = +4.22</code>).
+  - <strong>Detrended excess stopping time <code>T_det(n) = T(n) - (10.465 ln n - 2.69)</code> (top 2%, stationary density):</strong>
+    - Full <code>n</code> <code>[10^4, 10^6]</code> (<code>N=19,801</code>): <strong><code>χ² = 35.77, z_m = +5.17, s_inc = +0.0108</code></strong> (<code>p &lt; 10^{-7}</code>).
+    - Out-of-sample split: <code>[10^4, 5e5]</code> (<code>N=9,801</code>, <strong><code>χ² = 27.89, z_m = +4.52, s_inc = +0.0169</code></strong>) AND <code>[5e5, 10^6]</code> (<code>N=10,000</code>, <strong><code>χ² = 13.03, z_m = +2.89, s_inc = +0.0047</code></strong>).
+    - Odd-only detrended <code>m</code>: full (<code>N=9,900</code>, <strong><code>χ² = 15.15, z_m = +3.70, s_inc = +0.0223</code></strong>); first half (<code>χ² = 17.84, z_m = +3.72</code>); second half (<code>χ² = 4.90, z_m = +2.03, s_inc = +0.0163</code>).
+  - Gap-scale decomposition (odd detrended top 2%): arrow is strongest at short (<code>&lt;=4</code>, <code>s_inc = +0.0505, z = +1.52</code>) and mid (<code>5–30</code>, <code>s_inc = +0.0376, z = +2.02</code>) gaps, fading at long (<code>&gt;30</code>, <code>s_inc = +0.0098, z = +0.73</code>) gaps.</p>
+<h4>5. Bold Long Shot 3 (LS-3) — H45.28 (T36 × T38 × T45): NOAA GOES XRS Solar Flares (1996–2016) — Full-Disk Reversibility vs Within-AR Lifecycle Arrow</h4>
+<p>Using primary NOAA NGDC GOES XRS flare catalogs (1996–2016, <code>N = 36,534</code> flares, 0 skipped; <code>ls3_h45_28_goes_flares.py</code>, <code>verify_cycle136.py</code> V4):
+- <strong>Full-disk 2D Q2 placement &amp; <code>L-RES</code> reversibility:</strong> As threshold increases from <code>&gt;=C5.0</code> (<code>N=5,150</code>) to <code>&gt;=M1.0</code> (<code>2,293</code>) to <code>&gt;=X1.0</code> (<code>170</code>), flares move deep into Q2: <code>(-0.0650, +0.0740) -&gt; (-0.0903, +0.0800) -&gt; (-0.1600, +0.0890)</code> (2D twins of ComCat &amp; SPC Tornadoes). Under <code>L-RES</code> blind thinning across <code>&gt;=C1.0, &gt;=C5.0, &gt;=M1.0</code> and <code>p = 1.0 .. 0.01</code>, full-disk flares are <strong>strictly time-reversible (<code>mean χ² = 1.10–3.87</code>)</strong>, confirming Wheatland's piecewise-Poisson model on the full disk.
+- <strong>Within-NOAA-Active-Region (<code>Within-AR</code>) exposes an <code>L-SUPER</code>-hidden positive arrow — driven by AR lifecycle decay, NOT short-timescale Omori cascades:</strong>
+  - Pooled within-AR (<code>1,125</code> ARs, <code>n_3 = 14,310</code>, <code>&gt;=A</code>): <strong><code>χ² = 11.29, z_m = +3.08, s_inc = +0.0161</code></strong> (<code>&gt;=C1.0</code>: <code>868</code> ARs, <code>n_3 = 9,461, χ² = 10.35, z_m = +2.42, s_inc = +0.0150</code>).
+  - Replicates with the same positive sign in <strong>Solar Cycle 23</strong> (1996–2007: <code>z_m = +1.49, s_inc = +0.0100</code>) and <strong>Solar Cycle 24</strong> (2008–2016: <code>χ² = 10.29, z_m = +3.09, s_inc = +0.0274</code>).
+  - <strong>Gap-scale &amp; lifecycle decomposition (V4):</strong> Sub-6-hour pairs are <strong>strictly reversible (<code>&lt;6h</code>: <code>n_3 = 5,092, χ² = 0.88, z_m = +0.44, s_inc = +0.0053</code> — ruling out short-timescale Omori aftershock triggering!)</strong>; <code>6–24h</code> rises to <code>χ² = 5.92, s_inc = +0.0168</code>; <strong><code>&gt;=24h</code> carries the signal (<code>n_3 = 3,259, χ² = 16.00, z_m = +3.58, s_inc = +0.0406</code>)</strong>. Simultaneously, median inter-flare gap lengthens <strong>+24%</strong> from the first half to the second half of each AR's disk lifetime (<strong><code>3.59 h -&gt; 4.46 h</code></strong>; Cycle 23 <code>3.63 -&gt; 4.34 h</code>, Cycle 24 <code>3.47 -&gt; 4.71 h</code>).</p>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E174.html">&larr; Previous (E174)</a> · <a href="N222.html">Next (N222) &rarr;</a> · <a href="N221.md">Raw markdown</a></nav>
+</body>
+</html>
