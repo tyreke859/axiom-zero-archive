@@ -1,0 +1,348 @@
+%
+%  These Macros are taken from the AAS TeX macro package version 4.0.
+%  Include this file in your LaTeX source only if you are not using
+%  the AAS TeX macro package and need to resolve the macro definitions
+%  in the BibTeX entries returned by the ADS abstract service.
+%
+%  If you plan not to use this file to resolve the journal macros
+%  rather than the whole AAS TeX macro package, you should save the
+%  file as ``aas_macros.sty'' and then include it in your paper by
+%  using a construct such as:
+%	\documentstyle[11pt,aas_macros]{article}
+%
+%  For more information on the AASTeX macro package, please see the URL
+%	http://www.aas.org/publications/aastex.html
+%  For more information about ADS abstract server, please see the URL
+%	http://adswww.harvard.edu/ads_abstracts.html
+%
+
+% Abbreviations for journals.  The object here is to provide authors
+% with convenient shorthands for the most "popular" (often-cited)
+% journals; the author can use these markup tags without being concerned
+% about the exact form of the journal abbreviation, or its formatting.
+% It is up to the keeper of the macros to make sure the macros expand
+% to the proper text.  If macro package writers agree to all use the
+% same TeX command name, authors only have to remember one thing, and
+% the style file will take care of editorial preferences.  This also
+% applies when a single journal decides to revamp its abbreviating
+% scheme, as happened with the ApJ (Abt 1991).
+
+% \let\jnl@style=\rm
+% \def\ref@jnl#1{{\jnl@style#1}}
+% 
+% \def\aj{\ref@jnl{Astron.~J.}}                   % Astronomical Journal
+% \def\araa{\ref@jnl{Ann.~Rev.~Astron.~Astrophys.}}             % Annual Review of Astron and Astrophys
+% \def\apj{\ref@jnl{Astrophys.~J.}}                 % Astrophysical Journal
+% \def\apjl{\ref@jnl{Astrophys.~J.~Lett.}}                % Astrophysical Journal, Letters
+% \def\apjs{\ref@jnl{Astrophys.~J.~S.}}               % Astrophysical Journal, Supplement
+% \def\ao{\ref@jnl{Appl.~Opt.}}           % Applied Optics
+% \def\apss{\ref@jnl{Astrophys.~Space~Sci.}}             % Astrophysics and Space Science
+% \def\aap{\ref@jnl{Astron.~Astrophys.}}                % Astronomy and Astrophysics
+% \def\aapr{\ref@jnl{Astron.~Astrophys.~Rev.}}          % Astronomy and Astrophysics Reviews
+% \def\aaps{\ref@jnl{Astron.~Astrophys.~S.}}              % Astronomy and Astrophysics, Supplement
+% \def\azh{\ref@jnl{AZh}}                 % Astronomicheskii Zhurnal
+% \def\baas{\ref@jnl{BAAS}}               % Bulletin of the AAS
+% \def\jrasc{\ref@jnl{JRASC}}             % Journal of the RAS of Canada
+% \def\memras{\ref@jnl{MmRAS}}            % Memoirs of the RAS
+% \def\mnras{\ref@jnl{Mon.~Not.~R.~Astron.~Soc.}}             % Monthly Notices of the RAS
+% \def\pra{\ref@jnl{Phys.~Rev.~A}}        % Physical Review A: General Physics
+% \def\prb{\ref@jnl{Phys.~Rev.~B}}        % Physical Review B: Solid State
+% \def\prc{\ref@jnl{Phys.~Rev.~C}}        % Physical Review C
+% \def\prd{\ref@jnl{Phys.~Rev.~D}}        % Physical Review D
+% \def\pre{\ref@jnl{Phys.~Rev.~E}}        % Physical Review E
+% \def\prl{\ref@jnl{Phys.~Rev.~Lett.}}    % Physical Review Letters
+% \def\pasp{\ref@jnl{PASP}}               % Publications of the ASP
+% \def\pasj{\ref@jnl{PASJ}}               % Publications of the ASJ
+% \def\qjras{\ref@jnl{QJRAS}}             % Quarterly Journal of the RAS
+% \def\skytel{\ref@jnl{S\&T}}             % Sky and Telescope
+% \def\solphys{\ref@jnl{Sol.~Phys.}}      % Solar Physics
+% \def\sovast{\ref@jnl{Soviet~Ast.}}      % Soviet Astronomy
+% \def\ssr{\ref@jnl{Space~Sci.~Rev.}}     % Space Science Reviews
+% \def\zap{\ref@jnl{ZAp}}                 % Zeitschrift fuer Astrophysik
+% \def\nat{\ref@jnl{Nature}}              % Nature
+% \def\iaucirc{\ref@jnl{IAU~Circ.}}       % IAU Cirulars
+% \def\aplett{\ref@jnl{Astrophys.~Lett.}} % Astrophysics Letters
+% \def\apspr{\ref@jnl{Astrophys.~Space~Phys.~Res.}}
+%                 % Astrophysics Space Physics Research
+% \def\bain{\ref@jnl{Bull.~Astron.~Inst.~Netherlands}} 
+%                 % Bulletin Astronomical Institute of the Netherlands
+% \def\fcp{\ref@jnl{Fund.~Cosmic~Phys.}}  % Fundamental Cosmic Physics
+% \def\gca{\ref@jnl{Geochim.~Cosmochim.~Acta}}   % Geochimica Cosmochimica Acta
+% \def\grl{\ref@jnl{Geophys.~Res.~Lett.}} % Geophysics Research Letters
+% \def\jcp{\ref@jnl{J.~Chem.~Phys.}}      % Journal of Chemical Physics
+% \def\jgr{\ref@jnl{J.~Geophys.~Res.}}    % Journal of Geophysics Research
+% \def\jqsrt{\ref@jnl{J.~Quant.~Spec.~Radiat.~Transf.}}
+%                 % Journal of Quantitiative Spectroscopy and Radiative Transfer
+% \def\memsai{\ref@jnl{Mem.~Soc.~Astron.~Italiana}}
+%                 % Mem. Societa Astronomica Italiana
+% \def\nphysa{\ref@jnl{Nucl.~Phys.~A}}   % Nuclear Physics A
+% \def\physrep{\ref@jnl{Phys.~Rep.}}   % Physics Reports
+% \def\physscr{\ref@jnl{Phys.~Scr}}   % Physica Scripta
+% \def\planss{\ref@jnl{Planet.~Space~Sci.}}   % Planetary Space Science
+% \def\procspie{\ref@jnl{Proc.~SPIE}}   % Proceedings of the SPIE
+% 
+% \let\astap=\aap
+% \let\apjlett=\apjl
+% \let\apjsupp=\apjs
+% \let\applopt=\ao
+
+\def\aa{\it Astron. \& Astrophys.}
+\def\aapr{\it Astron.~Astrophys.~Rev.}
+\def\mnras{\it Mon.~Not.~R.~Astron.~Soc.}
+\def\aasup{\it Astron. \& Astrophys. Suppl. Ser.}
+\def\aj{\it Astron. J.}
+\def\aph{\it Acta Phys.}
+\def\advp{\it Adv. Phys.}
+\def\ajp{\it Amer. J. Phys.}
+\def\ajm{\it Amer. J. Math.}
+\def\amsci{\it Amer. Sci.}
+\def\anofd{\it Ann. Fluid Dyn.}
+\def\am{\it Ann. Math.}
+\def\ap{\it Ann. Phys. (NY)}
+\def\adp{\it Ann. Phys. (Leipzig)}
+\def\ao{\it Appl. Opt.}
+\def\apl{\it Appl. Phys. Lett.}
+\def\app{\it Astroparticle Phys.}
+\def\apj{\it Astrophys. J.}
+\def\apjsup{\it Astrophys. J. Suppl.}
+\def\apjl{\it Astrophys. J. Lett.}
+\def\apss{\it Astrophys. Space Sci.}
+\def\araa{\it Ann. Rev. Astron. Astrophys.}
+\def\baas{\it Bull. Amer. Astron. Soc.}
+\def\baps{\it Bull. Amer. Phys. Soc.}
+\def\cmp{\it Comm. Math. Phys.}
+\def\cpam{\it Commun. Pure Appl. Math.}
+\def\cppcf{\it Comm. Plasma Phys. \& Controlled Fusion}
+\def\cpc{\it Comp. Phys. Comm.}
+\def\cqg{\it Class. Quant. Grav.}
+\def\cra{\it C. R. Acad. Sci. A}
+\def\fed{\it Fusion Eng. \& Design}
+\def\ft{\it Fusion Tech.}
+\def\grg{\it Gen. Relativ. Gravit.}
+\def\ieeens{\it IEEE Trans. Nucl. Sci.}
+\def\ieeeps{\it IEEE Trans. Plasma Sci.}
+\def\ijimw{\it Interntl. J. Infrared \& Millimeter Waves}
+\def\ip{\it Infrared Phys.}
+\def\irp{\it Infrared Phys.}
+\def\jap{\it J. Appl. Phys.}
+\def\jasa{\it J. Acoust. Soc. America}
+\def\jcp{\it J. Comp. Phys.}
+\def\jetp{\it Sov. Phys.--JETP}
+\def\jfe{\it J. Fusion Energy}
+\def\jfm{\it J. Fluid Mech.}
+\def\jmp{\it J. Math. Phys.}
+\def\jne{\it J. Nucl. Energy}
+\def\jnec{\it J. Nucl. Energy, C: Plasma Phys., Accelerators, Thermonucl. Res.}
+\def\jnm{\it J. Nucl. Mat.}
+\def\jpc{\it J. Phys. Chem.}
+\def\jpp{\it J. Plasma Phys.}
+\def\jpsj{\it J. Phys. Soc. Japan}
+\def\jsi{\it J. Sci. Instrum.}
+\def\jvst{\it J. Vac. Sci. \& Tech.}
+\def\nat{\it Nature}
+\def\nature{\it Nature}
+\def\nedf{\it Nucl. Eng. \& Design/Fusion}
+\def\nf{\it Nucl. Fusion}
+\def\nim{\it Nucl. Inst. \& Meth.}
+\def\nimpr{\it Nucl. Inst. \& Meth. in Phys. Res.}
+\def\np{\it Nucl. Phys.}
+\def\npb{\it Nucl. Phys. B}
+\def\nt/f{\it Nucl. Tech./Fusion}
+\def\npbpc{\it Nucl. Phys. B (Proc. Suppl.)}
+\def\inc{\it Nuovo Cimento}
+\def\nc{\it Nuovo Cimento}
+\def\pf{\it Phys. Fluids}
+\def\pfa{\it Phys. Fluids A: Fluid Dyn.}
+\def\pfb{\it Phys. Fluids B: Plasma Phys.}
+\def\pl{\it Phys. Lett.}
+\def\pla{\it Phys. Lett. A}
+\def\plb{\it Phys. Lett. B}
+\def\prep{\it Phys. Rep.}
+\def\pnas{\it Proc. Nat. Acad. Sci. USA}
+\def\pp{\it Phys. Plasmas}
+\def\ppcf{\it Plasma Phys. \& Controlled Fusion}
+\def\phitrsl{\it Philos. Trans. Roy. Soc. London}
+\def\prl{\it Phys. Rev. Lett.}
+\def\pr{\it Phys. Rev.}
+\def\physrev{\it Phys. Rev.}
+\def\pra{\it Phys. Rev. A}
+\def\prb{\it Phys. Rev. B}
+\def\prc{\it Phys. Rev. C}
+\def\prd{\it Phys. Rev. D}
+\def\pre{\it Phys. Rev. E}
+\def\ps{\it Phys. Scripta}
+\def\procrsl{\it Proc. Roy. Soc. London}
+\def\rmp{\it Rev. Mod. Phys.}
+\def\rsi{\it Rev. Sci. Inst.}
+\def\science{\it Science}
+\def\sciam{\it Sci. Am.}
+\def\sam{\it Stud. Appl. Math.}
+\def\sjpp{\it Sov. J. Plasma Phys.}
+\def\spd{\it Sov. Phys.--Doklady}
+\def\sptp{\it Sov. Phys.--Tech. Phys.}
+\def\spu{\it Sov. Phys.--Uspeki}
+\def\st{\it Sky and Telesc.}
+\def\aisr{\it Adv. Space Res.}
+\def\ag{\it Ann. Geophys.}
+\def\anigeo{\it Ann. Geofis.}
+\def\angl{\it Ann. Glaciol.}
+\def\andmet{\it Ann. d. Meteor.}
+\def\andgeo{\it Ann. d. Geophys.}
+\def\andphy{\it Ann. Phys.-Paris}
+\def\afmgb{\it Arch. Meteor. Geophys. Bioklimatol.}
+\def\atph{\it Atm\'osphera}
+\def\aao{\it Atmos. Ocean}
+\def\ass{\it Astrophys. Space Sci.}
+\def\atenv{\it Atmos. Environ.}
+\def\aujag{\it Aust. J. Agr. Res.}
+\def\aumet{\it Aust. Meteorol. Mag.}
+\def\blmet{\it Bound.-Lay. Meteorol.}
+\def\bams{\it Bull. Amer. Meteorol. Soc.}
+\def\cch{\it Clim. Change}
+\def\cdyn{\it Clim. Dynam.}
+\def\cbul{\it Climatol. Bull.}
+\def\cap{\it Contrib. Atmos. Phys.}
+\def\dsr{\it Deep-Sea Res.}
+\def\dhz{\it Dtsch. Hydrogr. Z.}
+\def\dao{\it Dynam. Atmos. Oceans}
+\def\eco{\it Ecology}
+\def\empl{\it Earth, Moon and Planets}
+\def\envres{\it Environ. Res.}
+\def\envst{\it Environ. Sci. Technol.}
+\def\ecms{\it Estuarine Coastal Mar. Sci.}
+\def\expa{\it Exper. Astron.}
+\def\geoint{\it Geofis. Int.}
+\def\geopub{\it Geofys. Publ.}
+\def\geogeo{\it Geol. Geofiz.}
+\def\gafd{\it Geophys. Astrophys. Fluid Dyn.}
+\def\gfd{\it Geophys. Fluid Dyn.}
+\def\geomag{\it Geophys. Mag.}
+\def\georl{\it Geophys. Res. Lett.}
+\def\grl{\it Geophys. Res. Lett.}
+\def\ga{\it Geophysica}
+\def\gs{\it Geophysics}
+\def\ieeetap{\it IEEE Trans. Antenn. Propag.}
+\def\ijawp{\it Int. J. Air Water Pollut.}
+\def\ijc{\it Int. J. Climatol.}
+\def\ijrs{\it Int. J. Remote Sens.}
+\def\jam{\it J. Appl. Meteorol.}
+\def\jaot{\it J. Atmos. Ocean. Technol.}
+\def\jatp{\it J. Atmos. Terr. Phys.}
+\def\jastp{\it J. Atmos. Solar-Terr. Phys.}
+\def\jce{\it J. Climate}
+\def\jcam{\it J. Climate Appl. Meteor.}
+\def\jcm{\it J. Climate Meteor.}
+\def\jcy{\it J. Climatol.}
+\def\jgr{\it J. Geophys. Res.}
+\def\jga{\it J. Glaciol.}
+\def\jh{\it J. Hydrol.}
+\def\jmr{\it J. Mar. Res.}
+\def\jmrj{\it J. Meteor. Res. Japan}
+\def\jm{\it J. Meteor.}
+\def\jpo{\it J. Phys. Oceanogr.}
+\def\jra{\it J. Rech. Atmos.}
+\def\jaes{\it J. Aeronaut. Sci.}
+\def\japca{\it J. Air Pollut. Control Assoc.}
+\def\jas{\it J. Atmos. Sci.}
+\def\jmts{\it J. Mar. Technol. Soc.}
+\def\jmsj{\it J. Meteorol. Soc. Japan}
+\def\josj{\it J. Oceanogr. Soc. Japan}
+\def\jwm{\it J. Wea. Mod.}
+\def\lao{\it Limnol. Oceanogr.}
+\def\mwl{\it Mar. Wea. Log}
+\def\mau{\it Mausam}
+\def\meteor{\it ``Meteor'' Forschungsergeb.}
+\def\map{\it Meteorol. Atmos. Phys.}
+\def\metmag{\it Meteor. Mag.}
+\def\metmon{\it Meteor. Monogr.}
+\def\metrun{\it Meteor. Rundsch.}
+\def\metzeit{\it Meteor. Z.}
+\def\metgid{\it Meteor. Gidrol.}
+\def\mwr{\it Mon. Weather Rev.}
+\def\nwd{\it Natl. Weather Dig.}
+\def\nzjmfr{\it New Zeal. J. Mar. Freshwater Res.}
+\def\npg{\it Nonlin. Proc. Geophys.}
+\def\om{\it Oceanogr. Meteorol.}
+\def\ocac{\it Oceanol. Acta}
+\def\oceanus{\it Oceanus}
+\def\paleoc{\it Paleoceanography}
+\def\pce{\it Phys. Chem. Earth}
+\def\pmg{\it Pap. Meteor. Geophys.}
+\def\ppom{\it Pap. Phys. Oceanogr. Meteor.}
+\def\physzeit{\it Phys. Z.}
+\def\pps{\it Planet. Space Sci.}
+\def\pss{\it Planet. Space Sci.}
+\def\pag{\it Pure Appl. Geophys.}
+\def\qjrms{\it Quart. J. Roy. Meteorol. Soc.}
+\def\quatres{\it Quat. Res.}
+\def\rsci{\it Radio Sci.}
+\def\rse{\it Remote Sens. Environ.}
+\def\rgeo{\it Rev. Geophys.}
+\def\rgsp{\it Rev. Geophys. Space Phys.}
+\def\rdgeo{\it Rev. Geofis.}
+\def\revmeta{\it Rev. Meteorol.}
+\def\sgp{\it Surveys in Geophys.}
+\def\sp{\it Solar Phys.}
+\def\ssr{\it Space Sci. Rev.}
+\def\tellus{\it Tellus}
+\def\tac{\it Theor. Appl. Climatol.}
+\def\tagu{\it Trans. Am. Geophys. Union (EOS)}
+\def\wrr{\it Water Resour. Res.}
+\def\weather{\it Weather}
+\def\wafc{\it Weather Forecast.}
+\def\ww{\it Weatherwise}
+\def\wmob{\it WMO Bull.}
+\def\zeitmet{\it Z. Meteorol.}
+\def\appopt{\it Appl. Opt.}
+\def\bell{\it Bell Syst. Tech. J.}
+\def\ell{\it Electron. Lett.}
+\def\jasp{\it J. Appl. Spectr.}
+\def\jqe{\it IEEE J. Quantum Electron.}
+\def\jlwt{\it J. Lightwave Technol.}
+\def\jmo{\it J. Mod. Opt.}
+\def\josa{\it J. Opt. Soc. America}
+\def\josaa{\it J. Opt. Soc. Amer.~A}
+\def\josab{\it J. Opt. Soc. Amer.~B}
+\def\jdp{\it J. Phys. (Paris)}
+\def\oc{\it Opt. Commun.}
+\def\ol{\it Opt. Lett.}
+\def\phtl{\it IEEE Photon. Technol. Lett.}
+\def\pspie{\it Proc. Soc. Photo-Opt. Instrum. Eng.}
+\def\sse{\it Solid-State Electron.}
+\def\sjot{\it Sov. J. Opt. Technol.}
+\def\sjqe{\it Sov. J. Quantum Electron.}
+\def\sleb{\it Sov. Phys.--Leb. Inst. Rep.}
+\def\stph{\it Sov. Phys.--Techn. Phys.}
+\def\stphl{\it Sov. Techn. Phys. Lett.}
+\def\vr{\it Vision Res.}
+\def\zph{\it Z. f. Physik}
+\def\zphb{\it Z. f. Physik~B}
+\def\zphd{\it Z. f. Physik~D}
+\def\CLEO{\it CLEO}
+\def\ASSL{\it Adv. Sol.-State Lasers}
+\def\OSA{\it OSA}
+\def\acmcs{\it ACM Comput. Surv.}
+\def\acta{\it Acta Inf.}
+\def\cacm{\it Commun. ACM}
+\def\ibmjrd{\it IBM J. Res. Dev.}
+\def\ibmsj{\it IBM Syst.~J.}
+\def\ieeese{\it IEEE Trans. Software Eng.}
+\def\ieeetc{\it IEEE Trans. Comput.}
+\def\ieeetcad{\it IEEE Trans. Comput. Aid. Des.}
+\def\ipl{\it Inf. Process. Lett.}
+\def\jacm{\it J.~ACM}
+\def\jcss{\it J.~Comput. Syst. Sci.}
+\def\scp{\it Sci. Comput. Program.}
+\def\sicomp{\it SIAM J. Comput.}
+\def\tocs{\it ACM Trans. Comput. Syst.}
+\def\tods{\it ACM Trans. Database Syst.}
+\def\tog{\it ACM Trans. Graphic.}
+\def\toms{\it ACM Trans. Math. Software}
+\def\toois{\it ACM Trans. Office Inf. Syst.}
+\def\toplas{\it ACM Trans. Progr. Lang. Syst.}
+\def\tcs{\it Theor. Comput. Sci.}
+
+\let\aap=\aa
+\let\apjlett=\apjl
+\let\apjs=\apjsup
+\let\applopt=\ao

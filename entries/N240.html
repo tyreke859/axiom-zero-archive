@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N240: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N240</p>
+<nav><a href="../index.html">Index</a> · <a href="E176.html">&larr; Previous (E176)</a> · <a href="N241.html">Next (N241) &rarr;</a> · <a href="N240.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>1. Survivor Follow-Up (F1) — H45.30b (T45 × T36 × T38): All Three Landmark FAST Repeaters (<code>N = 4,591</code> bursts) vs ComCat Earthquakes &amp; GOES Solar Flares (ESTABLISHED)</h4>
+<p>Using exact primary tables for all three FAST repeating FRBs (<code>f1_h45_30b_frb_all3.py</code>, <code>verify_and_checks.py</code>; 0 rows dropped):
+- <strong>FAST FRB 20121102A</strong> (Li et al. 2021, <em>Nature</em> 598, 267–271; <code>N = 1,652</code> bursts, 41 sessions):
+  - Unmarked 3-point motifs: <code>min_sep = 0.0 s</code> (<code>n3 = 1,536</code>, <code>dmarg = -0.1285, dord = -0.0094</code>, <strong><code>χ² = 1.68, z_m = +0.69</code></strong>); <code>0.1 s</code> (<code>χ² = 0.52, z_m = +0.45</code>); <code>1.0 s</code> (<code>dmarg = +0.0059, dord = +0.0089</code>, <strong><code>χ² = 1.73, z_m = +0.97</code></strong>).
+  - Energy cuts (<code>ms = 1.0 s</code>): <code>E &gt;= Q50</code> <code>χ² = 2.99 (z_m = -1.29)</code>; <code>E &gt;= Q75</code> <code>χ² = 1.73 (z_m = -1.11)</code>. <code>L-RES</code> thinning (50 reps): <code>p = 0.50</code> <code>mean χ² = 3.30 (z_m = -0.18)</code>; <code>p = 0.25</code> <code>2.87 (-0.02)</code>.
+  - Bimodal timescale splits (<code>&lt;1 s, &gt;=1 s, &lt;10 s, &gt;=10 s, &lt;30 s, &gt;=30 s</code>): all reversible (<code>χ² = 0.60–4.29</code>, <code>|z_m| &lt;= 1.62</code>).
+  - Marked energy asymmetry: <code>M1 (dt_after &lt; dt_before)</code> around top-20%/top-10% bursts: <code>z = -0.56 / +0.79</code> (<code>ms=0</code>), <code>+0.53 / +1.26</code> (<code>ms=1s</code>). <code>M2 (E_{i+1} &lt; E_i)</code> at <code>dt &lt; 10 s</code>: <code>+1.98</code> (<code>ms=0</code>, sub-burst envelope) collapsing to <code>-0.55</code> (<code>ms=1s</code>).
+- <strong>FAST FRB 20220912A</strong> (Zhang et al. 2023, <em>ApJ</em> 955, 142; VizieR <code>J/ApJ/955/142/table1</code>; <code>N = 1,076</code> bursts, 17 sessions):
+  - Unmarked 3-point motifs: <code>0.0 s</code> (<code>n3 = 1,024</code>, <code>dmarg = -0.0855, dord = +0.0178</code>, <strong><code>χ² = 1.26, z_m = +0.37</code></strong>); <code>0.1 s</code> (<code>χ² = 0.23, z_m = -0.11</code>); <code>1.0 s</code> (<code>dmarg = +0.0319, dord = +0.0076</code>, <strong><code>χ² = 0.85, z_m = -0.54</code></strong>).
+  - Energy cuts: <code>Q50</code> <code>χ² = 2.97</code>; <code>Q75</code> <code>1.05</code>. <code>L-RES</code>: <code>p = 0.50</code> <code>mean χ² = 2.52</code>; <code>p = 0.25</code> <code>2.13</code>. All timescale splits reversible (<code>χ² = 0.57–4.45</code>, <code>|z_m| &lt;= 1.41</code>).
+  - Marked energy asymmetry: <code>M1</code> top-20%/top-10% <code>z = -0.28 / +0.10</code> (<code>ms=0</code>), <code>-0.14 / +0.57</code> (<code>ms=1s</code>); <code>M2 (dt &lt; 10 s)</code> <code>-0.14</code> (<code>ms=0</code>), <code>-0.17</code> (<code>ms=1s</code>).
+- <strong>FAST FRB 20201124A</strong> (Xu et al. 2022, <em>Nature</em> 609, 685; <code>N = 1,863</code> bursts, 99 sessions):
+  - Unmarked 3-point motifs: <code>0.0 s</code> <code>χ² = 3.98 (z_m = +1.05)</code>; <code>1.0 s</code> <code>χ² = 6.16 (z_m = +1.64)</code>; <code>L-RES</code> <code>2.35–2.51</code>; all timescale splits <code>χ² = 1.07–3.67</code>.
+  - Marked energy asymmetry: <code>M1</code> top-20%/top-10% <code>z = -0.05 / +0.76</code> (<code>ms=0</code>), <code>+0.11 / -0.07</code> (<code>ms=1s</code>); <code>M2 (dt &lt; 10 s)</code> <code>-2.25</code> (<code>ms=0</code>), <code>-1.63</code> (<code>ms=1s</code>).
+- <strong>Pooled 3-Repeater Meta-Test (<code>N = 4,591</code> bursts):</strong>
+  - <code>ms = 0.0 s</code> (<code>n3 = 4,135</code>): <strong><code>χ² = 6.49, z_m = +1.25</code></strong> | <code>M1(top 20%): z = -0.51 (n=867)</code> | <code>M1(top 10%): z = +1.00 (n=441)</code> | <code>M2(dt&lt;10s): z = +0.06 (n=1,242)</code>.
+  - <code>ms = 0.1 s</code> (<code>n3 = 3,553</code>): <strong><code>χ² = 3.01, z_m = +1.22</code></strong> | <code>M1(top 20%/10%): +0.62 / +1.51</code> | <code>M2: -0.39</code>.
+  - <code>ms = 1.0 s</code> (<code>n3 = 3,417</code>): <strong><code>χ² = 3.55, z_m = +1.35</code></strong> | <code>M1(top 20%/10%): +0.31 / +0.99</code> | <code>M2: -1.14</code>.
+- <strong>Positive Control — ComCat Global <code>M &gt;= 4.5</code> Earthquakes (<code>N = 181,682</code>):</strong>
+  - Even under global superposition (where <code>L-SUPER</code> suppresses unmarked <code>χ²</code> to <code>1.40</code>, though <code>E &gt;= Q75</code> still hits <code>χ² = 12.69, z_m = +3.21</code>), <strong>marked mainshock→aftershock asymmetry explodes</strong>: <code>M1</code> top-20% <strong><code>z = +5.10</code></strong> (<code>n = 46,521</code>, <code>med_log10 = -0.023</code>), top-10% <strong><code>z = +7.71</code></strong> (<code>n = 21,007</code>, <code>med_log10 = -0.052</code>); <code>M2 (dt &lt; 1 h)</code> <strong><code>z = +6.43</code></strong> (<code>n = 92,247</code>).
+- <strong>Comparison Control — GOES XRS Solar Flares (<code>1996–2016, N = 36,531</code>) &amp; Obscuration Catch:</strong>
+  - Raw full-disk marked <code>M1</code> gave a huge <em>negative</em> asymmetry: top-20% <code>z = -9.50</code>, top-10% <code>z = -11.16</code>, <code>M2 (dt &lt; 6 h) z = -4.51</code>.
+  - <strong>Confound check (<code>verify_and_checks.py</code> §1):</strong> Requiring both adjacent gaps <code>&gt; T_min</code> collapses the full-disk <code>M1</code> signal monotonically: All flares <code>dt&gt;0h: -9.50 -&gt; dt&gt;1h: -4.59 -&gt; dt&gt;2h: -2.46 -&gt; dt&gt;6h: +0.53</code>; <code>&gt;=C1.0</code>: <code>-8.77 -&gt; -4.54 -&gt; -2.31 -&gt; +0.37</code>; <code>&gt;=C5.0</code>: <code>-3.12 -&gt; -1.94 -&gt; -1.76 -&gt; -0.91</code>. Thus the <code>-9.5σ / -11.2σ</code> signal is primarily <strong>GOES soft X-ray decay-tail obscuration</strong> (elevated post-flare background masking small flares for ~1–2 h). Notably, <code>&gt;= M1.0</code> retains a mild negative residual (<code>dt&gt;0h: -3.12, dt&gt;6h: -2.82, n=244</code>).</p>
+<h4>2. Bold Long Shot 1 (LS-1) — H45.31 (T08 × T45): 20-AA <code>Δr_ord</code> Markov-1 Null Falsified &amp; Cracked by Short-Gap Persistence</h4>
+<p>On unfiltered <em>E. coli</em> (<code>4,112</code>), <em>B. subtilis</em> (<code>4,022</code>), and <em>M. jannaschii</em> (<code>1,766</code>) proteomes (<code>ls1_h45_31_aa20_markov.py</code>, <code>verify_and_checks.py</code> §4):
+- <strong>H45.31a (Markov-1 dipeptide null) DECISIVELY FALSIFIED:</strong> Synthetic proteomes matching each organism's exact <code>20 × 20</code> dipeptide transition matrix and protein-length distribution correlate <em>negatively</em> with observed 20-AA <code>Δr_ord</code>: <em>E. coli</em> <strong><code>r = -0.435</code></strong>, <em>B. subtilis</em> <strong><code>r = -0.197</code></strong>, <em>M. jannaschii</em> <strong><code>r = -0.286</code></strong> (per-protein i.i.d. shuffle: <code>r = +0.030, -0.245, +0.234</code>).
+- <strong>Additive gap-pair decomposition of <code>Δr_ord</code></strong> into <code>SS (g_i&lt;=5, g_{i+1}&lt;=5)</code>, <code>SL (mixed)</code>, and <code>LL (both &gt;5)</code>:
+  - <code>SS</code> variance share: <strong><code>+62.5%</code></strong> (<em>E. coli</em>, <code>r = +0.921</code>), <strong><code>+71.1%</code></strong> (<em>B. subtilis</em>, <code>r = +0.820</code>), <strong><code>+62.4%</code></strong> (<em>M. jannaschii</em>, <code>r = +0.784</code>).
+  - <code>LL</code> variance share: <strong><code>+58.0%</code></strong> (<code>r = +0.914</code>), <strong><code>+54.1%</code></strong> (<code>r = +0.854</code>), <strong><code>+57.7%</code></strong> (<code>r = +0.869</code>).
+  - <code>SL</code> variance share: <strong><code>-20.4%</code></strong>, <strong><code>-25.2%</code></strong>, <strong><code>-20.1%</code></strong> (<code>r = -0.761, -0.699, -0.544</code>).
+- <strong>Single-parameter sequence predictor:</strong> Excess adjacent short-gap persistence <code>excess_adjacent_SS&lt;=5</code> (observed minus exact within-protein hypergeometric expectation of consecutive <code>g &lt;= 5</code> pairs) alone explains <strong><code>R² = 0.788</code> (<em>E. coli</em>, <code>r = +0.888</code>), <code>R² = 0.709</code> (<em>B. subtilis</em>, <code>r = +0.842</code>), and <code>R² = 0.658</code> (<em>M. jannaschii</em>, <code>r = +0.811</code>)</strong> — far outperforming E175's failed 2-feature Fano30+dyad model (<code>R² = 0.32–0.52</code>). Exact equal-gap excess (<code>g_i == g_{i+1}</code>) also correlates strongly (<code>r = +0.889, +0.634, +0.605</code>).</p>
+<h4>3. Bold Long Shot 2 (LS-2) — H45.32 (T45 × T36 × T38): GFZ 3-Hourly Geomagnetic Storms (<code>ap</code>, 1932–2026) — SURVIVOR</h4>
+<p>On 95 years of primary GFZ Niemegk 3-hourly <code>ap</code> (<code>N = 277,552</code> intervals; <code>ls2_h45_32_gfz_ap.py</code>, <code>verify_and_checks.py</code> §2):
+- <strong>P1 (Raw intra-storm exceedances) PASSED:</strong>
+  - <code>ap &gt;= 48 nT</code> (<code>N = 13,458</code>): <strong><code>χ² = 34.79, z_m = +5.03, s_inc = +0.0281</code></strong> | <code>M1 z = +3.36</code> | <code>M2(3h decay) z = +3.90</code>.
+  - <code>ap &gt;= 80 nT</code> (<code>N = 4,639</code>): <strong><code>χ² = 12.54, z_m = +2.96</code></strong> | <code>M1 z = +2.76</code> | <code>M2(3h decay) z = +3.35</code>.
+  - <code>ap &gt;= 111 nT</code> (<code>N = 2,297</code>): <code>χ² = 7.88, z_m = +2.27</code> | <code>M1 z = +3.12</code> | <code>M2 z = +1.49</code>.
+  - <strong>Split-half out-of-sample replication (<code>ap &gt;= 48</code>):</strong> <code>1932–1978</code> (<code>N = 7,783</code>): <strong><code>χ² = 26.27, z_m = +4.56 | M1 +2.15 | M2 +2.77</code></strong>; <code>1979–2026</code> (<code>N = 5,675</code>): <strong><code>χ² = 10.62, z_m = +2.44 | M1 +2.67 | M2 +2.75</code></strong>.
+- <strong>P2 (Declustered distinct storm peaks, sep <code>&gt;= 24 h</code> or <code>&gt;= 72 h</code>) PASSED:</strong>
+  - <code>ap &gt;= 48</code> (<code>&gt;= 24 h / &gt;= 72 h</code>): <strong><code>χ² = 1.57 / 1.05</code></strong> (<code>z_m = -1.08 / +0.82</code>, <code>M1 = +1.12 / +0.32</code>).
+  - <code>ap &gt;= 80</code> (<code>&gt;= 24 h / &gt;= 72 h</code>): <code>χ² = 5.51 / 2.99</code> (<code>z_m = +1.99 / +0.91</code>, <code>M1 = -0.46 / -1.11</code>).
+  - <code>ap &gt;= 111</code> (<code>&gt;= 24 h / &gt;= 72 h</code>): <code>χ² = 2.02 / 0.41</code> (<code>z_m = +0.48 / -0.19</code>, <code>M1 = -1.54 / -0.52</code>).</p>
+<h4>4. Bold Long Shot 3 (LS-3) — H45.33 (T45 × Econophysics): Financial Market Crashes &amp; Volatility (<code>NASDAQCOM</code> 1971–2026, <code>VIXCLS</code> 1990–2026)</h4>
+<p>On primary FRED daily series (<code>ls3_h45_33_markets.py</code>):
+- <strong>P1 (Unmarked 3-point waiting-time reversibility):</strong> All 14 thresholds across <code>NASDAQCOM</code> (<code>N = 14,090</code> trading days: <code>|r|</code> top 5%/2%/1%, Crash bottom 5%/2%/1%, Rally top 5%/2%) and <code>VIXCLS</code> (<code>N = 9,345</code> days: <code>VIX &gt;= 25/30/35/40</code>, <code>dVIX &gt;= +3/+5</code>) are <strong>strictly time-reversible</strong> (<strong><code>χ² = 0.46–5.33</code></strong>, all <code>|z_m| &lt;= 1.94</code>), despite extreme Q2 clustering (<code>dord = +0.055</code> to <code>+0.122</code> on <code>NASDAQCOM</code>).
+- <strong>P2 (Marked vs Continuous Amplitude Decoupling):</strong>
+  - <code>NASDAQCOM</code> daily crashes (<code>bottom 5%/2%/1%</code>) show <strong>no</strong> Omori marked arrow (<code>M1 z = -1.91, -1.13, -1.22</code>; <code>M2 z = +0.61, +0.09, +0.50</code>). <em>(Post-hoc note: Rally top 2% shows <code>M1 z = +3.05, N=282</code>, unverified out-of-sample.)</em>
+  - Conversely, <strong>continuous daily <code>VIXCLS</code></strong> exhibits a strong <strong>fast-spike / slow-decay sawtooth arrow</strong>: <code>4,949</code> down-days vs <code>4,345</code> up-days (<strong><code>z_down = +6.27</code></strong>), big jumps <code>|dVIX| &gt;= 3</code> are <code>+297</code> up vs <code>-209</code> down (<strong><code>z_up = +3.91</code></strong>), and <code>M2 (VIX_{t+1} &lt; VIX_t | dt &lt;= 5 d)</code> on <code>VIX &gt;= 25</code> is <strong><code>z = +3.35</code></strong>.</p>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E176.html">&larr; Previous (E176)</a> · <a href="N241.html">Next (N241) &rarr;</a> · <a href="N240.md">Raw markdown</a></nav>
+</body>
+</html>
