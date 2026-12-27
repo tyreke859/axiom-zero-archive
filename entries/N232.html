@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N232: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N232</p>
+<nav><a href="../index.html">Index</a> · <a href="E175.html">&larr; Previous (E175)</a> · <a href="N233.html">Next (N233) &rarr;</a> · <a href="N232.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>1. Survivor Follow-Up (F1) — H45.27b (T04 × T44 × T45): Collatz <code>3n+1</code> Out-of-Sample <code>[10^6, 10^7]</code> &amp; <code>3n-1</code> Mirror-Image Sign-Reversal (ESTABLISHED)</h4>
+<p>Computing exact total stopping times <code>T_+(n)</code> (to <code>1</code>), <code>T_-(n)</code> (to attracting cycle set <code>{1, 5, 17}</code>), and cycle-free first-drop times <code>σ_±(n)</code> for all <code>n &lt;= 10^7</code> (<code>f1_h45_27b_collatz.c</code>, 0 max-iter hits, <code>T_+(27)=111</code>):
+- <strong>Out-of-sample <code>3n+1</code> on <code>[10^6, 10^7]</code> (9,000,000 new integers):</strong>
+  - Detrended full <code>n</code> top 2% (<code>N=180,000</code>): Q2 <code>(-0.0624, +0.0466)</code>, <strong><code>χ² = 250.49, z_m = +12.26, z_t = +10.00, s_inc = +0.0065</code></strong> (<code>p &lt; 10^{-50}</code>).
+  - Detrended odd-only Syracuse top 2% (<code>N=90,000</code>): Q2 <code>(-0.1086, +0.0773)</code>, <strong><code>χ² = 78.21, z_m = +8.67, s_inc = +0.0179</code></strong>.
+  - Top 0.5% <code>[10^6, 10^7]</code>: full <code>χ² = 57.28, z_m = +5.57</code>; odd <code>χ² = 9.94, z_m = +2.93</code>.
+  - <strong>Flat-density block-quantile control</strong> (exact top 2% inside each of 90 blocks of width <code>10^5</code>, eliminating variance-growth density drift): full <strong><code>χ² = 371.42, z_m = +15.15, z_t = +11.88, s_inc = +0.0076</code></strong>; odd <strong><code>χ² = 122.24, z_m = +10.47, s_inc = +0.0187</code></strong>.
+- <strong>Decisive Sign-Reversal Test (<code>3n-1</code>) — EXACT MIRROR INVERSION:</strong>
+  - <code>[10^4, 10^6]</code> top 2%: full <strong><code>χ² = 29.17, z_m = -4.13, z_t = -3.44, s_inc = -0.0048</code></strong>; odd <strong><code>χ² = 13.95, z_m = -3.58, s_inc = -0.0224</code></strong>.
+  - <code>[10^6, 10^7]</code> top 2%: full <strong><code>χ² = 367.85, z_m = -14.99, z_t = -11.96, s_inc = -0.0100</code></strong>; odd <strong><code>χ² = 156.10, z_m = -12.13, s_inc = -0.0253</code></strong>.
+  - <code>[10^6, 10^7]</code> top 0.5%: full <strong><code>χ² = 189.57, z_m = -12.18</code></strong>; odd <strong><code>χ² = 112.18, z_m = -10.03, s_inc = -0.0414</code></strong>.
+  - Flat-density block-quantile <code>[10^6, 10^7]</code>: full <strong><code>χ² = 407.04, z_m = -16.18, z_t = -12.05, s_inc = -0.0101</code></strong>; odd <strong><code>χ² = 145.41, z_m = -11.80, s_inc = -0.0224</code></strong>.
+- <strong>Exact algebraic &amp; cluster-geometry mechanism (<code>f1_h45_27b_collatz.py</code>, <code>f1_h45_27b_verify.py</code>, <code>verify_cycle137.py</code>):</strong>
+  - Exact coalescence ties verified on <code>k=1..999,999</code>: <code>T_+(8k+4) == T_+(8k+5)</code> for <code>999,999/999,999</code> (100%); <code>T_-(8k+3) == T_-(8k+4)</code> for <code>999,997/999,999</code> (exact for all <code>k &gt;= 3</code>; <code>k=1,2</code> hit the <code>5</code>-cycle early).
+  - Gap-transition asymmetries invert sign term-by-term between <code>3n+1</code> and <code>3n-1</code> on <code>[10^6, 10^7]</code> full top 2%: <code>g=3</code> (<code>z = -23.95</code> vs <code>+22.15</code>), <code>g=4</code> (<code>+13.44</code> vs <code>-11.92</code>), <code>g=5</code> (<code>-10.25</code> vs <code>+8.78</code>), <code>g=8</code> (<code>+12.42</code> vs <code>-12.89</code>).
+  - Within-cluster center-of-mass (<code>odd [10^6, 10^7]</code>, clusters separated by <code>gap &gt; 20</code>, size <code>&gt;=4</code>):
+    - <code>3n+1</code> (<code>5,790</code> clusters): <strong>left-dense</strong> (<code>mean(CoM - 0.5) = -0.0144</code>, <code>3,180</code> left-dense vs <code>2,373</code> right-dense, <strong><code>z = +10.83</code></strong>).
+    - <code>3n-1</code> (<code>5,788</code> clusters): <strong>right-dense</strong> (<code>mean(CoM - 0.5) = +0.0184</code>, <code>2,320</code> left-dense vs <code>3,228</code> right-dense, <strong><code>z = -12.19</code></strong>).
+  - <code>L-RES</code> thinning on odd <code>[10^6, 10^7]</code> decays monotonically from <code>p=1.0</code> (<code>χ²=78.21 / 156.10</code>) to <code>p=0.5</code> (<code>36.38 / 58.13</code>) to <code>p=0.25</code> (<code>8.15 / 22.62</code>).
+  - <strong>Cycle-free first-drop control <code>σ(n)</code>:</strong> lands in <strong>Q4 <code>(+0.052, -0.004)</code></strong> rather than Q2, with weak/inconsistent arrow (<code>3n+1</code> <code>[10^6, 10^7]</code> odd <code>z_m = +3.13</code>; <code>3n-1</code> <code>z_m = -0.54</code>).</p>
+<h4>2. Survivor Follow-Up (F2) — H45.28b (T36 × T38 × T45): GOES XRS Within-AR Limb-Foreshortening &amp; East–West Control (PARTIAL CONFOUND CAUGHT)</h4>
+<p>Parsing heliographic longitudes from NOAA GOES XRS 1996–2016 (<code>36,541</code> flares, <code>19,592</code> with AR across <code>2,282</code> ARs, <code>15,530</code> with heliographic longitude; <code>f2_h45_28b_goes_lon.py</code>):
+- <strong>Central meridian (<code>|lon| &lt;= 45°</code>, symmetric foreshortening):</strong>
+  - <code>&gt;=A</code> (<code>649</code> ARs, <code>n_3 = 5,551</code>): <code>χ² = 6.60, z_m = +1.98, s_inc = +0.0114</code>, <code>med_g 3.68h -&gt; 4.40h</code> (<code>|lon| &lt;= 35°</code>: <code>χ² = 3.54, z_m = +1.58, med_g 3.58h -&gt; 4.28h</code>).
+  - <code>&gt;=C1.0</code> (<code>505</code> ARs, <code>n_3 = 4,008</code>): <code>χ² = 7.51, z_m = +1.88, s_inc = +0.0126</code>, <code>med_g 3.88h -&gt; 4.97h</code>.
+  - Scale split inside <code>|lon| &lt;= 45°</code>: <code>&gt;=24h</code> triplet sum (<code>n_3 = 1,898</code>) gives <strong><code>χ² = 9.04, z_m = +1.73, s_inc = +0.0313</code></strong> vs <code>&lt;6h</code> (<code>n_3 = 1,083</code>) <strong><code>χ² = 1.20, z_m = -0.53</code></strong>.
+- <strong>East vs West hemisphere split (revealing the rotational visibility confound):</strong>
+  - <strong>East hemisphere <code>[-60°, 0°]</code></strong> (improving visibility): <code>&gt;=A</code> <code>χ² = 0.95, z_m = +0.46, s_inc = +0.0048</code>; <code>&gt;=C1.0</code> <code>χ² = 0.93, z_m = -0.14, s_inc = +0.0004</code>; <code>&gt;=24h</code> sum <code>z_m = -1.39, s_inc = -0.0042</code>.
+  - <strong>West hemisphere <code>[0°, +60°]</code></strong> (worsening visibility): <code>&gt;=A</code> <code>χ² = 4.27, z_m = +1.78, s_inc = +0.0219</code>; <code>&gt;=C1.0</code> <strong><code>χ² = 8.75, z_m = +2.65, s_inc = +0.0355</code></strong>; <code>&gt;=24h</code> sum <code>z_m = +1.98, s_inc = +0.0476</code>.</p>
+<h4>3. Survivor Follow-Up (F3) — H45.26b (T08 × T45): 20-AA <code>Δr_ord</code> Two-Mechanism Hypothesis FALSIFIED</h4>
+<p>Testing <code>Fano30</code> (30-aa intra-protein window Fano factor) + <code>DyadEx</code> (isolated <code>gap &lt;= 5</code> dyad excess flanked by <code>gap &gt; 10</code>) across <em>E. coli</em> (<code>4,112</code> proteins), <em>B. subtilis</em> (<code>4,022</code>), and <em>M. jannaschii</em> (<code>1,766</code>) (<code>f3_h45_26b_aa20_mech.py</code>):
+- <strong>P1 FALSIFIED (<code>R² &gt; 0.65</code> failed in all 3):</strong> <code>R² = 0.378</code> (<em>E. coli</em>: <code>r(Fano30)=+0.020, r(DyadEx)=-0.519</code>), <code>0.523</code> (<em>B. subtilis</em>: <code>+0.233, -0.409</code>), <code>0.322</code> (<em>M. jannaschii</em>: <code>+0.385, -0.176</code>).
+- <strong>P2 FALSIFIED (<code>&gt;60%</code> Cysteine reduction failed in 2/3):</strong> Collapsing <code>C</code> pairs with <code>gap &lt;= 5</code> reduced <code>|Δr_ord(C)|</code> by <code>68.3%</code> in <em>B. subtilis</em> (<code>-0.00224 -&gt; +0.00071</code>), only <code>12.5%</code> in <em>E. coli</em> (<code>-0.00918 -&gt; -0.00803</code>), and <strong>increased</strong> negativity by <code>69.4%</code> in <em>M. jannaschii</em> (<code>-0.00713 -&gt; -0.01208</code>).
+- <strong>Sharp counter-pattern:</strong> <code>G</code> has sub-Poisson <code>Fano30 = 0.956–0.998</code> yet the highest <code>Δr_ord</code> (<code>+0.0073..+0.0091</code>), whereas <code>C</code> has the highest <code>Fano30 = 1.110–1.275</code> yet the lowest <code>Δr_ord</code>.</p>
+<h4>4. Bold Long Shot 1 (LS-1) — H45.29 (T04 × T45): Multiplicative Number Theory Controls — Divisor Function <code>d(n)</code> &amp; Mertens <code>M(n)</code></h4>
+<p>Using <code>ls1_h45_29_arith.c</code>, <code>ls1_h45_29_arith.py</code>, <code>extra_checks.py</code> (<code>M(10^7) = 1,037</code>, <code>12,546</code> zeros of <code>M(n)</code>, <code>d(720)=30</code>):
+- <strong>Divisor function <code>d(n)</code> top-2% exceedances on <code>[10^4, 10^6]</code>:</strong>
+  - Detrended full <code>n</code> (<code>N=19,800</code>): <strong><code>(+0.1197, +0.0018)</code></strong>, strictly reversible <strong><code>χ² = 2.23, z_m = -1.07, s_inc = -0.0030</code></strong> (top 0.5%: <code>χ² = 7.03, z_m = -1.83</code>).
+  - Detrended odd <code>m</code> (<code>N=9,900</code>): <strong><code>(+0.0927, -0.0065)</code></strong>, strictly reversible <strong><code>χ² = 1.15, z_m = +0.84, s_inc = +0.0070</code></strong>.
+- <strong>Mertens <code>M(n) == 0</code> zero-crossings on <code>[1, 10^7]</code> (<code>N = 12,546</code>):</strong>
+  - Raw <code>M(n) == 0</code>: <strong><code>(+0.0244, -0.0389)</code></strong> (Q4!), strictly reversible <code>χ² = 0.18, z_m = -0.19</code> — contrasting with a 1D symmetric random walk (<code>+0.0672, +0.0027, χ² = 0.19</code>).
+  - <strong>Excursion mechanism confirmed (<code>extra_checks.py</code>):</strong> Removing <code>gap == 1</code> flat stalls caused by non-squarefree <code>μ(n) = 0</code> integers collapses <code>Δr_ord</code> from <code>-0.0388</code> to <strong><code>+0.0030</code></strong> (<code>n = 8,765</code>, <code>χ² = 4.54, z_m = -1.25</code>), matching the 1D random walk (<code>+0.0027</code>).</p>
+<h4>5. Bold Long Shot 2 (LS-2) — H45.30 (Astrophysics × T45): Repeating Fast Radio Bursts in 2+1D — Magnetar Crustquakes (Omori) vs Solar-Flare Piecewise-Poisson</h4>
+<p>Using two independent primary repeating-FRB catalogs across two telescopes (<code>ls2_h45_30_frb.py</code>, <code>extra_checks.py</code>, <code>verify_cycle137.py</code>):
+- <strong>FAST FRB 20201124A (Xu et al. 2022 <em>Nature</em>, <code>N = 1,863</code> bursts, 89 continuous sessions with <code>gap &gt; 30 min</code> split):</strong>
+  - Within-session raw (<code>min_sep = 0s, n_3 = 1,575</code>): <strong>Q2 <code>(-0.0698, +0.0098)</code></strong>, strictly time-reversible <strong><code>χ² = 3.98, z_m = +1.05, s_inc = +0.0168</code></strong>.
+  - Distinct bursts (<code>min_sep = 0.1s / 1.0s</code>, removing multi-component sub-bursts): <code>(-0.0177, +0.0129)</code> / <code>(-0.0019, +0.0136)</code>, <strong><code>χ² = 4.91 / 6.16, z_m = +1.62 / +1.64, s_inc = +0.0250 / +0.0262</code></strong>.
+  - <strong>Bright-burst controls (<code>min_sep = 1.0s</code>):</strong> <code>SNR &gt;= 15</code> (<code>N = 1,542, n_3 = 1,123</code>): <strong><code>χ² = 1.22, z_m = -0.42, s_inc = -0.0166</code></strong>; <code>SNR &gt;= 30</code> (<code>N = 1,103, n_3 = 750</code>): <strong><code>χ² = 1.07, z_m = -0.69, s_inc = -0.0231</code></strong>.
+  - <strong><code>L-RES</code> blind thinning (<code>sep &gt;= 1s</code>, 50 reps):</strong> <code>p = 0.50</code> <strong><code>mean χ² = 3.26</code></strong> (<code>z_m = +0.40</code>); <code>p = 0.25</code> <strong><code>2.00</code></strong> (<code>+0.12</code>); <code>p = 0.10</code> <strong><code>2.63</code></strong> (<code>+0.41</code>).
+  - <strong>Independent check on authors' published <code>WaitingTime.txt</code> (<code>n = 1,745</code>):</strong> raw Q2 <code>(-0.0802, +0.0253), χ² = 4.05, z_m = +1.04</code>; <code>&gt;= 1s</code> (<code>n = 1,568</code>): <code>(-0.0135, +0.0296), χ² = 6.00, z_m = +1.49</code>.
+- <strong>Arecibo FRB 121102 (Aggarwal et al. 2021 <em>ApJ</em>, <code>N = 144</code> sub-bursts, 2 sessions, small-N):</strong>
+  - Raw (<code>n_3 = 138</code>): <code>(-0.0764, -0.0025), χ² = 1.69, z_m = +0.93</code>; <code>sep &gt;= 1s</code> (<code>n_3 = 117</code>): <code>(+0.0372, -0.0027), χ² = 4.85, z_m = +1.98</code>; <code>L-RES p = 0.50 / 0.25</code>: <code>mean χ² = 4.56 / 2.28</code>.</p>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E175.html">&larr; Previous (E175)</a> · <a href="N233.html">Next (N233) &rarr;</a> · <a href="N232.md">Raw markdown</a></nav>
+</body>
+</html>

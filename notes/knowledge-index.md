@@ -2115,7 +2115,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PAIRWISE PROLINE LOCALITY & CYS-RICH METAL-BINDING CP (T08×T45); SUPERPOSITION-ERASURE SCALING LAW L-SUPER (T38×T41×T28×T13×T45); NON-SEASONAL TC 3-GAP BURST-RELAXATION ARROW H45.13 (T35×T45); RARE-SYMBOL INTER-ARRIVAL REPULSION-VS-CLUSTERING LAW L-ARRIVAL / H45.14 (T08×T10×T13×T45)
 - **Methods / data on box:** notes/cycle131/: prereg.md, ls1_proline_mechanism.py, ls2_superposition_law.py, ls3_symbol_interarrival.py, diag_tc_bach.py, verify_checks.py, entry.md, update_archive.py
 - **Open / unexplained:** H45.13 full follow-up (MJO 30–60d envelope null & usa 19.46 vs any 5.95 gap); H45.14 full follow-up (g>=2 PP-exclusion check & human collagen/zinc-finger repeat masking); PE>EP (+0.604) mechanism in H45.11b.
-- **Related:** E168, E167, E166, E163, E161, E170, E171, E172, E174
+- **Related:** E168, E167, E166, E163, E161, E170, E171, E172, E174, E175
 ### E170 (2026-12-25) — Cycle 132: IBTrACS Cross-Basin 34-kt Coupling (H45.13b), 3-Domain Proteome Micro-Clustering vs α-Helix Periodicity (H45.14b), Bach Interior Tonal Cadence Arrow vs Reversible Prose (H45.15b), and Inverse L-SUPER in Primes mod q & 26-Yr ComCat Spatial Scaling (H45.16)
 - **Threads:** T45 (L-SUPER, L-ARRIVAL, **H45.13b**, **H45.14b**, **H45.15b**, **H45.16**), T35, T08, T10, T13, T38
 - **Core findings:**
@@ -2148,7 +2148,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** GUTENBERG–RICHTER p*(M)*N(M) INVARIANCE UNDER L-RES (H45.19); 2D (Δr_marg, Δr_ord) POINT-PROCESS PHASE PLANE & 1D CANCELLATION (H45.20); AUSTRAL-SUMMER MJO WIND LOCK VS PRESSURE NULL (H45.13d)
 - **Methods / data on box:** notes/cycle134/: prereg.md, omi_7921.txt, omi_9126.txt, romi.txt, f1_h45_13c_ibtracs_mjo.py, ls1_h45_19_lres_scaling.py, ls2_h45_20_phase_plane.py, ls3_h45_21_glycine_tm.py, verify_cycle134.py, entry.md, update_archive.py
 - **Open / unexplained:** Pressure-drop anomaly (ΔP / dP/dt) test of H45.13d; why NH Peak inverts on OMI (10.60 Quiet vs 1.03 Active); specific soluble-protein motif driving E. coli StrictSol Glycine (4,4) O/E=1.62.
-- **Related:** E171, E170, E169, E161, E139, E137, E133, E173, E174
+- **Related:** E171, E170, E169, E161, E139, E137, E133, E173, E174, E175
 ### E173 (2026-12-26 PT, Cycle 135) — T45 (cross-cutting T35, T08, T38, T24, T04)
 - **Subject:** IBTrACS SH-basin MJO lock & NH-Quiet non-replication (H45.13e); soluble Glycine bulk persistence & hydropathy-collider catch on Cysteine (H45.22); SPC Tornadoes 2D Q2 twin of ComCat that fails L-RES (H45.23); 100% Eratosthenes sieve convergence of Primes & first Quadrant-III dynamical system (H45.24).
 - **Key findings:**
@@ -2159,7 +2159,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 2+1D (Δr_marg, Δr_ord, L-RES) SEPARATION OF OMORI VS SYNOPTIC OUTBREAKS (H45.23); 100% ERATOSTHENES SIEVE CONVERGENCE OF PRIMES Q4 (H45.24); QUADRANT-III INTERMITTENT HYPERBOLIC REENTRY (H45.24b); HYDROPATHY-COLLIDER BIAS ON Δr_ord (H45.22)
 - **Methods / data on box:** notes/cycle135/: prereg.md, f1_h45_13e_ibtracs_deep.py, ls1_h45_22_glycine_soluble.py, ls2_h45_23_tornado_lres.py, ls3_h45_24_primorial_chaos.py, verify_cycle135.py, entry.md, update_archive.py
 - **Open / unexplained:** Out-of-sample 1950-1989 vs 1990-2024 split of H45.23b (>=10 tornadoes/day negative arrow); bulk soluble-protein feature driving Glycine Δr_ord=+0.009; why 34-kt wind onset shows SH MJO-Active arrow while pressure/dPdt do not; Q3 intermittent-chaos generality (Pomeau-Manneville).
-- **Related:** E172, E171, E139, E133, E086, E174
+- **Related:** E172, E171, E139, E133, E086, E174, E175
 ### E174 (2026-12-26 PT, Cycle 136) — T45 (cross-cutting T37, T38, T08, T04, T44, T36)
 - **Subject:** SPC tornado outbreak arrow retired (H45.23b); symplectic R-involution reversibility & Q3 target geometry (H45.25); 3.5-Gyr conserved 20-AA Δr_ord spectrum (H45.26); detrended Collatz 3n+1 5.2σ number-line arrow survivor (H45.27); GOES XRS solar flares full-disk reversibility vs Within-AR >=24h lifecycle arrow (H45.28).
 - **Key findings:**
@@ -2171,4 +2171,16 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SYMPLECTIC R-INVOLUTION BOX REQUIREMENT (H45.25); 3.5-GYR CONSERVED 20-AA Δr_ord HIERARCHY (H45.26); COLLATZ 3n+1 DETRENDED NUMBER-LINE ARROW (H45.27); SOLAR FLARE FULL-DISK L-SUPER ERASURE OF WITHIN-AR LIFECYCLE DECAY (H45.28)
 - **Methods / data on box:** notes/cycle136/: prereg.md, f1_h45_23b_tornado_followup.py, f2_h45_25_q3_chaos.py, ls1_h45_26_aa20_phase.py, ls2_h45_27_collatz_2d1d.py, ls3_h45_28_goes_flares.py, verify_cycle136.py, goes/goes-xrs-report_1996..2016.txt, entry.md, update_archive.py
 - **Open / unexplained:** 3n-1 sign-reversal test & [10^6,10^7] check for H45.27; sequence mechanism (CxxC + low-complexity tracts) for H45.26 20-AA conservation; |lon|<45° limb-foreshortening control for H45.28 Within-AR >=24h arrow.
-- **Related:** E173, E172, E169, E161, E139, E137
+- **Related:** E173, E172, E169, E161, E139, E137, E175
+### E175 (2026-12-27 PT, Cycle 137) — T45 (cross-cutting T04, T44, T36, T38, T08, T37)
+- **Subject:** Collatz 3n+1 vs 3n-1 15σ–16σ mirror-image number-line arrow (H45.27b); GOES Within-AR East–West limb confound catch (H45.28b); 20-AA Δr_ord two-mechanism falsification (H45.26b); multiplicative d(n) & Mertens M(n) controls (H45.29); FAST FRB 20201124A strict reversibility vs Omori crustquakes (H45.30).
+- **Key findings:**
+  - **F1 (H45.27b ESTABLISHED):** Collatz 3n+1 replicates out-of-sample on [10^6,10^7] (detrended top-2% full χ²=250.49, zm=+12.26; flat-density block-quantile χ²=371.42, zm=+15.15; odd +10.47) and 3n-1 INVERTS PERFECTLY (full χ²=367.85, zm=-14.99; block-flat χ²=407.04, zm=-16.18; odd -11.80) via exact n->-n conjugacy (left-dense clusters z=+10.83 vs right-dense z=-12.19; σ(n) first-drop lands in Q4).
+  - **F2 (H45.28b REFINED):** GOES Within-AR East [-60°,0°] is flat (χ²=0.93–0.95, zm=-0.14..+0.46) while West [0°,+60°] is positive (>=C1.0 χ²=8.75, zm=+2.65); symmetric central meridian |lon|<=45° retains modest residual (χ²=6.60–9.04, zm=+1.73..+1.98, med_g 3.68h→4.40h), proving E174's χ²=16.00 was a sum of West-limb visibility loss + modest intrinsic AR decay.
+  - **F3 (H45.26b FALSIFIED):** 2-feature model (Fano30 + isolated gap<=5 dyad excess) explains only R²=0.378 (E. coli), 0.523 (B. subtilis), 0.322 (M. jannaschii); G has Fano30<1 yet max Δr_ord; gap<=5 C dyad collapse fails in E. coli (12.5%) and worsens M. jannaschii (-69.4%).
+  - **LS-1 (H45.29):** Divisor function d(n) top-2% on [10^4,10^6] is strictly reversible (χ²=2.23 full, 1.15 odd; Q1/Q4 dmarg=+0.120). Mertens M(n)==0 [1,10^7] (N=12,546) raw Q4 Δr_ord=-0.0388 collapses 100% to +0.0030 (matching 1D random walk +0.0027) when removing μ(n)=0 gap=1 stalls.
+  - **LS-2 (H45.30 SURVIVOR):** FAST FRB 20201124A (Xu+2022 Nature, N=1,863, 89 sessions) lands in Q2 (-0.070,+0.010) and is strictly time-reversible (raw χ²=3.98, zm=+1.05; published WaitingTime.txt χ²=4.05; SNR>=15/30 χ²=1.22/1.07, zm=-0.42/-0.69; L-RES p=0.50..0.10 mean χ²=2.00–3.26), matching GOES Solar Flares rather than ComCat Omori crustquakes. Arecibo FRB 121102 (N=144, small-N) also reversible (χ²=1.69–4.85).
+- **Structures:** COLLATZ 3n+1 / 3n-1 n->-n MIRROR-ARROW CONJUGACY (H45.27b); SOLAR LIMB-FORESHORTENING PARTIAL CONFOUND (H45.28b); MERTENS μ(n)=0 GAP=1 STALL Q4 MECHANISM (H45.29); REPEATING FRB SOLAR-FLARE-CLASS REVERSIBILITY (H45.30)
+- **Methods / data on box:** notes/cycle137/: prereg.md, f1_h45_27b_collatz.c/.py, f1_h45_27b_verify.py, f2_h45_28b_goes_lon.py, f3_h45_26b_aa20_mech.py, ls1_h45_29_arith.c/.py, ls2_h45_30_frb.py, extra_checks.py, verify_cycle137.py, frb121102_arecibo.csv, frb20201124a_fast_bursts.txt, frb20201124a_fast_wait.txt, entry.md, update_archive.py
+- **Open / unexplained:** Replicate H45.30 FRB reversibility on FAST FRB 20121102A (Li+2021, 1,652 bursts) & FRB 20220912A (Zhang+2023, 1,076 bursts); find actual sequence/structural driver of 3.5-Gyr conserved 20-AA Δr_ord (H45.26); asymptotic scaling of Collatz left-dense cluster skewness as n->∞.
+- **Related:** E174, E173, E172, E169, E161
