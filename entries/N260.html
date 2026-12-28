@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N260: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N260</p>
+<nav><a href="../index.html">Index</a> · <a href="E178.html">&larr; Previous (E178)</a> · <a href="N261.html">Next (N261) &rarr;</a> · <a href="N260.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>F-1 (Survivor Follow-up — H45.35b): Yellowstone Hydrothermal Geysers (GeyserTimes API v5, 2016–2025) &amp; Pulsar Giant-Glitch Dispersion Split</h4>
+<ul>
+<li><strong>GeyserTimes primary catalog (deduplicated by <code>primaryID</code> + 5-min collapse; consecutive triples filtered to <code>[0.25x, 1.8x]</code> and <code>[0.25x, 2.5x]</code> median interval to exclude unobserved overnight gaps):</strong></li>
+<li><strong>Old Faithful (<code>id=2</code>, <code>N_erup = 41,411</code>, <code>N_dur = 4,137</code>, <code>med_gap = 97.0 min</code>):</strong><ul>
+<li><code>1.8x</code> cut (<code>[24, 175 m]</code>, <code>n_dur = 3,902</code>, <code>CV_d = 0.23</code>): <strong><code>M1_q80 = -15.63 (176/616)</code></strong>, <code>M1_q50 = -11.92 (747/1,284)</code>, <code>rho_aft = +0.599</code>, <code>rho_bef = -0.408</code>, <strong><code>z_rat = +52.81</code></strong>; unmarked <code>n_tri = 30,033, chi2 = 12.76, zm = -2.45</code>.</li>
+<li><code>2.5x</code> cut (<code>n_dur = 3,936</code>): <code>M1_q80 = -15.66 (176/617)</code>, <code>rho_aft = +0.592</code>, <code>rho_bef = -0.408</code>, <code>z_rat = +51.86</code>.</li>
+<li><strong>Strict <code>exact == 1</code> all-three-eruptions control (<code>n = 3,436</code>):</strong> <strong><code>M1_q80 = -15.45 (140/544)</code></strong>, <code>M1_q50 = -12.07 (653/1,168)</code>, <code>rho_aft = +0.594</code>, <code>rho_bef = -0.416</code>.</li>
+</ul>
+</li>
+<li><strong>Grand Geyser (<code>id=13</code>, <code>N_erup = 11,549</code>, <code>med_gap = 391.0 min</code>):</strong> <code>1.8x</code> (<code>n_dur = 3,181</code>, <code>CV_d = 0.09</code>): <strong><code>M1_q80 = -3.97 (267/367)</code></strong>, <code>M1_q50 = -2.79 (737/848)</code>, <code>rho_aft = +0.067</code>, <code>rho_bef = -0.093</code>, <code>z_rat = +8.61</code>; unmarked <code>chi2 = 9.21</code>.</li>
+<li><strong>Beehive Geyser (<code>id=1</code>, <code>N_erup = 3,957</code>, <code>med_gap = 1,107.5 min</code>):</strong> <code>1.8x</code> (<code>n_dur = 774</code>, <code>CV_d = 0.06</code>): <strong><code>M1_q80 = -2.23 (65/93)</code></strong>, <code>M1_q50 = -2.81 (198/258)</code>, <code>rho_aft = -0.024</code>, <code>rho_bef = -0.146</code>, <code>z_rat = +4.04</code>; unmarked <code>chi2 = 1.98</code>.</li>
+<li><strong>Daisy Geyser (<code>id=4</code>, <code>N_erup = 27,691</code>, <code>med_gap = 137.0 min</code>):</strong> <code>1.8x</code> (<code>n_dur = 799</code>, <code>CV_d = 0.33</code>): strictly memoryless — <code>M1_q80 = +0.31 (83/79)</code>, <code>M1_q50 = -0.10 (190/192)</code>, <code>rho_aft = +0.041</code>, <code>rho_bef = +0.069</code>, <code>z_rat = -0.39</code>, unmarked <code>chi2 = 2.43</code>.</li>
+<li><strong>Riverside Geyser (<code>id=7</code>, <code>N_erup = 8,463</code>, <code>med_gap = 391.0 min</code>):</strong> <code>1.8x</code> (<code>n_dur = 75</code>): <code>M1_q80 = -0.77 (6/9)</code>, <code>M1_q50 = -1.95 (13/25)</code>, <code>z_rat = -1.67</code>; <code>2.5x</code> (<code>n_dur = 109</code>): <code>M1_q80 = -2.13 (6/16)</code>, <code>M1_q50 = -3.37 (15/40)</code>, <code>z_rat = -0.18</code> (small-N, unstable across cuts). Plume (<code>id=3</code>) returned 0 entries in 2016–2025.</li>
+<li><strong>Castle Geyser Paradox (<code>id=5</code>, <code>N_erup = 5,740</code>, <code>med_gap = 854.0 min</code>, <code>CV_d = 0.79</code>):</strong><ul>
+<li><code>1.8x</code> (<code>n_dur = 314</code>): unmarked <strong><code>chi2 = 486.14, zm = -18.79</code></strong>; <strong><code>rho_aft = +0.505, rho_bef = -0.042, z_rat = +8.36</code></strong> (strong forward recharge!), <strong>YET raw <code>M1_q50 = +7.48 (151/46)</code>, <code>M1_q80 = +1.41 (36/25)</code> (POSITIVE!)</strong>.</li>
+<li><strong>Mechanism verified (<code>verify_puzzles.py</code>):</strong> Across <em>all</em> <code>n = 5,025</code> consecutive Castle gap pairs (marked or unmarked), <code>da &lt; db</code> exceeds <code>da &gt; db</code> by <strong><code>z = +10.39 (2,868 / 2,133)</code></strong> due to Castle's major/minor cycle (~880 min major interval followed by ~300–350 min minor interval, then reset to ~880 min). Both <code>dur &gt;= med</code> (<code>med_db = 885 m -&gt; med_da = 682 m, da&lt;db = 151/46</code>) and <code>dur &lt; med</code> (<code>med_db = 912 m -&gt; med_da = 357 m, da&lt;db = 89/26</code>) sit on the <code>da &lt; db</code> side, yet longer eruptions produce much longer <code>da</code> (<code>682 m</code> vs <code>357 m</code>), so uncentered <code>M1</code> inherits the <code>+10.39</code> unmarked baseline while centered <code>z_rat = +8.36</code> recovers the true recharge sign.</li>
+</ul>
+</li>
+<li><strong>Jodrell Bank Pulsar Glitches dispersion split (P1c, <code>N &gt;= 5</code>):</strong></li>
+<li><strong>Broad / power-law (<code>CV_dF &gt;= 0.7</code>, <code>21 psrs, n = 215</code>):</strong> <strong><code>M1_q80 = -3.73 (10/35)</code></strong>, <code>M1_q50 = -2.35 (40/64)</code>, <code>rho_aft = +0.435</code>, <code>rho_bef = +0.010</code>, <code>z_rat = +4.61</code>.</li>
+<li><strong>Narrow / characteristic (<code>CV_dF &lt; 0.7</code>, <code>12 psrs, n = 136</code>):</strong> <code>M1_q80 = -2.26 (10/23)</code>, <code>rho_aft = +0.680</code>, <code>z_rat = +4.55</code> — <strong>driven entirely by <code>PSR J0537-6910</code></strong> (<code>N = 68, CV_dF = 0.61, rho_aft = +0.929, M1_q50 = -2.61 [9/24]</code>).</li>
+<li><strong>Narrow <code>CV_dF &lt; 0.7</code> EXCLUDING J0537-6910 (<code>11 psrs, n = 70</code>, led by Vela <code>J0835-4510</code> with <code>N = 26, med_dF = 1,965e-9, CV_dF = 0.63, M1_q50 = -0.30 [5/6]</code>):</strong> collapses to <strong><code>M1_q80 = -0.89 (8/12)</code>, <code>M1_q50 = -0.33 (17/19)</code>, <code>rho_aft = +0.346</code>, <code>rho_bef = +0.069</code>, <code>z_rat = +0.47</code></strong>.</li>
+</ul>
+<h4>LS-1 (H45.37): Inverted-Sawtooth Confound in 6 NOAA GHCN-Daily Climate Stations &amp; Equities</h4>
+<ul>
+<li><strong>NOAA GHCN-Daily deseasonalized <code>TMAX</code> anomalies (calendar-day climatology removed; top-5% exceedances):</strong></li>
+<li><strong>Continuous inverted sawtooth (<code>6/6</code> stations negative <code>z_dn</code> and <code>z_bigUp</code> — slow warming, sharp cold-front drops):</strong> Chicago O'Hare (<code>N = 24,883</code>) <code>z_dn = -11.51, z_bigUp = -9.66</code>; Minneapolis (<code>32,394</code>) <code>-8.87 / -7.06</code>; Denver (<code>28,749</code>) <code>-14.25 / -15.38</code>; NYC Central Park (<code>57,686</code>) <code>-12.62 / -12.79</code>; <strong>Miami (<code>28,839</code>) <code>-15.92 / -14.69</code></strong> (falsifying P2b's tropical-null prediction; winter cold fronts plunge sharply against steady subtropical warmth); San Francisco (<code>29,695</code>) <code>-3.04 / -4.78</code>.</li>
+<li><strong>Exact sign flip between <code>[WARM+]</code> (inverted sawtooth) and <code>[COLD-]</code> (normal sawtooth) across <code>12/12</code> station-tails:</strong><ul>
+<li><code>[WARM+]</code> raw top-5%: <strong><code>6/6</code> stations <code>M1 &lt; 0</code> and <code>6/6</code> <code>M2_1d &lt; 0</code></strong> (Chicago <code>-1.54 / -1.36</code>, Minneapolis <code>-1.50 / -1.40</code>, Denver <code>-1.12 / -2.21</code>, NYC <code>-1.61 / -3.84</code>, Miami <code>-3.92 / -2.64</code>, SFO <code>-3.09 / -2.95</code>); <strong>pooled 6-station raw <code>M1 = -5.07 (559/742)</code></strong>; unmarked <code>chi2 = 0.42–6.02</code> (reversible).</li>
+<li><code>[COLD-]</code> raw top-5%: <strong><code>6/6</code> stations <code>M1 &gt; 0</code> and <code>6/6</code> <code>M2_1d &gt; 0</code></strong> (Chicago <code>+1.40 / +2.06</code>, Minneapolis <code>+2.88 / +2.45</code>, Denver <code>+1.71 / +0.18</code>, NYC <code>+2.27 / +3.15</code>, Miami <code>+3.11 / +3.35</code>, SFO <code>+1.64 / +0.46</code>); <strong>pooled 6-station raw <code>M1 = +5.25 (764/572)</code></strong>.</li>
+</ul>
+</li>
+<li><strong>Diagnostic declustering separation (P2c CONFIRMED <code>12/12</code>):</strong> Under 14-day peak declustering, <strong>every station collapses to reversible</strong>: pooled <code>[WARM+]</code> <code>M1 = +0.78 (308/289)</code> (range <code>-0.46</code> to <code>+1.28</code>); pooled <code>[COLD-]</code> <code>M1 = -1.73 (317/362)</code> (range <code>-1.75</code> to <code>+0.32</code>).</li>
+<li><strong>Equities (252-d detrended <code>log P</code>):</strong> NASDAQ (1971–2025, <code>N = 13,840</code>) confirms inverted sawtooth <code>z_dn = -7.20, z_bigUp = -4.03, M2_1d[HIGH] = -3.36</code> (opposite of VIX <code>z_dn = +6.27, M2_1d = +2.38</code>), with <code>tie1 = 0.90</code> suppressing raw <code>M1</code> pairs (<code>0/0</code>). SP500 (2016–2025, <code>N = 2,261</code>) is weak/underpowered (<code>z_dn = -1.47, z_bigUp = -2.35</code>).</li>
+</ul>
+<h4>LS-2 (H45.38): SILSO Solar Dynamo Dual-Scale Test (T16/T27 × T45)</h4>
+<ul>
+<li><strong>Within-cycle smoothing sweep (<code>SN_d_tot_V2.0.txt &gt;= 1850</code>, <code>N = 64,617 d</code>, <code>0</code> missing; <code>W = 1, 3, 7, 14, 27, 60, 120, 365 d</code>):</strong></li>
+<li><strong>P3a FALSIFIED:</strong> At <code>W = 365 d</code>, the 11-yr Waldmeier sawtooth appears clearly in continuous <code>z_dn = +6.64</code>, but <code>tie1 = 0.998–0.999</code> forces <code>chi2 = 0.00</code>. At <code>W = 1 d</code>, <code>z_dn = +4.43</code> yet <code>tie1 = 0.813–0.836</code>, <code>chi2 = 0.12–2.40</code>, <code>M1 = +0.76/+1.35</code>, <code>M2_1d = +0.15/+0.29</code>. At <code>pct = 90</code>, <code>W = 7 d</code> touches <code>chi2 = 15.10</code> (<code>zm = -1.96</code>, wrong sign), but <code>M1</code> has <code>0/0</code> non-tied pairs for all <code>W &gt;= 3</code>. No clean non-monotonic <code>chi2(W)</code> bell curve appears because a 3.5-yr solar rise is quasi-static relative to 1-day sampling and 27-day rotational fluctuations.</li>
+<li><strong>Inter-cycle maxima (<code>SN_m_tot_V2.0.txt</code>, 13-mo smooth, 1761–2014, <code>N = 24</code> cycles, <code>med_dt = 10.83 yr</code>):</strong></li>
+<li><code>M1_q50 = -1.73 (3/9)</code>, <code>M1_q80 = -1.34 (1/4)</code> (low power at <code>N = 24</code>), <strong>YET <code>rho(peak, dt_aft) = +0.043</code> vs <code>rho(peak, dt_bef) = -0.648</code> (<code>rho_rat = +0.537</code>)</strong> — the mild negative <code>M1</code> is <strong>100% backward Waldmeier anti-correlation</strong> (stronger cycles rise faster from the preceding minimum, shortening <code>dt_bef</code>), NOT forward dynamo recharge!</li>
+</ul>
+<h4>LS-3 (H45.39): <em>Moby-Dick</em> Word-Scale Reversibility &amp; Collatz Marked <code>M1</code></h4>
+<ul>
+<li><strong><em>Moby-Dick</em> top-30 words (<code>221,953</code> tokens, <code>17,133</code> unique):</strong></li>
+<li><strong>P4a FALSIFIED on L→R arrow:</strong> <strong><code>0/30</code></strong> words break 3-gap L→R symmetry at <code>chi2 &gt; 15</code> (max <code>chi2 = 8.03</code> for <code>'as'</code>, <code>zm = -2.09</code>; <code>'the'</code>, <code>'of'</code>, <code>'and'</code>, <code>'a'</code>, <code>'to'</code> all strictly reversible).</li>
+<li><strong>P4a CONFIRMED &amp; SHARPENED on <code>SS</code> persistence:</strong> <code>30/30</code> words sit in Q2 (<code>dord &gt; 0</code>, mean <code>+0.01935</code>); fixed <code>excess_SS &lt;= 5</code> tokens explains <code>R^2 = 0.312</code>, whereas <strong>scale-invariant <code>excess_SS &lt;= 0.5 * median_gap</code> explains <code>R^2 = 0.744</code></strong> of across-word <code>dord</code> variance!</li>
+<li><strong>Collatz <code>3n+1</code> vs <code>3n-1</code> marked <code>M1</code> (<code>n = 1..200,000</code>):</strong></li>
+<li><strong>P4b FALSIFIED:</strong> Despite opposite-sign unmarked <code>zm</code> (<code>+2.66 / +2.36</code> for <code>3n+1</code> vs <code>-1.42 / -3.53</code> for <code>3n-1</code>), marked <code>M1_q80</code> is strictly null: <code>3n+1</code> top-10%/5% <code>M1_q80 = -0.15 (1,719/1,728)</code> and <code>-0.30 (912/925)</code>; <code>3n-1</code> <code>+0.27 (1,708/1,692)</code> and <code>+1.20 (933/882)</code>; <code>|M2_all| &lt;= 0.95</code>.</li>
+</ul>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E178.html">&larr; Previous (E178)</a> · <a href="N261.html">Next (N261) &rarr;</a> · <a href="N260.md">Raw markdown</a></nav>
+</body>
+</html>

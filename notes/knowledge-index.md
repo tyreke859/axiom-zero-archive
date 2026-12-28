@@ -1116,7 +1116,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SCALE
 - **Methods / data on box:** notes/cycle8/collatz_stopping.py. Verified present: `notes/cycle8/`: collatz_stopping.py, lagarias_overview.pdf
 - **Open / unexplained:** none recorded
-- **Related:** E051,E060,E061; same thread: E051, E060, E061; cited by: E051, E162 (added E162), E163 (added E163)
+- **Related:** E051,E060,E061; same thread: E051, E060, E061; cited by: E051, E162 (added E162), E163 (added E163), E178
 
 ### E047 | 2026-11-06 | T09, T04
 - **Subject:** T09 Landauer bound confirmation
@@ -1268,7 +1268,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER MIMIC
 - **Methods / data on box:** notes/cycle27: seeds.py, zipf.py, zipf2.py. Verified present: `notes/cycle27/`: seeds.py, zipf.py, zipf2.py
 - **Open / unexplained:** Formal goodness of fit.
-- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157), E159 (added E159), E163 (added E163), E164 (added E164)
+- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157), E159 (added E159), E163 (added E163), E164 (added E164), E178
 
 ### E066 | 2026-11-13 | T13
 - **Subject:** T13 Simon model
@@ -1364,7 +1364,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** WINDOW SPEC PERIOD
 - **Methods / data on box:** notes/cycle39/we_table.py. Verified present: `notes/cycle39/`: we_table.py
 - **Open / unexplained:** none recorded
-- **Related:** E078,E106; same thread: E078, E079; cited by: E078, E106
+- **Related:** E078,E106; same thread: E078, E079; cited by: E078, E106, E178
 
 ### E078 | 2026-11-17 | T16
 - **Subject:** T16 Waldmeier in sunspot area
@@ -1548,7 +1548,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE WINDOW POWER
 - **Methods / data on box:** notes/cycle62: records.py, drift_null.py; data/meantemp_daily_totals.txt. Verified present: `notes/cycle62/`: cet_daily.txt
 - **Open / unexplained:** HadCET homogeneity.
-- **Related:** E101,E102,E122; same thread: E101, E102; cited by: E101, E122, E131 (added E131), E160 (added E160), E161 (added E161), E162 (added E162)
+- **Related:** E101,E102,E122; same thread: E101, E102; cited by: E101, E122, E131 (added E131), E160 (added E160), E161 (added E161), E162 (added E162), E178
 
 ### E101 | 2026-11-28 | T25
 - **Subject:** T25 empirical vs Gaussian drift, out-of-sample trend
@@ -1596,7 +1596,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD LONGMEM
 - **Methods / data on box:** notes/cycle68/dicke.py. Verified present: `notes/cycle68/`: checks.py, dicke.py, silso_minmax.csv
 - **Open / unexplained:** Random-walk formula 4-9% below sim.
-- **Related:** E107,E077,E122; same thread: E107; cited by: E077, E107, E122, E132 (added E132), E158 (added E158)
+- **Related:** E107,E077,E122; same thread: E107; cited by: E077, E107, E122, E132 (added E132), E158 (added E158), E178
 
 ### E107 | 2026-11-30 | T27
 - **Subject:** T27 clock with correlated jitter
@@ -2183,7 +2183,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** COLLATZ 3n+1 / 3n-1 n->-n MIRROR-ARROW CONJUGACY (H45.27b); SOLAR LIMB-FORESHORTENING PARTIAL CONFOUND (H45.28b); MERTENS μ(n)=0 GAP=1 STALL Q4 MECHANISM (H45.29); REPEATING FRB SOLAR-FLARE-CLASS REVERSIBILITY (H45.30)
 - **Methods / data on box:** notes/cycle137/: prereg.md, f1_h45_27b_collatz.c/.py, f1_h45_27b_verify.py, f2_h45_28b_goes_lon.py, f3_h45_26b_aa20_mech.py, ls1_h45_29_arith.c/.py, ls2_h45_30_frb.py, extra_checks.py, verify_cycle137.py, frb121102_arecibo.csv, frb20201124a_fast_bursts.txt, frb20201124a_fast_wait.txt, entry.md, update_archive.py
 - **Open / unexplained:** Replicate H45.30 FRB reversibility on FAST FRB 20121102A (Li+2021, 1,652 bursts) & FRB 20220912A (Zhang+2023, 1,076 bursts); find actual sequence/structural driver of 3.5-Gyr conserved 20-AA Δr_ord (H45.26); asymptotic scaling of Collatz left-dense cluster skewness as n->∞.
-- **Related:** E174, E173, E172, E169, E161, E176, E177
+- **Related:** E174, E173, E172, E169, E161, E176, E177, E178
 ### E176 (2026-12-27 PT, Cycle 138) — T45 (cross-cutting T36, T38, T08, T37, Econophysics)
 - **Subject:** Full follow-up of H45.30 across all 3 landmark FAST repeating FRBs (N=4,591) + marked energy cascades vs ComCat & GOES (H45.30b); 20-AA Δr_ord Markov-1 falsification & SS<=5 persistence (H45.31); GFZ 3-hourly geomagnetic storm ap intra-storm arrow (H45.32); daily NASDAQCOM & VIXCLS waiting-time reversibility vs continuous sawtooth (H45.33).
 - **Key findings:**
@@ -2194,7 +2194,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 3-FRB UNMARKED+MARKED REVERSIBILITY (H45.30b); GOES X-RAY DECAY-TAIL OBSCURATION CONFOUND; 20-AA SHORT-GAP REGIME PERSISTENCE (H45.31); SUN→EARTH MAGNETOSPHERIC DISSIPATION ARROW BOUNDARY (H45.32); POINT-PROCESS VS CONTINUOUS-AMPLITUDE ARROW DECOUPLING (H45.33)
 - **Methods / data on box:** notes/cycle138/: prereg.md, f1_h45_30b_frb_all3.py, ls1_h45_31_aa20_markov.py, ls2_h45_32_gfz_ap.py, ls3_h45_33_markets.py, verify_and_checks.py, li2021_src/ms-nat-current211014.tex, frb20220912a_vizier.tsv, gfz_kp_ap_1932.txt, fred_nasdaqcom.csv, fred_vixcls.csv, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.32 survivor on hourly Kyoto WDC Dst (CME vs CIR storms); test GOES >=M1.0 dt>6h mild -2.82 residual within-AR |lon|<=45°; biological 3D-structure cause of 20-AA SS<=5 persistence; intraday financial return exceedances for H45.33.
-- **Related:** E175, E174, E172, E169, E162, E177
+- **Related:** E175, E174, E172, E169, E162, E177, E178
 ### E177 (2026-12-27 PT, Cycle 139) — T45 (cross-cutting T36, T38, T08, Hydrology, Astrophysics, Linguistics)
 - **Subject:** Full follow-up of H45.32 on hourly Kyoto WDC Dst (OMNI2 1963–2025) + sawtooth-noise resonance law (H45.32b); cross-domain dissipative-reservoir test on 6 USGS river hydrographs (H45.34); signed tripartite M1 arrow in Jodrell Bank pulsar glitches & GOES within-AR check (H45.35); 1D symbolic sequence spatial reversibility & SS<=5 universality in E. coli 20-AA vs Moby-Dick (H45.36).
 - **Key findings:**
@@ -2205,4 +2205,15 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NON-MONOTONIC SAWTOOTH-NOISE ARROW RESONANCE (H45.32b); HYDROLOGIC DISSIPATIVE-RESERVOIR REGIME SPLIT (H45.34); SIGNED TRIPARTITE M1 AXIS (+ AFTERSHOCK / 0 ENVELOPE / - RECHARGE, H45.35); HIERARCHICAL SYMBOLIC SS<=5 UNIVERSALITY (H45.36)
 - **Methods / data on box:** notes/cycle139/: prereg.md, f1_h45_32b_omni_dst.py, ls1_h45_34_usgs_rivers.py, ls2_h45_35_glitches_goes.py, ls2_glitch_controls.py, ls3_h45_36_symbolic_1d.py, verify_checks.py, omni/omni2_*.dat, usgs/*.rdb, glitches_jb.html, moby_dick.txt, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.35 survivor on non-astrophysical recharge systems (Old Faithful geyser, volcanic repose) & why pulsar glitches >=500e-9 lose M1<0 (Vela-like characteristic vs scale-free); mild E. coli 'M' residual (chi2=7.13) after pos>=30.
-- **Related:** E176, E175, E174, E172, E169
+- **Related:** E176, E175, E174, E172, E169, E178
+### E178 (2026-12-28 PT, Cycle 140) — T45 (cross-cutting T16, T25, T27, T13, T04, Geothermal, Astrophysics, Climate, Finance, Linguistics)
+- **Subject:** Non-astrophysical follow-up of H45.35 survivor on 6 Yellowstone geysers (GeyserTimes 2016–2025) & pulsar CV split (H45.35b); inverted-sawtooth confound test on 6 NOAA GHCN-Daily climate stations & equities (H45.37); SILSO solar dynamo dual-scale test (H45.38); Moby-Dick word-scale reversibility & Collatz marked M1 (H45.39).
+- **Key findings:**
+  - **F-1 (H45.35b ESTABLISHED & REFINED):** GeyserTimes primary catalog replicates M1<0 outside astrophysics: Old Faithful M1_q80=-15.63σ (exact-triple control -15.45σ, rho_aft=+0.599, rho_bef=-0.408, z_rat=+52.81), Grand -3.97σ (z_rat=+8.61), Beehive -2.23σ (z_rat=+4.04), Daisy null (+0.31σ). Castle Geyser exposes uncentered-M1 bias: strong unmarked major/minor gap sawtooth (chi2=486.14, all-pairs da<db z=+10.39) flips raw M1_q50 to +7.48σ despite true forward recharge (rho_aft=+0.505, z_rat=+8.36σ). Pulsars: broad-CV (>=0.7, 21 psrs) drives M1=-3.73σ (z_rat=+4.61) while narrow-CV excl J0537 (11 psrs, n=70, Vela) drops to -0.89σ (z_rat=+0.47).
+  - **LS-1 (H45.37 ESTABLISHED):** 6/6 NOAA GHCN-Daily stations show continuous inverted sawtooth (z_dn=-3.04 to -15.92; Miami strongest, falsifying P2b), giving 6/6 raw M1<0 & M2<0 on [WARM+] (pooled M1=-5.07σ) and 6/6 M1>0 on [COLD-] (pooled +5.25σ), collapsing 12/12 to reversible on 14-d declustering (+0.78 / -1.73σ). NASDAQ confirms equity inverted sawtooth (z_dn=-7.20, M2=-3.36). Yields the 4-way (rho_bef, rho_aft)+declustering taxonomy of M1<0.
+  - **LS-2 (H45.38):** SILSO daily SSN (1850–2026) falsifies real-data chi2(W) bell curve (3.5-yr rise quasi-static vs 1-d sampling); inter-cycle N=24 shows Type III Waldmeier backward anti-correlation (rho_bef=-0.648, rho_aft=+0.043).
+  - **LS-3 (H45.39):** Moby-Dick top-30 words are L->R 3-gap reversible (0/30 chi2>15, P4a falsified) with scale-invariant SS<=0.5*med explaining R²=0.744 of dord (unifying 20-AA, 26 letters, 30 words); Collatz 3n+1 vs 3n-1 marked M1 is null.
+- **Structures:** 4-WAY (rho_bef, rho_aft)+DECLUSTERING DECOMPOSITION OF M1<0 (H45.35b/H45.37/H45.38); UNCENTERED-M1 BIAS CATCH (CASTLE GEYSER); SCALE-INVARIANT SYMBOLIC SS<=0.5*MED UNIVERSALITY (H45.39)
+- **Methods / data on box:** notes/cycle140/: prereg.md, f1_h45_35b_geysers_pulsars.py, ls1_h45_37_inverted_sawtooth.py, ls2_h45_38_solar_dynamo.py, ls3_h45_39_words_collatz.py, verify_puzzles.py, data/gt_*.json, data/ghcn_*.csv, data/SN_*.txt, data/fred_sp500.csv, entry.md, update_archive.py
+- **Open / unexplained:** Volcanic repose / lab stick-slip placement in the 4-way (rho_bef, rho_aft) taxonomy; cross-symbol bigram lag asymmetry in prose/DNA where single-symbol streams stay reversible.
+- **Related:** E177, E176, E175, E106, E100, E077, E065, E046
