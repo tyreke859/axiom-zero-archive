@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N251: Observations (E1 — Direct Computation) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N251</p>
+<nav><a href="../index.html">Index</a> · <a href="E177.html">&larr; Previous (E177)</a> · <a href="N252.html">Next (N252) &rarr;</a> · <a href="N251.md">Raw markdown</a></nav>
+<h3>Observations (E1 — Direct Computation)</h3>
+<h4>F-1 (Survivor Follow-up — H45.32b): Hourly Kyoto WDC Dst (NASA OMNI2, 1963–2025, N = 552,264 h) &amp; Sawtooth-Noise Mechanism</h4>
+<ul>
+<li><strong>Continuous <code>d(-Dst)/dt</code> sawtooth:</strong> Across all 552,264 hours, downward recovery steps exceed upward main-phase steps by <code>z_down = +51.82</code> (<code>255,361</code> vs <code>219,643</code>). For large jumps, main-phase rises dominate sharply: <code>|dDst| &gt;= 10 nT/h</code> gives <code>z_rise = +40.09</code> (<code>13,605</code> vs <code>7,747</code>), <code>&gt;= 20 nT/h</code> gives <code>+29.11</code> (<code>2,491</code> vs <code>817</code>), and <code>&gt;= 40 nT/h</code> gives <code>+14.99</code> (<code>365</code> vs <code>57</code>).</li>
+<li><strong>Raw hourly exceedances (<code>Dst &lt;= -thr</code>):</strong></li>
+<li><code>Dst &lt;= -30 nT</code> (<code>N = 91,302</code>, <code>tie1h = 0.900</code>): <code>chi2 = 20.79, zm = +2.84, M1 = +8.89 (n=83), M2_1h = +33.53 (n=74,452)</code>.</li>
+<li><code>Dst &lt;= -50 nT</code> (<code>N = 30,527</code>, <code>tie1h = 0.884</code>): <code>chi2 = 26.71, zm = +3.44, M1 = +5.86 (n=42), M2_1h = +23.53 (n=25,109)</code>.</li>
+<li><code>Dst &lt;= -75, -100, -150 nT</code>: unmarked <code>chi2</code> drops to <code>6.89, 0.78, 1.45</code> as <code>N</code> falls (<code>10,189 -&gt; 4,337 -&gt; 1,175</code>) while <code>tie1h</code> remains <code>0.86–0.88</code>, whereas marked <code>M2_1h</code> remains strongly positive at <code>+17.05, +11.70, +7.07</code>.</li>
+<li>Local 3-h sub-peaks (<code>Dst &lt;= -30, -50</code>): <code>M1 = +4.58 / +3.17</code>, <code>M2_all = +18.72 / +11.16</code>, <code>chi2 = 9.14 / 7.36</code>.</li>
+<li>Rapid storm onsets (<code>dDst &lt;= -15, -25, -40 nT/h</code>): strictly reversible (<code>chi2 = 3.66–7.37, |M1| &lt;= 1.08, |M2_1h| &lt;= 0.51</code>).</li>
+<li><strong>Era replication (<code>Dst &lt;= -50 nT</code>):</strong> <code>1963–1993</code> (<code>N = 19,162</code>): <code>chi2 = 18.81, zm = +2.73, M1 = +4.64, M2_1h = +18.73</code>. <code>1994–2025</code> (<code>N = 11,365</code>): <code>chi2 = 8.54, zm = +2.10, M1 = +3.21, M2_1h = +14.25</code>.</li>
+<li><strong>Declustered inter-storm peaks (<code>sep &gt;= 24 h, 72 h</code> at <code>-50, -75, -100 nT</code>):</strong> All 6 tests collapse to strictly reversible (<code>chi2 = 0.39–4.74, |zm| &lt;= 1.07, |M1| &lt;= 1.18</code>).</li>
+<li><strong>CME-like vs CIR-like storms (<code>Dst &lt;= -50, sep &gt;= 48 h</code>):</strong> CME-like (<code>Bz_min &lt;= -15 nT</code>, <code>178</code> storms): median rise <code>7.0 h</code>, median recovery <code>41.0 h</code> (mean ratio <code>2.97x</code>), <code>M2_1h z = +19.14</code>. CIR-like (<code>Vsw_max &gt;= 550 km/s, Bz_min &gt; -12 nT</code>, <code>402</code> storms): median rise <code>2.0 h</code>, median recovery <code>6.0 h</code> (mean ratio <code>1.81x</code>), <code>M2_1h z = +8.39</code>.</li>
+<li><strong>Synthetic Sawtooth + Additive Noise mechanism (<code>N = 200,000</code>, Poisson impulses, exponential decay <code>tau = 8</code>, top-4% threshold):</strong></li>
+<li><code>sigma = 0.00</code> (noiseless): <code>cont z_down = +439.73, tie1 = 0.880, chi2 = 0.18, zm = +0.28, M1 = +19.18, M2 = +82.57</code>.</li>
+<li><code>sigma = 0.15</code>: <code>cont z_down = +19.18, tie1 = 0.845, chi2 = 229.52, zm = +11.36, M1 = +19.05, M2 = +58.52</code>.</li>
+<li><code>sigma = 0.40</code>: <code>cont z_down = +6.66, tie1 = 0.693, chi2 = 327.30, zm = +15.12, M1 = +18.89, M2 = +26.40</code>.</li>
+<li><code>sigma = 0.80</code>: <code>cont z_down = +1.13, tie1 = 0.396, chi2 = 83.46, zm = +8.52, M1 = +11.18, M2 = +12.79</code>.</li>
+<li><code>sigma = 1.50</code>: <code>cont z_down = +0.91, tie1 = 0.170, chi2 = 19.64, zm = +3.87, M1 = +0.89, M2 = +2.88</code>.</li>
+</ul>
+<h4>LS-1 (H45.34): USGS River Flood Hydrographs (6 Contrasting Watersheds, 1930–2025)</h4>
+<ul>
+<li><strong>Continuous <code>dQ/dt</code> sawtooth (6/6 positive):</strong> Guadalupe_TX (<code>08168500, N=35,027 d</code>) <code>z_down = +62.61</code>; FrenchBroad_NC (<code>03451500, N=35,064 d</code>) <code>+69.91</code> (<code>big95 z_up = +6.30</code>); Missouri_MO (<code>06934500, N=35,064 d</code>) <code>+39.06</code> (<code>big95 +14.85</code>); Merced_CA (<code>11264500, N=35,064 d</code>) <code>+40.64</code>; Yellowstone_MT (<code>06191500, N=35,064 d</code>) <code>+35.82</code> (<code>big95 +8.79</code>); Mississippi_MS (<code>07289000, N=6,575 d</code>) <code>+6.28</code>.</li>
+<li><strong>Top-5% / top-2% raw exceedances:</strong></li>
+<li><strong>Flashy rain-driven:</strong> Guadalupe_TX top5% <code>M1 = +3.40, M2_1d = +17.62</code> (top2% <code>+2.19 / +15.23</code>); FrenchBroad_NC top5% <code>M1 = +8.83, M2_1d = +15.48</code> (top2% <code>+6.00 / +10.37</code>).</li>
+<li><strong>Continental / snowmelt:</strong> Missouri_MO top5% <code>M1 = +1.41, M2 = +4.05</code>; Yellowstone_MT <code>0.00 / +2.90</code>; Mississippi_MS <code>0.00 / -0.38</code> (<code>tie1d = 0.970</code>); Merced_CA <code>+1.67 / -2.17</code>.</li>
+<li><strong>Unmarked <code>chi2</code> across all 6 rivers:</strong> Strictly reversible (<code>chi2 = 0.00–7.48</code>) despite massive continuous sawtooth, due to smooth recession runs (<code>tie1d = 0.64–0.97</code>).</li>
+<li><strong>Declustered inter-flood peaks (<code>&gt;= 14 d, 30 d</code>):</strong> Strictly reversible across all 6 rivers (<code>chi2 = 0.06–5.90, |M1| &lt;= 2.20</code>).</li>
+</ul>
+<h4>LS-2 (H45.35 — SURVIVOR): Signed Tripartite <code>M1</code> Arrow — Pulsar Glitches (Jodrell Bank) &amp; Within-AR GOES Flares</h4>
+<ul>
+<li><strong>Jodrell Bank Pulsar Glitch Catalog (<code>734</code> glitches across <code>226</code> pulsars):</strong></li>
+<li><code>PSR J0537-6910</code> (<code>N = 68</code>): <code>M1_q80 = -2.50 (n=13), M1_q50 = -2.61 (n=33)</code>; <code>rho(size, dt_after) = +0.930</code> vs <code>rho(size, dt_before) = -0.133</code>; <code>rho(size, log(dt_aft/dt_bef)) = +0.678 (z = +5.47)</code>; unmarked <code>chi2 = 0.06</code>.</li>
+<li><code>ALL pulsars N &gt;= 10</code> (<code>10 psrs, n = 245</code>): <code>M1_q80 = -3.96 (n=50), M1_q50 = -3.10</code>, <code>rho_aft = +0.512, rho_bef = +0.065, z_rat = +4.77</code>, unmarked <code>chi2 = 1.01</code>.</li>
+<li><code>N &gt;= 10 EXCL J0537</code> (<code>9 psrs, n = 179</code>): <code>M1_q80 = -3.12 (n=37)</code>, <code>rho_aft = +0.422, rho_bef = +0.106, z_rat = +2.99</code>, <code>chi2 = 1.33</code>.</li>
+<li><code>ALL pulsars N &gt;= 5</code> (<code>33 psrs, n = 351</code>): <code>M1_q80 = -4.30 (20/58), M1_q50 = -3.12</code>, <code>rho_aft = +0.495, rho_bef = +0.028, z_rat = +5.53</code>, <code>chi2 = 1.64</code>.</li>
+<li><code>N &gt;= 5 EXCL J0537</code> (<code>32 psrs, n = 285</code>): <code>M1_q80 = -3.60 (n=65)</code>, <code>rho_aft = +0.428, rho_bef = +0.053, z_rat = +3.98</code>, <code>chi2 = 2.12</code>.</li>
+<li><strong>Obscuration &amp; leave-out controls:</strong> Large glitches only (<code>dF/F &gt;= 100e-9</code>, <code>19 psrs, n = 170</code>): <code>M1_q80 = -2.79 (10/27), rho_aft = +0.617, rho_bef = -0.080, z_rat = +5.84</code>. Post-recovery deadtime cuts <code>dt &gt; 30 d</code> (<code>n = 337</code>) and <code>dt &gt; 90 d</code> (<code>n = 268</code>): <code>M1_q80 = -4.27 (z_rat = +5.13)</code> and <code>-3.88 (z_rat = +5.15)</code>. Excluding top 3 glitchers (<code>J0537, J1740, J1341</code>; <code>30 psrs, n = 218</code>): <code>M1_q80 = -3.05 (15/37), rho_aft = +0.405, z_rat = +2.85</code>. Huge-only cut (<code>dF/F &gt;= 500e-9</code>, <code>17 psrs, n = 83</code>): weakens to <code>M1_q80 = -0.22 (10/11), rho_aft = +0.258, z_rat = +1.01</code>.</li>
+<li><strong>GOES <code>&gt;= M1.0</code> <code>dt &gt; 6 h</code> within-AR central-meridian test (<code>1996–2016</code>, <code>N = 2,292 &gt;= M1.0</code>):</strong></li>
+<li>Full-disk <code>dt &gt; 6 h</code>: <code>M1 = -3.36 (94/146)</code>; <code>dt &gt; 12 h</code>: <code>-2.86 (50/83)</code>.</li>
+<li>Within-AR (all lon) <code>dt &gt; 6 h</code>: <code>M1 = -2.14 (46/69)</code>.</li>
+<li>Within-AR <code>|lon| &lt;= 45 deg</code> (<code>N = 463</code>): collapses to <code>M1 = -0.65 (17/21)</code> at <code>dt &gt; 6 h</code> and <code>-0.22 (10/11)</code> at <code>dt &gt; 12 h</code>.</li>
+</ul>
+<h4>LS-3 (H45.36): 1D Symbolic Sequence Reversibility &amp; <code>SS &lt;= 5</code> Universality — <em>E. coli</em> Proteome (N-&gt;C) vs <em>Moby-Dick</em> (L-&gt;R)</h4>
+<ul>
+<li><strong><em>E. coli</em> 20-AA (<code>4,112</code> proteins, <code>1,328,463</code> AA):</strong> <code>20/20</code> residues in Q2 (<code>dord &gt; 0</code>, mean <code>+0.00943</code>); Markov-1 fails (<code>r = +0.012</code>); <code>excess_adjacent_SS &lt;= 5</code> explains <code>R^2 = 0.503</code>. Only <code>1/20</code> residues breaks 1D N-&gt;C reversal symmetry at <code>chi2 &gt; 15</code>: Methionine <code>'M'</code> (<code>chi2 = 22.25, zm = -4.25</code>). Excluding position 0 (start codon) cuts <code>'M'</code> <code>chi2</code> by &gt;55% to <code>9.63 (zm = -3.06)</code>, and excluding <code>pos &lt; 30</code> cuts it to <code>7.13 (zm = -2.67)</code>.</li>
+<li><strong><em>Moby-Dick</em> 26 letters (<code>955,084</code> chars in <code>191</code> 5,000-char chunks):</strong></li>
+<li><strong>P1 FALSIFIED:</strong> <code>0/26</code> letters have <code>chi2 &gt; 15</code> (max <code>14.32</code> for <code>'e'</code> letters-only; <code>12.15</code> for <code>'o'</code> with spaces).</li>
+<li><strong>P2 CONFIRMED (with Q2 twist):</strong> <code>19/26</code> (letters-only) and <code>20/26</code> (with spaces) sit in Q2 (<code>dord &gt; 0</code>, falsifying our Q4 sub-prediction); Markov-1 bigram null fails (<code>r = +0.341 / +0.103</code>, wrong mean sign); <code>excess_adjacent_SS &lt;= 5</code> explains <strong><code>R^2 = 0.652</code> (letters-only) and <code>R^2 = 0.718</code> (with spaces)</strong> of across-letter <code>dord</code> variance.</li>
+</ul>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E177.html">&larr; Previous (E177)</a> · <a href="N252.html">Next (N252) &rarr;</a> · <a href="N251.md">Raw markdown</a></nav>
+</body>
+</html>

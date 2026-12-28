@@ -2115,7 +2115,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PAIRWISE PROLINE LOCALITY & CYS-RICH METAL-BINDING CP (T08×T45); SUPERPOSITION-ERASURE SCALING LAW L-SUPER (T38×T41×T28×T13×T45); NON-SEASONAL TC 3-GAP BURST-RELAXATION ARROW H45.13 (T35×T45); RARE-SYMBOL INTER-ARRIVAL REPULSION-VS-CLUSTERING LAW L-ARRIVAL / H45.14 (T08×T10×T13×T45)
 - **Methods / data on box:** notes/cycle131/: prereg.md, ls1_proline_mechanism.py, ls2_superposition_law.py, ls3_symbol_interarrival.py, diag_tc_bach.py, verify_checks.py, entry.md, update_archive.py
 - **Open / unexplained:** H45.13 full follow-up (MJO 30–60d envelope null & usa 19.46 vs any 5.95 gap); H45.14 full follow-up (g>=2 PP-exclusion check & human collagen/zinc-finger repeat masking); PE>EP (+0.604) mechanism in H45.11b.
-- **Related:** E168, E167, E166, E163, E161, E170, E171, E172, E174, E175, E176
+- **Related:** E168, E167, E166, E163, E161, E170, E171, E172, E174, E175, E176, E177
 ### E170 (2026-12-25) — Cycle 132: IBTrACS Cross-Basin 34-kt Coupling (H45.13b), 3-Domain Proteome Micro-Clustering vs α-Helix Periodicity (H45.14b), Bach Interior Tonal Cadence Arrow vs Reversible Prose (H45.15b), and Inverse L-SUPER in Primes mod q & 26-Yr ComCat Spatial Scaling (H45.16)
 - **Threads:** T45 (L-SUPER, L-ARRIVAL, **H45.13b**, **H45.14b**, **H45.15b**, **H45.16**), T35, T08, T10, T13, T38
 - **Core findings:**
@@ -2148,7 +2148,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** GUTENBERG–RICHTER p*(M)*N(M) INVARIANCE UNDER L-RES (H45.19); 2D (Δr_marg, Δr_ord) POINT-PROCESS PHASE PLANE & 1D CANCELLATION (H45.20); AUSTRAL-SUMMER MJO WIND LOCK VS PRESSURE NULL (H45.13d)
 - **Methods / data on box:** notes/cycle134/: prereg.md, omi_7921.txt, omi_9126.txt, romi.txt, f1_h45_13c_ibtracs_mjo.py, ls1_h45_19_lres_scaling.py, ls2_h45_20_phase_plane.py, ls3_h45_21_glycine_tm.py, verify_cycle134.py, entry.md, update_archive.py
 - **Open / unexplained:** Pressure-drop anomaly (ΔP / dP/dt) test of H45.13d; why NH Peak inverts on OMI (10.60 Quiet vs 1.03 Active); specific soluble-protein motif driving E. coli StrictSol Glycine (4,4) O/E=1.62.
-- **Related:** E171, E170, E169, E161, E139, E137, E133, E173, E174, E175, E176
+- **Related:** E171, E170, E169, E161, E139, E137, E133, E173, E174, E175, E176, E177
 ### E173 (2026-12-26 PT, Cycle 135) — T45 (cross-cutting T35, T08, T38, T24, T04)
 - **Subject:** IBTrACS SH-basin MJO lock & NH-Quiet non-replication (H45.13e); soluble Glycine bulk persistence & hydropathy-collider catch on Cysteine (H45.22); SPC Tornadoes 2D Q2 twin of ComCat that fails L-RES (H45.23); 100% Eratosthenes sieve convergence of Primes & first Quadrant-III dynamical system (H45.24).
 - **Key findings:**
@@ -2171,7 +2171,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SYMPLECTIC R-INVOLUTION BOX REQUIREMENT (H45.25); 3.5-GYR CONSERVED 20-AA Δr_ord HIERARCHY (H45.26); COLLATZ 3n+1 DETRENDED NUMBER-LINE ARROW (H45.27); SOLAR FLARE FULL-DISK L-SUPER ERASURE OF WITHIN-AR LIFECYCLE DECAY (H45.28)
 - **Methods / data on box:** notes/cycle136/: prereg.md, f1_h45_23b_tornado_followup.py, f2_h45_25_q3_chaos.py, ls1_h45_26_aa20_phase.py, ls2_h45_27_collatz_2d1d.py, ls3_h45_28_goes_flares.py, verify_cycle136.py, goes/goes-xrs-report_1996..2016.txt, entry.md, update_archive.py
 - **Open / unexplained:** 3n-1 sign-reversal test & [10^6,10^7] check for H45.27; sequence mechanism (CxxC + low-complexity tracts) for H45.26 20-AA conservation; |lon|<45° limb-foreshortening control for H45.28 Within-AR >=24h arrow.
-- **Related:** E173, E172, E169, E161, E139, E137, E175, E176
+- **Related:** E173, E172, E169, E161, E139, E137, E175, E176, E177
 ### E175 (2026-12-27 PT, Cycle 137) — T45 (cross-cutting T04, T44, T36, T38, T08, T37)
 - **Subject:** Collatz 3n+1 vs 3n-1 15σ–16σ mirror-image number-line arrow (H45.27b); GOES Within-AR East–West limb confound catch (H45.28b); 20-AA Δr_ord two-mechanism falsification (H45.26b); multiplicative d(n) & Mertens M(n) controls (H45.29); FAST FRB 20201124A strict reversibility vs Omori crustquakes (H45.30).
 - **Key findings:**
@@ -2183,7 +2183,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** COLLATZ 3n+1 / 3n-1 n->-n MIRROR-ARROW CONJUGACY (H45.27b); SOLAR LIMB-FORESHORTENING PARTIAL CONFOUND (H45.28b); MERTENS μ(n)=0 GAP=1 STALL Q4 MECHANISM (H45.29); REPEATING FRB SOLAR-FLARE-CLASS REVERSIBILITY (H45.30)
 - **Methods / data on box:** notes/cycle137/: prereg.md, f1_h45_27b_collatz.c/.py, f1_h45_27b_verify.py, f2_h45_28b_goes_lon.py, f3_h45_26b_aa20_mech.py, ls1_h45_29_arith.c/.py, ls2_h45_30_frb.py, extra_checks.py, verify_cycle137.py, frb121102_arecibo.csv, frb20201124a_fast_bursts.txt, frb20201124a_fast_wait.txt, entry.md, update_archive.py
 - **Open / unexplained:** Replicate H45.30 FRB reversibility on FAST FRB 20121102A (Li+2021, 1,652 bursts) & FRB 20220912A (Zhang+2023, 1,076 bursts); find actual sequence/structural driver of 3.5-Gyr conserved 20-AA Δr_ord (H45.26); asymptotic scaling of Collatz left-dense cluster skewness as n->∞.
-- **Related:** E174, E173, E172, E169, E161, E176
+- **Related:** E174, E173, E172, E169, E161, E176, E177
 ### E176 (2026-12-27 PT, Cycle 138) — T45 (cross-cutting T36, T38, T08, T37, Econophysics)
 - **Subject:** Full follow-up of H45.30 across all 3 landmark FAST repeating FRBs (N=4,591) + marked energy cascades vs ComCat & GOES (H45.30b); 20-AA Δr_ord Markov-1 falsification & SS<=5 persistence (H45.31); GFZ 3-hourly geomagnetic storm ap intra-storm arrow (H45.32); daily NASDAQCOM & VIXCLS waiting-time reversibility vs continuous sawtooth (H45.33).
 - **Key findings:**
@@ -2194,4 +2194,15 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 3-FRB UNMARKED+MARKED REVERSIBILITY (H45.30b); GOES X-RAY DECAY-TAIL OBSCURATION CONFOUND; 20-AA SHORT-GAP REGIME PERSISTENCE (H45.31); SUN→EARTH MAGNETOSPHERIC DISSIPATION ARROW BOUNDARY (H45.32); POINT-PROCESS VS CONTINUOUS-AMPLITUDE ARROW DECOUPLING (H45.33)
 - **Methods / data on box:** notes/cycle138/: prereg.md, f1_h45_30b_frb_all3.py, ls1_h45_31_aa20_markov.py, ls2_h45_32_gfz_ap.py, ls3_h45_33_markets.py, verify_and_checks.py, li2021_src/ms-nat-current211014.tex, frb20220912a_vizier.tsv, gfz_kp_ap_1932.txt, fred_nasdaqcom.csv, fred_vixcls.csv, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.32 survivor on hourly Kyoto WDC Dst (CME vs CIR storms); test GOES >=M1.0 dt>6h mild -2.82 residual within-AR |lon|<=45°; biological 3D-structure cause of 20-AA SS<=5 persistence; intraday financial return exceedances for H45.33.
-- **Related:** E175, E174, E172, E169, E162
+- **Related:** E175, E174, E172, E169, E162, E177
+### E177 (2026-12-27 PT, Cycle 139) — T45 (cross-cutting T36, T38, T08, Hydrology, Astrophysics, Linguistics)
+- **Subject:** Full follow-up of H45.32 on hourly Kyoto WDC Dst (OMNI2 1963–2025) + sawtooth-noise resonance law (H45.32b); cross-domain dissipative-reservoir test on 6 USGS river hydrographs (H45.34); signed tripartite M1 arrow in Jodrell Bank pulsar glitches & GOES within-AR check (H45.35); 1D symbolic sequence spatial reversibility & SS<=5 universality in E. coli 20-AA vs Moby-Dick (H45.36).
+- **Key findings:**
+  - **F-1 (H45.32b ESTABLISHED):** OMNI2 hourly Kyoto Dst (N=552,264 h) shows massive continuous sawtooth (z_down=+51.82, |dDst|>=10 z_rise=+40.09), intra-storm arrow at Dst<=-50 (chi2=26.71, zm=+3.44, M1=+5.86, M2=+23.53; replicates 1963–1993 & 1994–2025; CME M2=+19.14/2.97x vs CIR +8.39/1.81x), and strictly reversible inter-storm peaks (chi2=0.39–4.74) & rapid onsets. Synthetic sawtooth+noise sweep proves non-monotonic resonance of unmarked chi2 (0.18 at sigma=0 -> 327.30 at sigma=0.40 -> 19.64 at sigma=1.50), unifying ap/Dst vs VIX/rivers.
+  - **LS-1 (H45.34):** 6 USGS rivers (1930–2025) show 6/6 continuous sawtooth (+6 to +70σ), strong marked intra-flood arrows in flashy rain rivers (Guadalupe M2=+17.62, French Broad M1=+8.83/M2=+15.48) vs weak/zero continental/snowmelt, 0/6 unmarked chi2 (tie suppression), and strictly reversible inter-flood peaks (chi2=0.06–5.90).
+  - **LS-2 (H45.35 SURVIVOR):** Jodrell Bank pulsar glitches (734 glitches, 226 psrs) establish the M1<0 reservoir-recharge branch: all N>=5 M1_q80=-4.30 (z_rat=+5.53, rho_aft=+0.495 vs rho_bef=+0.028, unmarked chi2=1.64); survives excl J0537 (-3.60), excl top 3 (-3.05), dF/F>=100e-9 (-2.79, z_rat=+5.84), and dt>90 d (-3.88), separating neutron-star glitches (-) from repeating FRBs (0) and earthquakes (+). GOES >=M1.0 dt>6h collapses to -0.65 (17/21) within-AR |lon|<=45°.
+  - **LS-3 (H45.36):** Moby-Dick 26 letters are L->R reversible (0/26 chi2>15, P1 falsified) and Q2 (20/26), with excess_adjacent_SS<=5 explaining R²=0.652–0.718 of dord (Markov-1 fails). E. coli's sole N->C arrow ('M' chi2=22.25) collapses to 9.63 when excluding position 0 (start codon).
+- **Structures:** NON-MONOTONIC SAWTOOTH-NOISE ARROW RESONANCE (H45.32b); HYDROLOGIC DISSIPATIVE-RESERVOIR REGIME SPLIT (H45.34); SIGNED TRIPARTITE M1 AXIS (+ AFTERSHOCK / 0 ENVELOPE / - RECHARGE, H45.35); HIERARCHICAL SYMBOLIC SS<=5 UNIVERSALITY (H45.36)
+- **Methods / data on box:** notes/cycle139/: prereg.md, f1_h45_32b_omni_dst.py, ls1_h45_34_usgs_rivers.py, ls2_h45_35_glitches_goes.py, ls2_glitch_controls.py, ls3_h45_36_symbolic_1d.py, verify_checks.py, omni/omni2_*.dat, usgs/*.rdb, glitches_jb.html, moby_dick.txt, entry.md, update_archive.py
+- **Open / unexplained:** Full follow-up of H45.35 survivor on non-astrophysical recharge systems (Old Faithful geyser, volcanic repose) & why pulsar glitches >=500e-9 lose M1<0 (Vela-like characteristic vs scale-free); mild E. coli 'M' residual (chi2=7.13) after pos>=30.
+- **Related:** E176, E175, E174, E172, E169
