@@ -1092,7 +1092,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** tos_full.py (HL integrals); notes under notes/cycle*? see paths.
 - **Open / unexplained:** Beyond 1e9 (E058); phase-transition preprint arXiv 2605.23014.
-- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124), E129 (added E129), E162 (added E162)
+- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124), E129 (added E129), E162 (added E162), E179
 
 ### E044 | 2026-11-05 | T05, T10, T06, T08
 - **Subject:** T05 Benford: which datasets conform
@@ -1268,7 +1268,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER MIMIC
 - **Methods / data on box:** notes/cycle27: seeds.py, zipf.py, zipf2.py. Verified present: `notes/cycle27/`: seeds.py, zipf.py, zipf2.py
 - **Open / unexplained:** Formal goodness of fit.
-- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157), E159 (added E159), E163 (added E163), E164 (added E164), E178
+- **Related:** E066-E069,E112; same thread: E066, E067, E068, E069; cited by: E066, E112, E157 (added E157), E159 (added E159), E163 (added E163), E164 (added E164), E178, E179
 
 ### E066 | 2026-11-13 | T13
 - **Subject:** T13 Simon model
@@ -1612,7 +1612,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle70/spacing.py. Verified present: `notes/cycle70/`: spacing.py
 - **Open / unexplained:** none recorded
-- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134)
+- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179
 
 ### E109 | 2026-12-01 | T28
 - **Subject:** T28 BBLM windows; block scatter
@@ -1784,7 +1784,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** DUALITY NULL SPEC SELECT CLUSTER (arithmetic correction explains overshoot; degenerate permutation nulls; designation-vs-physics)
 - **Methods / data on box:** notes/cycle91: prereg.md (2 addenda), s1.py (BK R2: ζ via mpmath, primes ≤2e6, grid-interpolated ε²-scaled parts; s1.npz), chi2.out, ls2.py (season-swap cross-basin null), ls2b.py (distance × lag cells; ±10–40 d shift null), ls2c.py (lag profile ≥1,500 km), ls3.py (reuses cycle90/lsb.py), agency.out
 - **Open / unexplained:** BK residual alternation (unfolding/binning?); full-BK spacings vs E108 amplitude; cross-basin 0–1 d deficit: designation vs physics (H35.7); whether E126's same-day zero is the same effect.
-- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E136 (added E136), E147 (added E147)
+- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E136 (added E136), E147 (added E147), E179
 
 ### E130 | 2026-12-09 | T35, T33, T34, T28
 - **Subject:** full follow-up of H35.7 (cross-basin 0–1 d TC genesis deficit) via the EPHC→NHC 1988 office change and SH regional-agency genesis; long shots: weekly cycle in TC genesis and M≥7 catalog; deficit vs office load
@@ -1923,7 +1923,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (pooled vs within-stratum / Simpson structure across domains; injection-calibrated ratio; provenance co-occurrence of catalog fields)
 - **Methods / data on box:** notes/cycle108: prereg.md, s1_sim.py (zstat = analytic within-strata permutation z; zinj = marginal-difference injection; nested worlds — reusable for any binary label × binary covariate × strata), s2_cneos.py (F2, LS3, small-N sim), s3_kleiber_boot.py (taxonomic fixed-effects slopes, genus bootstrap, CNEOS ratio bootstrap), s4_alt_posthoc.py, fireball_velcomp.json (2026-12-14 fetch), *.out, entry.md; reuses notes/session_kleiber/bas_mammals_used.csv + gbif_orders.csv
 - **Open / unexplained:** clustered-world validation (H41.1); unmeasured-strata blind spot; altitude–speed common cause in CNEOS processing; H39.9 heaped-altitude PM concentration; genus-level exponent precision.
-- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155), E156, E157 (added E157), E160 (added E160), E161 (added E161)
+- **Related:** E145,E144,E143,E142,E141,E130,E033,E034,E035,E038,E041,E042,E095,E080, E147 (added E147), E148 (added E148), E149 (added E149), E150 (added E150), E151 (added E151), E153 (added E153), E154 (added E154), E155 (added E155), E156, E157 (added E157), E160 (added E160), E161 (added E161), E179
 
 
 ### E147 | 2026-12-14 | T41, T35.a, T36, T35
@@ -2126,7 +2126,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** COUPLED CROSS-BASIN ANTI-L-SUPER (T35×T45); 3-DOMAIN PROTEOME MICRO-CLUSTERING VS α-HELIX PERIODICITY (T08×T45); TONAL CADENTIAL INTER-ARRIVAL ARROW H45.15b (T13×T45); PRIME INVERSE L-SUPER & COMCAT 26-YR SPATIAL L-SUPER (T10×T38×T45)
 - **Methods / data on box:** notes/cycle132/: prereg.md, f1_h45_13_ibtracs.py, f2_h45_14_proteomes.py, ls1_h45_15_symbol_arrows.py, ls2_h45_16_inverse_lsuper.py, verify_checks.py, entry.md, update_archive.py
 - **Open / unexplained:** H45.13b NHC-only (NA+EP) vs JTWC-only (WP+SI+SP) & satellite-wind test; Glycine broad repulsion mechanism (g>=2, masked, BLK25 all >+5σ); H45.15b harmonic-cadence vs melodic-motif decomposition in Bach/Josquin.
-- **Related:** E169, E168, E167, E166, E163, E161, E171, E172
+- **Related:** E169, E168, E167, E166, E163, E161, E171, E172, E179
 ### E171 (2026-12-25) — Cycle 133: IBTrACS 3–7d Cyclogenesis Resonance (H45.13c), Bach Polyphonic Fermata-Cadence Arrow & Tonic Correction (H45.15c), Glycine Local Δr_ord Solved (H45.17), and Universal Rate-Resolution Law L-RES (H45.18)
 - **Threads:** T45 (**L-RES**, L-SUPER, **H45.13c**, **H45.15c**, **H45.17**, **H45.18**), T35, T13, T08, T38
 - **Core findings:**
@@ -2194,7 +2194,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 3-FRB UNMARKED+MARKED REVERSIBILITY (H45.30b); GOES X-RAY DECAY-TAIL OBSCURATION CONFOUND; 20-AA SHORT-GAP REGIME PERSISTENCE (H45.31); SUN→EARTH MAGNETOSPHERIC DISSIPATION ARROW BOUNDARY (H45.32); POINT-PROCESS VS CONTINUOUS-AMPLITUDE ARROW DECOUPLING (H45.33)
 - **Methods / data on box:** notes/cycle138/: prereg.md, f1_h45_30b_frb_all3.py, ls1_h45_31_aa20_markov.py, ls2_h45_32_gfz_ap.py, ls3_h45_33_markets.py, verify_and_checks.py, li2021_src/ms-nat-current211014.tex, frb20220912a_vizier.tsv, gfz_kp_ap_1932.txt, fred_nasdaqcom.csv, fred_vixcls.csv, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.32 survivor on hourly Kyoto WDC Dst (CME vs CIR storms); test GOES >=M1.0 dt>6h mild -2.82 residual within-AR |lon|<=45°; biological 3D-structure cause of 20-AA SS<=5 persistence; intraday financial return exceedances for H45.33.
-- **Related:** E175, E174, E172, E169, E162, E177, E178
+- **Related:** E175, E174, E172, E169, E162, E177, E178, E179
 ### E177 (2026-12-27 PT, Cycle 139) — T45 (cross-cutting T36, T38, T08, Hydrology, Astrophysics, Linguistics)
 - **Subject:** Full follow-up of H45.32 on hourly Kyoto WDC Dst (OMNI2 1963–2025) + sawtooth-noise resonance law (H45.32b); cross-domain dissipative-reservoir test on 6 USGS river hydrographs (H45.34); signed tripartite M1 arrow in Jodrell Bank pulsar glitches & GOES within-AR check (H45.35); 1D symbolic sequence spatial reversibility & SS<=5 universality in E. coli 20-AA vs Moby-Dick (H45.36).
 - **Key findings:**
@@ -2205,7 +2205,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NON-MONOTONIC SAWTOOTH-NOISE ARROW RESONANCE (H45.32b); HYDROLOGIC DISSIPATIVE-RESERVOIR REGIME SPLIT (H45.34); SIGNED TRIPARTITE M1 AXIS (+ AFTERSHOCK / 0 ENVELOPE / - RECHARGE, H45.35); HIERARCHICAL SYMBOLIC SS<=5 UNIVERSALITY (H45.36)
 - **Methods / data on box:** notes/cycle139/: prereg.md, f1_h45_32b_omni_dst.py, ls1_h45_34_usgs_rivers.py, ls2_h45_35_glitches_goes.py, ls2_glitch_controls.py, ls3_h45_36_symbolic_1d.py, verify_checks.py, omni/omni2_*.dat, usgs/*.rdb, glitches_jb.html, moby_dick.txt, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.35 survivor on non-astrophysical recharge systems (Old Faithful geyser, volcanic repose) & why pulsar glitches >=500e-9 lose M1<0 (Vela-like characteristic vs scale-free); mild E. coli 'M' residual (chi2=7.13) after pos>=30.
-- **Related:** E176, E175, E174, E172, E169, E178
+- **Related:** E176, E175, E174, E172, E169, E178, E179
 ### E178 (2026-12-28 PT, Cycle 140) — T45 (cross-cutting T16, T25, T27, T13, T04, Geothermal, Astrophysics, Climate, Finance, Linguistics)
 - **Subject:** Non-astrophysical follow-up of H45.35 survivor on 6 Yellowstone geysers (GeyserTimes 2016–2025) & pulsar CV split (H45.35b); inverted-sawtooth confound test on 6 NOAA GHCN-Daily climate stations & equities (H45.37); SILSO solar dynamo dual-scale test (H45.38); Moby-Dick word-scale reversibility & Collatz marked M1 (H45.39).
 - **Key findings:**
@@ -2216,4 +2216,15 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 4-WAY (rho_bef, rho_aft)+DECLUSTERING DECOMPOSITION OF M1<0 (H45.35b/H45.37/H45.38); UNCENTERED-M1 BIAS CATCH (CASTLE GEYSER); SCALE-INVARIANT SYMBOLIC SS<=0.5*MED UNIVERSALITY (H45.39)
 - **Methods / data on box:** notes/cycle140/: prereg.md, f1_h45_35b_geysers_pulsars.py, ls1_h45_37_inverted_sawtooth.py, ls2_h45_38_solar_dynamo.py, ls3_h45_39_words_collatz.py, verify_puzzles.py, data/gt_*.json, data/ghcn_*.csv, data/SN_*.txt, data/fred_sp500.csv, entry.md, update_archive.py
 - **Open / unexplained:** Volcanic repose / lab stick-slip placement in the 4-way (rho_bef, rho_aft) taxonomy; cross-symbol bigram lag asymmetry in prose/DNA where single-symbol streams stay reversible.
-- **Related:** E177, E176, E175, E106, E100, E077, E065, E046
+- **Related:** E177, E176, E175, E106, E100, E077, E065, E046, E179
+### E179 (2026-12-28 PT, Cycle 141) — T45 (cross-cutting T08, T10, T13, T28, T41, Volcanology, Molecular Biology, Linguistics, Cardiology, Number Theory)
+- **Subject:** Smithsonian GVP volcanic repose & finite-duration onset-to-onset confound (H45.40); cross-symbol directed lag arrow Z_lag(A,B) in 7 three-domain proteome interiors [30,L-30) vs Moby-Dick (H45.41); PhysioNet Fantasia human cardiac RR intervals (H45.42); primes mod 6/10 calibration, discrete-tie detrending confound & Riemann zeros Type 0 symmetric repulsion (H45.43).
+- **Key findings:**
+  - **LS-1 (H45.40):** On matched Smithsonian GVP eruptions (1850–2026, N=1,866, 80 vols), onset-to-onset rho_aft=+0.1728 vs rho_bef=+0.0675 (spurious Type I) collapses 100% on true end-to-onset repose (rho_bef=+0.0742, rho_aft=+0.0790, rho_lrat_c=+0.0032 p=0.89) because rho(VEI,duration)=+0.2030 (p=3.6e-19); 1500–2026 confirms Castle reporting-completeness bias (P(da<db)=0.4794, z=-3.04); P1a compositional trap falsified.
+  - **LS-2 (H45.41 SURVIVOR):** Cross-symbol Z_lag(A,B) exposes 3.5-Gyr conserved N->C detailed-balance breaking across all 7 proteome interiors [30,L-30) (500 protein-reversal null p=0.000 all bands): strongest in d=2..5 (E. coli vs 6 species r=+0.517..+0.789, p<1e-16; 7/7 universal helix N-cap/dipole/C-cap pairs G->T, N->P, T/S/P->E, A/L->G, G->P, E->K) and surviving at d>=6 (r=+0.235..+0.396, p<1e-3), with zero global N->C gradient explanation (R²<=0.008), total collapse on 30-aa window shuffle (rmsZ~1.00), and full survival at [80,L-80). Moby-Dick letters/words calibrate Z_lag.
+  - **LS-3 (H45.42):** PhysioNet Fantasia HRV (5 young vs 5 elderly) falsifies P3a/P3b (raw tail M1 null, Young vs Old |z_dn| p=0.73), while 5/5 Young share positive z_dn (+1.77..+2.70) and strong beat-to-beat 3-gap chi2 (12.8–55.1).
+  - **LS-4 (H45.43):** Primes mod 6/10 calibrate Z_lag (-48.92; cyclic 1->3->7->9->1) with strictly reversible single residues (chi2 0.14–6.23) and raw gaps (chi2=3.47, rho_bef=rho_aft=-0.0531). Detrending integer gaps by ln(p) creates a +25.48σ discrete-tie uncentered-M1 artifact neutralized by centering (M1_c=+1.20). Riemann zeros (N=2.0M) establish Type 0 (-,-) symmetric level repulsion (rho_bef=rho_aft=-0.3490, chi2=5.59).
+- **Structures:** FINITE-DURATION ONSET-TO-ONSET CONFOUND (H45.40); 3.5-GYR CONSERVED PROTEOME INTERIOR CROSS-SYMBOL N->C ARROW (H45.41); DISCRETE-TIE MONOTONIC DETRENDING CONFOUND (H45.43); TYPE 0 (-,-) SYMMETRIC LEVEL-REPULSION QUADRANT (H45.43)
+- **Methods / data on box:** notes/cycle141/: prereg.md, ls1_h45_40_volcanoes.py, zlag_fast.c, ls2_h45_41_cross_symbol.py, ls3_h45_42_fantasia_hrv.py, ls4_h45_43_primes_zeros.py, verify_discoveries.py, data/gvp_holocene_eruptions.csv, data/fantasia_Y1..O5.txt, entry.md, update_archive.py
+- **Open / unexplained:** Full follow-up of H45.41 survivor (lag-by-lag d=1..30 decomposition, d>=6 supersecondary/cotranslational mechanism, DNA/codon vs protein Z_lag); larger-N validation of young vs elderly cardiac z_dn sign consistency.
+- **Related:** E178, E177, E176, E170, E146, E129, E108, E065, E043
