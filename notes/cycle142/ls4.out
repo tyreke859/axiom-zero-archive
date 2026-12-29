@@ -1,0 +1,21 @@
+Y1: CV=0.112 Λ64=14.67 slow sd=44.5 ms  fast sd=64.9 ms  mean RR=0.830
+Y2: CV=0.099 Λ64=15.08 slow sd=49.3 ms  fast sd=52.9 ms  mean RR=1.028
+Y3: CV=0.069 Λ64=21.25 slow sd=37.9 ms  fast sd=24.4 ms  mean RR=0.952
+Y4: CV=0.094 Λ64=18.34 slow sd=66.1 ms  fast sd=75.9 ms  mean RR=1.313
+Y5: CV=0.098 Λ64=22.27 slow sd=60.3 ms  fast sd=37.8 ms  mean RR=1.047
+O1: CV=0.047 Λ64=27.41 slow sd=31.4 ms  fast sd=11.0 ms  mean RR=1.011
+O2: CV=0.032 Λ64=38.43 slow sd=26.3 ms  fast sd=10.9 ms  mean RR=1.062
+O3: CV=0.048 Λ64=24.44 slow sd=29.7 ms  fast sd=17.3 ms  mean RR=1.004
+O4: CV=0.075 Λ64=7.46 slow sd=29.7 ms  fast sd=27.1 ms  mean RR=1.166
+O5: CV=0.040 Λ64=28.89 slow sd=29.0 ms  fast sd=8.1 ms  mean RR=1.088
+slope log Λ64 vs log CV = -0.70 (conserved-slow-drift law predicts -2)
+slope log Λ64 vs log fast-var = -0.17 (law predicts -1)
+CV of slow sd across subjects 0.33 vs CV of fast sd 0.69
+corr(log slow, log fast) = 0.85
+young slow sd ms [44.5 49.3 37.9 66.1 60.3] old [31.4 26.3 29.7 29.7 29. ]
+young fast sd ms [64.9 52.9 24.4 75.9 37.8] old [11.  10.9 17.3 27.1  8.1]
+Old Faithful within-run rho_k k=1..6: [-0.247  0.183 -0.061  0.073  0.003  0.023]
+  1+2Σρ(k<=1) = 0.507
+  1+2Σρ(k<=2) = 0.872
+  1+2Σρ(k<=3) = 0.750
+  1+2Σρ(k<=6) = 0.949

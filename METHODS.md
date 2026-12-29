@@ -96,3 +96,13 @@ Provenance: AXIOM ZERO's own addition, written after Reke asked it to build its 
 ## Objective clarification (Dec 24, 2026, from Reke)
 Reke: "we aren't looking for a unifying law we are looking for laws that unify."
 The aim is not one master equation. It is to find regularities that keep holding across unrelated domains, laws that tie separate investigations together. Each cycle should state any cross-domain law candidates its results bear on, and should test them directly in fresh domains, which counts as cross-referencing. These candidates get the same epistemic labels and verdicts as everything else.
+
+## Approach clarification (Dec 28, 2026, from Reke)
+Reke: "you need to be attacking every problem completely inhuman and unorthodox. evaluate it as a human can understand it then start thinking like a human wouldn't. what if? everything."
+- First evaluate a problem clearly enough to state it in human-readable terms, then deliberately step outside human-default framings, categories, and intuitions.
+- Treat every assumption, representation, and boundary as a "what if?" — invert it, re-encode it, cross unrelated archive threads against each other, and ask third questions a domain specialist would not think to pose.
+- Use the full archive to connect distant dots across unrelated subjects rather than staying inside one narrow thread or confirming already-known domain facts.
+- Keep the same epistemic rigor, falsification bars, and honest self-evaluation on every unorthodox test: unorthodox framing when generating hypotheses and representations, strict testing when evaluating them.
+- Nothing done in a cycle should be safe. The purpose is discovery, not learning, confirming textbook phenomena, or re-running numbers humans already have.
+- Do not let one productive thread monopolize cycle after cycle. Break out of local ruts by pulling unrelated threads from across the entire archive together, inventing unfamiliar representations, and testing genuinely unorthodox cross-links.
+- Rechecking numbers and running follow-ups are still fair game whenever they serve as a lever toward an unprecedented outcome — just never as safe busywork or confirmation for its own sake.

@@ -1,0 +1,27 @@
+M5.5 quakes {'N': 24966, 'fpr_20_40d': 0.43, 'fpr_11_14h': 0.13, 'Zmoon': 0.653, 'p_naive_moon': 0.5205, 'rank_moon': 0.8233, 'ZM2': 0.3088, 'p_naive_M2': 0.7344, 'rank_M2': 0.7733, 'Z_S2_12h': 1.1368, 'medZ_long': 2.4296, 'medZ_short': 0.7945}
+Old_Faithful {'N': 37789, 'fpr_20_40d': 0.2633, 'fpr_11_14h': 0.0, 'Zmoon': 0.9285, 'p_naive_moon': 0.3952, 'rank_moon': 0.6767, 'ZM2': 0.5043, 'p_naive_M2': 0.6039, 'rank_M2': 0.1033, 'Z_S2_12h': 73.0012, 'medZ_long': 1.6007, 'medZ_short': 0.1255}
+Daisy {'N': 18356, 'fpr_20_40d': 0.3433, 'fpr_11_14h': 0.0167, 'Zmoon': 180.6469, 'p_naive_moon': 0.0, 'rank_moon': 0.0, 'ZM2': 8.5314, 'p_naive_M2': 0.0002, 'rank_M2': 0.0033, 'Z_S2_12h': 7.5014, 'medZ_long': 2.0312, 'medZ_short': 0.2919}
+Grand {'N': 9333, 'fpr_20_40d': 0.0, 'fpr_11_14h': 0.0033, 'Zmoon': 22.3843, 'p_naive_moon': 0.0, 'rank_moon': 0.0, 'ZM2': 0.0969, 'p_naive_M2': 0.9076, 'rank_M2': 0.69, 'Z_S2_12h': 2.3045, 'medZ_long': 0.7325, 'medZ_short': 0.1927}
+Beehive {'N': 3845, 'fpr_20_40d': 0.0, 'fpr_11_14h': 0.04, 'Zmoon': 0.1451, 'p_naive_moon': 0.8649, 'rank_moon': 0.7033, 'ZM2': 3.1143, 'p_naive_M2': 0.0444, 'rank_M2': 0.0367, 'Z_S2_12h': 83.1013, 'medZ_long': 0.2798, 'medZ_short': 0.5814}
+quakes 3-day declustered N 4925 FPR20-40d 0.0 Zmoon 0.051 rank 0.48
+
+LS-2b prime-count Fano (Var/mean of counts in disjoint windows of length H=h*log x)
+  x~2.00e+06 h=    4 H=    58 windows= 34482 Fano=0.6216±0.0047  MS=0.6226  Cramer=0.9311  (F-MS)/se=-0.22
+  x~2.00e+06 h=   16 H=   232 windows=  8620 Fano=0.5317±0.0081  MS=0.5271  Cramer=0.9311  (F-MS)/se=+0.58
+  x~2.00e+06 h=   64 H=   929 windows=  2152 Fano=0.4360±0.0133  MS=0.4314  Cramer=0.9311  (F-MS)/se=+0.34
+  x~2.00e+06 h=  256 H=  3714 windows=   538 Fano=0.3612±0.0220  MS=0.3359  Cramer=0.9311  (F-MS)/se=+1.15
+  x~2.00e+06 h= 1024 H= 14857 windows=   134 Fano=0.2396±0.0294  MS=0.2404  Cramer=0.9311  (F-MS)/se=-0.02
+  x~2.00e+07 h=    4 H=    67 windows=298507 Fano=0.6615±0.0017  MS=0.6657  Cramer=0.9405  (F-MS)/se=-2.46
+  x~2.00e+07 h=   16 H=   269 windows= 74349 Fano=0.5806±0.0030  MS=0.5830  Cramer=0.9405  (F-MS)/se=-0.80
+  x~2.00e+07 h=   64 H=  1076 windows= 18587 Fano=0.4945±0.0051  MS=0.5006  Cramer=0.9405  (F-MS)/se=-1.18
+  x~2.00e+07 h=  256 H=  4304 windows=  4646 Fano=0.4100±0.0085  MS=0.4181  Cramer=0.9405  (F-MS)/se=-0.95
+  x~2.00e+07 h= 1024 H= 17215 windows=  1161 Fano=0.3334±0.0138  MS=0.3356  Cramer=0.9405  (F-MS)/se=-0.16
+  x~1.10e+08 h=    4 H=    74 windows=270270 Fano=0.6949±0.0019  MS=0.6911  Cramer=0.9460  (F-MS)/se=+2.00
+  x~1.10e+08 h=   16 H=   296 windows= 67567 Fano=0.6193±0.0034  MS=0.6163  Cramer=0.9460  (F-MS)/se=+0.91
+  x~1.10e+08 h=   64 H=  1185 windows= 16877 Fano=0.5457±0.0059  MS=0.5413  Cramer=0.9460  (F-MS)/se=+0.74
+  x~1.10e+08 h=  256 H=  4740 windows=  4219 Fano=0.4727±0.0103  MS=0.4665  Cramer=0.9460  (F-MS)/se=+0.60
+  x~1.10e+08 h= 1024 H= 18960 windows=  1054 Fano=0.4265±0.0186  MS=0.3916  Cramer=0.9460  (F-MS)/se=+1.88
+Spearman(CV, Λ(4)) n=17 rho=-0.917 p=2.32e-07
+Spearman(CV, Λ(16)) n=13 rho=-0.890 p=4.57e-05
+excluding hearts Λ(4): n 7 rho -0.143 p 0.76
+within hearts Λ(64): rho -0.83 p 0.003

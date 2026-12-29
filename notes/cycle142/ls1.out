@@ -1,0 +1,87 @@
+entries parsed 179 z values 839 p values 261
+z caliper c=1.96 w=0.1: below=8 above=25 P(hi excess)=0.00228
+z caliper c=1.96 w=0.2: below=16 above=28 P(hi excess)=0.0481
+z caliper c=1.96 w=0.4: below=44 above=55 P(hi excess)=0.157
+z caliper c=2.0 w=0.1: below=8 above=20 P(hi excess)=0.0178
+z caliper c=2.0 w=0.2: below=20 above=23 P(hi excess)=0.38
+z caliper c=2.0 w=0.4: below=43 above=51 P(hi excess)=0.235
+z caliper c=3.0 w=0.1: below=12 above=31 P(hi excess)=0.0027
+z caliper c=3.0 w=0.2: below=17 above=35 P(hi excess)=0.00877
+z caliper c=3.0 w=0.4: below=29 above=46 P(hi excess)=0.032
+z caliper c=5.0 w=0.1: below=1 above=17 P(hi excess)=7.25e-05
+z caliper c=5.0 w=0.2: below=10 above=26 P(hi excess)=0.00567
+z caliper c=5.0 w=0.4: below=22 above=35 P(hi excess)=0.0556
+p caliper c=0.05 w=0.01: just-significant=9 just-not=9 P=0.593
+p caliper c=0.05 w=0.005: just-significant=0 just-not=6 P=1
+p caliper c=0.01 w=0.002: just-significant=4 just-not=7 P=0.887
+KDE-smoothed expectation c=1.96: below 23.9 above 23.8
+KDE-smoothed expectation c=3.0: below 30.0 above 27.8
+entries with z: 69 Spearman(entry, median|z|)= 0.012 p= 0.92
+E001-E060: n=95 median|z|=2.50 frac>5=0.14 frac in[2,3)=0.29
+E061-E120: n=100 median|z|=2.30 frac>5=0.07 frac in[2,3)=0.28
+E121-E160: n=33 median|z|=2.47 frac>5=0.18 frac in[2,3)=0.12
+E161-E174: n=388 median|z|=3.88 frac>5=0.42 frac in[2,3)=0.08
+E175-E179: n=216 median|z|=3.94 frac>5=0.44 frac in[2,3)=0.06
+p<0.05 share 0.49 n 261
+
+REFINED: z values (2-decimal, non-round) 565
+  all c=1.96 w=0.1: below=8 above=10 P=0.407
+  all c=1.96 w=0.2: below=15 above=10 P=0.885
+  all c=1.96 w=0.4: below=37 above=19 P=0.995
+  all c=3.0 w=0.1: below=8 above=14 P=0.143
+  all c=3.0 w=0.2: below=13 above=18 P=0.237
+  all c=3.0 w=0.4: below=23 above=26 P=0.388
+  all c=5.0 w=0.1: below=1 above=6 P=0.0625
+  all c=5.0 w=0.2: below=6 above=15 P=0.0392
+  all c=5.0 w=0.4: below=14 above=20 P=0.196
+  E001-E160 c=1.96 w=0.1: below=1 above=0 P=1
+  E001-E160 c=1.96 w=0.2: below=1 above=0 P=1
+  E001-E160 c=1.96 w=0.4: below=2 above=3 P=0.5
+  E001-E160 c=3.0 w=0.1: below=1 above=1 P=0.75
+  E001-E160 c=3.0 w=0.2: below=1 above=1 P=0.75
+  E001-E160 c=3.0 w=0.4: below=3 above=3 P=0.656
+  E001-E160 c=5.0 w=0.1: below=0 above=0 P=nan
+  E001-E160 c=5.0 w=0.2: below=0 above=0 P=nan
+  E001-E160 c=5.0 w=0.4: below=0 above=0 P=nan
+  E161-E179 c=1.96 w=0.1: below=7 above=10 P=0.315
+  E161-E179 c=1.96 w=0.2: below=14 above=10 P=0.846
+  E161-E179 c=1.96 w=0.4: below=35 above=16 P=0.998
+  E161-E179 c=3.0 w=0.1: below=7 above=13 P=0.132
+  E161-E179 c=3.0 w=0.2: below=12 above=17 P=0.229
+  E161-E179 c=3.0 w=0.4: below=20 above=23 P=0.38
+  E161-E179 c=5.0 w=0.1: below=1 above=6 P=0.0625
+  E161-E179 c=5.0 w=0.2: below=6 above=15 P=0.0392
+  E161-E179 c=5.0 w=0.4: below=14 above=20 P=0.196
+placebo cut points n= 37 median above/below ratio 1.0 90th pct 3.0
+  real c=1.96 ratio 1.24 rank among placebo: 0.378
+  real c=3.0 ratio 1.71 rank among placebo: 0.243
+  real c=5.0 ratio 4.33 rank among placebo: 0.081
+--- contexts in [3.0,3.1)
+  E105 3.02 | PECT 20 + aCORN 24) 1.26831 ± 0.00254; gap 0.0078 ± 0.0026 (3.02σ), reprodu
+  E161 3.08 | $):** Adjusted **$\beta_{\text{PM}} = +0.9884 \pm 0.3212$ ($z=+3.08, p=0.0021
+  E161 3.03 |   - *Seasonal contrast FAILED:* DJF ($+0.00738 \pm 0.00244, z=+3.03$) and JJA
+  E162 3.01 | ), with only a borderline residual at $60^\circ$ ($+0.0099, z=+3.01$). The ra
+  E162 3.01 | ):** **(b) appropriately supported** — note the borderline $z=+3.01$ at $60^\
+  E169 3.01 | n 6/7 species** ($	ext{mean }Delta r = +0.00757, 	ext{mean }z = +3.01$: *E. col
+  E170 3.01 | :** E169 reported Proline repelling in 6/7 proteomes (`mean z = +3.01`). Cycle 
+  E174 3.08 | hin-AR (`1,125` ARs, `n_3 = 14,310`, `>=A`): **`χ² = 11.29, z_m = +3.08, s_inc = 
+  E174 3.09 | = +0.0100`) and **Solar Cycle 24** (2008–2016: `χ² = 10.29, z_m = +3.09, s_inc = 
+  E176 3.05 | 61, +0.09, +0.50`). *(Post-hoc note: Rally top 2% shows `M1 z = +3.05, N=282`, 
+  E176 3.05 | ir recharge? - Does `NASDAQCOM`'s post-hoc `Rally top 2% M1 z = +3.05` replicat
+  E177 3.05 | glitches (`-4.30σ` overall; `-3.60σ` excluding J0537−6910; `-3.05σ` excludin
+  E179 3.04 | 026, `N = 5,503` unmarked pairs):** `P(da < db) = 0.4794` (`z = -3.04`), `mean 
+  E179 3.04 |  once eruption duration is subtracted); **P1c CONFIRMED** (`z = -3.04`, uncente
+--- contexts in [5.0,5.1)
+  E162 5.02 | }}=+0.02178\pm 0.00324, z=+6.73$**, best split 1931, naive $z=+5.02$), while 
+  E162 5.07 |  **Raw $3n+1$:** $S_{\text{inc}}=+0.001318\pm 0.000260$ (**$z=+5.07$**); $\ta
+  E176 5.03 |  PASSED:**   - `ap >= 48 nT` (`N = 13,458`): **`χ² = 34.79, z_m = +5.03, s_inc = 
+  E176 5.03 | orm ring-current dissipation** (`ap >= 48 nT`, `χ² = 34.79, z_m = +5.03`, replica
+  E176 5.03 | ):** **(b) Appropriately supported.** Both P1 (`χ² = 34.79, z_m = +5.03`, replica
+  E178 5.07 | AA GHCN stations show an inverted sawtooth giving raw `M1 = -5.07σ` on `[WAR
+
+DEDUP unique (entry,value) z values: 497
+  dedup c=1.96 w=0.2: below=14 above=7 P=0.961
+  dedup c=3.0 w=0.2: below=13 above=15 P=0.425
+  dedup c=5.0 w=0.2: below=4 above=11 P=0.0592
+  dedup E001-E160: n=38 median=2.35 frac>5=0.05
+  dedup E161-E179: n=459 median=3.13 frac>5=0.36

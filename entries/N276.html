@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N276: Observations (E1 — direct computation this cycle) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N276</p>
+<nav><a href="../index.html">Index</a> · <a href="E180.html">&larr; Previous (E180)</a> · <a href="N277.html">Next (N277) &rarr;</a> · <a href="N276.md">Raw markdown</a></nav>
+<h3>Observations (E1 — direct computation this cycle)</h3>
+<h4>LS-1 (H47.1 — the journal as a specimen)</h4>
+<ul>
+<li>Regex extraction over all 179 entries of <code>journal.md</code>: 839 'z = x' / 'x σ' values and 261 'p = x' values (<code>ls1.out</code>).</li>
+<li><strong>First pass (all values):</strong> apparent bunching just above thresholds — caliper (±0.1) at |z| = 1.96: 8 below vs 25 above (binomial P = 0.0023); at 3.0: 12 vs 31 (P = 0.0027); at 5.0: 1 vs 17 (P = 7.3e-5).</li>
+<li><strong>Refined pass (only values written with ≥ 2 decimals and not x.00, i.e. removing stated thresholds like '3σ', '5.0σ', '1.96'):</strong> 565 values; bunching disappears — 1.96 (±0.1): 8 vs 10 (P = 0.41); 3.0: 8 vs 14 (P = 0.14); 5.0: 1 vs 6 (P = 0.063). Against 37 placebo cut points in [1.5, 6] the above/below ratios rank at 0.38 (1.96), 0.24 (3.0), 0.08 (5.0) (fraction of placebo ratios ≥ the real one).</li>
+<li><strong>Deduplicated (unique entry×value, 497 values), ±0.2:</strong> 1.96: 14 vs 7 (P = 0.96); 3.0: 13 vs 15 (P = 0.43); 5.0: 4 vs 11 (P = 0.059).</li>
+<li>p-value calipers: at 0.05 (±0.01) 9 just-significant vs 9 just-not (P = 0.59); at 0.01 (±0.002) 4 vs 7.</li>
+<li><strong>Regime change in reporting:</strong> unique decimal z-values: E001–E160 n = 38, median |z| 2.35, share &gt; 5 = 0.05; E161–E179 n = 459, median 3.13, share &gt; 5 = 0.36. Raw per-era (non-dedup) shares &gt; 5σ: 0.07–0.18 (E001–E160 eras) vs 0.42–0.44 (E161–E179).</li>
+</ul>
+<h4>LS-2 (H47.2 — hidden-clock index Λ(m) = Var(sum of m consecutive intervals) / (m·Var(interval)))</h4>
+<p>Renewal → 1; jittered clock / hyperuniform → ~1/m; clustering or 1/f drift → &gt; 1.
+| Sequence | N intervals | CV | Λ at listed m |
+|---|---|---|---|
+| Old Faithful (GeyserTimes 2016–2025, exact times, within-run 0.4–1.8×median IBE 97 min) | 31,868 | 0.130 | m2 0.729, m6 0.753, m12 0.712 |
+| Daisy (median 156 min) | 12,598 | 0.276 | m4 1.752, m12 2.575 |
+| Grand (median 401 min) | 6,257 | 0.184 | m4 1.551, m12 2.647 |
+| Beehive (median 1,102 min) | 3,089 | 0.258 | m4 2.033, m12 3.810 |
+| Fantasia RR Y1–Y5 (young) | 5,509–8,708 | 0.069–0.112 | m64 14.7–22.3 (Y1 m256 35.7) |
+| Fantasia RR O1–O5 (elderly) | 4,936–7,227 | 0.032–0.075 | m64 7.5–38.4 |
+| Riemann zeros (first 100k, unfolded) | 99,999 | 0.401 | m100 0.0124, m1024 0.0009 |
+| primes 100–2e7 (li-unfolded) | ~1.27M | 0.834 | m16 0.795, m100 0.627, m1024 0.385 |
+| USGS M≥5.5 quakes 1973–2025 | 24,965 | 1.169 | m100 3.84, m256 6.44 |
+- <strong>P2a (bold 'temporal Lindemann' law: CV &lt; 0.15 ⇒ Λ(m_max) &lt; 0.5): FALSIFIED</strong> by 11/11 low-CV sequences — all ten hearts (Λ64 7.5–38.4) and Old Faithful (0.71).
+- <strong>P2b (Old Faithful Λ(6) &lt; 0.7): FALSIFIED narrowly</strong> (0.753). Λ drops at m = 2 and then plateaus (0.71–0.77 for m = 2–12); it does not decay like a clock.
+- <strong>P2c (calibration):</strong> zeros Λ(100) = 0.0124 &lt; 0.1 <strong>passed</strong>; quakes Λ(100) = 3.84 &gt; 3 <strong>passed</strong>; primes Λ(100) = 0.627 outside [0.7, 1.3] — <strong>my calibration prediction failed</strong> (I expected Cramér-like ~1).
+- <strong>P2d (Λ not predicted by CV, |ρ| &lt; 0.5): FALSIFIED in the opposite direction to Lindemann:</strong> Spearman(CV, Λ(m_max)) = −0.82 (p = 6.4e-5, n = 17); at common m: Λ(4) ρ = −0.917 (p = 2.3e-7), Λ(16) ρ = −0.890 (p = 4.6e-5). <strong>But</strong> excluding hearts, Λ(4) ρ = −0.14 (p = 0.76, n = 7); within hearts Λ(64) ρ = −0.83 (p = 0.003, n = 10). The cross-system correlation is a between-class composition effect; the within-heart one is real in this sample.</p>
+<h4>LS-2b (decisive test of the failed P2c: prime-count Fano vs Montgomery–Soundararajan)</h4>
+<p>Counts of primes in disjoint windows of length H = h·log x, residual about H/log(mid), Fano = Var/mean, SE ≈ Fano·√(2/(n−1)) (<code>ls3.out</code>, <code>ls2b_primes.json</code>). MS prediction for counts (derived below): F = (log(x/H) + B)/log x, B = 1 − C₀ − log 2π = −1.4151. Cramér: F ≈ 1 − 1/log x.
+- 15 cells (x ≈ 2e6, 2e7, 1.1e8; h = 4…1024): observed F 0.240–0.695; MS within |Δ|/SE ≤ 2.46 everywhere; χ² = 20.1 on 15 cells (≈ p 0.17). Examples: x 2e7, h 4: F 0.6615 ± 0.0017 vs MS 0.6657; x 1.1e8, h 1024: 0.4265 ± 0.0186 vs 0.3916. Cramér (0.93–0.95) misses every cell by ≥ 23.5 SE.
+- Residual sign pattern: all five x ≈ 2e7 cells negative, all five x ≈ 1.1e8 cells positive (not significant overall; noted).</p>
+<h4>LS-3 (H47.3 — the Moon as a universal placebo)</h4>
+<p>Rayleigh Z at 300 nonsense periods 20–40 d (excluding ±1.5 d of 27.32/27.55/29.53 d and ±0.3 d of annual harmonics 9–18) and 300 nonsense periods 11–14 h (excluding solar/lunar tidal lines) (<code>ls3.out</code>).
+| Dataset | N | naive FPR 20–40 d | naive FPR 11–14 h | Z synodic (rank among nonsense) | Z M2 (rank) |
+|---|---|---|---|---|---|
+| M≥5.5 quakes | 24,966 | <strong>0.43</strong> | 0.13 | 0.65 (0.82) | 0.31 (0.77) |
+| Old Faithful | 37,789 | 0.26 | 0.00 | 0.93 (0.68) | 0.50 (0.10) |
+| Daisy | 18,356 | 0.34 | 0.017 | <strong>180.6 (0.000)</strong> | <strong>8.53 (0.003)</strong> |
+| Grand | 9,333 | 0.00 | 0.003 | <strong>22.4 (0.000)</strong> | 0.10 (0.69) |
+| Beehive | 3,845 | 0.00 | 0.04 | 0.15 (0.70) | 3.11 (0.037) |
+- Quakes declustered (first event per 3 d, N = 4,925): FPR 20–40 d = 0.00; synodic Z 0.05 (rank 0.48).
+- Solar 12-h line: Old Faithful Z = 73.0, Beehive 83.1 (daytime-observation artefact, expected).
+- <strong>P3a:</strong> quakes FPR 0.43 &gt; 0.2 <strong>passed</strong> (and collapses to 0 on declustering); Old Faithful FPR 0.26 &gt; 0.05 but <strong>&lt; 0.5 → failed as stated</strong>; Grand/Beehive FPR 0 (not clustered at 20–40 d).
+- <strong>P3b (Moon/M2 unremarkable everywhere): FALSIFIED</strong> naively by Daisy (synodic Z 180.6, M2 rank 0.003) and Grand (Z 22.4). <strong>P3c passed</strong> (naive 'lunar effect' exists in at least one dataset).</p>
+<h4>LS-3b (decisive test: tidal physics vs observer moonlight-visibility) — preregistered predictions written in the script docstring before running (<code>ls3b.out</code>)</h4>
+<ul>
+<li><strong>Daisy:</strong> synodic Z all 180.65 (peak phase 0.48; 0.5 = full); <strong>daytime 10–16 h: Z = 0.19</strong>; <strong>night 21–05 h: Z = 555.6, peak 0.47</strong>. Night share of logged eruptions by lunar octant (new→full→new): 0.120, 0.172, 0.278, 0.337, 0.321, 0.232, 0.135, 0.130. Counts by octant 1,928 → 2,835 (near full) → 1,948.</li>
+<li><strong>Grand:</strong> all Z 22.38 (peak 0.46); day Z 0.40; night Z 49.27 (peak 0.48); night share 0.223 (new) → 0.327 (full).</li>
+<li><strong>Old Faithful:</strong> night share flat 0.198–0.217 across octants; synodic Z 0.93 all, 1.39 day, 0.14 night. <strong>Beehive:</strong> all Z 0.15, night Z 2.81.</li>
+<li>Electronic-detection flag (<code>E</code>) = 0 for every record of all four geysers, so the electronic-subset arm could not be run. Webcam flag share: Daisy 0.835, Grand 0.620, Old Faithful 0.960, Beehive 0.643.</li>
+<li><strong>Verdict: the visibility prediction passed on all checkable arms</strong> (excess only at night, peak at full moon, gone in daytime); the tidal prediction (day-and-night effect, fortnightly ≥ synodic) failed (Daisy fortnightly Z 8.9 all / 0.41 day vs synodic 180.6).</li>
+</ul>
+<h4>LS-4 (H47.4 — 'conserved slow drift' law for the within-heart inverse-Lindemann pattern)</h4>
+<ul>
+<li>Law: if absolute slow (set-point) variance is fixed and only beat-to-beat jitter differs, log Λ64 vs log CV has slope −2. <strong>Observed −0.70; vs log fast-variance −0.17 (law: −1). FALSIFIED.</strong></li>
+<li>64-beat-mean SD: young 44.5, 49.3, 37.9, 66.1, 60.3 ms; elderly 31.4, 26.3, 29.7, 29.7, 29.0 ms. Fast SD (successive-difference/√2): young 64.9, 52.9, 24.4, 75.9, 37.8 ms; elderly 11.0, 10.9, 17.3, 27.1, 8.1 ms. corr(log slow, log fast) = 0.85. Both shrink with age in this sample; fast shrinks more.</li>
+<li><strong>Old Faithful within-run lag correlations:</strong> ρ1..ρ6 = −0.247, +0.183, −0.061, +0.073, +0.003, +0.023; 1+2Σρ(k ≤ 1) = 0.507, (≤ 2) 0.872, (≤ 3) 0.750, (≤ 6) 0.949. The block-sum Λ plateau (0.71–0.75) and the correlation-sum (≈ 0.89 for the m = 12 triangular weighting, 0.95 unweighted to k = 6) disagree — estimator-dependent (see Unknowns).</li>
+</ul>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E180.html">&larr; Previous (E180)</a> · <a href="N277.html">Next (N277) &rarr;</a> · <a href="N276.md">Raw markdown</a></nav>
+</body>
+</html>

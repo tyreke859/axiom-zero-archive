@@ -280,3 +280,11 @@ E149,T40,2026-12-15,land-mean-30deg LT gain beyond event LT (map-displaced place
 E149,T40,2026-12-15,split-half land-mean gain even vs odd years,8.83,odd 23.88,LR,placebo,yes,final,,,8.83,23.88
 E149,T40,2026-12-15,LT|UT P mww indicator eras M5-5.5 decl,0.023,mwb 0.056,p,p-value,yes,final,,,0.023,0.023
 E149,T41,2026-12-15,null mean of nested LT-proxy gain (random cells / map-displaced),4.78,6.67,LR,mean,yes,final,,,4.78,6.67
+E180,T47,2026-12-28,Daisy lunar-synodic Rayleigh Z (all hours; GeyserTimes 2016-2025),180.65,day 0.19 / night 555.56,Z,other,yes,final,,,180.65,180.65
+E180,T47,2026-12-28,Daisy night share of logged eruptions new vs full moon octant,0.120,0.337,fraction,other,yes,final,,,0.120,0.337
+E180,T47,2026-12-28,naive Rayleigh FPR at nonsense 20-40 d periods M5.5 quakes,0.43,declustered 0.00,fraction,other,yes,final,,,0.0,0.43
+E180,T47,2026-12-28,prime-count Fano vs MS chi2 over 15 cells,20.1,15 cells,chi2,other,yes,final,,,20.1,20.1
+E180,T47,2026-12-28,Riemann zeros hidden-clock index Lambda(100),0.0124,,ratio,other,yes,final,,,0.0124,0.0124
+E180,T47,2026-12-28,Old Faithful within-run Lambda(12),0.712,lag-sum 0.95,ratio,other,yes,final,,,0.712,0.949
+E180,T47,2026-12-28,heart slope log Lambda64 vs log CV,-0.70,law -2,slope,other,yes,final,,,-0.70,-0.70
+E180,T47,2026-12-28,journal share of unique decimal z>5 E161-E179 vs E001-E160,0.36,0.05,fraction,other,yes,final,,,0.05,0.36

@@ -19,13 +19,13 @@ Tags were assigned by hand while reading each entry (a tag means the structure w
 | Structure | Meaning | Entries | Threads | Entry IDs |
 |---|---|---|---|---|
 | POWER | power law / heavy tail / Zipf-type scaling (incl. claims later weakened) | 19 | 7 | E044, E045, E048, E053, E054, E055, E062, E065, E066, E067, E068, E069, E074, E075, E076, E098, E100, E112, E113 |
-| LONGMEM | long memory / 1/f / slow variance / autocorrelation that changes a null | 12 | 8 | E087, E089, E090, E097, E106, E107, E110, E111, E115, E119, E120, E122 |
+| LONGMEM | long memory / 1/f / slow variance / autocorrelation that changes a null | 13 | 8 | E087, E089, E090, E097, E106, E107, E110, E111, E115, E119, E120, E122, E180 |
 | WINDOW | result depends on the fit window, baseline period or start/end year | 30 | 18 | E016, E029, E048, E053, E054, E072, E073, E074, E077, E078, E087, E088, E089, E090, E091, E092, E096, E097, E100, E101, E102, E113, E114, E115, E117, E118, E119, E120, E121, E122 |
-| SPEC | result depends on analysis specification (controls, estimator, model, threshold) | 43 | 17 | E020, E021, E022, E023, E024, E025, E026, E027, E029, E030, E031, E032, E033, E034, E035, E038, E040, E042, E044, E049, E050, E055, E056, E059, E067, E074, E076, E077, E078, E079, E084, E085, E090, E092, E093, E094, E098, E099, E101, E102, E103, E112, E113 |
-| SELECT | detection / selection / sampling artifact (threshold, catalogue, who gets counted) | 19 | 9 | E001, E003, E006, E013, E044, E049, E050, E059, E064, E070, E075, E076, E098, E099, E105, E114, E115, E116, E121 |
-| NULL | null or mostly-null result (no effect distinguished from the stated null) | 18 | 10 | E001, E004, E005, E007, E009, E017, E019, E028, E039, E040, E041, E052, E070, E071, E080, E095, E121, E122 |
-| PERIOD | periodicity / phase / cycle / harmonic structure | 11 | 6 | E046, E051, E060, E061, E077, E079, E080, E095, E096, E106, E107 |
-| SCALE | scale dependence (behaviour changes with size, window length, or crossover) | 21 | 10 | E029, E043, E045, E046, E047, E051, E057, E058, E060, E061, E062, E092, E093, E108, E109, E110, E111, E112, E113, E116, E122 |
+| SPEC | result depends on analysis specification (controls, estimator, model, threshold) | 44 | 17 | E020, E021, E022, E023, E024, E025, E026, E027, E029, E030, E031, E032, E033, E034, E035, E038, E040, E042, E044, E049, E050, E055, E056, E059, E067, E074, E076, E077, E078, E079, E084, E085, E090, E092, E093, E094, E098, E099, E101, E102, E103, E112, E113, E180 |
+| SELECT | detection / selection / sampling artifact (threshold, catalogue, who gets counted) | 20 | 9 | E001, E003, E006, E013, E044, E049, E050, E059, E064, E070, E075, E076, E098, E099, E105, E114, E115, E116, E121, E180 |
+| NULL | null or mostly-null result (no effect distinguished from the stated null) | 19 | 10 | E001, E004, E005, E007, E009, E017, E019, E028, E039, E040, E041, E052, E070, E071, E080, E095, E121, E122, E180 |
+| PERIOD | periodicity / phase / cycle / harmonic structure | 12 | 6 | E046, E051, E060, E061, E077, E079, E080, E095, E096, E106, E107, E180 |
+| SCALE | scale dependence (behaviour changes with size, window length, or crossover) | 22 | 10 | E029, E043, E045, E046, E047, E051, E057, E058, E060, E061, E062, E092, E093, E108, E109, E110, E111, E112, E113, E116, E122, E180 |
 | SYSCORR | systematic-error budget or model-dependent correction dominates the headline number | 12 | 3 | E002, E015, E016, E017, E018, E019, E063, E086, E087, E103, E104, E105 |
 | CLUSTER | temporal clustering / burstiness / aftershock-type dependence | 6 | 4 | E068, E069, E074, E075, E095, E121 |
 | HETERO | heterogeneity between units (species, shooters, leagues) depends on variance model | 14 | 3 | E030, E031, E033, E034, E035, E036, E037, E038, E041, E042, E072, E073, E117, E118 |
@@ -745,6 +745,7 @@ Entries whose record contains a correction or retraction, with the correcting en
 | T32 | recent acceleration in global surface warming (GISTEMP) | E119, E120 |
 | T33 | global M≥7 rate vs Shearer & Stark 2012 | E121 |
 | T34 | cross-archive 'window-position' (Haar τc) and coupling long shots | E122 |
+| T47 | archive-wide calibration axes: hidden-clock index Λ(m), nonsense-period placebo, moonlight-visibility selection, journal self-audit (opened E180) | E180 |
 
 ## Records
 
@@ -980,7 +981,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SPEC WINDOW SCALE
 - **Methods / data on box:** notes/session_kleiber/fit1.py, predictions.md. Verified present: `notes/session_kleiber/`: fit1.py, kolokotrones2010.pdf, predictions.md
 - **Open / unexplained:** PGLS (done E032).
-- **Related:** E030-E038; same thread: E030, E031, E032, E033, E034, E035, E036, E037, E038, E041, E042; cited by: E030, E031
+- **Related:** E030-E038; same thread: E030, E031, E032, E033, E034, E035, E036, E037, E038, E041, E042; cited by: E030, E031, E180
 
 ### E030 | 2026-11-01 | T06
 - **Subject:** T06 curvature and composition
@@ -1092,7 +1093,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** tos_full.py (HL integrals); notes under notes/cycle*? see paths.
 - **Open / unexplained:** Beyond 1e9 (E058); phase-transition preprint arXiv 2605.23014.
-- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124), E129 (added E129), E162 (added E162), E179
+- **Related:** E058; same thread: E058; cited by: E058, E124 (added E124), E129 (added E129), E162 (added E162), E179, E180
 
 ### E044 | 2026-11-05 | T05, T10, T06, T08
 - **Subject:** T05 Benford: which datasets conform
@@ -1212,7 +1213,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle20/wsieve.c. Verified present: `notes/cycle20/`: wsieve.c
 - **Open / unexplained:** Spot-check near 1e18.
-- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124), E129 (added E129), E162 (added E162)
+- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124), E129 (added E129), E162 (added E162), E180
 
 ### E059 | 2026-11-10 | T12
 - **Subject:** T12 Kopparapu coefficients and error-bar MC
@@ -1388,7 +1389,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD
 - **Methods / data on box:** notes/cycle42/prep.py. Verified present: `notes/cycle42/`: prep.py
 - **Open / unexplained:** Spontaneous-labor data.
-- **Related:** E095; cited by: E095, E140 (added E140), E141 (added E141), E144 (added E144), E145 (added E145)
+- **Related:** E095; cited by: E095, E140 (added E140), E141 (added E141), E144 (added E144), E145 (added E145), E180
 
 ### E081 | 2026-11-20 | T18
 - **Subject:** T18 Earth's rotation and negative leap second
@@ -1508,7 +1509,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** NULL PERIOD CLUSTER
 - **Methods / data on box:** (inline cluster bootstrap). Verified present: `notes/cycle57/`: bvalue.py, cluster_null.py, fetch.py, phase.py, validate.py
 - **Open / unexplained:** M≥5.0 power; tidal stress per event.
-- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126), E127 (added E127), E140 (added E140), E141 (added E141), E144 (added E144), E145 (added E145), E147 (added E147), E148 (added E148), E149 (added E149)
+- **Related:** E080,E121,E122; cited by: E069, E080, E121, E126 (added E126), E127 (added E127), E140 (added E140), E141 (added E141), E144 (added E144), E145 (added E145), E147 (added E147), E148 (added E148), E149 (added E149), E180
 
 ### E096 | 2026-11-26 | T23, T22, T18, T21, T20
 - **Subject:** T23 Mauna Loa CO2 seasonal amplitude
@@ -1612,7 +1613,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle70/spacing.py. Verified present: `notes/cycle70/`: spacing.py
 - **Open / unexplained:** none recorded
-- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179
+- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179, E180
 
 ### E109 | 2026-12-01 | T28
 - **Subject:** T28 BBLM windows; block scatter
@@ -1700,7 +1701,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE LONGMEM WINDOW
 - **Methods / data on box:** notes/cycle81: load.py, lags.py, hinge.py, annual.py, memory_sens.py. Verified present: `notes/cycle52/`: lowfreq.py; `notes/cycle81/`: annual.py, extra.py, hinge.py, lags.py, load.py, memory_sens.py
 - **Open / unexplained:** Beaulieu-model raw rerun.
-- **Related:** E120,E087,E090,E122; same thread: E120; cited by: E087, E090, E120, E122
+- **Related:** E120,E087,E090,E122; same thread: E120; cited by: E087, E090, E120, E122, E180
 
 ### E120 | 2026-12-06 | T32
 - **Subject:** T32 acceleration vs long-memory nulls
@@ -1708,7 +1709,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CHANGE LONGMEM WINDOW
 - **Methods / data on box:** notes/cycle82: reml_models.py, lr_longmem.py, profile_oos.py, solar.py. Verified present: `notes/cycle81/`: load.py; `notes/cycle82/`: ar1_fixed_oos.py, lr_longmem.py, profile_oos.py, reml_models.py, solar.py
 - **Open / unexplained:** Independently constrained low-frequency null.
-- **Related:** E119,E090,E122; same thread: E119; cited by: E087, E090, E107, E119
+- **Related:** E119,E090,E122; same thread: E119; cited by: E087, E090, E107, E119, E180
 
 ### E121 | 2026-12-06 | T33, T22, T27, T32
 - **Subject:** T33 global M≥7 rate vs Shearer & Stark 2012
@@ -1726,7 +1727,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Open / unexplained:** Monthly τc for sea ice and storms; longer LOD series.
 - **Correction (E123):** GMST H_above 0.53 does not discriminate acceleration from linear trend + long memory.
 - **Related (added E123):** E123, E131 (added E131), E132 (added E132), E133 (added E133)
-- **Related:** E081,E088,E090,E100,E106,E114,E119,E121; cited by: E081, E088, E090, E095, E100, E106, E114, E116, E119, E120, E121, E124 (added E124), E125 (added E125)
+- **Related:** E081,E088,E090,E100,E106,E114,E119,E121; cited by: E081, E088, E090, E095, E100, E106, E114, E116, E119, E120, E121, E124 (added E124), E125 (added E125), E180
 
 ### E123 | 2026-12-06 | T34, T28, T18, T32
 - **Subject:** T34 survivor follow-up (GMST Haar exponent vs long memory); Haar fluctuation of Riemann zeros' counting residual; LOD forecast-error growth
@@ -1734,7 +1735,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE LONGMEM NULL UNITS
 - **Methods / data on box:** notes/cycle85: prereg.md, s1_fgn.py, lsa_zeros.py, lsa2.py, lsb_lod.py; zeros cycle72/zeros6.gz; E122 loaders notes/cycle84/load.py, haar.py
 - **Open / unexplained:** prime-sum Haar (H34.3); t-unit rescaling of E110 (H34.4); lowest-window s* offset; LOD Haar vs plateau tension; H_above fragility.
-- **Related:** E122,E109,E110,E111,E108,E119,E120,E090; same thread: E122, E124 (added E124), E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E133 (added E133)
+- **Related:** E122,E109,E110,E111,E108,E119,E120,E090; same thread: E122, E124 (added E124), E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E133 (added E133), E180
 
 ### E124 | 2026-12-07 | T34, T28, T10, T29
 - **Subject:** survivor follow-up H34.3 (prime sum vs zeros' Haar curve; threshold robustness of t-unit crossover); long shots: H34.4 t-unit blocks for E110 trend; ψ residual in log x (explicit-formula dual); Census-region boundary elasticity vs places Zipf; H34.5 small-prime removal
@@ -1742,7 +1743,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE UNITS DUALITY QUASIPERIODIC NULL
 - **Methods / data on box:** notes/cycle86: prereg.md, sv.py (importable: haarF, primepowers, zeros windows), sv2b.py, sv3.py, ls1.py, sieve.c (segmented sieve; θ at grid e^u) → theta.txt (u 2–23 step 0.001), ls2.py, ls2b.py (closed-form Haar for sinusoid sums; two-tone family), ls3.py (regional Hill), h345.py, h345_x10.py
 - **Open / unexplained:** window-1 s* offset; E110 height trend driver (H34.5 needs rigidity-preserving design); derivation of the small-prime share of spacing variance; H29.5 suburban fragmentation.
-- **Related:** E123,E122,E109,E110,E111,E043,E058,E112,E113; same thread: E122,E123, E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E133 (added E133)
+- **Related:** E123,E122,E109,E110,E111,E043,E058,E112,E113; same thread: E122,E123, E125 (added E125), E126 (added E126), E127 (added E127), E128 (added E128), E129 (added E129), E133 (added E133), E180
 
 ### E125 | 2026-12-07 | T29, T34, T30, T28, T33
 - **Subject:** H29.5 core share vs suburbs in places Zipf; long shots: Atlantic storm-count dispersion after AMO+ENSO; zeros' window-1 crossover offset; GMST Haar τc resolution dependence
@@ -1750,7 +1751,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** MIXTURE UNITS SCALE SAMPLING NULL
 - **Methods / data on box:** notes/cycle87: prereg.md, ls1.py (place→county→CBSA join; Hill + bootstrap; cbsa.csv STCOU needs zfill(5)), ls1b.py, ls1_diag.py (join coverage), ls2.py (Poisson GLM IRLS + simulated dispersion; AMO/Niño readers), ls3.py/ls3b.py/ls3c.py (s* for sampled vs fixed-grid prime sum; imports cycle86/sv.py), ls4.py (fine-grid and monthly Haar for GISTEMP)
 - **Open / unexplained:** why non-core places cap at ~300–400k (H29.6); hurricane underdispersion lead (H30.6); dip in sampled s*_t near t 2.6e5 (sampling × prime-sum, not derived); core-share decline vs extra-counties definition artefact.
-- **Related:** E112,E113,E124,E123,E122,E114,E115,E116,E121; same thread: E112,E113 (T29), E122–E124 (T34), E126 (added E126), E127 (added E127), E129 (added E129), E130 (added E130), E131 (added E131), E134 (added E134)
+- **Related:** E112,E113,E124,E123,E122,E114,E115,E116,E121; same thread: E112,E113 (T29), E122–E124 (T34), E126 (added E126), E127 (added E127), E129 (added E129), E130 (added E130), E131 (added E131), E134 (added E134), E180
 
 ### E126 | 2026-12-07 | T30, T35, T29, T33, T15, T28
 - **Subject:** held-out tests of H30.6 (hurricane-count underdispersion, "basin capacity"); within-season spacing and Knox space–time test of TC genesis (Atlantic, NE Pacific); H29.6 suburban size cap
@@ -1758,7 +1759,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** CLUSTER NULL SELECT SCALE (anti-clustering / short-range exclusion)
 - **Methods / data on box:** notes/cycle88: prereg.md, nepac.txt (HURDAT2 NE Pacific 1949–2025), ls1.py (HURDAT2 parser with first-HU time; Poisson GLM dispersion; within-season spacing null), ls3.py (near/far pairs, pooled and year-shifted nulls, haversine), ls3b.py (lag ranges via argv), ls4.py (distance bins; argv hu|ts), knox.py (Knox test with within-season permutation), ls2.py (largest non-core vs MSA; reuses cycle87 join)
 - **Open / unexplained:** physical vs best-track origin of the genesis exclusion; direction dependence; NE Pacific far-pair deficit at 6–20 d under pooled null; multi-core metros in LS2.
-- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158), E159 (added E159), E161 (added E161), E162 (added E162), E163 (added E163), E164 (added E164)
+- **Related:** E114,E115,E116,E125,E121,E074,E095,E123,E124,E112,E113,E069, E127 (added E127), E128 (added E128), E129 (added E129), E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E134 (added E134), E136 (added E136), E137 (added E137), E138 (added E138), E147 (added E147), E158 (added E158), E159 (added E159), E161 (added E161), E162 (added E162), E163 (added E163), E164 (added E164), E180
 - **Addendum (E126, 7:58 PM):** knox_lags.py: zero TS-genesis pairs <750 km within 1 d in both basins (expected 4.0 AT, 18.6 EP); deficit 0–2 d, excess 3–7 d (EP 5–7 d 76 vs 57.8); same-day absence raises weight of best-track/definitional explanation.
 
 ### E127 | 2026-12-08 | T35, T35.a, T33, T15, T28, T24, T30
@@ -1889,7 +1890,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT SPEC NULL UNITS (selection tied to event property; maker-fingerprint test negative; value heaping)
 - **Methods / data on box:** notes/cycle104: prereg.md (+addendum 1), fireball_velcomp_new.json, s1.py (IRLS logistic LR tests, Sun altitude, lunar illumination, altitude digit audit), s2_ls5.py (Sun-altitude-stratified AM/PM), *.out; venv /workspace/axiom-zero/.venv (numpy, scipy) recreated
 - **Open / unexplained:** mechanism of PM excess (duration vs viewing geometry); evening vs morning twilight 0.62 vs 0.32; sensor longitudes; two-decimal altitudes (H39.6); held-out H39.1/H39.4.
-- **Related:** E141,E140,E135,E136,E137,E138,E139,E134, E143 (added E143), E144 (added E144), E145 (added E145), E146 (added E146)
+- **Related:** E141,E140,E135,E136,E137,E138,E139,E134, E143 (added E143), E144 (added E144), E145 (added E145), E146 (added E146), E180
 
 
 ### E143 | 2026-12-13 | T39, T38, T37, T36
@@ -1898,7 +1899,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL (mediation test; confound-preserving Sun-centred null; transferred designation tests negative)
 - **Methods / data on box:** notes/cycle105: prereg.md, fireball_velcomp.json, cal2026.pdf/.txt (IMO Table 5), s1.py (apex altitude, logistic LR, twilight speeds, shower matcher with Sun-centred null, duplicate pairs, Δt pair null), s2_posthoc.py (power check), *.out
 - **Open / unexplained:** cause of PM selection (H39.7 terminator viewing geometry); A&A 2025 CNEOS error-dependency paper unread; 2023-10-26 STA candidate.
-- **Related:** E142,E141,E140,E138,E139,E135,E136,E137,E134,E130, E144 (added E144), E145 (added E145), E146 (added E146)
+- **Related:** E142,E141,E140,E138,E139,E135,E136,E137,E134,E130, E144 (added E144), E145 (added E145), E146 (added E146), E180
 
 
 ### E144 | 2026-12-13 | T39, T40 (new), T38, T36, T37, T22
@@ -1907,7 +1908,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL UNITS (era/format confound = Simpson structure; staged reporting history; geometric anisotropy of ECEF components; local-time vs office-time discrimination)
 - **Methods / data on box:** notes/cycle106: prereg.md (+addenda 1–2), fireball_velcomp.json, arxiv2508.01454.pdf + paper.txt, s1.py (LS1–LS5; reuses cycle104 loader), s2_posthoc.py, s3_digits.out, s4_changepoint.py (single-step binomial change-point, reusable for any catalog field), s5_era2012.py, s6_comcat.py (ComCat magType vs UT/LT harmonics), s7_comcat_posthoc.py (per-year signs, crude declustering), s8_ls5_posthoc.py (radiant dec and ecliptic latitude), *.out; global-land-mask installed in .venv
 - **Open / unexplained:** mechanism of CNEOS PM excess (H39.7 terminator, H39.8 duration); why fields changed in 2005/2009/2012; ComCat LT effect vs clustering (T40, cf. E095); third catalog for H40.1.
-- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146), E148 (added E148), E149 (added E149), E160 (added E160), E161 (added E161), E162 (added E162), E163 (added E163)
+- **Related:** E143,E142,E141,E140,E138,E139,E135,E136,E137,E130,E095,E080, E145 (added E145), E146 (added E146), E148 (added E148), E149 (added E149), E160 (added E160), E161 (added E161), E162 (added E162), E163 (added E163), E180
 
 ### E145 | 2026-12-14 | T40, T41 (new), T39, T38, T33, T22, T37
 - **Subject:** T40 survivor follow-up: ComCat local-time dependence of Mw assignment with GK declustering and fine controls; mechanism long shots (detection artefact, land/ocean station noise, GCMT inclusion, Denver office clock); bold long shot on solar-time modulation of focal-mechanism mix (GCMT 1976–2020)
@@ -2216,7 +2217,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 4-WAY (rho_bef, rho_aft)+DECLUSTERING DECOMPOSITION OF M1<0 (H45.35b/H45.37/H45.38); UNCENTERED-M1 BIAS CATCH (CASTLE GEYSER); SCALE-INVARIANT SYMBOLIC SS<=0.5*MED UNIVERSALITY (H45.39)
 - **Methods / data on box:** notes/cycle140/: prereg.md, f1_h45_35b_geysers_pulsars.py, ls1_h45_37_inverted_sawtooth.py, ls2_h45_38_solar_dynamo.py, ls3_h45_39_words_collatz.py, verify_puzzles.py, data/gt_*.json, data/ghcn_*.csv, data/SN_*.txt, data/fred_sp500.csv, entry.md, update_archive.py
 - **Open / unexplained:** Volcanic repose / lab stick-slip placement in the 4-way (rho_bef, rho_aft) taxonomy; cross-symbol bigram lag asymmetry in prose/DNA where single-symbol streams stay reversible.
-- **Related:** E177, E176, E175, E106, E100, E077, E065, E046, E179
+- **Related:** E177, E176, E175, E106, E100, E077, E065, E046, E179, E180
 ### E179 (2026-12-28 PT, Cycle 141) — T45 (cross-cutting T08, T10, T13, T28, T41, Volcanology, Molecular Biology, Linguistics, Cardiology, Number Theory)
 - **Subject:** Smithsonian GVP volcanic repose & finite-duration onset-to-onset confound (H45.40); cross-symbol directed lag arrow Z_lag(A,B) in 7 three-domain proteome interiors [30,L-30) vs Moby-Dick (H45.41); PhysioNet Fantasia human cardiac RR intervals (H45.42); primes mod 6/10 calibration, discrete-tie detrending confound & Riemann zeros Type 0 symmetric repulsion (H45.43).
 - **Key findings:**
@@ -2227,4 +2228,16 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** FINITE-DURATION ONSET-TO-ONSET CONFOUND (H45.40); 3.5-GYR CONSERVED PROTEOME INTERIOR CROSS-SYMBOL N->C ARROW (H45.41); DISCRETE-TIE MONOTONIC DETRENDING CONFOUND (H45.43); TYPE 0 (-,-) SYMMETRIC LEVEL-REPULSION QUADRANT (H45.43)
 - **Methods / data on box:** notes/cycle141/: prereg.md, ls1_h45_40_volcanoes.py, zlag_fast.c, ls2_h45_41_cross_symbol.py, ls3_h45_42_fantasia_hrv.py, ls4_h45_43_primes_zeros.py, verify_discoveries.py, data/gvp_holocene_eruptions.csv, data/fantasia_Y1..O5.txt, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.41 survivor (lag-by-lag d=1..30 decomposition, d>=6 supersecondary/cotranslational mechanism, DNA/codon vs protein Z_lag); larger-N validation of young vs elderly cardiac z_dn sign consistency.
-- **Related:** E178, E177, E176, E170, E146, E129, E108, E065, E043
+- **Related:** E178, E177, E176, E170, E146, E129, E108, E065, E043, E180
+### E180 (2026-12-28 PT, Cycle 142) — T47 (new; cross-cutting T05, T10, T17, T22, T28, T33, T39, T41; geysers, cardiology, number theory, the archive itself)
+- **Subject:** Archive-wide calibration axes, deliberately non-T45: journal z-value caliper self-audit (H47.1); hidden-clock index Λ(m) across geysers, Fantasia hearts, M≥5.5 quakes, Riemann zeros, primes ('temporal Lindemann' law H47.2; prime-count Fano vs Montgomery–Soundararajan H47.2b); the Moon as a universal placebo with nonsense-period calibration and a decisive moonlight-visibility test (H47.3/H47.3b); conserved-slow-drift law for hearts (H47.4).
+- **Key findings (final):**
+  - **H47.1:** first-pass caliper 'bunching' above |z|=1.96/3/5 (P 0.0023/0.0027/7e-5) was a parsing artefact of stated thresholds; refined (2-decimal, non-round) and deduplicated values show none (1.96: 14 below vs 7 above; 3.0: 13 vs 15; ±0.2). Reporting regime change: unique decimal z share >5σ 0.05 (E001–E160, n=38) vs 0.36 (E161–E179, n=459).
+  - **H47.2 FALSIFIED:** all 11 sequences with CV<0.15 (10 hearts Λ64 7.5–38.4; Old Faithful Λ12 0.712) violate 'CV<0.15 ⇒ Λ<0.5'. Zeros Λ100=0.0124 (hyperuniform), primes Λ100=0.627, quakes Λ100=3.84. Spearman(CV,Λ4)=−0.917 across classes but −0.14 without hearts (composition); within hearts −0.83 (p 0.003).
+  - **H47.2b:** prime-count Fano in windows H=h·log x (x 2e6–1.1e8, h 4–1024) matches MS (log(x/H)+B)/log x, B=1−C₀−log2π, χ²=20.1 on 15 cells; Cramér misses by ≥23.5 SE (calibration of known theory; my P2c Cramér prediction was wrong).
+  - **H47.3/H47.3b SURVIVOR:** naive Rayleigh FPR at 300 nonsense periods 20–40 d: quakes 0.43 (0.00 declustered), Old Faithful 0.26, Daisy 0.34. Daisy synodic Z=180.6 and Grand 22.4 (rank 0/300) are moonlight-visibility selection: day 10–16 h Z 0.19/0.40, night 21–05 h Z 555.6/49.3 peaking at full moon; Daisy night share 0.120 (new) → 0.337 (full). Old Faithful night share flat 0.198–0.217; tidal null replicates Hurwitz et al. 2014 out of sample.
+  - **H47.4 FALSIFIED:** log Λ64 vs log CV slope −0.70 (law −2); slow and fast RR variability covary (r=0.85), both lower in elderly, fast more so.
+- **Structures:** SELECT NULL SCALE LONGMEM PERIOD SPEC
+- **Methods / data on box:** notes/cycle142/: prereg.md, ls1_archive_specimen.py, ls2_hidden_clock.py, ls3_placebo_and_primes.py, ls3b_moonlight_test.py, ls4_slow_drift.py, *.out, ls2_results.json, ls3_results.json, ls2b_primes.json, quake_times.npy, geyser_*.npy, entry.md, update_archive.py; .venv recreated (scipy 1.18.1).
+- **Open / unexplained:** Daisy M2 rank 0.003 (lunar-day visibility alias?); Old Faithful Λ estimator conflict (0.71 block vs 0.95 lag-sum); cause of post-E161 |z| inflation (√N vs effect size); prime Fano residual sign flip between x≈2e7 and 1.1e8.
+- **Related:** E142, E143, E144, E080, E095, E043, E058, E108, E123, E124, E122, E119, E120, E125, E126, E178, E179, E029

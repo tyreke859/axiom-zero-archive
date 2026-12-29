@@ -1,0 +1,32 @@
+== Daisy: N=18356 night share 0.227 electronic share 0.000 webcam share 0.835
+   all             N= 18356 synodic Z=  180.65 peak phase=0.48 (0.5=full) | fortnightly Z=   8.89
+   day10-16        N=  6040 synodic Z=    0.19 peak phase=0.97 (0.5=full) | fortnightly Z=   0.41
+   night21-05      N=  4167 synodic Z=  555.56 peak phase=0.47 (0.5=full) | fortnightly Z=  36.04
+   electronic n<50
+   non-electronic  N= 18356 synodic Z=  180.65 peak phase=0.48 (0.5=full) | fortnightly Z=   8.89
+   night share by phase octant (0=new,4=full): [np.float64(0.12), np.float64(0.172), np.float64(0.278), np.float64(0.337), np.float64(0.321), np.float64(0.232), np.float64(0.135), np.float64(0.13)]
+   counts by octant: [1928, 2140, 2404, 2835, 2721, 2316, 2064, 1948]
+== Grand: N=9333 night share 0.275 electronic share 0.000 webcam share 0.620
+   all             N=  9333 synodic Z=   22.38 peak phase=0.46 (0.5=full) | fortnightly Z=   0.95
+   day10-16        N=  2754 synodic Z=    0.40 peak phase=0.01 (0.5=full) | fortnightly Z=   0.12
+   night21-05      N=  2568 synodic Z=   49.27 peak phase=0.48 (0.5=full) | fortnightly Z=   1.02
+   electronic n<50
+   non-electronic  N=  9333 synodic Z=   22.38 peak phase=0.46 (0.5=full) | fortnightly Z=   0.95
+   night share by phase octant (0=new,4=full): [np.float64(0.223), np.float64(0.257), np.float64(0.296), np.float64(0.312), np.float64(0.327), np.float64(0.283), np.float64(0.253), np.float64(0.232)]
+   counts by octant: [1073, 1155, 1190, 1329, 1252, 1168, 1078, 1088]
+== Old Faithful: N=37789 night share 0.205 electronic share 0.000 webcam share 0.960
+   all             N= 37789 synodic Z=    0.93 peak phase=0.17 (0.5=full) | fortnightly Z=   0.29
+   day10-16        N= 12296 synodic Z=    1.39 peak phase=0.16 (0.5=full) | fortnightly Z=   0.01
+   night21-05      N=  7735 synodic Z=    0.14 peak phase=0.51 (0.5=full) | fortnightly Z=   2.35
+   electronic n<50
+   non-electronic  N= 37789 synodic Z=    0.93 peak phase=0.17 (0.5=full) | fortnightly Z=   0.29
+   night share by phase octant (0=new,4=full): [np.float64(0.205), np.float64(0.199), np.float64(0.198), np.float64(0.208), np.float64(0.217), np.float64(0.199), np.float64(0.203), np.float64(0.208)]
+   counts by octant: [4761, 4788, 4680, 4788, 4667, 4677, 4690, 4738]
+== Beehive: N=3845 night share 0.228 electronic share 0.000 webcam share 0.643
+   all             N=  3845 synodic Z=    0.15 peak phase=0.44 (0.5=full) | fortnightly Z=   1.83
+   day10-16        N=  1618 synodic Z=    0.17 peak phase=0.87 (0.5=full) | fortnightly Z=   1.03
+   night21-05      N=   877 synodic Z=    2.81 peak phase=0.43 (0.5=full) | fortnightly Z=   2.61
+   electronic n<50
+   non-electronic  N=  3845 synodic Z=    0.15 peak phase=0.44 (0.5=full) | fortnightly Z=   1.83
+   night share by phase octant (0=new,4=full): [np.float64(0.218), np.float64(0.217), np.float64(0.236), np.float64(0.268), np.float64(0.247), np.float64(0.201), np.float64(0.227), np.float64(0.207)]
+   counts by octant: [467, 466, 484, 503, 494, 458, 471, 502]
