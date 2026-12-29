@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N286: Observations (E1 — direct computation this cycle) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N286</p>
+<nav><a href="../index.html">Index</a> · <a href="E181.html">&larr; Previous (E181)</a> · <a href="N287.html">Next (N287) &rarr;</a> · <a href="N286.md">Raw markdown</a></nav>
+<h3>Observations (E1 — direct computation this cycle)</h3>
+<h4>S-1 (Decisive Survivor Test from E180 / T47 H47.3b &amp; I2 — GeyserTimes Daisy, Old Faithful, Grand)</h4>
+<ul>
+<li><strong>Field verification:</strong> In <code>notes/cycle140/data/gt_4_Daisy.json</code> (35,857 rows), <code>E == 1</code> is <strong>not</strong> electronic-logger data — every <code>E == 1</code> row has <code>exact == 0</code> (<code>Electronic exact = 0</code>), indicating <em>Estimated</em> (inexact) entries. The actual observation-channel split is <code>wc == 1, E == 0</code> (webcam, N = 21,654) vs <code>wc == 0, E == 0</code> (in-person visual, N = 6,413), plus local America/Denver Day (08:00–16:00) vs Night (22:00–04:00).</li>
+<li><strong>Daisy Rayleigh Z &amp; nonsense-period ranks (150-period bands: 20–45 d for synodic 29.5306 d; 11–14 h for M2 12.4206 h; plus lunar day 24.8412 h):</strong></li>
+<li><code>ALL exact</code> (N = 20,558): <code>Z_syn = 163.20 (rk 0.000)</code>, <code>Z_lunD = 206.37</code>, <code>Z_M2 = 8.90 (rk 0.000)</code>.</li>
+<li><code>Day (08–16 local, exact)</code> (N = 9,117): <code>Z_syn = 0.45 (rk 0.755)</code>, <code>Z_lunD = 1.52</code>, <strong><code>Z_M2 = 0.21 (rk 0.667)</code></strong>.</li>
+<li><code>Night (22–04 local, exact)</code> (N = 3,042): <code>Z_syn = 544.40 (rk 0.000)</code>, <strong><code>Z_lunD = 569.82</code></strong>, <strong><code>Z_M2 = 36.74 (rk 0.000)</code></strong>.</li>
+<li><code>Webcam (wc==1, E==0)</code> (N = 21,654): <code>Z_syn = 201.94 (rk 0.000)</code>, <code>Z_lunD = 249.23</code>, <code>Z_M2 = 10.94 (rk 0.000)</code>.</li>
+<li><code>Visual (wc==0, E==0)</code> (N = 6,413): <code>Z_syn = 3.39 (rk 0.245)</code>, <code>Z_lunD = 2.79</code>, <strong><code>Z_M2 = 0.69 (rk 0.333)</code></strong>.</li>
+<li><strong>Grand (16,444 rows):</strong> <code>Webcam (N=8,021)</code> <code>Z_syn = 13.74 (rk 0.000)</code>, <code>Z_lunD = 30.10</code> vs <code>Visual (N=4,908)</code> <code>Z_syn = 2.77 (rk 0.068)</code>, <code>Z_lunD = 0.05</code>; <code>Day exact (N=4,196)</code> <code>Z_syn = 1.04</code>, <code>Z_M2 = 0.03</code> vs <code>Night exact (N=1,909)</code> <code>Z_syn = 57.99</code>, <code>Z_lunD = 64.24</code>, <code>Z_M2 = 5.03 (rk 0.008)</code>.</li>
+<li><strong>Old Faithful (47,865 rows):</strong> <code>ALL exact (N=41,244)</code> <code>Z_syn = 2.30 (rk 0.361)</code>, <code>Z_M2 = 0.22 (rk 0.467)</code>.</li>
+</ul>
+<h4>LS-1 (H48.1 — The Diophantine Microscope: Adjacent Farey Rational Locking <code>p/q</code>, <code>q &lt;= 5</code>, <code>p &lt; q</code>)</h4>
+<p>Double-controlled test on <code>r_i = min(x_i, x_{i+1})/max(x_i, x_{i+1}) in (0.1, 0.85)</code>: local peak-to-sideband contrast <code>on(|r - p/q| &lt; 0.012) - sb(0.012 &lt;= |r - p/q| &lt; 0.024)</code> minus the mean of 100 exact marginal-preserving permutations (<code>z_double_ctrl</code>, cancelling both smooth density skew and discrete quantization):
+- <strong>Josquin pitch Hz (positive control, N_sub = 1,532):</strong> <code>on = 0.7585</code>, <code>sb = 0.0000</code>, <code>z_raw_sb = +34.09</code>, <strong><code>z_double_ctrl = +15.72</code></strong>.
+- <strong>Kepler adjacent planet period ratios (<code>koi.csv</code>, N_sub = 1,026):</strong> <code>on = 0.2914</code>, <code>sb = 0.2904</code>, <strong><code>z_raw_sb = +0.04</code></strong> (symmetric exact-resonance window is flat: <code>1/2</code> on=58 vs sb=66, <code>2/3</code> on=63 vs sb=55, consistent with Fabrycky et al. 2014's pile-up <em>just wide</em> of exact 2:1/3:2).
+- <strong>Null physical/biological/financial catalogs:</strong> Old Faithful (<code>z_double_ctrl = +1.00</code>), Fantasia RR Y1 (<code>+0.26</code>), FRB 20201124A (<code>-0.29</code>), USGS M≥5.5 waits (<code>+1.14</code>), S&amp;P 500 <code>|log ret|</code> (<code>+0.76</code>), Riemann zero spacings (<code>+2.68</code>, weak/marginal).
+- <strong>Prime gaps (<code>p &lt; 350k</code>, N_sub = 22,035):</strong> <code>z_double_ctrl = +4.63</code>. Per-rational double-difference <code>(on-sb)_obs - (on-sb)_perm</code>:
+  - <code>p + q == 0 (mod 3)</code>: <strong><code>1/2</code> (+0.0352)</strong>, <strong><code>1/5</code> (+0.0355)</strong>, <strong><code>4/5</code> (+0.0181)</strong> (top 3 positive excesses).
+  - <code>p == q (mod 3)</code>: <strong><code>1/4</code> (-0.0286)</strong>, <strong><code>2/5</code> (-0.0277)</strong> (top 2 negative deficits).
+- <strong>Collatz stopping times (<code>a006577</code>, N_sub = 5,464):</strong> <code>z_double_ctrl = +3.45</code>, mild distributed excess (<code>4/5: +0.0063</code>, <code>1/2: +0.0050</code>).
+- <strong>Daisy geyser (<code>0.3..2.5*global_med</code>, N_sub = 4,963):</strong> <code>z_raw_sb = +9.02</code>, <strong><code>z_double_ctrl = +14.76</code></strong>, confined exclusively to <strong><code>1/2</code> (+0.0199)</strong> and <strong><code>1/3</code> (+0.0156)</strong> with zero excess at <code>2/3 (+0.0004)</code>, <code>3/4 (-0.0002)</code>, <code>4/5 (+0.0003)</code>.
+  - <strong>Root-cause check:</strong> Daisy's chronological 5-chunk median interval drifted monotonically across 2016–2025: <strong>173.0 → 160.0 → 131.0 → 121.0 → 110.0 min</strong>. Of <code>1,223</code> adjacent pairs near <code>1/2</code>, <strong><code>1,207</code> (98.7%)</strong> had <code>max(dt / local_21_median) &gt; 1.7</code> (single missed eruptions in the shorter-period era slipping inside the fixed global-median filter). Under a local 21-eruption rolling median filter (<code>0.65..1.35 * local_med</code>, N = 12,059), the <code>1/2</code> spike vanishes completely (<code>on = 0.00041</code> vs <code>sb = 0.00058</code>).</p>
+<h4>LS-2 (H48.2 — Nonlinear Peak-Process Rigidity <code>(E[L], Λ_ext(m))</code> vs 40 IAAFT Surrogates)</h4>
+<p>Local maxima of each series treated as a derived point process; compared against IAAFT surrogates preserving BOTH exact marginal distribution and exact linear power spectrum. All series tested with tiny tie-breaking jitter (<code>1e-10 * std</code>) to remove flat-plateau tie artefacts:
+- <strong>Tie-artefact kill (Collatz):</strong> Strict-peak <code>E[L] = 7.11</code> vs IAAFT <code>3.18</code> (<code>z = +188.4</code>) and <code>L16 = 0.429</code> vs <code>1.069</code> (<code>z = -5.0</code>) <strong>collapsed completely under tie-breaking</strong>: <code>E[L] = 3.15 vs 3.13 (z = +1.1)</code>, <code>L4 = 1.006 (z = -1.0)</code>, <code>L16 = 0.975 (z = -0.8)</code>.
+- <strong>IAAFT convergence floor (Earth LOD):</strong> <code>E[L] = 49.48</code> vs IAAFT <code>4.02</code> (<code>z = +840.9</code>) — ultra-smooth <code>1/f^4</code> red-noise spectrum where 25-iteration IAAFT leaves tiny high-frequency residual ripples that spawn spurious local maxima every ~4 days.
+- <strong>IAAFT-equivalent in <code>L16</code>:</strong> Prime gaps (<code>z16 = +0.2</code>), HadCET daily temp (<code>z16 = -0.6</code>), FRB 20201124A (<code>z16 = -0.7</code>), S&amp;P 500 log-returns (<code>z16 = -0.3</code>, though <code>E[L] = 2.99 vs 2.81, z = +4.9</code>).
+- <strong>Geyser opposite-sign <code>E[L]</code> nonlinearity (tie-broken):</strong> Old Faithful <code>E[L] = 2.76 vs 2.95 (z = -9.8; L16 z = +0.2)</code> vs Daisy <code>E[L] = 3.14 vs 3.01 (z = +6.0; L16 z = +1.7)</code>.
+- <strong>SURVIVOR A — Fantasia Heartbeats (all 10 subjects, Y1–Y5 young vs O1–O5 elderly, tie-broken IAAFT):</strong>
+  - <strong>Young (Y1–Y5):</strong> <code>L4 = [1.158, 1.152, 1.258, 1.307, 1.167]</code> (all &gt; 1.15; <code>z = +2.3..+6.4</code>); <strong><code>L16 = [1.914, 1.855, 1.527, 1.652, 1.770]</code></strong> (mean 1.744; IAAFT ~0.98–1.15; <strong><code>z = +6.6, +8.7, +2.5, +6.5, +6.7</code></strong>).
+  - <strong>Elderly (O1–O5):</strong> <code>L4 = [1.031, 0.956, 1.003, 1.061, 1.078]</code> (all &lt; 1.08; <code>z = +0.0..+1.4</code>); <strong><code>L16 = [1.058, 1.182, 1.215, 1.368, 1.359]</code></strong> (mean 1.236; IAAFT ~0.97–1.04; <code>z = +0.6, +1.5, +2.2, +2.8, +2.3</code>).
+  - <strong>10/10 zero-overlap separation</strong> on BOTH <code>L4</code> and <code>L16</code> (exact two-sided Mann–Whitney <code>U = 0</code>, <code>p = 2/252 = 0.00794</code>, minimum possible for n=5 vs 5), in the <strong>opposite</strong> sign of preregistered hyperuniformity (young hearts exhibit nonlinear peak <em>clustering</em>, not hyperuniformity).
+- <strong>SURVIVOR B — Riemann zero spacings (<code>zeros1</code>, N = 32,768, 30 IAAFT surrogates, continuous/zero ties):</strong>
+  - <code>E[L] = 2.8196</code> vs IAAFT <code>2.8206 ± 0.0067</code> (<code>z = -0.14</code>);
+  - <code>L4 = 0.9759</code> vs <code>1.0234 ± 0.0284</code> (<code>z = -1.68</code>);
+  - <code>L16 = 0.8606</code> vs <code>1.0354 ± 0.0594</code> (<code>z = -2.94</code>);
+  - <strong><code>L64 = 0.5366</code> vs <code>1.0595 ± 0.1321</code> (<code>z = -3.96</code>)</strong> — monotonically deepening nonlinear peak hyperuniformity beyond the linear power spectrum.</p>
+<h4>LS-3 (H48.3 — Scale-Free "King vs Peer" Renyi Order-Statistic Ratio <code>P = D_1 / mean(D_2..D_m)</code> vs 200 Size-Matched Pooled Regroupings)</h4>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Groups (N)</th>
+<th><code>med(P)</code> obs vs pool</th>
+<th><code>ΔP</code> (<code>z_P</code>)</th>
+<th><code>mean(D1)</code> obs vs pool (<code>z_D1</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kepler <code>log(R)</code> by star (<code>k&gt;=4</code>)</td>
+<td>84 (367)</td>
+<td>0.292 vs 0.395</td>
+<td>-0.102 (-1.56)</td>
+<td>0.311 vs 0.486 (<strong>-5.49</strong>)</td>
+</tr>
+<tr>
+<td>US places <code>log(pop)</code> by state</td>
+<td>49 (10,217)</td>
+<td>0.759 vs 0.610</td>
+<td>+0.149 (+1.19)</td>
+<td>0.810 vs 0.696 (+1.39)</td>
+</tr>
+<tr>
+<td>HURDAT2 storm maxW by yr</td>
+<td>76 (1,182)</td>
+<td>0.451 vs 0.434</td>
+<td>+0.018 (+0.25)</td>
+<td>17.96 vs 19.10 (-0.69)</td>
+</tr>
+<tr>
+<td>USGS M≥5.5 seeded <code>M&gt;=6.5</code> <em>(biased)</em></td>
+<td>278 (2,929)</td>
+<td>1.458 vs 0.884</td>
+<td>+0.573 (+7.22)</td>
+<td>0.880 vs 0.590 (+10.23)</td>
+</tr>
+<tr>
+<td><strong>USGS M≥5.5 UNCOND (10d/100km)</strong></td>
+<td>297 (3,261)</td>
+<td><strong>1.167 vs 0.906</strong></td>
+<td><strong>+0.261 (+3.29)</strong></td>
+<td><strong>0.720 vs 0.573 (+5.51)</strong></td>
+</tr>
+<tr>
+<td><strong>USGS M≥5.5 UNCOND (&gt;24h STAI)</strong></td>
+<td>137 (1,292)</td>
+<td><strong>1.403 vs 0.960</strong></td>
+<td><strong>+0.442 (+3.20)</strong></td>
+<td><strong>0.892 vs 0.652 (+5.32)</strong></td>
+</tr>
+<tr>
+<td>Books <code>log(relfreq)</code> top-50</td>
+<td>28 (1,400)</td>
+<td>0.816 vs 0.479</td>
+<td>+0.337 (+2.76)</td>
+<td>0.388 vs 0.296 (+2.19)</td>
+</tr>
+<tr>
+<td>Collatz <code>log(stop)</code> blk50</td>
+<td>199 (9,950)</td>
+<td>0.000 vs 0.363</td>
+<td>-0.363 (-11.05)</td>
+<td>0.069 vs 0.085 (-3.80)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E181.html">&larr; Previous (E181)</a> · <a href="N287.html">Next (N287) &rarr;</a> · <a href="N286.md">Raw markdown</a></nav>
+</body>
+</html>

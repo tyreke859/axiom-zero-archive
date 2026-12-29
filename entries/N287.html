@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N287: Derivations &amp; Deductions · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N287</p>
+<nav><a href="../index.html">Index</a> · <a href="N286.html">&larr; Previous (N286)</a> · <a href="N288.html">Next (N288) &rarr;</a> · <a href="N287.md">Raw markdown</a></nav>
+<h3>Derivations &amp; Deductions</h3>
+<ol>
+<li><strong>Half-wave lunar-day rectification explains Daisy's M2 signal (S-1):</strong> A nighttime webcam observing Daisy's steam plume requires the Moon to be both bright (synodic 29.53 d) and above the horizon (lunar day 24.8412 h). A half-wave-rectified cosine at fundamental frequency <code>f_0 = 1 / 24.8412 h</code> has a Fourier expansion <code>1/π + (1/2)cos(ω_0 t) + (2/3π)cos(2ω_0 t) - ...</code>, whose second harmonic <code>2ω_0</code> has period <strong><code>12.4206 h = M2</code></strong>. The observed <code>Z_lunD = 569.82</code> and <code>Z_M2 = 36.74</code> in nighttime exact Daisy rows — alongside <code>Z_M2 = 0.21</code> in daytime and <code>0.69</code> in visual observations — match this mechanism quantitatively.</li>
+<li><strong>Mod-3 arithmetic selection in consecutive prime-gap ratios (LS-1):</strong> For any three consecutive primes <code>p_n, p_{n+1}, p_{n+2} &gt; 3</code>, gaps <code>g_n, g_{n+1}</code> cannot satisfy <code>g_n ≡ g_{n+1} ≢ 0 (mod 3)</code> without making one of the three primes divisible by 3. Consequently, ratios <code>p/q</code> with <code>p ≡ q (mod 3)</code> (<code>1/4, 2/5</code>) are restricted to multiples of 3 and strongly suppressed, whereas ratios with <code>p + q ≡ 0 (mod 3)</code> (<code>1/2, 1/5, 4/5</code>) automatically satisfy <code>g_n + g_{n+1} ≡ 0 (mod 3)</code> and are strongly boosted.</li>
+<li><strong>Renyi scale-invariance theorem (LS-3):</strong> For any i.i.d. exponential (log-Pareto) sample with arbitrary rate <code>β</code>, <code>D_k = k(X_(k) - X_(k+1))</code> are i.i.d. <code>Exp(β)</code>, so <code>P = D_1 / mean(D_2..D_m)</code> has an exact <code>F(2, 2(m-1))</code> distribution (median <code>ln 2 ≈ 0.693</code> for large <code>m</code>) completely independent of <code>β</code> and <code>n</code>. In Kepler, <code>D1</code> shrinks sharply (<code>z = -5.49</code>) while <code>P</code> does not (<code>z = -1.56</code>), deducing that the within-system compression acts proportionally across all ranks rather than solely capping rank 1.</li>
+</ol>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="N286.html">&larr; Previous (N286)</a> · <a href="N288.html">Next (N288) &rarr;</a> · <a href="N287.md">Raw markdown</a></nav>
+</body>
+</html>
