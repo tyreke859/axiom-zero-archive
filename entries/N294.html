@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N294: Observations (E1 — direct computation this cycle) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N294</p>
+<nav><a href="../index.html">Index</a> · <a href="E182.html">&larr; Previous (E182)</a> · <a href="N295.html">Next (N295) &rarr;</a> · <a href="N294.md">Raw markdown</a></nav>
+<h3>Observations (E1 — direct computation this cycle)</h3>
+<h4>S-1 (Decisive Survivor Test of T48 H48.2b — Riemann Zeros vs Exact CUE &amp; GUE on Tie-Broken <code>Λ_ext(64)</code> vs IAAFT)</h4>
+<ul>
+<li><strong>Random Matrix Ensembles (N = 32,768 unfolded spacings, 40 IAAFT surrogates each, 25 iterations, tie-broken):</strong></li>
+<li><code>CUE 65×512 (seed 101)</code>: <code>L4 = 1.028 (z = +0.45)</code>, <code>L16 = 1.051 (z = +0.50)</code>, <strong><code>L64 = 0.975 (IAAFT 1.042, z = -0.76)</code></strong>.</li>
+<li><code>CUE 65×512 (seed 202)</code>: <code>L4 = 1.044 (z = +0.98)</code>, <code>L16 = 1.030 (z = +0.07)</code>, <strong><code>L64 = 0.974 (IAAFT 1.013, z = -0.37)</code></strong>.</li>
+<li><code>CUE 44×768 (seed 303)</code>: <code>L4 = 1.028 (z = +0.05)</code>, <code>L16 = 1.115 (z = +2.20)</code>, <strong><code>L64 = 1.047 (IAAFT 1.018, z = +0.31)</code></strong>.</li>
+<li><code>GUE bulk 105×512</code> (Wigner semicircle unfolded): <code>L4 = 1.067 (z = +1.61)</code>, <code>L16 = 0.952 (z = -1.37)</code>, <strong><code>L64 = 1.018 (IAAFT 1.029, z = -0.09)</code></strong>.</li>
+<li><code>CUE shuffled (i.i.d.)</code>: <code>E[L] = 3.004 (z = -0.11)</code>, <code>L64 = 0.960 (IAAFT 1.034, z = -0.61)</code>.</li>
+<li><strong>Zero-boundary-crossing single-matrix GUE control</strong> (3 independent <code>M = 3000</code> Hermitian GUE matrices, <code>N_bulk = 2454</code> each, zero matrix-boundary crossings): mean <strong><code>L32 = 1.016 vs IAAFT 1.028</code></strong>, <strong><code>L64 = 1.356 vs IAAFT 1.092</code></strong> (no suppression).</li>
+<li><strong>Riemann Zeros (exact Riemann–von Mangoldt unfolding <code>N̄(t) = (t/2π) log(t/2πe) + 7/8</code> on <code>notes/cycle70/zeros1</code>, 100,000 zeros):</strong></li>
+<li>Three disjoint <code>N = 32,768</code> windows:<ul>
+<li><code>UNF [0:32768]</code>: <code>L16 = 0.877 (z = -2.84)</code>, <strong><code>L64 = 0.533 (IAAFT 1.023, z = -4.68)</code></strong> (matches raw <code>0.537, z = -4.28</code>).</li>
+<li><code>UNF [32768:65536]</code>: <code>L16 = 0.946 (z = -2.53)</code>, <strong><code>L64 = 0.788 (IAAFT 1.147, z = -3.47)</code></strong>.</li>
+<li><code>UNF [65536:98304]</code>: <code>L16 = 0.949 (z = -2.19)</code>, <strong><code>L64 = 0.705 (IAAFT 1.185, z = -3.32)</code></strong>.</li>
+</ul>
+</li>
+<li>Six disjoint <code>N = 16,384</code> height windows (<code>t ~ 8,317</code> to <code>t ~ 68,270</code>): <strong>6/6 negative</strong>, <code>L64 = 0.417, 0.653, 0.759, 0.733, 0.788, 0.633</code> vs IAAFT <code>1.054, 1.112, 1.230, 1.270, 1.301, 1.394</code> (<strong><code>z = -3.77, -2.52, -2.43, -3.79, -2.54, -4.43</code></strong>; Stouffer combined <code>z = -7.95</code>).</li>
+</ul>
+<h4>S-2 (Decisive Survivor Test of T48 H48.3 — Branching ETAS vs USGS M≥5.5 Renyi King Excess)</h4>
+<p>Exact 2D+time branching ETAS catalogs (<code>b = 1.0</code>, <code>M ∈ [5.5, 9.2]</code>, branching ratio <code>0.65</code>, Omori <code>p = 1.1</code>, magnitude-scaled spatial kernel, exact 10-day / 100-km single-linkage clustering <code>k &gt;= 5</code>, 200 size-matched pooled regroupings):
+- <code>ETAS α = 0.0</code> (0.1-mag discretized): <code>all k≥5: medP = 0.667 vs 0.751 (z = -1.63)</code>; <code>&gt;24h: z = -1.12</code> (null).
+- <code>ETAS α = 0.6</code> (0.1-mag discretized): <code>all k≥5: medP = 0.808 vs 0.767 (z = +0.76)</code>; <code>&gt;24h: 1.524 vs 0.905 (z = +5.25)</code>.
+- <code>ETAS α = 0.8</code> (0.1-mag discretized): <code>all k≥5: medP = 1.009 vs 0.752 (z = +4.64)</code>; <code>&gt;24h: 1.732 vs 0.846 (z = +8.24)</code>.
+- <code>ETAS α = 1.0</code> (0.1-mag discretized): <code>all k≥5: medP = 1.123 vs 0.803 (z = +3.66)</code>; <code>&gt;24h: 1.518 vs 0.840 (z = +4.77)</code>.
+- <code>ETAS α = 0.8</code> (<strong>continuous</strong>, no 0.1 rounding): <code>all k≥5: medP = 0.808 vs 0.767 (z = +0.62)</code> — proving <strong>both</strong> <code>α &gt; 0</code> productivity selection under <code>k ≥ 5</code> <strong>and</strong> 0.1-mag quantization jointly generate the USGS signal (<code>medP = 1.167, z = +3.29; &gt;24h 1.403, z = +3.20</code>).</p>
+<h4>LS-1 (H49.1 — Elder-Rule 0D Persistent Homology &amp; Topological Chirality <code>χ_PH</code> vs 30 IAAFT Surrogates, 15 Archive Series)</h4>
+<ul>
+<li><strong>Equities (Topological Leverage Signature):</strong></li>
+<li><code>SP500 (+r)</code> (N = 2048): <code>P = 0.467 vs 0.517 (z = -12.8)</code>, <strong><code>χ_all = +0.100 (z = +9.8)</code></strong>; sign-flipped <code>SP500 (-r)</code>: <code>P = 0.468 (z = -13.3)</code>, <strong><code>χ_all = -0.102 (z = -9.9)</code></strong>.</li>
+<li><code>NASDAQ (+r)</code> (N = 4096): <code>P = 0.504 vs 0.537 (z = -9.9)</code>, <strong><code>χ_all = +0.118 (z = +9.4)</code></strong>, <code>χ_hi = +0.092 (z = +3.6)</code>; sign-flipped <code>(-r)</code>: <strong><code>χ_all = -0.117 (z = -9.4)</code></strong>.</li>
+<li><strong>GARCH mechanistic controls:</strong> Symmetric <code>GARCH(1,1)</code> reproduces <code>P</code> suppression (<code>z = -5.3</code>) with <strong>null chirality</strong> (<code>χ_all = +0.017, z = +1.5</code>). Asymmetric <code>GJR-GARCH</code> (leverage) reproduces both <code>P</code> suppression (<code>z = -4.0</code>) and exact sign-flipping chirality (<code>+0.049, z = +4.0</code> → <code>-0.051, z = -4.0</code>), though real S&amp;P500/NASDAQ chirality is &gt;2× stronger.</li>
+<li><strong>Solar Wind Speed (<code>OMNI_SW_V</code>) across 5 solar-cycle years (2016, 2018, 2020, 2022, 2024):</strong></li>
+<li><strong>5/5 years positive chirality:</strong> <code>χ_PH = +0.064 (z=+4.0), +0.100 (+6.5), +0.078 (+4.7), +0.117 (+8.0), +0.092 (+6.3)</code>.</li>
+<li><strong>Monthly Sunspots (<code>SN_m_tot</code>):</strong> <code>χ_all = +0.048 (z = +3.1)</code>, <code>χ_hi = +0.109 (z = +3.5)</code> (Waldmeier fast-rise / slow-decline asymmetry).</li>
+<li><strong>Fantasia HRV (all 5 Young vs all 5 Elderly):</strong> Partial separation only — 3/5 Young show strong positive <code>χ_all</code> (<code>Y1 +0.128 z=+8.5, Y2 +0.090 z=+5.6, Y5 +0.071 z=+4.1</code>), while <code>Y3 (+0.010, z=+0.6)</code> and <code>Y4 (+0.000, z=+0.1)</code> overlap all 5 Elderly (<code>-0.020</code> to <code>+0.038</code>, <code>|z| &lt;= 1.8</code>).</li>
+<li><strong>Cleanly reversible / null chirality (<code>|z| &lt;= 2.9</code>):</strong> Riemann zeros (<code>z=+0.1</code>), Prime gaps (<code>-1.6</code>), HadCET daily (<code>+0.5</code>), Old Faithful (<code>-2.0</code>), Daisy (<code>+0.4</code>), USGS mags (<code>-0.4</code>), FRB 20201124A (<code>-0.7</code>), Moby Dick (<code>-1.0</code>).</li>
+</ul>
+<h4>LS-2 (H49.2 — Projective <code>PGL(2,R)</code> Cross-Ratio <code>u = (d_1 d_3)/((d_1+d_2)(d_2+d_3))</code>)</h4>
+<ul>
+<li><strong>Exact Poisson MC baseline (500,000 triples of i.i.d. Exp(1)):</strong> <code>E[u] = 0.28992</code>, <code>Std[u] = 0.27480</code>, <code>Med[u] = 0.19494</code>.</li>
+<li><strong>vs 100 Gap-Shuffled Renewal Surrogates:</strong> Clean sign separation — repulsive/anti-correlated <code>ΔE[u] &gt; 0</code> (Riemann <code>+38.3σ</code>, Primes <code>+5.1σ</code>, Old Faithful <code>+3.8σ</code>) vs clustered/positively-correlated <code>ΔE[u] &lt; 0</code> (USGS <code>-10.5σ</code>, Daisy <code>-4.0σ</code>, Fantasia Y1 <code>-24.3σ</code>, O1 <code>-22.1σ</code>, FRB <code>-1.9σ</code>); CNEOS fireballs dead-on Poisson (<code>0.2913 vs 0.2917, z = -0.2</code>). Grouped Kepler top-4 radii (G = 84): <code>E[u] = 0.3817 vs 0.3248 (z = +1.84)</code>.</li>
+<li><strong>Ruthless IAAFT Control (40 IAAFT surrogates preserving exact marginal + full linear power spectrum):</strong></li>
+<li><strong>Old Faithful geyser (<code>ρ_1 = -0.013</code>):</strong> explodes to <strong><code>z_Eu = +28.3</code> (<code>0.2521 vs 0.2519</code>), <code>z_Std = +20.5</code></strong> — nonlinear bimodal short-long alternation invisible to linear <code>ρ_1</code>.</li>
+<li><strong>Riemann zeros (<code>ρ_1 = -0.356</code>):</strong> retains <strong><code>z_Eu = +5.8, z_Std = +6.4</code></strong> beyond IAAFT (nonlinear 4-point projective excess).</li>
+<li><strong>Daisy geyser (<code>ρ_1 = +0.110</code>):</strong> retains <strong><code>z_Eu = -10.1, z_Std = -19.4</code></strong>; <strong>USGS M≥5.5 (<code>ρ_1 = +0.070</code>):</strong> retains <strong><code>z_Eu = -3.1, z_Std = -4.4</code></strong>; <strong>Prime gaps:</strong> <code>z_Eu = +1.6, z_Std = +4.0</code>.</li>
+</ul>
+<h4>LS-3 (H49.3 — Local <code>W = 64</code> Forward-vs-Backward Record-Breaking Asymmetry <code>A_up, A_dn</code> vs 30 IAAFT)</h4>
+<ul>
+<li><strong>Solar Wind Speed (<code>OMNI_SW_V</code>) — 5/5 solar-cycle years (2016–2024):</strong></li>
+<li><strong><code>A_up = -0.149 to -0.239 (z = -6.2 to -15.0)</code></strong> AND <strong><code>A_dn = +0.185 to +0.231 (z = +9.4 to +14.0)</code></strong> — exact dual fast-shock / slow-rarefaction signature (<code>OMNI_IMF_B</code> 2024 same sign: <code>A_up = -0.159, z = -6.3</code>).</li>
+<li><strong>Monthly Sunspots:</strong> <code>A_up = -0.063 (z = -2.4)</code> (same fast-rise / slow-decline sign).</li>
+<li><strong>Collatz <code>W = 64</code> Artefact Caught:</strong> Initial <code>W = 64</code> gave <code>A_dn = +0.393 (z = +5.5)</code> (<code>Rdf = 390, Rdr = 170</code>). Coprime window check <strong>killed it completely</strong>: <code>W = 63: -0.068</code>, <code>W = 65: +0.033</code>, <code>W = 67: +0.061</code>, <code>W = 100: -0.069</code>. Mechanism: <code>W = 64 = 2^6</code> places <code>64k</code> (2-adic valuation <code>v_2(n) ≥ 6</code>, tiny stopping time) at the exact right edge of every block!</li>
+<li><strong>All other 11 series cleanly null (<code>|z| &lt;= 1.8</code>):</strong> Riemann, Primes, Fantasia Y1/O1, HadCET, S&amp;P500, Old Faithful, Daisy, USGS mags/logdt, FRB, Moby Dick.</li>
+</ul>
+<hr />
+<nav><a href="../index.html">Index</a> · <a href="E182.html">&larr; Previous (E182)</a> · <a href="N295.html">Next (N295) &rarr;</a> · <a href="N294.md">Raw markdown</a></nav>
+</body>
+</html>

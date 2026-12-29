@@ -1117,7 +1117,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** PERIOD SCALE
 - **Methods / data on box:** notes/cycle8/collatz_stopping.py. Verified present: `notes/cycle8/`: collatz_stopping.py, lagarias_overview.pdf
 - **Open / unexplained:** none recorded
-- **Related:** E051,E060,E061; same thread: E051, E060, E061; cited by: E051, E162 (added E162), E163 (added E163), E178
+- **Related:** E051,E060,E061; same thread: E051, E060, E061; cited by: E051, E162 (added E162), E163 (added E163), E178, E182
 
 ### E047 | 2026-11-06 | T09, T04
 - **Subject:** T09 Landauer bound confirmation
@@ -1213,7 +1213,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle20/wsieve.c. Verified present: `notes/cycle20/`: wsieve.c
 - **Open / unexplained:** Spot-check near 1e18.
-- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124), E129 (added E129), E162 (added E162), E180
+- **Related:** E043; same thread: E043; cited by: E043, E124 (added E124), E129 (added E129), E162 (added E162), E180, E182
 
 ### E059 | 2026-11-10 | T12
 - **Subject:** T12 Kopparapu coefficients and error-bar MC
@@ -1349,7 +1349,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** POWER CLUSTER SELECT
 - **Methods / data on box:** notes/cycle37/h152_h153.py. Verified present: `notes/cycle37/`: h152_h153.py
 - **Open / unexplained:** M≥8 deficit real (n=28)?
-- **Related:** E074,E076; same thread: E074, E076; cited by: E074, E076, E127 (added E127), E128 (added E128), E134 (added E134), E138 (added E138), E139 (added E139)
+- **Related:** E074,E076; same thread: E074, E076; cited by: E074, E076, E127 (added E127), E128 (added E128), E134 (added E134), E138 (added E138), E139 (added E139), E182
 
 ### E076 | 2026-11-16 | T15
 - **Subject:** T15 incompleteness and magnitude scale
@@ -1613,7 +1613,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle70/spacing.py. Verified present: `notes/cycle70/`: spacing.py
 - **Open / unexplained:** none recorded
-- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179, E180
+- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179, E180, E182
 
 ### E109 | 2026-12-01 | T28
 - **Subject:** T28 BBLM windows; block scatter
@@ -1785,7 +1785,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** DUALITY NULL SPEC SELECT CLUSTER (arithmetic correction explains overshoot; degenerate permutation nulls; designation-vs-physics)
 - **Methods / data on box:** notes/cycle91: prereg.md (2 addenda), s1.py (BK R2: ζ via mpmath, primes ≤2e6, grid-interpolated ε²-scaled parts; s1.npz), chi2.out, ls2.py (season-swap cross-basin null), ls2b.py (distance × lag cells; ±10–40 d shift null), ls2c.py (lag profile ≥1,500 km), ls3.py (reuses cycle90/lsb.py), agency.out
 - **Open / unexplained:** BK residual alternation (unfolding/binning?); full-BK spacings vs E108 amplitude; cross-basin 0–1 d deficit: designation vs physics (H35.7); whether E126's same-day zero is the same effect.
-- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E136 (added E136), E147 (added E147), E179
+- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E136 (added E136), E147 (added E147), E179, E182
 
 ### E130 | 2026-12-09 | T35, T33, T34, T28
 - **Subject:** full follow-up of H35.7 (cross-basin 0–1 d TC genesis deficit) via the EPHC→NHC 1988 office change and SH regional-agency genesis; long shots: weekly cycle in TC genesis and M≥7 catalog; deficit vs office load
@@ -2023,7 +2023,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** GAUSSIAN MOD-1 CHARACTERISTIC-FUNCTION DAMPING exp(−2π²s²) (unifies T04 Collatz decay & T05 Benford); BETWEEN-VS-WITHIN-SYSTEM SCALE HETEROGENEITY (T24×T41/T43); SMALL-N ORDER-STATISTIC SYMMETRY TRAP; RENEWAL CV² FLOOR IN FANO FACTOR
 - **Methods / data on box:** notes/cycle120/: prereg.md, ls1_kepler_spacing.py, ls1.out, ls2_3adic.c, ls2_analyze.py, ls2.out, ls2b_4map.c, ls2b_analyze.py, ls2b.out, ls2b_diag.py, ls2c_narrow.c, ls2c_analyze.py, ls3_bath_gaps.py, ls3.out, ls4_rigidity.py, ls4.out, entry.md
 - **Open / unexplained:** H44.1 out-of-sample third p-adic map & k=42→527 (Collatz 53→306) convergent jump at high P; quantitative model of small-n funnel prefactor A_k(0).
-- **Related:** E061, E062, E098, E099, E106, E107, E111, E126, E129, E074–E076, E065–E069, E112–E113, E146, E154–E157, E159 (added E159), E160 (added E160), E161 (added E161), E163 (added E163), E167
+- **Related:** E061, E062, E098, E099, E106, E107, E111, E126, E129, E074–E076, E065–E069, E112–E113, E146, E154–E157, E159 (added E159), E160 (added E160), E161 (added E161), E163 (added E163), E167, E182
 ### E159 | 2026-12-19 | T44, T04, T05, T13, T15, T24, T28, T29, T35
 - **Subject:** H44.1 full follow-up: complex Gaussian backward-convolution law across 5 p-adic maps (p=2,3,5,7), convergent jumps (k=53→256, k=42→527), exact prefactor A_k(P0) & signed phase drift; LS-1 Benford Gaussian vs Zipf cutoff; LS-2 global earthquake F(L)
 - **Key findings (final):** Complex Gaussian backward-convolution propagator f̂_P(k)=f̂_{P0}(k)exp(−2πiδ̃_k(q_up/|μ|)ΔP−2π²δ̃_k²(Var(b)/P)ΔP) confirmed out-of-sample with zero free parameters across 5 maps: 5-adic (6n+r)/5 locks k=53 (c_obs/c_th=0.847) & jumps to k=256 (flat P=12–125); 7-adic (8n+r)/7 locks k=102,204,306; 2-adic (3n−1)/2 matches c_53 to 4.2% (0.958); 3-adic high-P confirms k=42→527 jump at P=350–500 (P*≈249); exact deterministic A_k(P0) solves E061 prefactor puzzle (pred/obs 0.93–1.11) & signed phase drift matches 0.92–1.02×; unbinned Collatz reveals k=306 (2.88) > k=53 (1.68) already at P=30. Naive gate-phasor P-C1 falsified. LS-1 Benford |c1| vs exp(−2π²σ²) separates lognormal US cities (1.22×) from sharp-cutoff Gutenberg words (72×) & bimodal Kepler radii (6.0×). LS-2 raw global quakes (N=181,683) F(L)=1.52→10.54 collapse to near-Poisson 1.04–1.22 after 30d/200km declustering.
@@ -2228,7 +2228,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** FINITE-DURATION ONSET-TO-ONSET CONFOUND (H45.40); 3.5-GYR CONSERVED PROTEOME INTERIOR CROSS-SYMBOL N->C ARROW (H45.41); DISCRETE-TIE MONOTONIC DETRENDING CONFOUND (H45.43); TYPE 0 (-,-) SYMMETRIC LEVEL-REPULSION QUADRANT (H45.43)
 - **Methods / data on box:** notes/cycle141/: prereg.md, ls1_h45_40_volcanoes.py, zlag_fast.c, ls2_h45_41_cross_symbol.py, ls3_h45_42_fantasia_hrv.py, ls4_h45_43_primes_zeros.py, verify_discoveries.py, data/gvp_holocene_eruptions.csv, data/fantasia_Y1..O5.txt, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.41 survivor (lag-by-lag d=1..30 decomposition, d>=6 supersecondary/cotranslational mechanism, DNA/codon vs protein Z_lag); larger-N validation of young vs elderly cardiac z_dn sign consistency.
-- **Related:** E178, E177, E176, E170, E146, E129, E108, E065, E043, E180
+- **Related:** E178, E177, E176, E170, E146, E129, E108, E065, E043, E180, E182
 ### E180 (2026-12-28 PT, Cycle 142) — T47 (new; cross-cutting T05, T10, T17, T22, T28, T33, T39, T41; geysers, cardiology, number theory, the archive itself)
 - **Subject:** Archive-wide calibration axes, deliberately non-T45: journal z-value caliper self-audit (H47.1); hidden-clock index Λ(m) across geysers, Fantasia hearts, M≥5.5 quakes, Riemann zeros, primes ('temporal Lindemann' law H47.2; prime-count Fano vs Montgomery–Soundararajan H47.2b); the Moon as a universal placebo with nonsense-period calibration and a decisive moonlight-visibility test (H47.3/H47.3b); conserved-slow-drift law for hearts (H47.4).
 - **Key findings (final):**
@@ -2240,7 +2240,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SELECT NULL SCALE LONGMEM PERIOD SPEC
 - **Methods / data on box:** notes/cycle142/: prereg.md, ls1_archive_specimen.py, ls2_hidden_clock.py, ls3_placebo_and_primes.py, ls3b_moonlight_test.py, ls4_slow_drift.py, *.out, ls2_results.json, ls3_results.json, ls2b_primes.json, quake_times.npy, geyser_*.npy, entry.md, update_archive.py; .venv recreated (scipy 1.18.1).
 - **Open / unexplained:** Daisy M2 rank 0.003 (lunar-day visibility alias?); Old Faithful Λ estimator conflict (0.71 block vs 0.95 lag-sum); cause of post-E161 |z| inflation (√N vs effect size); prime Fano residual sign flip between x≈2e7 and 1.1e8.
-- **Related:** E142, E143, E144, E080, E095, E043, E058, E108, E123, E124, E122, E119, E120, E125, E126, E178, E179, E029, E181
+- **Related:** E142, E143, E144, E080, E095, E043, E058, E108, E123, E124, E122, E119, E120, E125, E126, E178, E179, E029, E181, E182
 ### E181 (2026-12-29 PT, Cycle 143) — T47 (S-1 settled) & T48 (new; cross-cutting T04, T10, T13, T15, T24, T28, T29, T30, T45 data, T47)
 - **Subject:** Decisive survivor follow-up on Daisy M2/webcam moonlight alias (S-1), plus three non-default cross-archive representations: Diophantine Farey ratio locking (LS-1), nonlinear peak-process rigidity Λ_ext(m) vs IAAFT surrogates (LS-2), and scale-free Renyi 'King vs Peer' order-statistic ratio P=D_1/mean(D_2..D_m) (LS-3).
 - **Key findings (final):**
@@ -2251,4 +2251,16 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** WEBCAM LUNAR-DAY HALF-WAVE ALIAS; NON-STATIONARY MISSING-EVENT DIOPHANTINE SIGNATURE (1/2, 1/3); NONLINEAR PEAK-CLUSTERING AGE SEPARATION (H48.2a); DETERMINANTAL/ARITHMETIC PEAK HYPERUNIFORMITY BEYOND IAAFT (H48.2b); SCALE-FREE RENYI KING-VS-PEER DECOMPOSITION (H48.3)
 - **Methods / data on box:** notes/cycle143/: prereg.md, s1_geyser_electronic.py, ls1_diophantine.py, ls1_deep.py, ls2_peak_rigidity.py, ls2_deep.py, ls3_king_peer.py, ls3_deep.py, ls3_finish.py, *_results.json, entry.md, update_archive.py
 - **Open / unexplained:** GUE vs Riemann zeros on Λ_ext(64) vs IAAFT; full Fantasia (n=20 vs 20) + respiration-FM test for H48.2a; synthetic ETAS k≥5 simulation for USGS medP=1.17–1.40.
-- **Related:** E180, E179, E144, E129, E113, E108, E099, E095, E075, E058, E046, E043
+- **Related:** E180, E179, E144, E129, E113, E108, E099, E095, E075, E058, E046, E043, E182
+### E182 (2026-12-29 PT, Cycle 144) — T48 (S-1 survivor, S-2 settled) & T49 (new; cross-cutting T04, T10, T12, T13, T15, T24, T25, T28, T39, T44, T45 data, T48)
+- **Subject:** Decisive survivor tests on Riemann-zero peak hyperuniformity vs CUE/GUE (S-1) and USGS Renyi King excess vs branching ETAS (S-2), plus three monotone/projective cross-archive representations: Elder-Rule 0D persistent homology (LS-1), PGL(2,R) 4-point cross-ratios (LS-2), and local forward-vs-backward record asymmetry (LS-3).
+- **Key findings (final):**
+  - **S-1 (H48.2b′ MAJOR SURVIVOR — ARITHMETIC BEYOND RMT):** Exact CUE (65×512 ×2, 44×768) and GUE (105×512 bulk + 3 zero-boundary single M=3000 matrices) show ZERO nonlinear peak hyperuniformity vs IAAFT (L64=0.974–1.047, z=-0.76..+0.31; single-matrix M=3000 mean 1.356 vs 1.092). Unfolded Riemann zeros (Riemann–von Mangoldt) retain L64 suppression in 6/6 disjoint height windows (t~8.3k..68.3k, L64=0.417–0.788 vs IAAFT 1.054–1.394, z=-2.43..-4.43, Stouffer z=-7.95).
+  - **S-2 (H48.3 SETTLED / FALSIFIED as beyond-ETAS):** Branching ETAS (b=1.0, 0.1-mag discretized, k≥5) fully reproduces USGS M≥5.5 Renyi medP excess at α=0.8–1.0 (all: z=+3.66..+4.64; >24h: z=+4.77..+8.24; α=0 null z=-1.63; continuous α=0.8 drops to z=+0.62, proving both α>0 productivity selection and 0.1-mag quantization act jointly).
+  - **LS-1 (H49.1 / H49.1a SURVIVOR):** Elder-Rule 0D PH chirality χ_PH detects sign-flipping topological leverage in S&P500 (+0.100, z=+9.8; -r: -0.102, z=-9.9) and NASDAQ (+0.118, z=+9.4; -r: -0.117) along with volatility-clustering persistence suppression (P z=-12.8/-9.9); absent in symmetric GARCH(1,1) (χ=+0.017, z=+1.5), qualitatively matched by GJR-GARCH (+0.049, z=+4.0). Fantasia χ_PH separates only 3/5 Young from Elderly (unlike E181 Λ_ext(16) 10/10).
+  - **LS-1 + LS-3 UNIFIED (H49.1/H49.3):** OMNI solar wind speed exhibits dual monotone-invariant fast-rise/slow-decay arrow across 5/5 solar-cycle years (2016–2024): χ_PH=+0.064..+0.117 (z=+4.0..+8.0), A_up=-0.149..-0.239 (z=-6.2..-15.0), A_dn=+0.185..+0.231 (z=+9.4..+14.0). Monthly sunspots show same sign (χ_hi=+0.109 z=+3.5, A_up=-0.063 z=-2.4). Collatz W=64 A_dn=+0.393 (+5.5σ) caught and killed as 2-adic 2^6 block-edge artefact (vanishes at W=63, 65, 67, 100).
+  - **LS-2 (H49.2):** PGL(2,R) cross-ratio u=(d1 d3)/((d1+d2)(d2+d3)) vs IAAFT isolates nonlinear 4-point structure beyond linear ρ_1: Old Faithful explodes to +28.3σ at ρ_1=-0.013 (bimodal alternation), Riemann zeros +5.8σ, Daisy -10.1σ, USGS -3.1σ; CNEOS fireballs match exact Poisson 0.28992 (0.2913, z=-0.2).
+- **Structures:** RIEMANN-SPECIFIC ARITHMETIC PEAK HYPERUNIFORMITY BEYOND CUE/GUE (H48.2b′); ETAS PRODUCTIVITY+QUANTIZATION RENYI SELECTION (H48.3 SETTLED); ELDER-RULE TOPOLOGICAL LEVERAGE CHIRALITY (H49.1a); MONOTONE-INVARIANT DUAL SHOCK-DECAY ARROW (χ_PH, A_up, A_dn); COLLATZ 2-ADIC POWER-OF-2 WINDOW ARTEFACT; NONLINEAR PGL(2,R) 4-POINT CROSS-RATIO EXCESS
+- **Methods / data on box:** notes/cycle144/: prereg.md, s1_s2_survivors.py, s1b_and_t49.py, deep_dive_t49.py, s1_s2_results.json, t49_results.json, deep_dive_results.json, entry.md, update_archive.py
+- **Open / unexplained:** Odlyzko high-zero (t~10^12..10^22) test of H48.2b′; MLE-fitted GJR-GARCH/EGARCH test of S&P500/NASDAQ χ_PH (H49.1a); full Fantasia n=20 vs 20 for H48.2a.
+- **Related:** E181, E180, E179, E178, E158, E144, E129, E108, E099, E075, E058, E046, E039
