@@ -1,0 +1,75 @@
+	ABBREVIATIONS
+
+	SAM SILVERMAN
+
+AAC
+All Ancient Celestial Phenomena Recorded in China. The book 
+published a few years ago in China in Chinese. The title here is 
+that given by Fukushima. 
+
+DAL
+Dall'Olmo, U., An additional list of auroras from European sources 
+from 450 to 1466 A.D., J. Geophys. Res., 84, 1525-1535, 1979. I 
+have not used several which look doubtful.
+
+DC
+Dai Nianzu and Chen Meidong, Historical aurora data in China, Korea 
+and Japan, from the time of legends to 1747 A.D., Kejishiwenji 
+[Reports of Historical Science and Technology], 6, 87-147, 
+Astronomy Special No. 2, October 1980.
+
+KEI
+Keimatsu, Mitsuo, A chronology of aurorae and sunspots observed in 
+China, Korea and Japan (VII), Ann. Sci. Kanazawa Univ., 13, 1976.
+
+LIN
+Link, Frantisek  (1) Observations et catalogue des aurores bor?ales 
+apparues en occident de -626 à 1600, Trav. de l'inst. G?ophys. de 
+l'Acad. Tch?coslov. des Sci. No. 173 (1962), Prague, 1963.
+(2) Observations et catalogue des aurores bor?ales apparues en 
+occident de 1601 à 1700, Trav. de l'inst. G?ophys. de l'Acad. 
+Tch?coslov. des Sci. No. 212 (1964), Prague, 1965.
+
+MAT
+Matsushita, S., (1) Ancient aurorae seen in Japan, J. Geophys. 
+Res., 61, 297-302, 1956. (2) Attachment to HAO Misc. Reprint No. 
+50, Recent auroras seen in Japan, Solar Research Memorandum No. 78, 
+High Altitude Observatory of the University of Colorado, 25 August 
+1956. This includes a table of 204 auroras seen from Korea given in 
+a book by H. Nishioka, Kandan no Rekishi (History of Climatic 
+Change), 1956. The book does not contain enough information to 
+assess reliability, and I have therefore not used these data. 
+
+NEW
+Newton, Robert R., Medieval Chronicles and the Rotation of the 
+Earth, Baltimore and London: The Johns Hopkins University Press, 
+1972. Appendix VI, pps. 711-714, gives a tabulation of auroras 
+identified by Newton in medieval chronicles. I have not used those 
+which Newton lists as either doubtful or for which the year is 
+uncertain. For that of 1173 whose date is either Feb. 10 or 11 I 
+have used the earlier date.
+
+RB
+R?thly, A. and Z. Berkes, Nordlichtbeobachtungen in Ungarn (1523-
+1960), Ung. Akad. d. Wissensch. Budapest, 1963.
+
+SEY
+Seydl, Otto, A list of 402 Northern Lights observed in Bohemia, 
+Moravia and Slovakia from 1013 till 1951, Trav. de l'inst. G?ophys. 
+de l'Acad. Tch?coslov. des Sci. No. 17 (1954), Prague, 1955.
+
+SIL
+
+A compilation of data from a variety of journal articles and other 
+sources, more easily identified as SIL than from the original 
+sources.
+
+STO
+Stothers, Richard B., Solar cycle during classical antiquity, 
+Astron. Astrophys., 77, 121-127, 1979. This includes a slightly 
+shortened table of dates, without references, from that entitled 
+"Ancient aurorae" in Isis, 70, 85-95, 1979. I have used the table 
+in the first listed paper (p.122) which Stothers used for his 
+calculations of periods where two dates are given for the same 
+aurora in the Isis paper.
+

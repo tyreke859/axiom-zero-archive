@@ -2291,3 +2291,10 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle147/: geom.py, geom2.py, *.out, base_az.csv (moon az, S_* columns), entry.md, update_archive.py
 - **Open:** magnetic azimuth; ADS novelty search; independent replication.
 - **Related:** E184, E180, E181
+### E186 (2026-12-30 PT, Cycle 148) — T50 (C1 momentum)
+- **Subject:** Camera-free replication of the C1 moonlight red-report deficit in the Kyoto historical aurora database; display-brightness interaction in Aurorasaurus.
+- **Key findings:** Historical red candidates (n=87 with phase) uniform in lunar phase (mean illuminated fraction 0.501, z +0.02; red−white p=0.30). Aurorasaurus ml×E z +0.33, ml×Kp z +1.48 (not significant); terciles −1.56/−1.63/−0.72. Silverman catalogue lacks colour fields. Lunar-age filtering of aurora records is already standard in historical studies.
+- **Structures:** BRIGHTNESS-REGIME DEPENDENCE of observer masking (suggested only)
+- **Methods / data on box:** notes/cycle148/: kyoto/*.csv + analyze.py, silverman/*.txt, bright.py, entry.md, update_archive.py
+- **Open:** H50.3 with independent 630 nm intensity; ADS search.
+- **Related:** E184, E185, E180
