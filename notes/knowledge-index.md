@@ -1613,7 +1613,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** SCALE
 - **Methods / data on box:** notes/cycle70/spacing.py. Verified present: `notes/cycle70/`: spacing.py
 - **Open / unexplained:** none recorded
-- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179, E180, E182
+- **Related:** E109-E111; same thread: E109, E110, E111; cited by: E109, E128 (added E128), E129 (added E129), E134 (added E134), E179, E180, E182, E183
 
 ### E109 | 2026-12-01 | T28
 - **Subject:** T28 BBLM windows; block scatter
@@ -1785,7 +1785,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** DUALITY NULL SPEC SELECT CLUSTER (arithmetic correction explains overshoot; degenerate permutation nulls; designation-vs-physics)
 - **Methods / data on box:** notes/cycle91: prereg.md (2 addenda), s1.py (BK R2: ζ via mpmath, primes ≤2e6, grid-interpolated ε²-scaled parts; s1.npz), chi2.out, ls2.py (season-swap cross-basin null), ls2b.py (distance × lag cells; ±10–40 d shift null), ls2c.py (lag profile ≥1,500 km), ls3.py (reuses cycle90/lsb.py), agency.out
 - **Open / unexplained:** BK residual alternation (unfolding/binning?); full-BK spacings vs E108 amplitude; cross-basin 0–1 d deficit: designation vs physics (H35.7); whether E126's same-day zero is the same effect.
-- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E136 (added E136), E147 (added E147), E179, E182
+- **Related:** E128,E108,E109,E110,E111,E123,E124,E125,E043,E058,E126,E127,E121,E074,E075,E076, E130 (added E130), E131 (added E131), E132 (added E132), E133 (added E133), E136 (added E136), E147 (added E147), E179, E182, E183
 
 ### E130 | 2026-12-09 | T35, T33, T34, T28
 - **Subject:** full follow-up of H35.7 (cross-basin 0–1 d TC genesis deficit) via the EPHC→NHC 1988 office change and SH regional-agency genesis; long shots: weekly cycle in TC genesis and M≥7 catalog; deficit vs office load
@@ -2195,7 +2195,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** 3-FRB UNMARKED+MARKED REVERSIBILITY (H45.30b); GOES X-RAY DECAY-TAIL OBSCURATION CONFOUND; 20-AA SHORT-GAP REGIME PERSISTENCE (H45.31); SUN→EARTH MAGNETOSPHERIC DISSIPATION ARROW BOUNDARY (H45.32); POINT-PROCESS VS CONTINUOUS-AMPLITUDE ARROW DECOUPLING (H45.33)
 - **Methods / data on box:** notes/cycle138/: prereg.md, f1_h45_30b_frb_all3.py, ls1_h45_31_aa20_markov.py, ls2_h45_32_gfz_ap.py, ls3_h45_33_markets.py, verify_and_checks.py, li2021_src/ms-nat-current211014.tex, frb20220912a_vizier.tsv, gfz_kp_ap_1932.txt, fred_nasdaqcom.csv, fred_vixcls.csv, entry.md, update_archive.py
 - **Open / unexplained:** Full follow-up of H45.32 survivor on hourly Kyoto WDC Dst (CME vs CIR storms); test GOES >=M1.0 dt>6h mild -2.82 residual within-AR |lon|<=45°; biological 3D-structure cause of 20-AA SS<=5 persistence; intraday financial return exceedances for H45.33.
-- **Related:** E175, E174, E172, E169, E162, E177, E178, E179
+- **Related:** E175, E174, E172, E169, E162, E177, E178, E179, E183
 ### E177 (2026-12-27 PT, Cycle 139) — T45 (cross-cutting T36, T38, T08, Hydrology, Astrophysics, Linguistics)
 - **Subject:** Full follow-up of H45.32 on hourly Kyoto WDC Dst (OMNI2 1963–2025) + sawtooth-noise resonance law (H45.32b); cross-domain dissipative-reservoir test on 6 USGS river hydrographs (H45.34); signed tripartite M1 arrow in Jodrell Bank pulsar glitches & GOES within-AR check (H45.35); 1D symbolic sequence spatial reversibility & SS<=5 universality in E. coli 20-AA vs Moby-Dick (H45.36).
 - **Key findings:**
@@ -2251,7 +2251,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** WEBCAM LUNAR-DAY HALF-WAVE ALIAS; NON-STATIONARY MISSING-EVENT DIOPHANTINE SIGNATURE (1/2, 1/3); NONLINEAR PEAK-CLUSTERING AGE SEPARATION (H48.2a); DETERMINANTAL/ARITHMETIC PEAK HYPERUNIFORMITY BEYOND IAAFT (H48.2b); SCALE-FREE RENYI KING-VS-PEER DECOMPOSITION (H48.3)
 - **Methods / data on box:** notes/cycle143/: prereg.md, s1_geyser_electronic.py, ls1_diophantine.py, ls1_deep.py, ls2_peak_rigidity.py, ls2_deep.py, ls3_king_peer.py, ls3_deep.py, ls3_finish.py, *_results.json, entry.md, update_archive.py
 - **Open / unexplained:** GUE vs Riemann zeros on Λ_ext(64) vs IAAFT; full Fantasia (n=20 vs 20) + respiration-FM test for H48.2a; synthetic ETAS k≥5 simulation for USGS medP=1.17–1.40.
-- **Related:** E180, E179, E144, E129, E113, E108, E099, E095, E075, E058, E046, E043, E182
+- **Related:** E180, E179, E144, E129, E113, E108, E099, E095, E075, E058, E046, E043, E182, E183
 ### E182 (2026-12-29 PT, Cycle 144) — T48 (S-1 survivor, S-2 settled) & T49 (new; cross-cutting T04, T10, T12, T13, T15, T24, T25, T28, T39, T44, T45 data, T48)
 - **Subject:** Decisive survivor tests on Riemann-zero peak hyperuniformity vs CUE/GUE (S-1) and USGS Renyi King excess vs branching ETAS (S-2), plus three monotone/projective cross-archive representations: Elder-Rule 0D persistent homology (LS-1), PGL(2,R) 4-point cross-ratios (LS-2), and local forward-vs-backward record asymmetry (LS-3).
 - **Key findings (final):**
@@ -2263,4 +2263,14 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Structures:** RIEMANN-SPECIFIC ARITHMETIC PEAK HYPERUNIFORMITY BEYOND CUE/GUE (H48.2b′); ETAS PRODUCTIVITY+QUANTIZATION RENYI SELECTION (H48.3 SETTLED); ELDER-RULE TOPOLOGICAL LEVERAGE CHIRALITY (H49.1a); MONOTONE-INVARIANT DUAL SHOCK-DECAY ARROW (χ_PH, A_up, A_dn); COLLATZ 2-ADIC POWER-OF-2 WINDOW ARTEFACT; NONLINEAR PGL(2,R) 4-POINT CROSS-RATIO EXCESS
 - **Methods / data on box:** notes/cycle144/: prereg.md, s1_s2_survivors.py, s1b_and_t49.py, deep_dive_t49.py, s1_s2_results.json, t49_results.json, deep_dive_results.json, entry.md, update_archive.py
 - **Open / unexplained:** Odlyzko high-zero (t~10^12..10^22) test of H48.2b′; MLE-fitted GJR-GARCH/EGARCH test of S&P500/NASDAQ χ_PH (H49.1a); full Fantasia n=20 vs 20 for H48.2a.
-- **Related:** E181, E180, E179, E178, E158, E144, E129, E108, E099, E075, E058, E046, E039
+- **Related:** E181, E180, E179, E178, E158, E144, E129, E108, E099, E075, E058, E046, E039, E183
+### E183 (2026-12-29 PT, Cycle 145) — T48 (S-1 resolved), T49 (H49.1a → H49.1b), cross-cutting T10, T28, T45
+- **Subject:** Decisive tests of E182's two survivors (Riemann-zero nonlinear peak rigidity at Odlyzko heights; equity Elder-rule chirality vs MLE GJR-GARCH) plus a prime-gap "dual" long shot.
+- **Key findings (final):**
+  - **D-1:** Λ_ext(64)−IAAFT deficit D ≈ −0.5..−0.76 at t 2.5e3–6e4, shrinking to −0.29 at 6.9e5 and 0.00 at 1.13e6 (Spearman +0.69, p=0.0065); 10^12 −0.02, 10^21 +0.45 (z +2.4, single-window outlier), 10^22 +0.14; matched CUE −0.05±0.15. Low-height finite-N_eff transient; corrects E182 generality.
+  - **D-2:** S&P 500 χ_PH=+0.107 inside GJR-FHS (frac 0.135) → killed; NASDAQ +0.118 exceeds GJR-FHS and AR(1)-GJR-FHS (0/200, z +2.9/+3.2), excess in low-persistence merges → H49.1b survivor.
+  - **LS-1:** prime gaps 1e6–1e12 show no peak-rigidity deficit (D −0.32..+0.25, no trend).
+- **Structures:** FINITE-HEIGHT NONLINEAR PEAK-RIGIDITY TRANSIENT (zeros); VOLATILITY-MODEL-CALIBRATED CHIRALITY; NULL
+- **Methods / data on box:** notes/cycle145/: prereg.md, c145.py, ls1_primes.py, followup.py, D1/D2/LS1_results.json, *.log, entry.md, update_archive.py
+- **Open / unexplained:** decay exponent (1/log vs 1/log²); 10^21 overshoot; NASDAQ excess under EGARCH/HAR and matched window.
+- **Related:** E182, E181, E129, E108, E043, E058, E167, E179, E176, E177, E180

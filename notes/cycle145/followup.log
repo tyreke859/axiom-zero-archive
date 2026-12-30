@@ -1,0 +1,13 @@
+p=1 slope=-3.94 chi2=6.8 dof=13
+   zeros3 pred=-0.161 obs=-0.023 sd=0.225 dev=+0.61
+   zeros4 pred=-0.088 obs=+0.449 sd=0.186 dev=+2.88
+   zeros5 pred=-0.084 obs=+0.137 sd=0.194 dev=+1.14
+p=2 slope=-28.34 chi2=9.8 dof=13
+   zeros3 pred=-0.047 obs=-0.023 sd=0.225 dev=+0.11
+   zeros4 pred=-0.014 obs=+0.449 sd=0.186 dev=+2.49
+   zeros5 pred=-0.013 obs=+0.137 sd=0.194 dev=+0.77
+spearman D vs logt (zeros6): SignificanceResult(statistic=np.float64(0.6879120879120879), pvalue=np.float64(0.0065400424918419155))
+CUE D mean -0.053 sd 0.146
+high mean D 0.188
+SP500 n= 2511 rho1=-0.141 params [0.000524, -0.041061, 4e-06, 0.044263, 0.204894, 0.823255] chi_real=0.107 AR1-GJR-FHS mean=0.084 sd=0.018 q975=0.120 frac_ge=0.130 z=+1.21
+NASDAQ n= 4096 rho1=-0.096 params [0.000534, -0.027452, 5e-06, 0.002296, 0.175741, 0.872155] chi_real=0.118 AR1-GJR-FHS mean=0.075 sd=0.013 q975=0.099 frac_ge=0.000 z=+3.24
