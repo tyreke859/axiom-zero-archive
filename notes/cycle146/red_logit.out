@@ -1,0 +1,92 @@
+-- all nights | mlt available: n=13425, nights=1516, outcome=red, mlt cov=1.00
+   up_bright      beta=-0.389 se=0.121 z=-3.21 p=0.0013
+   up_dim         beta=-0.244 se=0.119 z=-2.05 p=0.04
+   [kp beta=+0.115 z=+3.02]
+   [mlat beta=+0.025 z=+1.03]
+   [image beta=+0.326 z=+5.81]
+-- all nights | mlt available: n=13425, nights=1516, outcome=pink, mlt cov=1.00
+   up_bright      beta=-0.127 se=0.095 z=-1.34 p=0.18
+   up_dim         beta=+0.269 se=0.109 z=+2.46 p=0.014
+   [kp beta=+0.165 z=+6.97]
+   [mlat beta=+0.014 z=+0.40]
+   [image beta=+0.616 z=+10.06]
+-- all nights | mlt available: n=13425, nights=1516, outcome=green, mlt cov=1.00
+   up_bright      beta=+0.294 se=0.097 z=+3.05 p=0.0023
+   up_dim         beta=+0.390 se=0.070 z=+5.55 p=2.9e-08
+   [kp beta=+0.221 z=+6.08]
+   [mlat beta=-0.026 z=-0.13]
+   [image beta=+0.349 z=+3.78]
+-- all nights | mlt available: n=13425, nights=1516, outcome=red, mlt cov=1.00
+   moonlight      beta=-1.342 se=0.210 z=-6.37 p=1.8e-10
+   [kp beta=+0.094 z=+2.97]
+   [mlat beta=+0.030 z=+1.24]
+   [image beta=+0.336 z=+5.85]
+-- all nights | no mlt requirement: n=14120, nights=1564, outcome=red, mlt cov=0.00
+   up_bright      beta=-0.284 se=0.166 z=-1.71 p=0.086
+   up_dim         beta=-0.257 se=0.154 z=-1.67 p=0.095
+   [kp beta=+0.114 z=+2.45]
+   [mlat beta=+0.019 z=+0.83]
+   [image beta=+0.324 z=+5.39]
+-- all nights | no mlt requirement: n=14120, nights=1564, outcome=pink, mlt cov=0.00
+   up_bright      beta=-0.159 se=0.104 z=-1.52 p=0.13
+   up_dim         beta=+0.270 se=0.101 z=+2.68 p=0.0074
+   [kp beta=+0.148 z=+5.35]
+   [mlat beta=+0.023 z=+0.90]
+   [image beta=+0.617 z=+10.60]
+-- all nights | no mlt requirement: n=14120, nights=1564, outcome=green, mlt cov=0.00
+   up_bright      beta=+0.220 se=0.099 z=+2.22 p=0.026
+   up_dim         beta=+0.439 se=0.081 z=+5.43 p=5.7e-08
+   [kp beta=+0.177 z=+4.49]
+   [mlat beta=-0.136 z=-2.81]
+   [image beta=+0.377 z=+4.66]
+-- all nights | no mlt requirement: n=14120, nights=1564, outcome=red, mlt cov=0.00
+   moonlight      beta=-1.159 se=0.234 z=-4.96 p=7.2e-07
+   [kp beta=+0.091 z=+2.28]
+   [mlat beta=+0.022 z=+1.01]
+   [image beta=+0.328 z=+5.24]
+-- excl superstorm nights | mlt available: n=9030, nights=1511, outcome=red, mlt cov=1.00
+   up_bright      beta=-0.617 se=0.086 z=-7.13 p=9.9e-13
+   up_dim         beta=-0.063 se=0.093 z=-0.67 p=0.5
+   [kp beta=+0.103 z=+4.71]
+   [mlat beta=+0.013 z=+0.42]
+   [image beta=+0.419 z=+7.44]
+-- excl superstorm nights | mlt available: n=9030, nights=1511, outcome=pink, mlt cov=1.00
+   up_bright      beta=-0.048 se=0.088 z=-0.55 p=0.58
+   up_dim         beta=+0.096 se=0.101 z=+0.94 p=0.35
+   [kp beta=+0.132 z=+4.92]
+   [mlat beta=-0.030 z=-0.93]
+   [image beta=+0.641 z=+11.02]
+-- excl superstorm nights | mlt available: n=9030, nights=1511, outcome=green, mlt cov=1.00
+   up_bright      beta=+0.333 se=0.100 z=+3.34 p=0.00084
+   up_dim         beta=+0.233 se=0.100 z=+2.33 p=0.02
+   [kp beta=+0.132 z=+4.33]
+   [mlat beta=-0.179 z=-3.03]
+   [image beta=+0.254 z=+3.75]
+-- excl superstorm nights | mlt available: n=9030, nights=1511, outcome=red, mlt cov=1.00
+   moonlight      beta=-1.403 se=0.220 z=-6.36 p=2e-10
+   [kp beta=+0.105 z=+4.76]
+   [mlat beta=+0.013 z=+0.40]
+   [image beta=+0.428 z=+7.69]
+-- excl superstorm nights | no mlt requirement: n=9421, nights=1559, outcome=red, mlt cov=0.00
+   up_bright      beta=-0.601 se=0.087 z=-6.91 p=5e-12
+   up_dim         beta=-0.036 se=0.094 z=-0.38 p=0.7
+   [kp beta=+0.111 z=+4.74]
+   [mlat beta=+0.013 z=+0.45]
+   [image beta=+0.424 z=+7.84]
+-- excl superstorm nights | no mlt requirement: n=9421, nights=1559, outcome=pink, mlt cov=0.00
+   up_bright      beta=-0.031 se=0.087 z=-0.36 p=0.72
+   up_dim         beta=+0.076 se=0.096 z=+0.79 p=0.43
+   [kp beta=+0.114 z=+3.72]
+   [mlat beta=-0.005 z=-0.19]
+   [image beta=+0.636 z=+10.93]
+-- excl superstorm nights | no mlt requirement: n=9421, nights=1559, outcome=green, mlt cov=0.00
+   up_bright      beta=+0.319 se=0.100 z=+3.20 p=0.0014
+   up_dim         beta=+0.211 se=0.116 z=+1.82 p=0.069
+   [kp beta=+0.089 z=+2.51]
+   [mlat beta=-0.179 z=-4.83]
+   [image beta=+0.301 z=+4.40]
+-- excl superstorm nights | no mlt requirement: n=9421, nights=1559, outcome=red, mlt cov=0.00
+   moonlight      beta=-1.349 se=0.220 z=-6.14 p=8.3e-10
+   [kp beta=+0.115 z=+4.96]
+   [mlat beta=+0.010 z=+0.35]
+   [image beta=+0.431 z=+8.07]

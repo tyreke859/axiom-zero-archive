@@ -1,0 +1,27 @@
+                   red            N          ill       
+mup              False  True  False True   False  True 
+pb                                                     
+(-0.001, 0.125]  0.420  0.508  1182   199  0.050  0.118
+(0.125, 0.25]    0.550  0.455  1412  1018  0.284  0.377
+(0.25, 0.375]    0.411  0.306   353   833  0.600  0.687
+(0.375, 0.5]     0.200  0.285    25   533  0.913  0.958
+(0.5, 0.625]     0.298  0.213   114   356  0.900  0.925
+(0.625, 0.75]    0.382  0.273   586   315  0.656  0.659
+(0.75, 0.875]    0.396  0.287  1267    87  0.326  0.334
+(0.875, 1.001]   0.369  0.500  1137     4  0.056  0.073
+moon down: alt describe {'count': 6076.0, 'mean': -23.5, 'std': 16.8, 'min': -78.8, '25%': -34.7, '50%': -19.9, '75%': -9.9, 'max': -0.0}
+moon DOWN, red ~ illumination + controls
+    illum: beta -0.681 se 0.198 z -3.43
+moon DOWN & alt< -10, red ~ illumination
+   n 4544
+    illum: beta -0.450 se 0.200 z -2.25
+moon DOWN, red ~ illumination + phase sin/cos
+    illum: beta -1.553 se 1.297 z -1.20
+    sinph: beta -0.087 se 0.068 z -1.28
+    cosph: beta -0.413 se 0.658 z -0.63
+ALL, red ~ moonlight + illumination
+    moonlight: beta -0.592 se 0.311 z -1.90
+    illum: beta -0.688 se 0.162 z -4.25
+moon UP, red ~ moonlight + illumination
+    moonlight: beta -0.234 se 0.347 z -0.67
+    illum: beta -1.044 se 0.241 z -4.34

@@ -1,0 +1,16 @@
+moon down : illum                                       n= 6076 illum -0.681±0.198 z-3.43
+moon down : illum + month FE                            n= 6076 illum -0.578±0.174 z-3.32
+moon down alt<-20 : illum                               n= 3017 illum -0.286±0.243 z-1.18
+moon down alt<-20 : illum + month FE                    n= 3017 illum -0.264±0.250 z-1.06
+moon up : illum                                         n= 3345 illum -1.165±0.198 z-5.89
+moon up : illum + month FE                              n= 3345 illum -1.290±0.200 z-6.45
+all : illum                                             n= 9421 illum -0.895±0.121 z-7.36
+all : illum + month FE                                  n= 9421 illum -0.833±0.115 z-7.27
+all: moonlight + illum                                  n= 9421 moonlight -0.592±0.311 z-1.90 | illum -0.688±0.162 z-4.25
+all: moonlight + illum + month FE                       n= 9421 moonlight -0.603±0.321 z-1.88 | illum -0.620±0.149 z-4.16
+all: illum + illum*down + down                          n= 9421 illum -1.116±0.184 z-6.05 | illum_x_down +0.536±0.277 z+1.94 | down -0.132±0.151 z-0.87
+nights 1559
+night-level all: nights=644 spearman(illum, red frac)=-0.156 p=6.8e-05; weighted slope illum -0.181 se 0.008
+night-level moon mostly down: nights=396 spearman(illum, red frac)=+0.013 p=0.79; weighted slope illum -0.049 se 0.013
+night-level moon mostly up: nights=248 spearman(illum, red frac)=-0.155 p=0.014; weighted slope illum -0.180 se 0.014
+top nights {'2024-10-07': 469, '2024-08-11': 400, '2024-10-06': 229, '2024-08-12': 181, '2025-03-21': 151, '2025-01-01': 149, '2024-09-16': 140, '2023-09-18': 109}

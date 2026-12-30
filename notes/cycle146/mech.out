@@ -1,0 +1,21 @@
+                 ncol    red  green     N
+mlb                                      
+(-0.01, 0.001]  1.853  0.429  0.808  6105
+(0.001, 0.1]    2.016  0.428  0.825  1251
+(0.1, 0.3]      1.711  0.319  0.844   880
+(0.3, 1.0]      1.714  0.276  0.884  1185
+green-only share [0.276, 0.245, 0.378, 0.421]
+red ~ moonlight + ncol: beta -1.356 se 0.225 z -6.03
+       see_aurora   moon_alt  moon_illum                 colors                                                                                                                                                          comment
+23241       False  24.026562   50.043114                    NaN                                                                                                                        Moonlight and wildfire smoke were present
+20242       False  38.553679   98.098038                    NaN                                                                                                                                          Full moon this morning.
+14270        True  44.599107   74.093224       whit, gree, pink             Quite a bit of movement to the eye but hard to pick up on photos. Light stretched pretty high in the sky overall. Obscured by moonlight & atmosphere
+6973         True  37.547671   64.256752             whit, gree                                                                Strong moonlight washed out what would otherwise have looked like a medium-strength auroral storm
+7038         True  13.332713    6.998718  red, whit, gree, pink  Did we capture S.T.E.V.E?  It appeared very briefly in the western sky next to the moon and Venus with no picket fence appearing. The aurora was everywhere-...
+19321       False  32.599646   99.362198                    NaN                                                                                            Maybe without the moon could see something but it is almost full moon
+8874         True  -2.979658   89.014412                   pink  There were reports coming in from 400km south of me of beams but at my location the moon washed out any trace as soon as the moon set I saw diffuse colour w...
+21148       False  61.788473   97.843201                    NaN                                                                                                                                                      Bright moon
+866         False  20.642578   56.524078                    NaN                                                                                                                                     moon is too bright till 2 am
+21379       False  25.074806   30.253582                    NaN                                   Slightly overcast but could see stars. No sign of an aurora but lights of Manchester are in my NW view as was a crescent moon.
+1603        False  34.896635   99.525253                    NaN                                                                                                                                           lots of cloud and moon
+3267         True  29.899375   93.387184       whit, gree, pink                                                                                                                Moon was almost full but aurora was very bright. 

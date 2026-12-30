@@ -2274,3 +2274,13 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle145/: prereg.md, c145.py, ls1_primes.py, followup.py, D1/D2/LS1_results.json, *.log, entry.md, update_archive.py
 - **Open / unexplained:** decay exponent (1/log vs 1/log²); 10^21 overshoot; NASDAQ excess under EGARCH/HAR and matched window.
 - **Related:** E182, E181, E129, E108, E043, E058, E167, E179, E176, E177, E180
+### E184 (2026-12-29 PT, Cycle 146) — T50 (new; cross-cutting T47, T39)
+- **Subject:** Moonlight and reported aurora colours in Aurorasaurus citizen-science reports (Zenodo 16783265, 2014–2025); GVP eruption start-date lunar check.
+- **Key findings (final):**
+  - **H50.1 CANDIDATE:** among positive night reports with colours, excluding May 10–12 and Oct 10–11 2024 superstorm nights (n=9,421), moonlight proxy M beta −1.28 (se 0.23, night-clustered z −5.63) for listing red, controls Kp, |mlat|, photo flag, sun altitude, year and month FE. Raw red share 0.429 (M≈0) → 0.246 (M 0.5–1). Holds in photo (z −5.8) and non-photo (z −4.0) reports, all year splits, both latitude halves. Illumination slope strong when moon up (z −3 to −5), weak when moon >15–20° below horizon (placebo alt<−15 z −1.76). Pink null; green share rises.
+  - Superstorm nights: moonlight range tiny, May and October disagree; unresolved.
+  - GVP 1900+ start dates: synodic Z 4.12 (p=0.016) in 1900–1949 but 0.59 (p=0.55) in 1950+; day-of-month heaping on 1st/15th.
+- **Structures:** MOONLIGHT-DEPENDENT COLOUR REPORTING (candidate); OBSERVER-LIGHT SELECTION
+- **Methods / data on box:** notes/cycle146/: aurora_*.csv, *_prep/logit/decisive/placebo/robust scripts, *.out, entry.md, update_archive.py; ephem 4.2.1 installed in .venv
+- **Open / unexplained:** mechanism (perception vs camera vs labelling); novelty not exhaustively checked; superstorm nights.
+- **Related:** E180, E181, E142, E179

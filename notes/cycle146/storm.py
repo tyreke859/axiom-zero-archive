@@ -1,0 +1,10 @@
+import pandas as pd, numpy as np
+n=pd.read_csv('night_reports.csv',low_memory=False)
+n['tt']=pd.to_datetime(n.t,utc=True)
+s=n[n.storm & n.pos & n.colors.notna()].copy()
+s['red']=s.colors.str.contains('red'); s['green']=s.colors.str.contains('gree'); s['pink']=s.colors.str.contains('pink')
+s['ml']=np.where(s.moon_alt>0, s.moon_illum/100*np.sin(np.radians(s.moon_alt.clip(lower=0))),0)
+s['mlb']=pd.cut(s.ml,[-0.01,0.001,0.05,0.15,0.3,1])
+print(s.groupby(['night','mlb'],observed=True).agg(red=('red','mean'),green=('green','mean'),N=('red','size'),kp=('kpmax','mean'),mlat=('st_y','median')).round(3))
+s['hr']=s.tt.dt.floor('3h')
+print(s.groupby('hr').agg(red=('red','mean'),N=('red','size'),ml=('ml','mean'),kp=('kpmax','mean'),lat=('st_y','median'),img=('image','mean')).round(3).to_string())

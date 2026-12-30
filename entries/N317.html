@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N317: Observations (E1 — computed this cycle) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N317</p>
+<nav><a href="../index.html">Index</a> · <a href="N316.html">&larr; Previous (N316)</a> · <a href="N318.html">Next (N318) &rarr;</a> · <a href="N317.md">Raw markdown</a></nav>
+<h3>Observations (E1 — computed this cycle)</h3>
+<p><strong>GVP (candidate 3/4).</strong> 4,227 eruptions 1900+ with full start dates and no day modifier. Synodic Rayleigh: all Z=2.07 (p=0.126); "Observations: Reported" Z=2.96 (p=0.052); 1900–1949 Z=4.12 (p=0.016, peak phase 0.28); 1950+ Z=0.59 (p=0.55). Start day-of-month: day 1 = 562, day 15 = 661, other days 69–160.</p>
+<p><strong>Aurorasaurus.</strong> Transformed file: 29,870 reports (17,429 positive, 12,441 negative), 2014-10-01 to 2025-08-01. Night reports (sun altitude &lt; −12°): 23,520. Positive fraction by lunar phase octant (night): 0.720, 0.613, 0.698, 0.441, 0.444, 0.554, 0.655, 0.616 (new → full → new). Report counts by octant: 6,841 … 1,409 near full, but the largest nights (2024-05-10, phase 0.09; 2024-10-10, phase 0.27) are superstorms, so counts are storm-confounded.
+Positive fraction by Kp bin, moon down vs moon up &amp; illumination ≥50%, excluding the May 10–12 and Oct 10–11 2024 superstorm nights: Kp≤3 0.416 vs 0.343; 3–4 0.637 vs 0.500; 4–5 0.724 vs 0.546; 5–6 0.763 vs 0.545; 6–7 0.799 vs 0.601.</p>
+<p><strong>Colour among positive night reports with a colour entry, 2014+, excluding superstorm nights (n=9,421).</strong> Moonlight proxy M = (illuminated fraction)×sin(moon altitude) if moon above horizon, else 0.
+Raw red share by M bin: M≈0 0.429 (N=6,105); 0–0.05 0.421; 0.05–0.15 0.401; 0.15–0.3 0.312; 0.3–0.5 0.302; 0.5–1 0.246 (N=553). Green share 0.808 → 0.888; green-only share 0.276 → 0.421; mean number of colours listed 1.85 → 1.71.
+Logistic regression, outcome = red listed; controls Kp (max of current and previous 3-h), |magnetic latitude| and its square, photo attached, sun altitude, year fixed effects; SE clustered by night:
+- M: beta −1.349, z −6.14 (p 8e-10); + month FE: −1.278, se 0.227, z −5.63 (p 1.8e-8).
+- With magnetic local time (n=9,030): −1.403, z −6.36; + month FE −1.328, z −5.49.
+- Photo attached −1.638 (z −5.82); no photo −0.880 (z −3.97).
+- 2014–2020 −0.873 (z −3.56); 2021–2023 −0.817 (z −2.15); 2024–2025 −1.925 (z −5.88).
+- |mlat|&lt;55 −1.590 (z −5.44); |mlat|≥55 −1.160 (z −5.23). North −1.372 (z −6.19); south n=343 −1.198 (z −1.50).
+- Sun &lt; −18° −1.399 (z −6.22); Kp≤4 −1.343 (z −5.37); Kp&gt;4 −1.384 (z −4.71).
+- Clustered by observer instead of night: z −8.77. One report per observer per night (n=8,553): −1.289, z −5.44. Controlling number of colours listed: −1.356, z −6.03.
+- Other colours vs M: pink −0.061 (z −0.31); green +0.866 (z +3.88); white −0.355 (z −1.78); red-only −1.365 (z −3.19).
+<strong>Altitude dependence (illumination slope within moon-altitude bands, month FE):</strong> alt (−90,−30] −0.497 (z −1.53); (−30,−20] −0.096 (z −0.28); (−20,−10] −0.364 (z −1.26); (−10,0] −0.752 (z −2.45); (0,10] −1.337 (z −3.39); (10,30] −1.593 (z −4.93); (30,90] −1.357 (z −3.07).
+<strong>Placebo (moon well below horizon, alt &lt; −15°, n=3,784):</strong> red ~ lunar illumination beta −0.377, se 0.215, z −1.76. Moon below horizon at any altitude (n=6,076): z −3.43; restricted to alt &lt; −20°: z −1.18.
+<strong>Joint model:</strong> M and illumination together: M −0.592 (z −1.90), illumination −0.688 (z −4.25). Illumination × (moon down) interaction +0.536 (z +1.94) on top of illumination −1.116 (z −6.05).
+<strong>Night-level:</strong> per-night red fraction vs illumination, nights with ≥3 reports: moon mostly up Spearman −0.155 (p=0.014, 248 nights); moon mostly down +0.013 (p=0.79, 396 nights).
+<strong>Superstorm nights (n=4,699 colour reports):</strong> M beta +2.69 (z +6.4), but M is tiny there (median 0.02, 99th pct 0.24); moon-up coefficient +0.198 (z +7.4) on May nights and −0.277 (z −14.1) on October nights. May 10–12 2024 illumination 11–27%; Oct 10 52%.</p>
+<nav><a href="../index.html">Index</a> · <a href="N316.html">&larr; Previous (N316)</a> · <a href="N318.html">Next (N318) &rarr;</a> · <a href="N317.md">Raw markdown</a></nav>
+</body>
+</html>

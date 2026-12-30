@@ -1,0 +1,32 @@
+== splits, outcome red, excl superstorm nights, controls kp, mlat, mlat2, image, sunalt, year FE, mlt (where available)
+all                                                          n=  9421 beta=-1.349 se=0.220 z=-6.14 p=8.3e-10
+all + month FE                                               n=  9421 beta=-1.278 se=0.227 z=-5.63 p=1.8e-08
+with mlt                                                     n=  9030 beta=-1.403 se=0.220 z=-6.36 p=2e-10
+with mlt + month FE                                          n=  9030 beta=-1.328 se=0.242 z=-5.49 p=4e-08
+image=True (photo attached)                                  n=  5607 beta=-1.638 se=0.281 z=-5.82 p=5.7e-09
+image=False                                                  n=  3814 beta=-0.880 se=0.222 z=-3.97 p=7.3e-05
+2014-2020                                                    n=  3633 beta=-0.873 se=0.245 z=-3.56 p=0.00037
+2021-2023                                                    n=  1692 beta=-0.817 se=0.380 z=-2.15 p=0.032
+2024-2025                                                    n=  4096 beta=-1.925 se=0.327 z=-5.88 p=4.1e-09
+|mlat|<55                                                    n=  4339 beta=-1.590 se=0.292 z=-5.44 p=5.3e-08
+|mlat|>=55                                                   n=  5082 beta=-1.160 se=0.222 z=-5.23 p=1.7e-07
+northern hemisphere                                          n=  9078 beta=-1.372 se=0.222 z=-6.19 p=6e-10
+southern hemisphere                                          n=   343 beta=-1.198 se=0.800 z=-1.50 p=0.13
+sun_alt < -18 (astronomical dark)                            n=  7194 beta=-1.399 se=0.225 z=-6.22 p=4.9e-10
+kpmax<=4                                                     n=  3473 beta=-1.343 se=0.250 z=-5.37 p=8.1e-08
+kpmax>4                                                      n=  5948 beta=-1.384 se=0.294 z=-4.71 p=2.5e-06
+sky not cloudy (exclude sky_id=clou)                         n=  9421 beta=-1.349 se=0.220 z=-6.14 p=8.3e-10
+outcome pink                                                 n=  9421 beta=-0.061 se=0.197 z=-0.31 p=0.76
+outcome green                                                n=  9421 beta=+0.866 se=0.223 z=+3.88 p=0.0001
+outcome white                                                n=  9421 beta=-0.355 se=0.200 z=-1.78 p=0.076
+outcome redonly                                              n=  9421 beta=-1.365 se=0.428 z=-3.19 p=0.0014
+PLACEBO moon below horizon: red ~ illumination  n=6076 beta=-0.681 z=-3.43
+raw red share by moonlight proxy bins:
+                  red   pink  green  white     N    img
+mlb                                                    
+(-0.01, 0.001]  0.429  0.355  0.808  0.261  6105  0.607
+(0.001, 0.05]   0.421  0.433  0.831  0.302   801  0.628
+(0.05, 0.15]    0.401  0.401  0.828  0.332   725  0.600
+(0.15, 0.3]     0.312  0.298  0.841  0.223   605  0.537
+(0.3, 0.5]      0.302  0.342  0.881  0.252   632  0.549
+(0.5, 1.0]      0.246  0.297  0.888  0.212   553  0.532

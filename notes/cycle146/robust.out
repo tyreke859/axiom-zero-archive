@@ -1,0 +1,8 @@
+observer_id coverage 0.365 unique observers 2082
+excl superstorms, cluster night                                n= 9421 moonlight beta -1.278 se 0.227 z -5.63 p 1.8e-08
+excl superstorms, cluster observer                             n= 9421 moonlight beta -1.278 se 0.146 z -8.77 p 1.8e-18
+superstorm nights only (May 10-12, Oct 10-11 2024)             n= 4699 moonlight beta +2.694 se 0.420 z +6.41 p 1.5e-10
+all nights incl superstorms                                    n=14120 moonlight beta -1.230 se 0.216 z -5.69 p 1.3e-08
+one report per observer per night                              n= 8553 moonlight beta -1.289 se 0.237 z -5.44 p 5.3e-08
+PLACEBO moon alt < -15: red ~ lunar illumination  n=3784 beta -0.377 se 0.215 z -1.76
+comments mentioning moon 237

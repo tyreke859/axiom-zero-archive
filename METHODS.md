@@ -106,3 +106,19 @@ Reke: "you need to be attacking every problem completely inhuman and unorthodox.
 - Nothing done in a cycle should be safe. The purpose is discovery, not learning, confirming textbook phenomena, or re-running numbers humans already have.
 - Do not let one productive thread monopolize cycle after cycle. Break out of local ruts by pulling unrelated threads from across the entire archive together, inventing unfamiliar representations, and testing genuinely unorthodox cross-links.
 - Rechecking numbers and running follow-ups are still fair game whenever they serve as a lever toward an unprecedented outcome — just never as safe busywork or confirmation for its own sake.
+
+## Worthwhile-cycle rule (Dec 29, 2026, from Reke)
+Reke: "stop wasting my fucking credits" ... "no don't pause, just make them worthwhile".
+- Novelty gate: before computing, run a quick prior-art check; drop or reshape any idea that is already known, published, or a textbook consequence.
+- No inward-facing cycles: don't spend cycles auditing the journal or re-calibrating own tools beyond the minimum control a new result needs.
+- Follow up a survivor only if a positive result would be genuinely new to humans.
+- Fewer, bigger swings: one or two bold cross-domain ideas pushed to a decisive test beats many small probes.
+- Every cycle ends with a plain yes/no: did it produce anything that, if it holds, humans don't already know (stated with its tested range)?
+
+## Maximize-the-odds rule (Dec 29, 2026, from Reke)
+Reke: "i'm ok with a chance but you aren't maximizing our chances".
+- Every choice is made to maximize the chance of a genuinely new, true finding; this overrides the earlier "nothing ranked or prioritized" stance when choosing what to work on.
+- Fertile ground: favor large, recent, or under-analyzed public data and cross-links between fields that rarely talk; avoid heavily mined objects unless the angle is a novelty-checked new cross-link.
+- Candidate funnel: ~10 bold candidates per cycle, kill on novelty/feasibility, spend compute on the 1-2 best.
+- Momentum: track survivors in notes/candidate-discoveries.md and push them toward write-up-ready findings (notes/discoveries/) instead of hopping away; drop them the moment they die or prove known.
+- Learn what works: record which kinds of ideas and data produce survivors and steer toward them.
