@@ -1,0 +1,12 @@
+<string>:20: RuntimeWarning: invalid value encountered in sqrt
+placebo east vs west n 9421 ll -5747.2 {'S_e': ('-0.422', 'z-1.72'), 'S_w': ('-0.063', 'z-0.24')}
+pole vs east n 9421 ll -5745.9 {'S_pole': ('-0.390', 'z-1.36'), 'S_e': ('-0.146', 'z-0.60')}
+pole vs west n 9421 ll -5746.1 {'S_pole': ('-0.607', 'z-2.14'), 'S_w': ('+0.052', 'z+0.20')}
+pole vs eq |mlat|<55 n 4339 ll -2833.7 {'S_pole': ('-1.287', 'z-1.69'), 'S_eq': ('+0.591', 'z+0.95')}
+pole vs eq 55-60 n 2742 ll -1586.1 {'S_pole': ('-2.279', 'z-2.53'), 'S_eq': ('+1.350', 'z+1.80')}
+pole vs eq >=60 n 2340 ll -1222.0 {'S_pole': ('-1.552', 'z-1.71'), 'S_eq': ('+0.992', 'z+1.32')}
+image only pole vs eq n 5607 ll -3607.1 {'S_pole': ('-1.474', 'z-2.05'), 'S_eq': ('+0.689', 'z+1.16')}
+no image pole vs eq n 3814 ll -2100.9 {'S_pole': ('-1.819', 'z-2.39'), 'S_eq': ('+1.231', 'z+1.92')}
+pole vs eq at alt 5 n 9421 ll -5744.8 {'Sp': ('-1.613', 'z-2.49'), 'Se': ('+1.024', 'z+1.79')}
+pole vs eq at alt 30 n 9421 ll -5742.2 {'Sp': ('-1.471', 'z-3.43'), 'Se': ('+0.631', 'z+2.03')}
+pole vs eq at alt 50 n 9421 ll -5741.6 {'Sp': ('-1.294', 'z-3.01'), 'Se': ('+0.380', 'z+1.24')}

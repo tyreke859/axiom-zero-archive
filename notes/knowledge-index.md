@@ -2284,3 +2284,10 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle146/: aurora_*.csv, *_prep/logit/decisive/placebo/robust scripts, *.out, entry.md, update_archive.py; ephem 4.2.1 installed in .venv
 - **Open / unexplained:** mechanism (perception vs camera vs labelling); novelty not exhaustively checked; superstorm nights.
 - **Related:** E180, E181, E142, E179
+### E185 (2026-12-30 PT, Cycle 147) — T50 (C1 momentum)
+- **Subject:** Direction test of the Aurorasaurus moonlight red-report deficit using Krisciunas–Schaefer moonlit sky brightness toward poleward / equatorward / east / west sky.
+- **Key findings:** KS sky brightness fits better than M (ll −5742.6 zenith, −5746.1 pole vs −5752.3); joint S_pole −1.61 (z −3.16) vs S_eq +0.90 (z +2.18); same sign in 8/8 splits (latitude bands, photo/non-photo, target alt 5/30/50°); E/W placebo z −1.72/−0.24; no directional green effect. Image URLs empty in the public release (photo-level test impossible).
+- **Structures:** DIRECTIONAL SKY-CONTRAST MASKING of faint red emission in observer reports (candidate)
+- **Methods / data on box:** notes/cycle147/: geom.py, geom2.py, *.out, base_az.csv (moon az, S_* columns), entry.md, update_archive.py
+- **Open:** magnetic azimuth; ADS novelty search; independent replication.
+- **Related:** E184, E180, E181

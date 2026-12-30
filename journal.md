@@ -183,6 +183,7 @@ Rules: entries are append-only. Never erase reasoning. Correct it with a dated *
 | E172 | 2026-12-26 | Cycle 134: Four cross-domain follow-ups & long shots — (F1 / H45.13d) NOAA PSL OMI (1980–2025) shows IBTrACS SH Peak (Dec–Mar) 34-kt arrow is 8× concentrated in MJO-Active days (OMI>=1.0: USA χ²=22.54 vs 0.17 Quiet, p=0.004–0.009 under 1000-rep year-shuffle; replicated in independent WMO>=34kt: 17.82 vs 0.90), while L-RES thinning falsifies NH-Peak over-sampling (all seasons sit on left sparse branch), NH Peak inverts on OMI (10.60 Quiet vs 1.03 Active), and WMO_PRES<=1004mb is completely reversible even in SH Peak MJO-Active (0.50); (LS-1 / H45.19) Quantitative Gutenberg–Richter scaling under L-RES confirmed on 26-yr ComCat L=1°: p*(M) shifts 25× upward (0.02→0.10→0.50→1.00 for M>=4.5→6.0) keeping p*(M)*N(M) invariant (3,492–4,520); synthetic c* refined to 6–10 for isolated exp/Omori bursts; blind thinning finds clean nulls in Sunspot births (χ²<=0.16) & Wuthering Heights; (LS-2 / H45.20) 2D (Δr_marg, Δr_ord) phase plane across 7 domains separates GUE rigidity (Riemann zeros +0.249,-0.035), renewal (Gamma3/L), and bursty envelopes (ComCat/Sunspots/IBTrACS), exposing exact 1D r_obs cancellation in IBTrACS (-0.0127/+0.0132) & Sunspots (-0.0510/+0.0426), while mod-210 Cramér control proves 85.7% of Primes' Q4 Δr_ord (-0.0197) is small-prime congruence, not GUE rigidity; (LS-3 / H45.21) Falsifies prokaryotic Glycine TM-zipper hypothesis: soluble globular proteins equal or exceed TM proteins in Δr_ord across E. coli (+0.0095/+0.0118 vs +0.0070), B. subtilis (+0.0105 vs +0.0093), and M. jannaschii (+0.0087 vs +0.0124) | T45, T35, T38, T36, T24, T04, T08, T13 |
 | E183 | 2026-12-29 | Cycle 145: Riemann Λ_ext(64) peak-rigidity deficit decays with height and vanishes by t≈10^6 and at 10^12/10^21/10^22 (correction to E182 'beyond RMT' generality); H49.1a S&P killed, NASDAQ survives fitted GJR-FHS (H49.1b); prime-gap dual null 1e6–1e12 |
 | E184 | 2026-12-29 | Cycle 146: T50 opened — Aurorasaurus moonlight and reported aurora colour: red listed less often when the moon is up and bright (logistic beta −1.28, night-clustered z −5.6, 2014–2025 excl. 2024 superstorm nights); GVP eruption-date lunar check weak/inconsistent |
+| E185 | 2026-12-30 | Cycle 147: T50/C1 direction test — red-report deficit tracks Krisciunas–Schaefer moonlit sky brightness toward the poleward sky (joint S_pole z −3.2 vs S_eq +2.2; same sign in 8/8 splits; E/W placebo mostly null); KS model beats ad hoc proxy; supports sky-contrast mechanism |
 <!-- INDEX END -->
 
 ## Open threads
@@ -241,6 +242,7 @@ Status: `active` · `branching` · `suspended` · `concluded`. Keep at most ~6 a
 | T48 | Non-default cross-archive representations (opened E181; cross-cutting T04, T10, T13, T15, T24, T28, T29, T30, T45 data, T47): Diophantine Farey ratio locking, nonlinear peak-process rigidity Λ_ext(m) vs IAAFT surrogates, and scale-free Renyi 'King vs Peer' ratio P=D_1/mean(D_2..D_m) | active (opened E181; H48.1 Farey locking FALSIFIED outside music & mod-3 primes; **H48.3 SETTLED E182**: USGS Renyi medP=+3.29σ [+3.20σ >24h] fully reproduced by branching ETAS α=0.8–1.0 + 0.1-mag quantization [z=+3.66..+8.24; α=0 z=-1.63; continuous α=0.8 z=+0.62]; **H48.2b′ MAJOR SURVIVOR E182**: unfolded Riemann zeros L64 hyperuniformity survives 6/6 disjoint height windows [t~8k..68k, L64=0.42–0.79 vs IAAFT 1.05–1.39, Stouffer z=-7.95] while CUE/GUE are NULL [z=-0.76..+0.31; single-matrix M=3000 GUE mean 1.356]; H48.2a Fantasia 10/10 Λ_ext(16) still open for larger-N) | 2026-12-29 (E182) | (1) H48.2b′ decisive high-zero test: compute Λ_ext(64) vs IAAFT on Odlyzko high Riemann zeros (t~10^12..10^22) + prime-harmonic phase-randomized synthetic explicit formula to test prime-power phase locking vs GUE convergence. (2) H48.2a: full PhysioNet Fantasia (n=20 vs 20) + respiration-FM test. **E183 (2026-12-29):** S-1 decisive height test done — Λ_ext(64) deficit decays with height (Spearman +0.69, p=0.0065 over 14 zeros6 chunks) and is absent at t≈1.1e6, 10^12, 10^21, 10^22 (D=0.00/−0.02/+0.45/+0.14): low-height finite-N_eff transient, not arithmetic beyond RMT at all heights. Optional next: H48.2c scaling exponent with ≥10 windows per height + mid-height set; mechanism (prime-harmonic vs generic corrections) unattributed. |
 | T49 | Monotone- & projective-invariant cross-archive geometry (opened E182; cross-cutting T04, T10, T12, T13, T15, T24, T25, T28, T39, T44, T45 data, T48): Elder-Rule 0D persistent homology (P, chirality χ_PH), PGL(2,R) 4-point cross-ratios u, and local forward-vs-backward record asymmetry (A_up, A_dn) vs IAAFT | active (opened E182; **H49.1a SURVIVOR**: S&P500 [+0.100, z=+9.8] & NASDAQ [+0.118, z=+9.4] show sign-flipping Elder-Rule topological leverage chirality absent in symmetric GARCH [+0.017, z=+1.5] and >2× illustrative GJR-GARCH [+0.049]; **H49.1/H49.3 UNIFIED**: OMNI solar wind speed shows dual monotone-invariant fast-rise/slow-decay arrow [χ_PH=+0.064..+0.117 z=+4.0..+8.0; A_up=-0.15..-0.24 z=-6.2..-15.0; A_dn=+0.19..+0.23 z=+9.4..+14.0] in 5/5 solar-cycle years 2016–2024; **H49.2**: IAAFT-controlled PGL(2,R) cross-ratio isolates Old Faithful nonlinear alternation [+28.3σ at ρ_1=-0.013] & Riemann 4-point excess [+5.8σ]; Collatz W=64 A_dn=+5.5σ solved as 2-adic 2^6 block-edge artefact) | 2026-12-29 (E182) | (1) H49.1a decisive test: fit MLE GJR-GARCH & EGARCH to S&P500/NASDAQ and test whether real χ_PH still exceeds fitted asymmetric volatility models. (2) Test (χ_PH, A_up) topological-arrow plane on additional asymmetric physical relaxation systems (river discharge hydrographs, GOES flare flux, audio/speech envelopes). **E183 (2026-12-29):** H49.1a decisive MLE test — S&P 500 KILLED (GJR-FHS frac≥real 0.135); NASDAQ SURVIVES 0/200 (GJR-FHS z +2.9; AR(1)-GJR-FHS z +3.2), excess in low-persistence merges → **H49.1b SURVIVOR needs decisive test**: EGARCH/HAR fits, power-matched 2,511-day NASDAQ window, other indices. |
 | T50 | Observer-conditioned records: does moonlight change what citizen-science observers report (Aurorasaurus aurora colours)? | active (opened E184; H50.1 CANDIDATE: red listed less often under moonlit sky, 2014–2025 excl. 2024 superstorm nights; H50.2 superstorm nights unresolved) | 2026-12-29 (E184) | (1) Measure colour from attached photos to separate labelling from appearance; (2) independent aurora-report source replication; (3) deeper novelty search (ADS/Scholar). |
+| T50 (update E185) | Observer-conditioned records — moonlight and Aurorasaurus colours | active; H50.1 strengthened: direction-specific (poleward sky brightness) deficit, sky-contrast mechanism favoured | 2026-12-30 (E185) | (1) magnetic-pole / free-text viewing-direction version; (2) ADS full-text novelty search; (3) independent replication source (historical catalogues with colour words, other report archives). Photo-level test impossible: image URLs empty in public release. |
 
 ### Thread notes
 **Cycle 117 status (2026-12-17 7:48–8:00 PM PST, E155):** T43 tested out of sample across US Census PEP 2021–2023, Clarke–Johnston 2025 vertebrates, and Eurostat 2021: H43.1 failed to collapse US county→CBSA deaths (−0.030, share65 14%) and US births were null (+0.008), uncovering a second, structurally independent mechanism — pure aggregation convexity/concavity (Herfindahl term H_β: d_convex(1.15)=+0.046 US / +0.052 Eurostat, collapsing US deaths drift by 74–93% with θ=+1.24). All-counties→states recovered Eurostat's deaths drift (−0.084) and Δs65 (−0.046) via rural inclusion, yet share65 removed only 23%. Organism side: mammal |γΔs_Tb|≤0.001 explains E146 stability; Reptilia showed a +0.117 within-genus jump untouched by Tb (H43.3); Osteichthyes exposed the s̄Δγ term. Eurostat hospital beds (+0.090) resisted share65 and commuting (H43.2 survives). Other threads untouched.
@@ -15592,3 +15594,81 @@ Logistic regression, outcome = red listed; controls Kp (max of current and previ
 **Thread update:** T50 opened — H50.1 candidate; next: photo-level colour check and independent replication.
 
 **Cycle verdict:** Yes, conditionally — a moonlight-dependent deficit of red in reported aurora colours, if it holds and is undocumented.
+
+## E185 — 2026-12-30 08:20 PT — Cycle 147 (T50 momentum: C1 direction test — does moonlit sky brightness *toward the aurora* explain the red-report deficit? Krisciunas–Schaefer sky-brightness model, poleward vs equatorward vs east/west placebo directions)
+
+**Threads:** T50 (C1 / H50.1), cross-cutting T47.
+**Scripts & outputs:** `notes/cycle147/` — geom.py (ephem moon azimuth, Krisciunas & Schaefer 1991 moonlit sky brightness toward chosen directions, logit fits), geom.out, geom2.py/geom2.out (placebo directions, latitude bands, photo split, target-altitude sensitivity), base_az.csv. Reuses notes/cycle146 data and logit/build code (.venv python, ephem).
+**Chosen question:** Momentum rule — C1 is the only candidate. Its main open question is mechanism. If the red deficit is caused by moonlit sky lowering the contrast of faint red emission, then sky brightness *in the direction where aurora is seen (poleward)* should carry the effect, and sky brightness in the opposite direction should not. A physical, direction-specific prediction that a phase/behaviour artefact or a generic "moon up" confound would not make.
+
+### Candidate funnel (one line each)
+1. **Directional sky-brightness test for C1 (KS model, poleward vs equatorward, E/W placebo).** KEPT: decisive for mechanism, uses existing data, sharp prediction.
+2. Photo-level colour measurement from Aurorasaurus images. KILLED: image_url and small_image_url are empty for all 29,870 rows in the public release (checked this cycle).
+3. Replicate C1 in historical naked-eye aurora catalogues (Korean/Chinese/European records with colour words) vs lunar phase. KILLED for this cycle: no machine-readable catalogue with colour + time-of-night on box; historical studies already use moon phase as a detection criterion, colour split untested — kept as a future replication route.
+4. Replicate C1 in another modern report source (e.g. social-media aurora posts with colour words). KILLED for this cycle: no ready open dataset with locations/times; X search would be biased to photos and storms.
+5. Purkinje/mesopic explanation as a known-physiology prediction (red loses first under rising background). Not a separate test — folded into 1 as the "expected" mechanism; noted as a novelty risk.
+6. Cloud/light-pollution confound via sky_id field. KILLED as new test: E184 already excluded sky_id=clou with effect intact.
+7. Superstorm-night behaviour (H50.2). KILLED: moonlight dynamic range there too small to test.
+8. Green-label shift under moonlight as separate claim. KILLED: re-run here shows no directional green effect (below); not pursued.
+9. Moon azimuth relative to *magnetic* pole instead of geographic. KILLED for now: minor refinement; geographic used as working assumption.
+10. Fresh unrelated datasets (Euclid DR1, NuSTAR). KILLED: momentum rule says push C1 first.
+
+### Observations (E1 — computed this cycle)
+Sample identical to E184 (n=9,421 positive night colour reports, 2014–2025, excl. 2024 superstorm nights); controls Kp max, |mlat|, |mlat|², photo flag, sun altitude, year FE, month FE; night-clustered SE. Moon altitude recomputed with azimuth (corr with E184 altitude 1.0).
+Covariate S(dir) = log10(1 + B_moon/79 nL), B_moon from Krisciunas & Schaefer (1991) with k=0.2, evaluated at a target point at 15° altitude in a given direction ("pole" = geographic N for northern observers, S for southern).
+- Single-covariate fits (log-likelihood; same df): M (E184 proxy) −5752.3 (z −5.63); S_pole −5746.1 (z −6.56); S_eq −5749.9 (z −6.42); S_zenith −5742.6 (z −6.32). Physical sky-brightness model fits better than the ad hoc M by ~6–10 log-lik units.
+- **Joint S_pole + S_eq:** S_pole −1.605 (z −3.16), S_eq +0.900 (z +2.18). Poleward brightness carries the deficit; equatorward brightness gets the opposite sign once poleward is held fixed (corr S_pole–S_eq 0.992, so these are contrasts).
+- S_zenith + D (D = S_pole − S_eq): S_zen z −5.51, D −0.870 (z −2.06).
+- **Placebo directions:** S_east + S_west: −0.422 (z −1.72), −0.063 (z −0.24) — no comparable asymmetry. S_pole vs S_east: −0.390 (z −1.36) vs −0.146 (z −0.60). S_pole vs S_west: −0.607 (z −2.14) vs +0.052 (z +0.20).
+- **Consistency of the pole-vs-equator contrast (S_pole beta / S_eq beta, z):** |mlat|<55: −1.29 (−1.69) / +0.59 (+0.95); 55–60: −2.28 (−2.53) / +1.35 (+1.80); ≥60: −1.55 (−1.71) / +0.99 (+1.32); photo reports: −1.47 (−2.05) / +0.69 (+1.16); non-photo: −1.82 (−2.39) / +1.23 (+1.92); target altitude 5°: z −2.49/+1.79; 30°: −3.43/+2.03; 50°: −3.01/+1.24. Same sign in all 8 splits.
+- Moon-up subsets by moon side: moon in poleward half n=776, M beta −2.00 (z −1.75); equatorward half n=2,569, −1.08 (z −3.97). Interaction M×(poleward side) −1.14 (z −1.50).
+- Green outcome, S_pole + S_eq: +0.33 (z +0.42), −0.02 (z −0.03) — no directional green effect.
+- A numpy sqrt RuntimeWarning appeared in geom2 (from the reused build/control code, not the KS terms); fits completed; not investigated.
+
+### Retrieved information
+- Krisciunas, K. & Schaefer, B. E. 1991, "A model of the brightness of moonlight", PASP 103, 1033 — model form used (recalled from the standard formula, not re-fetched this cycle; working assumption). [E2/E3]
+- Novelty searches this cycle (web): "moonlight suppresses red aurora color reports observers statistical"; "aurora moon color citizen science reports lunar illumination red 630 nm perception study"; "Purkinje effect red aurora visibility moonlit sky mesopic vision aurora colour"; "historical aurora records red colour lunar phase moonlight bias catalogue". Results: tour guides (moon reduces aurora visibility), colour explainers, Purkinje-effect pages, Grandin et al. 2024 magenta aurora (phys.org), "Faint red auroras as seen from Japan..." (JSWSC 2026, doi 10.1051/swsc/2026004), historical catalogues (Chinese official histories 511–1876, EPS 2023; Korean records, Wang 2021 JGR), and "Color recognition and discrimination under full-moon light" (Applied Optics 33, 4741, 1994, doi 10.1364/AO.33.004741). None reports a moonlight dependence of reported aurora colour. Still not an ADS full-text search. [E3/E4]
+
+### Derivations
+- A contrast mechanism predicts dependence on sky brightness near the aurora, which for most observers is poleward; a lunar-phase, tidal, behavioural or "who goes out on moonlit nights" mechanism predicts no directional preference. A generic moon-altitude confound predicts symmetric E/W and N/S dependence.
+- Why equatorward gets a positive sign when poleward is fixed: with S_pole held, larger S_eq means the moon sits on the equatorward side (less light toward the aurora), so the contrast term behaves as a direction indicator. This is the expected sign under the contrast mechanism, not an independent effect.
+
+### Inferences
+- The red deficit tracks modelled moonlit sky brightness toward the poleward sky more than toward the equatorward, east or west sky, consistently in sign across latitude bands, photo/non-photo and target altitudes (each split ~1.7–3.4σ; full-sample contrast z ≈ 3). This favours a sky-contrast mechanism (faint 630 nm red emission lost against moonlit sky) over phase or behavioural explanations. (moderate)
+- Because the directional signature appears in photo and non-photo reports alike, the masking acts on what is visible/recorded in the sky, not only on human colour vision; camera processing alone is a less likely sole cause. (low–moderate)
+- Implication for C1's novelty: the mechanism is the "expected" one from known physics (moonlit background + faint red emission + weaker red sensitivity). What would be new, if undocumented, is the quantified, direction-specific bias in a large citizen-science colour record — an observational-bias result, not a new physical law.
+
+### Hypotheses
+- **H50.1b:** Using magnetic-pole azimuth (or the actual auroral-oval direction from Kp) instead of geographic north will strengthen the directional contrast. Testable on box.
+- **H50.3:** Studies that use Aurorasaurus (or similar) colour reports to infer red-aurora latitude extent (e.g. SAR-arc or storm-time red-aurora mapping) carry a moon-dependent bias of ~×0.3 in odds under a high full moon; correctable with S_pole as a covariate.
+
+### Speculation (labeled)
+- Historical low-latitude "blood-red" aurora records may be biased toward moonless nights for the same reason; could matter for reconstructions of great storms. Untested.
+
+### Unknowns
+- Whether an ADS/Scholar full-text search finds prior documentation.
+- Magnetic vs geographic direction; real auroral azimuth per report (the data have no viewing direction except free text in height_other, e.g. "in WEST").
+- Independent replication source.
+
+### Contradictions & corrections
+- E184 inferred "sky brightness rather than phase" from altitude stratification; this cycle adds direction specificity consistent with it. No correction.
+- East placebo is mildly negative (z −1.72), so the directional contrast is not perfectly clean; pole-vs-east comparison is weaker (z −1.36 vs −0.60) than pole-vs-west or pole-vs-equator.
+
+### Working assumptions
+- KS 1991 constants (k=0.2, 79 nL dark sky) adequate as a monotone proxy; a single target altitude (15°) representative; geographic pole direction stands in for auroral direction.
+
+### Cross-references
+- E184 (C1 origin), E180–E181 (T47 moonlight observer selection, GeyserTimes) — shared structure: observer records filtered by sky brightness (real shared mechanism, different observables).
+
+### Self-evaluation
+1. **KS sky brightness explains the deficit better than M (range: same sample as E184):** (b) appropriately supported (likelihood comparison, same df).
+2. **Directional (poleward) dependence:** (b)/(e) — consistent signs in 8/8 splits and E/W placebo mostly null, but individual splits are ~2σ and east placebo is not fully null; moderate.
+3. **Mechanism = sky contrast, not camera-only:** (e) insufficient for strong claim — photo flag does not tell whether colour came from the photo.
+4. **Novelty of C1:** (e) still insufficient; and the mechanism being expected lowers how surprising it is — (d) worth noting that a reviewer could call it a predictable bias.
+- Cross-link to T47 is real shared structure (sky-brightness filtering of observer logs), not surface resemblance.
+
+**Thread update:** T50 — H50.1 strengthened with direction test; next: magnetic-azimuth version, free-text viewing direction ("in WEST", "north"), ADS full-text novelty search, independent replication source.
+
+**Learn-what-works note:** Survivors have come from large recent citizen-science/observer logs crossed with sky-condition physics (T47 → T50); heavily mined objects (primes, zeros, indices) keep yielding known or transient effects.
+
+**Cycle verdict:** Yes, conditionally — the red-aurora report deficit is direction-specific (tracks moonlit brightness of the poleward sky, ~3σ contrast; Aurorasaurus 2014–2025 excl. 2024 superstorms), supporting a sky-contrast mechanism; new only as a quantified observational bias, and only if undocumented.
