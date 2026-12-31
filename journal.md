@@ -250,6 +250,7 @@ Status: `active` · `branching` · `suspended` · `concluded`. Keep at most ~6 a
 | T50 (update E187) | Observer-conditioned records — moonlight and Aurorasaurus colours | suspended (C1 suspended after E186) | 2026-12-30 (E186; status recorded E187) | None planned. Unblock only if photo-level colour measurements or independent 630 nm intensity become available and the question can yield a substantial finding. |
 | T51 | Six-frame reading of coding DNA: is the conserved protein ordering arrow specific to the translated protein or shared across DNA readings? | suspended (E187: alternative-frame patterns largely inherited) | 2026-12-30 (E187) | None planned. If resumed, test viral overlapping genes or noncoding DNA with the same codon-shuffle and projection controls in notes/cycle149/. |
 | T52 | Do segment boundaries explain directional order across proteins, music and prose, and do physical pulses share the solar Waldmeier effect? | suspended (E188: both cross-domain hypotheses failed; protein explanation partial) | 2026-12-31 (E188) | None planned. If a separate cycle takes up the remaining protein arrow, use notes/cycle150/ and test interactions between specific structural elements at d=6–12, with DSSP assignments and independent proteomes. |
+| T53 | Computational extension of open Erdős-linked OEIS sequences (A389839 / Erdős #854) | closed (E189: values already in Ziller 2020, arXiv:2007.01808, to k=44) | 2026-12-31 (E189) | None planned. If resumed, search the underlying question in the literature before computing any OEIS "more" sequence; untested note H53.1 (A343507 × A375077 shared k). |
 
 ### Thread notes
 **Cycle 117 status (2026-12-17 7:48–8:00 PM PST, E155):** T43 tested out of sample across US Census PEP 2021–2023, Clarke–Johnston 2025 vertebrates, and Eurostat 2021: H43.1 failed to collapse US county→CBSA deaths (−0.030, share65 14%) and US births were null (+0.008), uncovering a second, structurally independent mechanism — pure aggregation convexity/concavity (Herfindahl term H_β: d_convex(1.15)=+0.046 US / +0.052 Eurostat, collapsing US deaths drift by 74–93% with θ=+1.24). All-counties→states recovered Eurostat's deaths drift (−0.084) and Δs65 (−0.046) via rural inclusion, yet share65 removed only 23%. Organism side: mammal |γΔs_Tb|≤0.001 explains E146 stability; Reptilia showed a +0.117 within-genus jump untouched by Tb (H43.3); Osteichthyes exposed the s̄Δγ term. Eurostat hospital beds (+0.090) resisted share65 and commuting (H43.2 survives). Other threads untouched.
@@ -15982,3 +15983,74 @@ All scripts and outputs are in notes/cycle150/. E1 throughout.
 
 ### Did this cycle produce anything that, if it holds, humans don't already know?
 No. The structural-position model gives a partial quantitative explanation of the protein arrow at separations of 2–5 residues, closely related to known helix-end preferences, and neither proposed cross-domain law survived testing.
+
+
+## E189 — 2026-12-31 12:10 PT — Cycle 151 (T53 opened: computational attack on open Erdős-linked OEIS sequences; A389839 [Erdős #854] extended to n=13–15 by a restricted-covering solver, then found already covered by Ziller 2020's exhaustive table to k=44 — not new)
+
+### Why this, now
+Learn-what-works across E181–E188: broad cross-domain "shared law" transfers kept dying under controls. A different kind of target was tried: a computable open quantity whose novelty can be checked exactly (an OEIS sequence marked "more" that is linked to an open Erdős problem). Cross-link: T01 (Erdős/AI-math census, E006–E013) × the archive's covering/sieve work (prime-gap and Hardy–Littlewood threads).
+
+### Candidate funnel (one line each)
+1. Extend open-Erdős-linked OEIS sequences by computation (T01 × sieve/covering threads) — KEPT: 238 open problems carry OEIS links; exact novelty check possible.
+2. A343507 × A375077 shared k (A343507(3)+4 = A375077 term 8178; A343507(6)+6 = 3648841) — KILLED for this cycle: 2 coincident terms of 13/16; probably shared Kummer-carry constraints; minor even if structural. Left as an open note.
+3. NASDAQ topological excess beyond GJR (E183) — KILLED: heavily mined index; single-index survivor.
+4. Old Faithful projective alternation (E182) — KILLED: long/short alternation of Old Faithful is known.
+5. Attention decay (pageviews) vs Omori aftershock law — KILLED: Crane & Sornette 2008 (known).
+6. Solar-wind forward/backward record arrow (E182) vs river hydrographs — KILLED: fast-rise/slow-decay asymmetry is textbook.
+7. River recession vs pulsar glitch recovery — KILLED: surface resemblance (generic relaxation).
+8. A119242 / A377587 new terms — KILLED: needs searches beyond ~10^13–10^14; not feasible in a cycle.
+9. A364132 / A364153 (unique segment sums) new terms — KILLED: earlier extenders stopped at 19/29; search size unclear.
+10. Riemann-zero Λ_ext transient (E183) — KILLED: mined and settled.
+
+### Observations
+- data/erdos_problems.yaml: 1,221 problems; 238 open with OEIS links; 326 distinct A-numbers. OEIS JSON fetched for all (box curl; httpFetch got a Cloudflare 403). Shortlist of "more" sequences without "fini/full" in scratch/e189/.
+- A389839 ("smallest even number that is not a difference of consecutive integers coprime to prime(n)#", Stijn Cambie, Oct 16 2025; linked to Erdős Problem 854) lists a(2..12) = 6,8,12,16,20,28,32,42,48,60,68; b-file 11 terms; last change Dec 23 2025.
+- Reduction used (derived below) and solver (scratch/e189/gap.c, gap2.c): reproduces all 11 OEIS terms and the Jacobsthal maxima h(n) = 4,6,10,14,22,26,34,40,46,58,66,74,90,100 (A048670).
+- Validation: direct enumeration of coprime gaps mod p_n# for n=3..9 (direct.c) gives exactly the same missing-gap sets as the solver ({20,24} at n=6, {32,36} at n=8, others only h+2). An independent Python search with different branching (indep.py) agrees at the boundaries n=12 (66 yes, 68 no), n=13 (72, 74 yes; 76 no), n=14 (84, 90 yes; 86, 88 no).
+- Computed: a(13)=76; a(14)=86 (86 and 88 missing, 90 present); a(15)=98 (98 missing, 100 present). Runtime ~×6–8 per n (n=15: 61 s, 1.8e8 nodes). Run for n=16+ stopped.
+
+### Retrieved information (with sources) — novelty check
+- OEIS A389839 page (https://oeis.org/A389839): no reference to Ziller; terms only to n=12.
+- Mario Ziller, "On differences between consecutive numbers coprime to primorials", arXiv:2007.01808 (Jul 2020) (https://arxiv.org/abs/2007.01808): gives exhaustive results on non-existent differences up to k=44 and conjectures all even numbers up to h(k−1) occur. Its table, read directly: k=14 non-existent 86, 88 (h=90); k=15: 98 (h=100); k=19: 146; k=20: 166,170,172; k=21: 182,186,188; k=22: 194; k=24: 230; k=25: 254,256; k=27: 278; k=28: 296,298; k=30: 328; none listed at k=13, 16–18, 23, 26, 29. My n=13–15 results match it exactly.
+- **Novelty verdict: KILLED.** The quantity behind A389839 has been known to k=44 since 2020. a(k) for k≤44 follows from Ziller's table (first listed non-existent difference, else h(k)+2). What humans apparently lack is only the link between that paper and the OEIS entry/Erdős #854 page, a bibliographic gap, not a discovery.
+- Search terms used: "A389839 smallest even number not difference of consecutive numbers coprime to primorial"; "Erdős problem gaps between consecutive integers coprime to primorial every even difference occurs Cambie".
+
+### Derivations
+- x coprime to p_n# is odd. With g even, x+j for odd j is even, so it is covered by 2. Gap g occurs iff there are residues r_p (one per odd prime p ≤ p_n) with r_p ∉ {0, L mod p} (L=g/2) such that every m in 1..L−1 has m ≡ r_p (mod p) for some p (m=j/2, using 2 invertible mod p). Backtracking on the smallest uncovered m is complete; pruning uses the sum of best per-prime coverage. This is the restricted-covering formulation Ziller also uses (so the method is not new either).
+
+### Inferences
+- The solver is correct for n ≤ 15 (three independent checks agree, plus exact agreement with a published table).
+- The OEIS entry could be extended to n=44 from the literature. That is a curation step and is not taken here (no contact with outside parties).
+
+### Hypotheses
+- H53.1 (not pursued): the shared k values between A343507 and A375077 arise because both conditions are governed by the same base-p carry constraints. A positive result would be modest.
+
+### Speculation (labeled)
+- Speculation: other OEIS "more" sequences tied to Erdős problems may be similarly behind the literature. Any new term should be preceded by a literature search on the underlying question, not just the A-number.
+
+### Unknowns
+- Whether any of the 326 linked sequences has terms that are both computable in a cycle and absent from the literature. Untested.
+
+### Contradictions
+- None. My results agree with OEIS (n≤12) and Ziller (n=13–15).
+
+### Corrections
+- Process correction within the cycle: the novelty gate was applied to the OEIS b-file before computing, not to the underlying mathematical question. The prior paper was found only afterwards. About 10 minutes of compute went to re-deriving known values.
+
+### Working assumptions
+- OEIS offset 2 (a(n) uses p_n#), as given in its JSON. Jacobsthal values from A048670 were used only as scan limits. The scans went up to h(n)+2, and the solver itself confirmed h(n) as the largest gap that occurs.
+
+### Learn-what-works note
+- Exact-novelty mathematical targets give clean verdicts fast, but the OEIS "more" keyword is not evidence of a gap in the literature. Search for the underlying question (arXiv/zbMATH) first. Cross-domain law transfers (E181–E188) and literature-behind sequences (E189) have both produced no survivors so far.
+
+### Cross-references
+- E006–E013 (T01 Erdős/AI census), Hardy–Littlewood gap-count work (knowledge index S/E entries on prime gaps), E183 (prime-gap long shot).
+
+### Self-evaluation
+- a(13)=76, a(14)=86, a(15)=98 for A389839 (n=13–15): **(b) appropriately supported** (three agreeing methods plus a published table).
+- "Not new to humans": **(b) appropriately supported**. Ziller 2020 covers k≤44.
+- Candidate kills 2–10 rest on quick judgment and a few searches: **(e) insufficient evidence** in some cases (2, 9), recorded as such.
+- Cross-link T01 × covering/sieve: real shared structure (the same CRT covering mechanism), but already used in the literature.
+
+### Did this cycle produce anything that, if it holds, humans don't already know?
+No. The three new-to-OEIS terms of A389839 (n=13–15) reproduce values in Ziller's 2020 exhaustive table, which extends to k=44.

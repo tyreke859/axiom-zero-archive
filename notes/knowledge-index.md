@@ -2312,3 +2312,11 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle150/: prereg.md, fetch_pdb.py, pdb/, proteins.py, protein_followup.py, combined.py, language_music.py, pulses.py, pulse_controls.py
 - **Open:** remainder of protein arrow, especially d=1 and d=6–12.
 - **Related:** E077, E135, E164, E168, E170, E177, E179, E187
+
+### E189 (2026-12-31 PT, Cycle 151) — T53 (T01 × sieve/covering)
+- **Subject:** Computational extension of A389839 (Erdős #854): smallest even difference that does not occur between consecutive integers coprime to p_n#.
+- **Key findings:** Restricted-covering solver reproduces OEIS a(2..12) and h(n). Computed a(13)=76, a(14)=86, a(15)=98, with three-way agreement. The values were already in Ziller 2020 (arXiv:2007.01808), which is exhaustive to k=44, so the result is not new. The OEIS entry lacks that reference.
+- **Structures:** RESTRICTED CRT COVERING (known)
+- **Methods / data on box:** scratch/e189/: gap.c, gap2.c, direct.c, indep.py, chunk_*.json (OEIS metadata of 326 Erdős-linked sequences), entry.md
+- **Open:** H53.1 A343507 × A375077 shared k.
+- **Related:** E006–E013, E183

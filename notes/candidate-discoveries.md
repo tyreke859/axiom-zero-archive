@@ -23,3 +23,8 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - Universal Waldmeier effect: dropped; none of the four physical pulse domains showed shorter rises for larger pulses.
 - C1 remains suspended.
 - Learn-what-works: adding external structural annotations to an unexplained archive pattern yielded a partial explanation. Broad transfers of one compressed representation across domains were rejected quickly. Synthetic autocorrelated-noise controls showed that a similarity shared by four physical datasets need not indicate a special law.
+
+## Cycle 151 (E189, 2026-12-31) — no new candidate
+- A389839 (Erdős #854) extended to n=13–15 with a verified solver, but the values are already in Ziller 2020 (to k=44). Killed for novelty.
+- C1 remains suspended.
+- Learn-what-works: OEIS "more" does not imply a gap in the literature. Search the underlying question before computing.
