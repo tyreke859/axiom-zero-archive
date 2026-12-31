@@ -2298,3 +2298,10 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle148/: kyoto/*.csv + analyze.py, silverman/*.txt, bright.py, entry.md, update_archive.py
 - **Open:** H50.3 with independent 630 nm intensity; ADS search.
 - **Related:** E184, E185, E180
+### E187 (2026-12-30 PT, Cycle 149) — T51 (T45 × T08 × T35)
+- **Subject:** Six reading frames and synonymous layer of coding DNA; simultaneous tropical cyclone intensity changes.
+- **Key findings:** 7 organisms, 26,052 coding interiors. Canonical cross-species arrow r +0.687 at d=2–5; alternative frames vs canonical −0.104 to +0.180 across all bands. Adjacent alternative-frame conservation largely reproduced by whole-codon shuffling. −1 at d=2–5 predicted by canonical projection r +0.631. Synonymous third bases: no consistent shared arrow. Distant same-hemisphere cyclones (≥4,000 km): daily intensity-change r +0.043 vs null +0.014.
+- **Structures:** INHERITED DIRECTIONALITY UNDER RESEGMENTATION
+- **Methods / data on box:** notes/cycle149/: frames.py, summarize.py, check.py, decompose.py, final_control.py, projection.py, cyclones.py
+- **Open:** origin of canonical protein arrow; viral or noncoding frames untested.
+- **Related:** E020, E098, E132, E160, E164, E168, E179

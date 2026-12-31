@@ -1,0 +1,84 @@
+brute-force frame check True
+
+Additive (single amino-acid potential) fraction and robustness
+== d1
++0 log-median 0.508 additive 0.015 Ecoli-human 0.171 p 0.03 domains BA BE AE [0.594, 0.341, 0.366]
++1 log-median 0.769 additive 0.136 Ecoli-human 0.329 p 0.002 domains BA BE AE [0.581, 0.487, 0.582]
++2 log-median 0.808 additive 0.188 Ecoli-human 0.382 p 0.001 domains BA BE AE [0.339, 0.484, 0.531]
+-0 log-median 0.218 additive 0.028 Ecoli-human -0.079 p 0.301 domains BA BE AE [0.342, 0.022, 0.082]
+-1 log-median 0.935 additive 0.186 Ecoli-human 0.328 p 0.001 domains BA BE AE [0.554, 0.593, 0.496]
+-2 log-median 0.902 additive 0.252 Ecoli-human 0.426 p 0.001 domains BA BE AE [0.462, 0.488, 0.626]
+== d2-5
++0 log-median 0.628 additive 0.027 Ecoli-human 0.543 p 0.001 domains BA BE AE [0.752, 0.705, 0.562]
++1 log-median 0.258 additive 0.051 Ecoli-human 0.178 p 0.026 domains BA BE AE [0.395, 0.293, 0.175]
++2 log-median 0.12 additive 0.037 Ecoli-human 0.186 p 0.016 domains BA BE AE [0.259, 0.016, -0.095]
+-0 log-median 0.327 additive 0.032 Ecoli-human 0.182 p 0.028 domains BA BE AE [0.461, 0.355, 0.351]
+-1 log-median 0.482 additive 0.046 Ecoli-human 0.423 p 0.001 domains BA BE AE [0.616, 0.5, 0.528]
+-2 log-median 0.254 additive 0.048 Ecoli-human 0.343 p 0.001 domains BA BE AE [0.324, 0.311, 0.21]
+== d6-12
++0 log-median 0.407 additive 0.059 Ecoli-human 0.338 p 0.001 domains BA BE AE [0.644, 0.533, 0.371]
++1 log-median 0.154 additive 0.077 Ecoli-human 0.051 p 0.491 domains BA BE AE [0.321, 0.127, -0.038]
++2 log-median 0.031 additive 0.073 Ecoli-human -0.094 p 0.209 domains BA BE AE [0.11, -0.09, -0.065]
+-0 log-median 0.24 additive 0.094 Ecoli-human 0.065 p 0.389 domains BA BE AE [0.411, 0.268, 0.039]
+-1 log-median 0.272 additive 0.075 Ecoli-human 0.186 p 0.014 domains BA BE AE [0.608, 0.314, 0.284]
+-2 log-median 0.074 additive 0.087 Ecoli-human -0.034 p 0.639 domains BA BE AE [0.086, -0.088, -0.031]
+
+Top conserved pairs +0 d2-5
+S->E median z 7.28 minority species 0 ratio median 1.069
+G->D median z 7.25 minority species 0 ratio median 1.076
+L->G median z 7.09 minority species 0 ratio median 1.061
+K->I median z 6.94 minority species 0 ratio median 1.066
+G->T median z 6.74 minority species 0 ratio median 1.1
+T->E median z 6.47 minority species 0 ratio median 1.079
+P->E median z 6.04 minority species 0 ratio median 1.088
+G->P median z 5.96 minority species 0 ratio median 1.085
+
+Top conserved pairs +1 d2-5
+K->S median z 3.76 minority species 0 ratio median 1.028
+R->L median z 3.32 minority species 0 ratio median 1.021
+Q->K median z 3.24 minority species 0 ratio median 1.038
+T->R median z 3.16 minority species 0 ratio median 1.028
+C->M median z 2.81 minority species 0 ratio median 1.048
+R->S median z 2.79 minority species 2 ratio median 1.021
+R->F median z 2.59 minority species 1 ratio median 1.028
+V->T median z 2.45 minority species 1 ratio median 1.026
+
+Top conserved pairs +2 d2-5
+C->L median z 2.92 minority species 1 ratio median 1.035
+P->G median z 2.79 minority species 1 ratio median 1.029
+A->C median z 2.67 minority species 0 ratio median 1.035
+Y->Q median z 2.57 minority species 2 ratio median 1.039
+Q->A median z 2.5 minority species 1 ratio median 1.04
+P->T median z 2.43 minority species 2 ratio median 1.036
+E->A median z 2.38 minority species 1 ratio median 1.035
+C->I median z 2.38 minority species 2 ratio median 1.028
+
+Top conserved pairs -0 d2-5
+L->G median z 6.22 minority species 1 ratio median 1.034
+N->L median z 5.72 minority species 0 ratio median 1.062
+D->F median z 4.84 minority species 0 ratio median 1.058
+F->R median z 4.53 minority species 1 ratio median 1.038
+K->D median z 4.02 minority species 1 ratio median 1.059
+R->A median z 3.84 minority species 0 ratio median 1.054
+R->V median z 3.71 minority species 1 ratio median 1.026
+G->D median z 3.35 minority species 1 ratio median 1.059
+
+Top conserved pairs -1 d2-5
+V->P median z 6.71 minority species 0 ratio median 1.098
+G->P median z 5.97 minority species 0 ratio median 1.085
+P->A median z 5.03 minority species 0 ratio median 1.045
+A->G median z 4.66 minority species 0 ratio median 1.077
+S->V median z 4.54 minority species 0 ratio median 1.035
+A->S median z 4.35 minority species 1 ratio median 1.027
+F->S median z 3.92 minority species 1 ratio median 1.024
+T->G median z 3.79 minority species 0 ratio median 1.055
+
+Top conserved pairs -2 d2-5
+P->R median z 3.34 minority species 3 ratio median 1.013
+H->A median z 2.82 minority species 0 ratio median 1.034
+P->G median z 2.79 minority species 1 ratio median 1.029
+A->C median z 2.78 minority species 1 ratio median 1.04
+V->G median z 2.43 minority species 2 ratio median 1.036
+G->W median z 2.43 minority species 0 ratio median 1.041
+R->F median z 2.42 minority species 3 ratio median 1.023
+F->L median z 2.28 minority species 1 ratio median 1.021

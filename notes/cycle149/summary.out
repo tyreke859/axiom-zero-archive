@@ -1,0 +1,87 @@
+
+=== d1 ===
+frame | alt vs other-species canonical | same alt across other species | alt vs synonymous-shuffled same frame | shuffled-syn alt vs canonical | codon-shuffled vs canonical
++0 median [0.494, 0.494, 1.0, 0.494, 0.023]
+   per species vs canonical: ecoli:+0.56 bsubtilis:+0.49 hsapiens:+0.38 hvolcanii:+0.39 mjannaschii:+0.58 scerevisiae:+0.39 btheta:+0.72
+   per species same-frame : ecoli:+0.56 bsubtilis:+0.49 hsapiens:+0.38 hvolcanii:+0.39 mjannaschii:+0.58 scerevisiae:+0.39 btheta:+0.72
++1 median [0.136, 0.644, 0.722, 0.2, 0.163]
+   per species vs canonical: ecoli:+0.29 bsubtilis:+0.27 hsapiens:+0.09 hvolcanii:+0.11 mjannaschii:+0.11 scerevisiae:+0.14 btheta:+0.30
+   per species same-frame : ecoli:+0.62 bsubtilis:+0.70 hsapiens:+0.65 hvolcanii:+0.28 mjannaschii:+0.64 scerevisiae:+0.64 btheta:+0.66
++2 median [0.18, 0.536, 0.904, 0.192, 0.179]
+   per species vs canonical: ecoli:+0.36 bsubtilis:+0.23 hsapiens:+0.18 hvolcanii:+0.13 mjannaschii:+0.00 scerevisiae:-0.11 btheta:+0.24
+   per species same-frame : ecoli:+0.54 bsubtilis:+0.63 hsapiens:+0.62 hvolcanii:+0.38 mjannaschii:+0.38 scerevisiae:+0.50 btheta:+0.66
+-0 median [0.099, 0.251, 0.427, -0.003, 0.018]
+   per species vs canonical: ecoli:+0.30 bsubtilis:+0.23 hsapiens:-0.01 hvolcanii:+0.10 mjannaschii:+0.01 scerevisiae:-0.08 btheta:+0.22
+   per species same-frame : ecoli:+0.43 bsubtilis:+0.43 hsapiens:+0.04 hvolcanii:+0.19 mjannaschii:+0.25 scerevisiae:+0.10 btheta:+0.51
+-1 median [0.163, 0.576, 0.889, 0.181, 0.067]
+   per species vs canonical: ecoli:+0.22 bsubtilis:+0.13 hsapiens:+0.07 hvolcanii:+0.18 mjannaschii:+0.16 scerevisiae:+0.04 btheta:+0.21
+   per species same-frame : ecoli:+0.58 bsubtilis:+0.65 hsapiens:+0.53 hvolcanii:+0.39 mjannaschii:+0.50 scerevisiae:+0.69 btheta:+0.72
+-2 median [0.172, 0.558, 0.878, 0.17, 0.156]
+   per species vs canonical: ecoli:+0.36 bsubtilis:+0.17 hsapiens:+0.18 hvolcanii:+0.08 mjannaschii:-0.04 scerevisiae:+0.01 btheta:+0.19
+   per species same-frame : ecoli:+0.55 bsubtilis:+0.70 hsapiens:+0.70 hvolcanii:+0.41 mjannaschii:+0.52 scerevisiae:+0.56 btheta:+0.63
+synonymous third-base layer:
+  ecoli corr -0.224 rmsZ 12.52 AG:14045/18076 GT:20837/18103 AC:8445/10255
+  bsubtilis corr 0.562 rmsZ 12.68 GT:15952/11672 AT:10654/12403 AG:10923/12564
+  hsapiens corr -0.17 rmsZ 27.65 CT:27553/38924 CG:38550/48639 AC:32044/25752
+  hvolcanii corr 0.212 rmsZ 6.93 AT:1400/2078 CG:50882/54254 AG:5208/4623
+  mjannaschii corr 0.368 rmsZ 5.65 AT:7149/8642 AC:1054/1357 GT:1403/1246
+  scerevisiae corr -0.064 rmsZ 12.63 AT:34242/39674 GT:16231/19277 CT:26260/29320
+  btheta corr -0.456 rmsZ 17.55 CT:19773/25800 CG:8931/12172 AG:16297/19535
+
+=== d2-5 ===
+frame | alt vs other-species canonical | same alt across other species | alt vs synonymous-shuffled same frame | shuffled-syn alt vs canonical | codon-shuffled vs canonical
++0 median [0.687, 0.687, 1.0, 0.687, -0.008]
+   per species vs canonical: ecoli:+0.82 bsubtilis:+0.87 hsapiens:+0.60 hvolcanii:+0.61 mjannaschii:+0.66 scerevisiae:+0.69 btheta:+0.80
+   per species same-frame : ecoli:+0.82 bsubtilis:+0.87 hsapiens:+0.60 hvolcanii:+0.61 mjannaschii:+0.66 scerevisiae:+0.69 btheta:+0.80
++1 median [-0.104, 0.328, 0.404, -0.039, -0.026]
+   per species vs canonical: ecoli:+0.07 bsubtilis:-0.11 hsapiens:-0.19 hvolcanii:+0.01 mjannaschii:+0.10 scerevisiae:-0.15 btheta:-0.10
+   per species same-frame : ecoli:+0.42 bsubtilis:+0.46 hsapiens:+0.33 hvolcanii:+0.25 mjannaschii:+0.26 scerevisiae:+0.19 btheta:+0.33
++2 median [0.003, 0.177, 0.408, -0.083, -0.004]
+   per species vs canonical: ecoli:+0.07 bsubtilis:-0.02 hsapiens:+0.04 hvolcanii:+0.03 mjannaschii:-0.03 scerevisiae:-0.18 btheta:+0.00
+   per species same-frame : ecoli:+0.38 bsubtilis:+0.19 hsapiens:+0.08 hvolcanii:+0.18 mjannaschii:+0.03 scerevisiae:-0.10 btheta:+0.35
+-0 median [-0.04, 0.378, 0.491, -0.104, 0.054]
+   per species vs canonical: ecoli:+0.03 bsubtilis:-0.04 hsapiens:-0.15 hvolcanii:+0.13 mjannaschii:+0.01 scerevisiae:-0.18 btheta:-0.05
+   per species same-frame : ecoli:+0.54 bsubtilis:+0.54 hsapiens:+0.31 hvolcanii:+0.38 mjannaschii:+0.34 scerevisiae:+0.35 btheta:+0.45
+-1 median [-0.052, 0.553, 0.824, -0.1, 0.032]
+   per species vs canonical: ecoli:-0.03 bsubtilis:-0.00 hsapiens:-0.09 hvolcanii:-0.00 mjannaschii:-0.12 scerevisiae:-0.15 btheta:-0.05
+   per species same-frame : ecoli:+0.70 bsubtilis:+0.67 hsapiens:+0.51 hvolcanii:+0.52 mjannaschii:+0.55 scerevisiae:+0.49 btheta:+0.56
+-2 median [0.036, 0.295, 0.362, 0.136, 0.034]
+   per species vs canonical: ecoli:+0.16 bsubtilis:+0.13 hsapiens:-0.03 hvolcanii:+0.00 mjannaschii:+0.05 scerevisiae:+0.04 btheta:+0.03
+   per species same-frame : ecoli:+0.48 bsubtilis:+0.22 hsapiens:+0.38 hvolcanii:+0.13 mjannaschii:+0.30 scerevisiae:+0.08 btheta:+0.30
+synonymous third-base layer:
+  ecoli corr -0.471 rmsZ 4.27 CG:115727/111740 GT:85799/87623 AC:38277/39074
+  bsubtilis corr -0.355 rmsZ 2.72 AC:42745/41503 AG:49670/48335 GT:51379/50600
+  hsapiens corr -0.304 rmsZ 4.51 GT:100058/96786 AG:91891/94574 CG:176485/178413
+  hvolcanii corr -0.516 rmsZ 3.54 CG:233814/236918 CT:29224/30278 AG:20146/20941
+  mjannaschii corr -0.659 rmsZ 3.68 AC:5765/6614 AT:29376/30285 GT:4907/5161
+  scerevisiae corr -0.633 rmsZ 2.27 CT:104376/102158 GT:72763/73493 AT:147712/148633
+  btheta corr 0.563 rmsZ 3.7 AC:62688/60876 AG:62752/64501 CG:67724/66188
+
+=== d6-12 ===
+frame | alt vs other-species canonical | same alt across other species | alt vs synonymous-shuffled same frame | shuffled-syn alt vs canonical | codon-shuffled vs canonical
++0 median [0.581, 0.581, 1.0, 0.581, -0.012]
+   per species vs canonical: ecoli:+0.74 bsubtilis:+0.73 hsapiens:+0.37 hvolcanii:+0.47 mjannaschii:+0.60 scerevisiae:+0.47 btheta:+0.58
+   per species same-frame : ecoli:+0.74 bsubtilis:+0.73 hsapiens:+0.37 hvolcanii:+0.47 mjannaschii:+0.60 scerevisiae:+0.47 btheta:+0.58
++1 median [0.079, 0.269, 0.396, 0.004, 0.019]
+   per species vs canonical: ecoli:-0.01 bsubtilis:-0.19 hsapiens:+0.08 hvolcanii:+0.09 mjannaschii:+0.09 scerevisiae:-0.03 btheta:+0.10
+   per species same-frame : ecoli:+0.31 bsubtilis:+0.38 hsapiens:+0.12 hvolcanii:+0.19 mjannaschii:+0.27 scerevisiae:-0.02 btheta:+0.36
++2 median [0.014, 0.052, 0.33, -0.04, 0.011]
+   per species vs canonical: ecoli:-0.07 bsubtilis:-0.12 hsapiens:-0.03 hvolcanii:+0.03 mjannaschii:+0.01 scerevisiae:+0.05 btheta:+0.03
+   per species same-frame : ecoli:+0.01 bsubtilis:+0.12 hsapiens:-0.07 hvolcanii:+0.06 mjannaschii:+0.05 scerevisiae:-0.07 btheta:+0.13
+-0 median [0.051, 0.332, 0.494, 0.078, 0.034]
+   per species vs canonical: ecoli:-0.04 bsubtilis:-0.02 hsapiens:+0.05 hvolcanii:+0.12 mjannaschii:+0.09 scerevisiae:+0.07 btheta:+0.03
+   per species same-frame : ecoli:+0.45 bsubtilis:+0.42 hsapiens:+0.13 hvolcanii:+0.20 mjannaschii:+0.33 scerevisiae:+0.22 btheta:+0.43
+-1 median [0.001, 0.477, 0.785, 0.012, 0.035]
+   per species vs canonical: ecoli:+0.04 bsubtilis:+0.10 hsapiens:-0.05 hvolcanii:+0.03 mjannaschii:+0.00 scerevisiae:-0.11 btheta:-0.03
+   per species same-frame : ecoli:+0.64 bsubtilis:+0.59 hsapiens:+0.23 hvolcanii:+0.36 mjannaschii:+0.56 scerevisiae:+0.34 btheta:+0.48
+-2 median [-0.011, 0.063, 0.296, -0.008, 0.035]
+   per species vs canonical: ecoli:-0.02 bsubtilis:-0.01 hsapiens:+0.03 hvolcanii:+0.07 mjannaschii:-0.06 scerevisiae:+0.02 btheta:-0.02
+   per species same-frame : ecoli:-0.03 bsubtilis:+0.10 hsapiens:+0.00 hvolcanii:+0.06 mjannaschii:+0.07 scerevisiae:-0.08 btheta:+0.22
+synonymous third-base layer:
+  ecoli corr 0.51 rmsZ 1.41 GT:147106/148719 CT:117159/117737 CG:195890/195269
+  bsubtilis corr -0.141 rmsZ 1.05 CT:72823/73419 AT:85347/85922 AG:84513/83958
+  hsapiens corr -0.98 rmsZ 4.37 CG:304679/311663 CT:229973/227171 GT:173132/171103
+  hvolcanii corr 0.021 rmsZ 1.71 AG:35749/35060 CT:50218/50912 GT:36156/36674
+  mjannaschii corr -0.266 rmsZ 1.29 AT:49002/49692 CG:1844/1736 AC:10273/10117
+  scerevisiae corr -0.585 rmsZ 1.08 AT:254342/252694 CT:177961/177365 AC:133955/134270
+  btheta corr -0.186 rmsZ 0.99 CG:113971/113178 AG:109753/110421 CT:121521/121931

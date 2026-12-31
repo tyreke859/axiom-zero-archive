@@ -1,0 +1,16 @@
+observations 17631 storms 3715 years 1980 2025
+observed pairs 10897
+===  x y
+same basin <1500                       n=   444 r=+0.076 null=+0.037 sd=0.019 early=+0.078 late=+0.068
+same basin >=1500                      n=  2562 r=+0.011 null=-0.010 sd=0.016 early=+0.033 late=-0.045
+different basin 1500-4000 same hem     n=   612 r=-0.077 null=-0.057 sd=0.077 early=-0.068 late=+0.069
+different basin >=4000 same hem        n=  6195 r=+0.043 null=+0.014 sd=0.011 early=+0.045 late=+0.034
+opposite hemispheres                   n=  1017 r=+0.039 null=+0.009 sd=0.031 early=+0.058 late=+0.013
+all different basins                   n=  7891 r=+0.038 null=+0.012 sd=0.008 early=+0.042 late=+0.031
+===  px py
+same basin <1500                       n=   444 r=-0.038 null=+0.029 sd=0.037 early=-0.006 late=-0.092
+same basin >=1500                      n=  2562 r=+0.026 null=-0.019 sd=0.027 early=+0.041 late=-0.033
+different basin 1500-4000 same hem     n=   612 r=+0.240 null=+0.018 sd=0.123 early=+0.108 late=+0.423
+different basin >=4000 same hem        n=  6195 r=+0.077 null=+0.001 sd=0.015 early=+0.053 late=+0.076
+opposite hemispheres                   n=  1017 r=+0.082 null=-0.001 sd=0.032 early=+0.153 late=-0.059
+all different basins                   n=  7891 r=+0.077 null=+0.001 sd=0.010 early=+0.066 late=+0.059

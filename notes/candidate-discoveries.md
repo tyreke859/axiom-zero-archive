@@ -10,3 +10,10 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - **Next:** photo-level colour measurement; independent report source; deeper literature search.
 - **Update E185 (2026-12-30):** Direction test passed — deficit tracks modelled moonlit brightness of the poleward sky (joint S_pole z −3.16 vs S_eq +2.18; 8/8 splits same sign; E/W placebo mostly null, east z −1.72). Krisciunas–Schaefer covariate outperforms M. Favours sky-contrast mechanism (expected physics), so novelty would be the quantified observational bias, not new physics. Photo-level test not possible (no image URLs in release). Next: magnetic azimuth / free-text direction, ADS full-text search, independent replication.
 - **Update E186 (2026-12-30):** Camera-free replication attempt in historical East-Asian records (n=87 red with lunar phase, 511–1912): flat, z +0.02 — not a contradiction (bright great-storm displays, unknown moon altitude, low power). Brightness interaction in Aurorasaurus not significant (ml×Kp z +1.48), tercile hint of weakening under the oval. Novelty narrowed: lunar-age filtering of aurora records is standard in historical work; C1's possible novelty is the quantified, direction-specific effect on reported colour. Status unchanged: candidate.
+- **Suspension (2026-12-30):** C1 is suspended after E186. It is a minor, largely predictable observation bias, and two follow-up cycles produced no new finding. Keep the record; do not spend further cycles on it.
+
+## Cycle 149 (E187, 2026-12-30) — no new candidate
+- Six-frame DNA test and synonymous-layer test: dropped; conserved alternative-frame patterns largely inherited from codon structure and the canonical protein arrow.
+- Simultaneous tropical cyclones: dropped; intensity-change correlations small (largest cross-basin categories near or below 0.08, except one unstable subset).
+- C1 remains suspended.
+- Learn-what-works: recoding the same DNA produced apparently conserved signals that did not survive controls. No new kind of idea produced a survivor this cycle.

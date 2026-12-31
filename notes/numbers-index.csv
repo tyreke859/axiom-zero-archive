@@ -288,3 +288,6 @@ E180,T47,2026-12-28,Riemann zeros hidden-clock index Lambda(100),0.0124,,ratio,o
 E180,T47,2026-12-28,Old Faithful within-run Lambda(12),0.712,lag-sum 0.95,ratio,other,yes,final,,,0.712,0.949
 E180,T47,2026-12-28,heart slope log Lambda64 vs log CV,-0.70,law -2,slope,other,yes,final,,,-0.70,-0.70
 E180,T47,2026-12-28,journal share of unique decimal z>5 E161-E179 vs E001-E160,0.36,0.05,fraction,other,yes,final,,,0.05,0.36
+E187,T51,2026-12-30,canonical protein arrow cross-species median correlation d=2-5,0.687,,correlation,other,yes,final,,,0.687,0.687
+E187,T51,2026-12-30,canonical-to-minus1 projection correlation d=2-5,0.631,,correlation,other,yes,final,,,0.631,0.631
+E187,T51,2026-12-30,distant same-hemisphere cyclone intensity-change correlation,0.043,null 0.014 sd 0.011,correlation,other,yes,final,,,0.043,0.043

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N355: Observations · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N355</p>
+<nav><a href="../index.html">Index</a> · <a href="N354.html">&larr; Previous (N354)</a> · <a href="N356.html">Next (N356) &rarr;</a> · <a href="N355.md">Raw markdown</a></nav>
+<h3>Observations</h3>
+<p>All scripts are in <code>notes/cycle149/</code>. E1 throughout.
+- <strong>Data (<code>frames.py</code>):</strong> 26,052 unique coding-sequence interiors, 9,680,181 codons, from 7 organisms in all three domains. Each sequence ≥120 codons; 30 codons removed from each end; at most 5,000 per organism. Vectorized translations matched a brute-force translation on the first three genes of the first species (<code>check.py</code>).
+- <strong>Metric:</strong> directional asymmetry A(a,b)=(N(a→b)−N(b→a))/sqrt(N(a→b)+N(b→a)+1) over 190 amino-acid pairs. Below, cross-species correlation is the median over organisms of the correlation between that organism and the average of the other six.</p>
+<table>
+<thead>
+<tr>
+<th>Frame</th>
+<th style="text-align: right;">d=1</th>
+<th style="text-align: right;">d=2–5</th>
+<th style="text-align: right;">d=6–12</th>
+<th style="text-align: right;">d=1: observed vs same organism with whole codons shuffled</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+0 canonical</td>
+<td style="text-align: right;">+0.494</td>
+<td style="text-align: right;">+0.687</td>
+<td style="text-align: right;">+0.581</td>
+<td style="text-align: right;">+0.051</td>
+</tr>
+<tr>
+<td>+1</td>
+<td style="text-align: right;">+0.644</td>
+<td style="text-align: right;">+0.328</td>
+<td style="text-align: right;">+0.269</td>
+<td style="text-align: right;">+0.669</td>
+</tr>
+<tr>
+<td>+2</td>
+<td style="text-align: right;">+0.536</td>
+<td style="text-align: right;">+0.177</td>
+<td style="text-align: right;">+0.052</td>
+<td style="text-align: right;">+0.885</td>
+</tr>
+<tr>
+<td>−0</td>
+<td style="text-align: right;">+0.251</td>
+<td style="text-align: right;">+0.378</td>
+<td style="text-align: right;">+0.332</td>
+<td style="text-align: right;">−0.035</td>
+</tr>
+<tr>
+<td>−1</td>
+<td style="text-align: right;">+0.576</td>
+<td style="text-align: right;">+0.553</td>
+<td style="text-align: right;">+0.477</td>
+<td style="text-align: right;">+0.816</td>
+</tr>
+<tr>
+<td>−2</td>
+<td style="text-align: right;">+0.558</td>
+<td style="text-align: right;">+0.295</td>
+<td style="text-align: right;">+0.063</td>
+<td style="text-align: right;">+0.849</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>P1 failed:</strong> alternative frames did not reproduce the canonical pattern of other organisms. Median correlations ranged from +0.099 to +0.180 at d=1 and from −0.104 to +0.079 at d=2–12 (<code>summarize.py</code>, <code>summary.out</code>).</li>
+<li><strong>P2 partly met, then largely reduced:</strong> some alternative frames show their own cross-species-conserved patterns, most persistently −1. At d=1, shuffling whole codons within each gene preserves much of this: correlations between observed and codon-shuffled patterns are +0.669 to +0.885 for +1, +2, −1 and −2. Removing the linear projection onto that shuffled control lowers adjacent-frame cross-species correlations to +0.219–+0.396 (<code>final_control.py</code>). Codon shuffling does not explain longer lags (observed vs shuffled ≈ 0 at d≥2).</li>
+<li><strong>Longer-lag projection (post hoc, <code>projection.py</code>):</strong> mapped canonical amino-acid asymmetry from the other organisms through an empirical correspondence between canonical and alternative amino acids. At d=2–5 this predicted the alternative-frame asymmetry with median r = +0.417 (+1), +0.161 (+2), +0.407 (−0), +0.631 (−1), +0.175 (−2). At d=6–12: +0.335, +0.200, +0.398, +0.507, +0.033. This used normalized count differences, so values are not identical in metric to the table.</li>
+<li><strong>Synonymous permutation:</strong> permuting synonymous codons within genes left alternative-frame patterns partly intact; at d=2–5, −1 correlation between original and synonymous-permuted patterns was +0.824. Thus much of that pattern follows from the protein order itself.</li>
+<li><strong>P3 failed:</strong> third bases of four-fold degenerate codons showed no consistent cross-species directional arrow. Leave-one-species-out correlations at d=1 ranged −0.456 to +0.562; at d=2–5, −0.659 to +0.563.</li>
+<li><strong>Robustness (<code>check.py</code>, <code>decompose.py</code>):</strong> high log-ratio conservation among adjacent alternative frames (e.g. −1, d=1, 0.935) fell to 0.36 when restricted to common pairs (median pairwise correlation). Post-hoc nucleotide-channel asymmetries were highly conserved for several unequal codon positions, but comparing different codon positions can generate apparent directionality solely because those positions have different base compositions; these are not interpreted as a biological arrow.</li>
+<li><strong>Cyclones (<code>cyclones.py</code>, <code>cyclones.out</code>):</strong> IBTrACS 1980–2025, 17,631 daily over-ocean 24-hour wind changes from 3,715 storms; 10,897 same-day pairs. For different-basin storms ≥4,000 km apart in the same hemisphere, correlation of residual 24-hour intensity changes r=+0.043 (n=6,195; other-year same-calendar-day null +0.014 ± 0.011). Opposite hemispheres r=+0.039 (n=1,017; null +0.009 ± 0.031). Lifetime peak-intensity residuals for all different-basin simultaneous pairs: r=+0.077 (null +0.001 ± 0.010). Closest same-basin pairs (&lt;1,500 km): intensity-change r=+0.076 (n=444; null +0.037 ± 0.019). No intensity-change category reached the preregistered |r|≥0.10. The different-basin 1,500–4,000 km peak-intensity category gave r=+0.240 (n=612), but its null was unstable (sd 0.123) and early/late values were +0.108/+0.423.</li>
+</ul>
+<nav><a href="../index.html">Index</a> · <a href="N354.html">&larr; Previous (N354)</a> · <a href="N356.html">Next (N356) &rarr;</a> · <a href="N355.md">Raw markdown</a></nav>
+</body>
+</html>

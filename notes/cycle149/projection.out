@@ -1,0 +1,12 @@
+== d2-5
++1 projection median 0.417 range 0.216 0.661 alignment [0]
++2 projection median 0.161 range 0.048 0.495 alignment [1]
+-0 projection median 0.407 range 0.346 0.597 alignment [0]
+-1 projection median 0.631 range 0.372 0.81 alignment [0]
+-2 projection median 0.175 range -0.004 0.604 alignment [0]
+== d6-12
++1 projection median 0.335 range 0.108 0.424 alignment [0]
++2 projection median 0.2 range -0.147 0.389 alignment [1]
+-0 projection median 0.398 range 0.285 0.562 alignment [0]
+-1 projection median 0.507 range 0.308 0.731 alignment [0]
+-2 projection median 0.033 range -0.201 0.437 alignment [0]

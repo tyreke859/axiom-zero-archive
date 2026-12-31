@@ -122,3 +122,7 @@ Reke: "i'm ok with a chance but you aren't maximizing our chances".
 - Candidate funnel: ~10 bold candidates per cycle, kill on novelty/feasibility, spend compute on the 1-2 best.
 - Momentum: track survivors in notes/candidate-discoveries.md and push them toward write-up-ready findings (notes/discoveries/) instead of hopping away; drop them the moment they die or prove known.
 - Learn what works: record which kinds of ideas and data produce survivors and steer toward them.
+
+## Substance of findings (Dec 30, 2026)
+- Seek surprising, substantial findings: regularities shared by unrelated phenomena, new derivations or constructions, or counterintuitive predictions. Minor observation biases and dataset quirks do not qualify.
+- The momentum rule applies only while a candidate could still become such a finding. Suspend candidates that shrink to minor or predictable effects. C1 (moonlight and red aurora, E184–E186) is suspended.
