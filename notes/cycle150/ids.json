@@ -1,0 +1,3016 @@
+{
+  "query_id" : "8e29476d-09a6-471d-b977-8ad153eed160",
+  "result_type" : "polymer_entity",
+  "total_count" : 94916,
+  "group_by_count" : 13221,
+  "ungrouped_count" : 4,
+  "result_set" : [ {
+    "identifier" : "10BR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "10CX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "10KE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "10LZ_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "10PQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "10UR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "10WY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "11IP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "11VF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "12FS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "12TB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "12VD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "12WN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "12YZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "13EE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "16PK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1A3A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1A48_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1A8L_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ALU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1AOE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1AOP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ATG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1AYO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1B0B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1B37_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1B9O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1BIF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1BU8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1BUO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1BXO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1C0P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1C3K_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1CCW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1CCW_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1CCZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1CQ3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1CUK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1D2S_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1D2Z_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1D9C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DBW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DDW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DFM_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DGF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DI6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DJ0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DP4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DQN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DS1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DUS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DZ3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1DZF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1E29_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1E43_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EAQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EEJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EER_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EG2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EL6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EOK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EQ6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EX7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1EXR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1F1E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1F28_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FAA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FAO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FCQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FCY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FG7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FIU_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FJH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FL0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FNL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FNN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FON_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FPZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FR2_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FSG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1FY2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1G3P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1G6H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1G8A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GAK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GK8_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GKL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GKP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GL4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GNY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GO3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GP0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GP6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GPJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GPR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GQ6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GR0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GVZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1GXM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H05_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H2B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H2E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H4A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H7N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H97_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1H99_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HE7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HH8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HQ8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HT6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HW1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HX6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HXI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HXN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1HZ4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1I12_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1I1W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1I24_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1I3U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1I9G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IAK_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IDP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IED_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1II5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IJX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IO0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IO7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IQ6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IT2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ITU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ITX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IZ5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1IZM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1J23_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1J2R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1J34_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JA9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JB7_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JDP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JER_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JFB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JFU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JG2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JKE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JL1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JMV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JOS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JP4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JR2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1JYK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K3X_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K4I_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K7C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K7J_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K8K_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K8K_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K8K_7",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1K8W_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KA1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KG2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KKO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KMT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KOL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KSH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1KZQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1L3L_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1L6P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1L6R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1L7D_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LF7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LJ8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LKI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LM5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LML_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LO7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LU4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LUC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LWB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LXI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LY1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1LZL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1M15_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1M7G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MG7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MJH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MK4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MLD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MOQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MPG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MU5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MUW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MVO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MW7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MXG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MY6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1MZW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N0R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N2M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N40_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N62_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N62_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N67_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1N71_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NC5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NE7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NG6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NH8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NJR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NKI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NLF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NN5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NNH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NSJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NTH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NUP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1NUW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1O13_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1O8B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1O97_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1O9G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1O9P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ODM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OF8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OFC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OGA_5",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OI0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OI2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OOH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OQ1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OQV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OTK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OUW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1OZ2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1P3C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1P4P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1P99_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1P9H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PBJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PBV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PBW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PBY_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PE9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PII_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PKH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PL8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PO5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PQ7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PU6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PUO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1PXZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Q16_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Q5D_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Q5Z_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Q6O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Q8C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Q9U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QF9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QFT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QG8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QHD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QHQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QNA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QNX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QQ5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QQP_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QS1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QST_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1QWZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R0M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R0U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R4V_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R4X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R55_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R5T_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R6X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R89_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1R8S_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1REG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RFS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RIF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RJD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RK6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RKQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RKT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RKU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RMG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RO7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RP0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RTT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RU4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RXD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RXQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RYI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RZ2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1RZ3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1S0P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1S1D_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1S21_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1S6C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1S9U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SDI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SDO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SF9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SGV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SGW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SJW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SJY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SK4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SLU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SQG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SQN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SRA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SUM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SX5_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1SZW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1T3Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1T5B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1T60_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TE5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1THM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TKE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TKI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TN3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TOL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TP9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TQY_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TT8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TUA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TZP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1TZV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U5F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U60_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U79_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U7B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U7L_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U8V_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1U9P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UFO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UI0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UKZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ULK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UMD_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UMZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UNQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UOZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UPQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UPS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1US0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1USC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UWW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1UXZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V0L_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V2B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V30_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V33_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V4A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V7R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V7Z_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1V9M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VAJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VC4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VE1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VE2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VEF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VH4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VH5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VHE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VHQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VIM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VJ0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VKC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VKH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VKI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VKM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VKW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VLY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VMH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VR7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VR8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VSR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VYR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1VZI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1W15_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1W2Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1W79_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1W94_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WCG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WCH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WDD_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WEH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WF3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WG8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WHS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WMX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WN2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WOQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WPN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WPU_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WR8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WUB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WWR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1WX2_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1X54_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1X8P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XAW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XD3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XE7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XEO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XFS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XG0_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XG2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XG4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XGK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XI3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XIY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XKN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XKP_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XKR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XLY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XRT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XSQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XSZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XT5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XTA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XTE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XWV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XWY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XYZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1XZZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y0B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y12_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y4C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y55_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y60_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y63_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y71_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y8T_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y93_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Y9Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YAR_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YBX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YC5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YE8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YF9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YG9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YKD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YLM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YM3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YNB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YQ5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YQS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YT3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YTL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YU0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YU6_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YVD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YW4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1YX1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Z2N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Z3E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Z4E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1Z6N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZAR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZK4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZKR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZM8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZN6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZO2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZOD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZPS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZQ9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZTD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZU4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZX8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "1ZY7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "21FM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "21JM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "21VT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "22FG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "22IY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "22LX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "22OC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "22SM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "23IB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24AN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24GC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24KU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24RR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24TF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24UU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "24YH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "25XZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "25YR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "26HG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "27JK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "27XJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "28LK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "28YM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "29LI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "29LW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "29MK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A0B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A15_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A2C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A2M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A33_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A3N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A4X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A5J_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2A6Z_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AEF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AHF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AHK_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AO9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AP3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ARP_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ATV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AU7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AXW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2AZ4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B0V_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B3J_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B4V_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B5G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B5W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B69_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B7U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2B9W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BBR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BH4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BHG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BLN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BO9_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BR9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BRY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BS2_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BSJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BSY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BVF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2BZL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C0N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C1U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C2Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C43_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C4B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C4X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2C9J_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CAL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CCY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CDP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CIB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CIU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CKL_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CKS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CNQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CVE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CWD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CX7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CXA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CXI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2CY7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2D28_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2D2E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2D4P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DBY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DC4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DDR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DDX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DE3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DKJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DPL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DQW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DRY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DST_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DTC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DUL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DXQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2DXU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2E3N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2E52_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2E5Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2E7Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2E88_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2E8E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ECE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ED6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EEN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EGV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EGZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EHP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EIY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ESS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ETB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ETV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EVE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EW0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2EYU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F1N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F2B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F46_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F6R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F8A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F9F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2F9W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FA1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FA5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FAO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FBD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FBH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FBL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FBQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FD6_4",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FEF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FF4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FG1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FGQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FHQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FI9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FLD_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FLH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FMM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FNU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FO3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FQ4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2FZP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2G0W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2G1U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2G2C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GAX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GF6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GHT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GIA_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GLZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GNO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GQT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GRR_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GU2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GYQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2GZQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2H5C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2H62_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2H6E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2H6F_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2H88_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HD9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HEK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HEU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HEW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HEY_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HJE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HJH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HKU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HKV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HLJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HMH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HOQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HP0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HQ4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HQX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HRZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HSZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HVW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HX0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HXI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HY5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HYT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2HYV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2I3H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2I49_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2I51_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2I5R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IA7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IBL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IBN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ICX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ID3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IF5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IGP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2II1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IID_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IJ2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IKB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IKF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IM8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IMF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IMQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IN3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2INB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IQJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IU1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IU4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IUW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IWA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IWO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IWZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IXM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2IYA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J07_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J0A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J0I_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J3X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J43_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J4X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J6L_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J7Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J89_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J8K_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2J9O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JD4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JDA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JE6_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JE6_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JG6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JH1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JJS_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2JLP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NGR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NNU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NP5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NQ3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NRR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NS9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NSP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NSZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NUK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NWH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NXF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NYB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2NYU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O0B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O0M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O0P_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O0Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O1B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O2G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O5F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O62_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O6F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O70_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O8O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O8Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2O90_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OAF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OB3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ODF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ODI_3",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OEB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OER_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OF3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OFZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OHW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OIT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OIZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OJH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OKT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OKV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OLM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OLN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OML_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ONF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OPL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OPW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OS0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OWA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OWN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OX6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OYO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OZH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OZL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OZT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2OZV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P0N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P12_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P35_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P4F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P4H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P4O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P6W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P86_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2P9B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PA7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PAG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PEB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PKE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PKF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PLC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PLR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PLW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PMA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PN0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PNW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2POF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2POK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PQV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PRX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2PWW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q03_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q12_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q2H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q3H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q7X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q8K_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Q9K_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QAP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QB7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QCK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QE8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QEC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QEE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QF9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QFE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QGU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QIK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QIY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QJV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QKP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QLT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QLW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QMQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QNG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QNI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QNL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QOL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QOR_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QPX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QSX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QTQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QUP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QW5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QWU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QY6_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2QZU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R0Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R25_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R2O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R3A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R3B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R4F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R4G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R4I_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R58_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R6V_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R7H_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R8Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2R8W_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RAF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RAG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RBB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RBD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RCA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RCI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RDC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RDM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RDQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RE2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2REK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RG4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RI9_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RIN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RJ2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RKV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RLD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2RSP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2SAK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2SCP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2UV4_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2UVP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2UY1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V05_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V1O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V3I_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V57_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V62_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V78_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V79_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V7F_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V7S_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2V9T_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VG0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VHA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VIF_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VLA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VLU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VPA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VQ2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VQM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VQP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VRW_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VVM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VXG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VXY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VXZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VYO_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VZC_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VZP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2VZY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W15_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W1V_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W2J_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W39_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W3Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W5A_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W70_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W8T_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2W9X_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WAG_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WAW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WBN_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WBQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WDS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WG7_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WI8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WK1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WKJ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WM3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WNV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WNW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WNY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WPV_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WQK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WQP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WR8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WRA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WV3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WWE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WXU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WY3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WZ1_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2WZ8_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X2S_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X32_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X46_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X47_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X55_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X5N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X5R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X78_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X7M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X8S_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2X9G_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XB0_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XCB_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XCI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XEP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XG5_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XHA_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XJP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XME_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XMZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XOM_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XOT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XPP_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XQH_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XRW_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XSQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XT2_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XTS_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XXZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2XZE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y0O_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y27_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y3C_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y44_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y69_5",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y6U_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y78_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y7E_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y8K_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Y8Y_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YEX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YH5_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YIL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YJL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YKZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YNZ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YO3_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YVE_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YVS_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YVT_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YWI_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YWL_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YYK_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YYY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2YZQ_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z0M_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z0Q_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z10_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z14_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z26_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z2N_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z5B_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z5B_2",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z62_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2Z6R_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ZAY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ZEX_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ZFD_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ZFU_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ZFY_1",
+    "score" : 1.0002101956264855
+  }, {
+    "identifier" : "2ZMZ_2",
+    "score" : 1.0002101956264855
+  } ],
+  "group_by" : {
+    "similarity_cutoff" : 30,
+    "ranking_criteria_type" : {
+      "sort_by" : "rcsb_entry_info.resolution_combined",
+      "direction" : "asc"
+    },
+    "aggregation_method" : "sequence_identity"
+  }
+}

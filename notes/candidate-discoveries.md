@@ -17,3 +17,9 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - Simultaneous tropical cyclones: dropped; intensity-change correlations small (largest cross-basin categories near or below 0.08, except one unstable subset).
 - C1 remains suspended.
 - Learn-what-works: recoding the same DNA produced apparently conserved signals that did not survive controls. No new kind of idea produced a survivor this cycle.
+
+## Cycle 150 (E188, 2026-12-31) — no new candidate
+- Boundary-generated directional order: dropped as a cross-domain law; partial protein result at d=2–5, failed at the preregistered long-range criterion, and weak in music and prose.
+- Universal Waldmeier effect: dropped; none of the four physical pulse domains showed shorter rises for larger pulses.
+- C1 remains suspended.
+- Learn-what-works: adding external structural annotations to an unexplained archive pattern yielded a partial explanation. Broad transfers of one compressed representation across domains were rejected quickly. Synthetic autocorrelated-noise controls showed that a similarity shared by four physical datasets need not indicate a special law.

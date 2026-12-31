@@ -2305,3 +2305,10 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** notes/cycle149/: frames.py, summarize.py, check.py, decompose.py, final_control.py, projection.py, cyclones.py
 - **Open:** origin of canonical protein arrow; viral or noncoding frames untested.
 - **Related:** E020, E098, E132, E160, E164, E168, E179
+### E188 (2026-12-31 PT, Cycle 150) — T52 (T45 × T13 × T16 × T36 × T35)
+- **Subject:** Structural-boundary model of directional order in proteins, Bach chorales and prose; universality of the Waldmeier effect in physical pulses.
+- **Key findings:** 993 PDB chains, split into training and test halves. Independent emissions conditioned on secondary structure and distance to segment ends predict seven-proteome asymmetry with r +0.269 (d=1), +0.675 (d=2–5), +0.450 (d=6–12). Boundary model projection onto music and prose asymmetry ≤0.177 across reported bands. Rise-time correlations with amplitude: cyclones +0.231, rivers +0.244, geomagnetic storms +0.029, sunspots +0.105; no universal Waldmeier effect.
+- **Structures:** PARTIAL STRUCTURAL-POSITION EXPLANATION OF PROTEIN DIRECTIONALITY; DOMAIN-DEPENDENT PULSE TIMING
+- **Methods / data on box:** notes/cycle150/: prereg.md, fetch_pdb.py, pdb/, proteins.py, protein_followup.py, combined.py, language_music.py, pulses.py, pulse_controls.py
+- **Open:** remainder of protein arrow, especially d=1 and d=6–12.
+- **Related:** E077, E135, E164, E168, E170, E177, E179, E187

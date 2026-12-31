@@ -291,3 +291,9 @@ E180,T47,2026-12-28,journal share of unique decimal z>5 E161-E179 vs E001-E160,0
 E187,T51,2026-12-30,canonical protein arrow cross-species median correlation d=2-5,0.687,,correlation,other,yes,final,,,0.687,0.687
 E187,T51,2026-12-30,canonical-to-minus1 projection correlation d=2-5,0.631,,correlation,other,yes,final,,,0.631,0.631
 E187,T51,2026-12-30,distant same-hemisphere cyclone intensity-change correlation,0.043,null 0.014 sd 0.011,correlation,other,yes,final,,,0.043,0.043
+E188,T52,2026-12-31,PDB structural-position model vs seven-proteome arrow d=2-5,0.675,,correlation,other,yes,final,,,0.675,0.675
+E188,T52,2026-12-31,PDB structural-position model vs seven-proteome arrow d=6-12,0.45,,correlation,other,yes,final,,,0.45,0.45
+E188,T52,2026-12-31,cyclone amplitude vs relative rise time Spearman,0.231,,correlation,other,yes,final,,,0.231,0.231
+E188,T52,2026-12-31,river amplitude vs relative rise time Spearman,0.244,,correlation,other,yes,final,,,0.244,0.244
+E188,T52,2026-12-31,geomagnetic amplitude vs relative rise time Spearman,0.029,,correlation,other,yes,final,,,0.029,0.029
+E188,T52,2026-12-31,sunspot amplitude vs relative rise time Spearman,0.105,,correlation,other,yes,final,,,0.105,0.105

@@ -1,0 +1,236 @@
+{
+  "stats": {
+    "short_observed": 1,
+    "unmapped_annotation": 150,
+    "duplicate_or_empty": 3,
+    "retained": 993
+  },
+  "n_train": 497,
+  "n_test": 496,
+  "residues": 215891,
+  "organisms": 398,
+  "bands": {
+    "d1": {
+      "obs_vs_ref": 0.7031562720482889,
+      "state_vs_obs": -0.03127511874243178,
+      "state_vs_ref": 0.037535128125053635,
+      "struct_vs_obs": 0.22436572460459694,
+      "struct_vs_ref": 0.26887439922063,
+      "projection_struct_on_obs": 0.05446847992140305,
+      "projection_struct_on_ref": 0.08970270093219754,
+      "mirror_vs_obs": -0.22233950400973115,
+      "classes": {
+        "within_H": {
+          "pair_fraction": 0.40778723811346024,
+          "contribution_to_ref": 0.4391450973791169,
+          "correlation_with_ref": 0.4261791775465646
+        },
+        "within_E": {
+          "pair_fraction": 0.18279919640294653,
+          "contribution_to_ref": 0.04679876368355714,
+          "correlation_with_ref": 0.11451694996542042
+        },
+        "within_C": {
+          "pair_fraction": 0.2675308523868746,
+          "contribution_to_ref": 0.35555700475578594,
+          "correlation_with_ref": 0.44398477880540244
+        },
+        "cross": {
+          "pair_fraction": 0.14188271309671865,
+          "contribution_to_ref": 0.12632220367013808,
+          "correlation_with_ref": 0.24716326253065368
+        },
+        "within": {
+          "pair_fraction": 0.8581172869032814,
+          "contribution_to_ref": 0.8415008658184602,
+          "correlation_with_ref": 0.6721983251275101
+        }
+      }
+    },
+    "d2-5": {
+      "obs_vs_ref": 0.6776028523726492,
+      "state_vs_obs": 0.022445078793260975,
+      "state_vs_ref": 0.012042807498250012,
+      "struct_vs_obs": 0.6016396004501958,
+      "struct_vs_ref": 0.6747230151441429,
+      "projection_struct_on_obs": 0.3404653825073514,
+      "projection_struct_on_ref": 0.656280185499783,
+      "mirror_vs_obs": -0.573343727164288,
+      "classes": {
+        "within_H": {
+          "pair_fraction": 0.32726009324881494,
+          "contribution_to_ref": 0.7006520322498018,
+          "correlation_with_ref": 0.2656541822203235
+        },
+        "within_E": {
+          "pair_fraction": 0.09613763311280482,
+          "contribution_to_ref": 0.023131455183373152,
+          "correlation_with_ref": 0.027335671406220955
+        },
+        "within_C": {
+          "pair_fraction": 0.14964029476149635,
+          "contribution_to_ref": 0.0010217531049395078,
+          "correlation_with_ref": 0.0017400921352813377
+        },
+        "cross": {
+          "pair_fraction": 0.42696197887688386,
+          "contribution_to_ref": 0.44023270194455866,
+          "correlation_with_ref": 0.204210833256957
+        },
+        "within": {
+          "pair_fraction": 0.5730380211231161,
+          "contribution_to_ref": 0.7248052405381148,
+          "correlation_with_ref": 0.3059972764458337
+        }
+      }
+    },
+    "d6-12": {
+      "obs_vs_ref": 0.5980237731334305,
+      "state_vs_obs": 0.300991951884838,
+      "state_vs_ref": 0.2290008164972644,
+      "struct_vs_obs": 0.4815426772003567,
+      "struct_vs_ref": 0.4504745015164373,
+      "projection_struct_on_obs": 0.19974529389818896,
+      "projection_struct_on_ref": 0.39646936408906525,
+      "mirror_vs_obs": -0.37303907060333186,
+      "classes": {
+        "within_H": {
+          "pair_fraction": 0.18349904014211627,
+          "contribution_to_ref": 0.35062262028390556,
+          "correlation_with_ref": 0.08409902341690405
+        },
+        "within_E": {
+          "pair_fraction": 0.014576946219306037,
+          "contribution_to_ref": 0.04748843006662532,
+          "correlation_with_ref": 0.15240870473161217
+        },
+        "within_C": {
+          "pair_fraction": 0.04592275292971548,
+          "contribution_to_ref": 0.03821648593300491,
+          "correlation_with_ref": 0.10505772946878936
+        },
+        "cross": {
+          "pair_fraction": 0.7560012607088622,
+          "contribution_to_ref": 0.8396255076788701,
+          "correlation_with_ref": 0.21005592378363286
+        },
+        "within": {
+          "pair_fraction": 0.2439987392911378,
+          "contribution_to_ref": 0.43632753628353577,
+          "correlation_with_ref": 0.10940988264308171
+        }
+      }
+    }
+  },
+  "per_species": {
+    "d1": {
+      "ecoli": 0.1579189792013222,
+      "bsubtilis": 0.1780583801701717,
+      "hsapiens": 0.12741933425118368,
+      "hvolcanii": 0.14066239662066454,
+      "mjannaschii": 0.22543703613621854,
+      "scerevisiae": 0.16422560501657635,
+      "btheta": 0.22157725297936637
+    },
+    "d2-5": {
+      "ecoli": 0.6367361926340465,
+      "bsubtilis": 0.5789087009928303,
+      "hsapiens": 0.5758292001111646,
+      "hvolcanii": 0.4025744913104844,
+      "mjannaschii": 0.529896065814171,
+      "scerevisiae": 0.5792953260123521,
+      "btheta": 0.5995040318500355
+    },
+    "d6-12": {
+      "ecoli": 0.5258096976683249,
+      "bsubtilis": 0.34779752486444115,
+      "hsapiens": 0.2059096853984242,
+      "hvolcanii": 0.19064118431597124,
+      "mjannaschii": 0.356083722718198,
+      "scerevisiae": 0.2811063925101904,
+      "btheta": 0.47833591102834616
+    }
+  },
+  "lags": {
+    "1": {
+      "corr": 0.22436572460459694,
+      "projection": 0.05446847992140305
+    },
+    "2": {
+      "corr": 0.44956538451228273,
+      "projection": 0.18643483371913544
+    },
+    "3": {
+      "corr": 0.28090086885351967,
+      "projection": 0.11283378434503118
+    },
+    "4": {
+      "corr": 0.43679641445821915,
+      "projection": 0.13252646741493548
+    },
+    "5": {
+      "corr": 0.42875883137994814,
+      "projection": 0.11783016382046384
+    },
+    "6": {
+      "corr": 0.17550676499504325,
+      "projection": 0.04040605055315729
+    },
+    "7": {
+      "corr": 0.18645663032903356,
+      "projection": 0.04619409291369524
+    },
+    "8": {
+      "corr": 0.34621530851629745,
+      "projection": 0.06959182963154087
+    },
+    "9": {
+      "corr": 0.28958344312538925,
+      "projection": 0.05521851874582733
+    },
+    "10": {
+      "corr": 0.14376888521431197,
+      "projection": 0.025487695907533667
+    },
+    "11": {
+      "corr": 0.21590543730051967,
+      "projection": 0.02794258871692387
+    },
+    "12": {
+      "corr": 0.12504958357891038,
+      "projection": 0.014731091330752084
+    },
+    "13": {
+      "corr": -0.12948980259209067,
+      "projection": -0.010783262334773457
+    },
+    "14": {
+      "corr": -0.06091014934065372,
+      "projection": -0.003153658858130916
+    },
+    "15": {
+      "corr": 0.04734114250692358,
+      "projection": 0.0021793427091568547
+    },
+    "16": {
+      "corr": 0.045839964228359995,
+      "projection": 0.0022904023489591493
+    },
+    "17": {
+      "corr": 0.20414523763205117,
+      "projection": 0.010431367402890824
+    },
+    "18": {
+      "corr": 0.23223907793383564,
+      "projection": 0.01348363482693439
+    },
+    "19": {
+      "corr": 0.09319941780561854,
+      "projection": 0.005635793484822623
+    },
+    "20": {
+      "corr": 0.039134882274445885,
+      "projection": 0.002527812538122581
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "query": {
+  "type": "group",
+  "logical_operator": "and",
+  "nodes": [
+   {"type":"terminal","service":"text","parameters":{"attribute":"entity_poly.rcsb_entity_polymer_type","operator":"exact_match","value":"Protein"}},
+   {"type":"terminal","service":"text","parameters":{"attribute":"entity_poly.rcsb_sample_sequence_length","operator":"range","value":{"from":120,"to":500,"include_lower":true,"include_upper":true}}},
+   {"type":"terminal","service":"text","parameters":{"attribute":"rcsb_entry_info.resolution_combined","operator":"less_or_equal","value":2.0}},
+   {"type":"terminal","service":"text","parameters":{"attribute":"rcsb_entry_info.deposited_model_count","operator":"equals","value":1}}
+  ]
+ },
+ "request_options": {
+   "paginate":{"start":0,"rows":1000},
+   "group_by":{"aggregation_method":"sequence_identity","similarity_cutoff":30,"ranking_criteria_type":{"sort_by":"rcsb_entry_info.resolution_combined","direction":"asc"}},
+   "group_by_return_type":"representatives"
+ },
+ "return_type":"polymer_entity"
+}
