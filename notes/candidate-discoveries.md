@@ -40,3 +40,8 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - C1 remains suspended.
 - Learn-what-works: symmetry-imposed search on expert-mined existence tables gives clean nulls; new objects in this field come from algebraic constructions. Frozen repositories (LJCR coverings frozen Mar 2026; RDS) remain fertile targets for later cycles.
 
+
+## Cycle 154 (E192, 2027-01-01) — no new candidate
+- LJCR covering records via Z_v-cyclic orbit SA: 652 targets, 141 runs (12–150 s), no record beaten; closest C(32,5,3) 544 vs record 568 with 3/155 triple-orbits uncovered. Suspended (H56.1/H56.2 only).
+- C1 remains suspended.
+- Learn-what-works: four exact-math cycles, four nulls. Record tables that improved 52% of entries in 2022–2026 are actively mined; short single-symmetry searches are not competitive. Next cycle should leave exact math unless it brings an algebraic construction, and return to under-analyzed empirical data crossings.

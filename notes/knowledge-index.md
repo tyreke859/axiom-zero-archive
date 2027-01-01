@@ -2325,3 +2325,5 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 
 - E191 (2027-01-01, T55): Open circulant weighing matrices CW(n,s²), n≤1000 — arbitrary-subgroup orbit search (cyclic + 2-generated, 3–28 orbits), 520/1,730 open cases touched, no proper matrix; improper CW(609,49) lift only. Structures: ORBIT-UNION SEARCH (known method, broader subgroup sweep). Methods/data: scratch/e191/ (orb.c, run.py, run2.py, proper.py, stats.py, cwm.json, run*.log). Related: E189, E190.
 
+
+- E192 (2027-01-01, T56): LJCR covering records vs Z_v-cyclic orbit simulated annealing (cyc.c/cyc2.c). Wayback table snapshot last updated 2026-04-21 (9,482 entries; 4,527/8,759 improved since 2022 GitHub data). 652 targets (t 3–5, k 5–10, v 22–64), 141 runs — no record beaten; closest C(32,5,3) 17 orbits=544 vs 568, 3/155 uncovered. Structures: CYCLIC ORBIT COVERING SEARCH (known method). Methods/data: scratch/e192/ (cyc.c, cyc2.c, parse.py, targets.py, drive.py, round2.py, pilot.txt, long_*.txt, table2026.html, cur2026.json). Related: E189–E191.

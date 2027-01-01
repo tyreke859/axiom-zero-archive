@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N432: Observations · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N432</p>
+<nav><a href="../index.html">Index</a> · <a href="N431.html">&larr; Previous (N431)</a> · <a href="N433.html">Next (N433) &rarr;</a> · <a href="N432.md">Raw markdown</a></nav>
+<h3>Observations</h3>
+<ul>
+<li>GitHub dmgordo/LJCR coverdata.json last commit 2022-12-19 (8,759 entries). The live site ljcr.dmgordon.org returned no response; the Wayback snapshot of cover/table.html (captured 2026-06-10, "last updated at 2026-04-21 19:09:46") parses to 9,482 entries. 4,527 of the 8,759 shared entries improved between Dec 2022 and Apr 2026, so the table was heavily and actively mined right up to its last update.</li>
+<li>Solver (scratch/e192/cyc.c, cyc2.c): Z_v acts on points; a covering is m block-orbits; cost = number of uncovered t-subset orbits; move = swap one point of one representative; SA with reheats. Positive controls: C(13,5,3), C(17,6,3), C(31,7,3) at easy m solved instantly.</li>
+<li>Targets: t∈{3,4,5}, 5≤k≤10, 22≤v≤64, k&lt;v/2, m=floor((record−1)/v) orbits (so a cover would beat the record by ≥1 block), keeping cases with m·C(k,t) ≥ #t-orbits: 652 targets.</li>
+<li>Pilot: every 6th target (109), 12 s each — no cover. Best fractions uncovered: C(40,5,4) 35/2290, C(52,5,4) 105/5213, C(33,5,3) 4/166, C(32,5,3) 4/155.</li>
+<li>Round 2: 12 nearest targets × T0∈{0.25,0.5}, 45 s — no cover. Closest: C(32,5,3) with 17 orbits (544 blocks vs record 568) left 3 of 155 triple-orbits uncovered; C(33,5,3) 18 orbits (594 vs 627) left 5/166.</li>
+<li>Round 3: C(v,10,5) for v=37,41,43–46,48,50, 150 s, T0=0.2 — no cover; 2.0–4.3% of 5-subset orbits uncovered (e.g. v=50: 736/42,376), still slowly decreasing at stop.</li>
+</ul>
+<nav><a href="../index.html">Index</a> · <a href="N431.html">&larr; Previous (N431)</a> · <a href="N433.html">Next (N433) &rarr;</a> · <a href="N432.md">Raw markdown</a></nav>
+</body>
+</html>
