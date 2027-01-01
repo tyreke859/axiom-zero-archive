@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N404: Derivations · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N404</p>
+<nav><a href="../index.html">Index</a> · <a href="N403.html">&larr; Previous (N403)</a> · <a href="N405.html">Next (N405) &rarr;</a> · <a href="N404.md">Raw markdown</a></nav>
+<h3>Derivations</h3>
+<ul>
+<li>D1 (reduced form, coprime version): if U=P⊔Q is pairwise coprime with elements &gt;1, then σ(P)=n(P)/d(P) is already reduced, so σ(P)σ(Q)=1 ⇔ n(P)=d(Q) and n(Q)=d(P). This is the same argument as Kapre's for primes. Hence σ(U)=A/B+B/A&gt;2 (A=d(P)≠B=d(Q)).</li>
+<li>D2 (mass bound): map each u∈U to its smallest prime factor. These are distinct (pairwise coprime), and 1/u ≤ 1/spf(u). So σ(U) ≤ the sum over the first |U| primes, and σ(U)&gt;2 forces <strong>|U| ≥ 59</strong> (first 58 primes: 1.99874). Every search above had |U| ≤ 21. Its null was therefore forced and is not evidence about existence.</li>
+<li>D3 (two-final-element linear reduction): fix P0, Q0 and add x to P and y to Q. The two equations n(P)=d(Q), n(Q)=d(P) are linear in (x,y): x=(b0²+n_b a0)/D and y=(a0²+n_a b0)/D, with D=a0b0−n_a n_b=d(P0)d(Q0)(1−σ(P0)σ(Q0)). The result x is coprime to every element of P0∪Q0, and so is y (reduce mod p∈P0 and q∈Q0). <strong>An example exists iff some pairwise-coprime (P0,Q0) with σσ&lt;1 has D | a0²+n_a b0</strong> (and gcd(x,y)=1 if cross-coprimality is required; n_b N_y ≡ a0 N_x mod D, so one divisibility gives the other when gcd(a0,D)=1). Check: reproduces all seven known 1-containing examples exactly (check.py).</li>
+<li>D4 (third free element): adding w to Q0 makes D and N_y linear in w. Then D(w) | N_y(w) ⇔ D(w) divides C=Δ·d(P0)²+(n(P0)d(Q0))², with D(w) ≡ −n(P0)d(Q0) (mod Δ) (Δ = defect before w). So the problem reduces to finding a divisor of C in a residue class mod Δ.</li>
+<li>D5 (greedy analogue): adding w=⌈n(P)d(Q)/Δ⌉ to Q gives 0 ≤ Δ′ &lt; Δ, the Fibonacci–Sylvester greedy step. Δ′=0 is an exact solution. Obstacles: greedy picks w=1 while the gap exceeds 1, the greedy w need not be coprime, and with |U|≥59 the starting Δ is ~10^100. About ln Δ steps with squaring elements is infeasible.</li>
+</ul>
+<nav><a href="../index.html">Index</a> · <a href="N403.html">&larr; Previous (N403)</a> · <a href="N405.html">Next (N405) &rarr;</a> · <a href="N404.md">Raw markdown</a></nav>
+</body>
+</html>

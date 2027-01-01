@@ -28,3 +28,9 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - A389839 (Erdős #854) extended to n=13–15 with a verified solver, but the values are already in Ziller 2020 (to k=44). Killed for novelty.
 - C1 remains suspended.
 - Learn-what-works: OEIS "more" does not imply a gap in the literature. Search the underlying question before computing.
+
+
+## Cycle 152 (E190, 2026-12-31) — no new candidate
+- Erdős #307 weakened coprime no-1 variant: exhaustive small search is null. D2 shows any example needs |P∪Q|≥59, so the null was forced. The linear two-final-element reduction reproduces all seven known 1-containing examples but is not a new construction. Suspended (H54.2 is the only open route).
+- C1 remains suspended.
+- Learn-what-works: for example-settles problems, derive the minimum example size before brute force. Open Erdős problems were heavily AI-mined in Dec 2026.

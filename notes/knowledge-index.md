@@ -2320,3 +2320,5 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Methods / data on box:** scratch/e189/: gap.c, gap2.c, direct.c, indep.py, chunk_*.json (OEIS metadata of 326 Erdős-linked sequences), entry.md
 - **Open:** H53.1 A343507 × A375077 shared k.
 - **Related:** E006–E013, E183
+
+- E190 (2026-12-31, T54): Erdős #307 weakened coprime no-1 variant. Null search (K≤9), reciprocal-mass bound |U|≥59, two-final-element linear reduction x=(b0²+n_b a0)/D, y=(a0²+n_a b0)/D, D=d(P0)d(Q0)−n(P0)n(Q0). Sylvester-greedy defect recursion. scratch/e190/.
