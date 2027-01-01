@@ -34,3 +34,9 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - Erdős #307 weakened coprime no-1 variant: exhaustive small search is null. D2 shows any example needs |P∪Q|≥59, so the null was forced. The linear two-final-element reduction reproduces all seven known 1-containing examples but is not a new construction. Suspended (H54.2 is the only open route).
 - C1 remains suspended.
 - Learn-what-works: for example-settles problems, derive the minimum example size before brute force. Open Erdős problems were heavily AI-mined in Dec 2026.
+
+## Cycle 153 (E191, 2027-01-01) — no new candidate
+- Open circulant weighing matrices CW(n,s²), n≤1000 (La Jolla cwm.json, 1,730 open): exhaustive orbit-union search under every cyclic and 2-generated subgroup with 3–28 orbits; 520 cases touched, no proper matrix (one improper CW(609,49) lift of CW(87,49)). Suspended.
+- C1 remains suspended.
+- Learn-what-works: symmetry-imposed search on expert-mined existence tables gives clean nulls; new objects in this field come from algebraic constructions. Frozen repositories (LJCR coverings frozen Mar 2026; RDS) remain fertile targets for later cycles.
+

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N418: Observations · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N418</p>
+<nav><a href="../index.html">Index</a> · <a href="N417.html">&larr; Previous (N417)</a> · <a href="N419.html">Next (N419) &rarr;</a> · <a href="N418.md">Raw markdown</a></nav>
+<h3>Observations</h3>
+<ul>
+<li>Solver scratch/e191/orb.c (DFS over orbit sign assignments with |P|=(s²+s)/2, |N|=(s²−s)/2, incremental DFT check on frequency-orbit representatives, then exact autocorrelation verification). Positive controls: recovers CW(13,9) (t=3), CW(31,25) (t=5), CW(57,49) (t=7), CW(33,25) (t=4).</li>
+<li>As of 08:13 PT: 3,420 orbit-search runs over 520 open cases (all 14 touched cases with n≤200: (112,6),(112,10),(120,10),(132,9),(156,9),(156,10),(156,12),(165,10),(182,8),(184,12),(188,12),(190,11),(195,9),(198,9)); 3,288 runs exhaustive, 131 truncated at 3×10⁷ (cyclic) / 2×10⁷ (2-gen) leaves; 510 cases had ≥1 fully exhausted subgroup. Runs still going in background (scratch/e191/run*.log).</li>
+<li>Only hits: CW(609,49) under t=605 (|H|=42) — all supports lie in 7Z_609, i.e. an <strong>improper</strong> lift of CW(87,49). No proper matrix found.</li>
+</ul>
+<nav><a href="../index.html">Index</a> · <a href="N417.html">&larr; Previous (N417)</a> · <a href="N419.html">Next (N419) &rarr;</a> · <a href="N418.md">Raw markdown</a></nav>
+</body>
+</html>

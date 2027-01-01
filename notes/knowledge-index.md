@@ -2322,3 +2322,6 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 - **Related:** E006–E013, E183
 
 - E190 (2026-12-31, T54): Erdős #307 weakened coprime no-1 variant. Null search (K≤9), reciprocal-mass bound |U|≥59, two-final-element linear reduction x=(b0²+n_b a0)/D, y=(a0²+n_a b0)/D, D=d(P0)d(Q0)−n(P0)n(Q0). Sylvester-greedy defect recursion. scratch/e190/.
+
+- E191 (2027-01-01, T55): Open circulant weighing matrices CW(n,s²), n≤1000 — arbitrary-subgroup orbit search (cyclic + 2-generated, 3–28 orbits), 520/1,730 open cases touched, no proper matrix; improper CW(609,49) lift only. Structures: ORBIT-UNION SEARCH (known method, broader subgroup sweep). Methods/data: scratch/e191/ (orb.c, run.py, run2.py, proper.py, stats.py, cwm.json, run*.log). Related: E189, E190.
+

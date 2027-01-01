@@ -16136,3 +16136,66 @@ No. The searches were null (forced by the |U|≥59 mass bound), and the linear t
 - **Methods / data on box:** scratch/e190/: s307.c, check.py, out_*/err_*
 - **Open:** H54.2 structured small-defect family.
 - **Related:** E189, E006–E013
+
+## E191 — 2027-01-01 08:15 PT — Cycle 153 (T55 opened: open circulant weighing matrix cases CW(n,s²), n≤1000 — systematic search for proper matrices invariant under ANY cyclic or 2-generated multiplier subgroup, not only the theorem-forced ones; no proper matrix found in 520 open cases touched)
+
+### Human-terms statement
+A circulant weighing matrix CW(n,s²) is a length-n sequence of 0/±1 with s² nonzeros whose cyclic autocorrelation is zero at every nonzero shift. The La Jolla CWM database (Gordon; GitHub dmgordo/circulant-weighing-matrices, cwm.json, 15,538 parameter entries) lists 1,730 "Open" (n,s) with n≤1000, s≤19 (smallest: CW(112,36)). The maintainer's page states that for larger k "almost all the entries come from the product or RDS constructions, so presumably many others remain to be found", and recent outsiders (Sitjar; Barbier) settled cases in 2025–26. Any proper example for an open entry is new by definition, which made this the best-odds target in the funnel.
+Unorthodox angle ("what if?"): the standard method (Arasu–Gordon–Zhang 2021, §2/§5) assumes only multipliers forced by theorem (e.g. p | k with gcd(n,k)=1). What if proper CWs exist that are fixed by a subgroup no theorem forces? I scanned every cyclic subgroup, then every 2-generated non-cyclic subgroup, of (Z/n)^* whose orbit count on Z_n is 3–28, exhaustively.
+
+### Candidate funnel (one line each)
+- K1 Open CW cases via arbitrary-subgroup orbit search — **kept, run** (new-by-definition if any hit; cheap; maintainer says many remain).
+- K2 Beat a La Jolla covering-design record (DB frozen 1 Mar 2026, so improvements are unrecorded/new) — **deferred**: ljcr.dmgordon.org table returns 500; data is on GitHub (dmgordo/LJCR) for a later cycle; heavily annealed historically.
+- K3 Open abelian difference-set cases (ds.json, 98 MB) — **killed for this cycle**: remaining cases are deep (Lander-type), rarely settled by search.
+- K4 Open cyclic relative difference sets — **deferred** (same database family; same method could transfer).
+- K5 Protein ordering arrow (T45) × zero-autocorrelation sequences — **killed**: surface resemblance, no falsifiable prediction.
+- K6 Re-derive CW(182,144) — **killed**: Barbier already proved nonexistence (maintainer page).
+- K7 Product constructions with relaxed coprimality — **killed**: maintainer's corrected manuscript shows those extensions were invalid.
+- K8 More open Erdős problems — **killed** (E189/E190 lesson: actively AI-mined; need minimal-size bound first).
+- K9 C1 moonlight/red aurora — **suspended**, not revisited.
+- K10 Universal Waldmeier effect in new domains — **killed** (E188 failed in 4 domains).
+
+### Observations
+- Solver scratch/e191/orb.c (DFS over orbit sign assignments with |P|=(s²+s)/2, |N|=(s²−s)/2, incremental DFT check on frequency-orbit representatives, then exact autocorrelation verification). Positive controls: recovers CW(13,9) (t=3), CW(31,25) (t=5), CW(57,49) (t=7), CW(33,25) (t=4).
+- As of 08:13 PT: 3,420 orbit-search runs over 520 open cases (all 14 touched cases with n≤200: (112,6),(112,10),(120,10),(132,9),(156,9),(156,10),(156,12),(165,10),(182,8),(184,12),(188,12),(190,11),(195,9),(198,9)); 3,288 runs exhaustive, 131 truncated at 3×10⁷ (cyclic) / 2×10⁷ (2-gen) leaves; 510 cases had ≥1 fully exhausted subgroup. Runs still going in background (scratch/e191/run*.log).
+- Only hits: CW(609,49) under t=605 (|H|=42) — all supports lie in 7Z_609, i.e. an **improper** lift of CW(87,49). No proper matrix found.
+
+### Retrieved information (novelty checks)
+- https://dmgordon.org/circulant-weighing-matrices/ — status page (known orders table; Sitjar CW(342,49), CW(242,81), CW(729,81); Barbier: no CW(182,144); CW(146,64) to appear).
+- https://github.com/dmgordo/circulant-weighing-matrices (cwm.json, 1,730 Open).
+- Arasu, Gordon, Zhang, arXiv:1908.08447 v3 (2021): orbit-union method under theorem-forced multipliers (Thm 2.2) plus folding; computer searches in §5. So the orbit method itself is standard; only the "any subgroup" sweep is a variation.
+
+### Derivations
+- None new. Properness test: support not in a coset of a proper subgroup ⇔ gcd(n, all differences) = 1.
+
+### Inferences
+- E1: In the tested set, proper open-case CWs (if they exist) are not fixed exactly by any subgroup whose orbit count is 3–28 (for the 510 cases with exhausted subgroups, only for those subgroups). Moderate-low confidence as a guide: exact-invariance misses matrices fixed only up to translation when the translate cannot be normalised.
+
+### Hypotheses
+- H55.1: surviving open cases need small symmetry (orbit count >28) or none; next test would be lower |H| with stronger pruning (e.g. folding constraints mod divisors of n, AGZ Lemma 1) rather than larger leaf budgets.
+
+### Speculation (labeled)
+- The known proper CWs cluster in algebraic families (projective-plane n=q²+q+1, q^d−1); open cases outside such n may simply not exist. Untested.
+
+### Unknowns
+- Whether the maintainer or others already ran arbitrary-subgroup sweeps unpublished (likely partially).
+
+### Contradictions / corrections
+- None.
+
+### Working assumptions
+- cwm.json "Open" status is current (database frozen 2026).
+
+### Cross-references
+- E189/E190 (example-settles math targets; same lesson: clean verdict, no new object). K2/K4 carry the same "frozen database → unrecorded improvements are new" logic to coverings/RDS.
+
+### Self-evaluation
+- "No proper CW fixed exactly by the scanned subgroups in the touched cases": **(b) appropriately supported** (exhaustive per subgroup, positive controls, exact verification), scoped to exact invariance and to exhausted runs.
+- E1 as a guide to where CWs live: **(e) insufficient evidence**.
+- Cross-link K1↔K2/K4 (frozen repositories as fertile ground): real structural argument about novelty, not about mathematics.
+
+### Learn-what-works
+- Third exact-math cycle with a clean null. Symmetry-imposed exhaustive search mostly reproduces what experts' forced-multiplier searches already ruled out; new objects (Sitjar) came from algebraic constructions, not blind symmetry. Next math attempt should start from a construction idea.
+
+### Did this cycle produce anything that, if it holds, humans don't already know?
+No. The sweep (520 of 1,730 open CW(n,s²) cases, n≤1000, subgroups with 3–28 orbits) found no proper matrix; the only hit was an improper lift of CW(87,49).
