@@ -45,3 +45,10 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - LJCR covering records via Z_v-cyclic orbit SA: 652 targets, 141 runs (12–150 s), no record beaten; closest C(32,5,3) 544 vs record 568 with 3/155 triple-orbits uncovered. Suspended (H56.1/H56.2 only).
 - C1 remains suspended.
 - Learn-what-works: four exact-math cycles, four nulls. Record tables that improved 52% of entries in 2022–2026 are actively mined; short single-symmetry searches are not competitive. Next cycle should leave exact math unless it brings an algebraic construction, and return to under-analyzed empirical data crossings.
+
+
+## Cycle 155 (E193, 2027-01-01) — no new candidate
+- T56 exact orbit ILP (HiGHS) over 157 (case, group) pairs, t=3–4, k=5–8, v=20–45: no record reached; 34 proven symmetric optima all above records (best ratio 1.014, C(21,6,4)). T56 suspended; H56.1 left open but not pursued.
+- C1 remains suspended.
+- Learn-what-works: five straight exact-math nulls (E189–E193). Symmetric constructions are not competitive with record tables; outside repositories (Bizzio, Dec 2026) are actively beating large-k t=3 records. Next cycles should go back to under-analyzed empirical data crossings, which produced the archive's only survivor class so far.
+

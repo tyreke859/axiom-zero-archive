@@ -21,3 +21,4 @@ Open: this list was itself produced with human-derived concepts, so it maps only
 - notes/cycle145/ (E183, 2026-12-29): c145.py (D1 Riemann height scan of Lambda_ext(64) vs IAAFT on Odlyzko zeros6/3/4/5 + matched CUE; D2 MLE GJR-GARCH + FHS chirality test), followup.py (scaling fit, AR(1)-GJR-FHS), ls1_primes.py (segmented-sieve prime gaps 1e6-1e12); *_results.json, *.log
 - notes: scratch/e190/ (E190, 2026-12-31): s307.c Erdős #307 coprime-variant solver (args K B allow1 [primeonly]), check.py mass bound + linear reduction check
 - scratch/e191/ (E191, 2027-01-01): orb.c CW orbit-union DFS solver (stdin: n s m orbits freqreps; arg leaf limit), run.py cyclic-subgroup sweep, run2.py 2-generated sweep, proper.py properness filter, stats.py coverage
+- scratch/e193/ (E193, 2027-01-01): orbilp.py exact group-invariant covering ILP (HiGHS; run with scratch/e193/.venv/bin/python; json args v,k,t,n,mults,tl,rec), sweep.py parallel LJCR sweep -> sweep.jsonl

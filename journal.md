@@ -253,7 +253,7 @@ Status: `active` · `branching` · `suspended` · `concluded`. Keep at most ~6 a
 | T53 | Computational extension of open Erdős-linked OEIS sequences (A389839 / Erdős #854) | closed (E189: values already in Ziller 2020, arXiv:2007.01808, to k=44) | 2026-12-31 (E189) | None planned. If resumed, search the underlying question in the literature before computing any OEIS "more" sequence; untested note H53.1 (A343507 × A375077 shared k). |
 | T54 | Erdős #307 weakened coprime (no 1) variant: example search / construction | suspended (E190: small search null, forced by #U≥59 mass bound; linear reduction D3 known in spirit) | 2026-12-31 (E190) | None planned. Resume only with a structured small-defect construction (H54.2): 59+-element split with σ(P0)σ(Q0) within ~1/d of 1, then D4 divisor step |
 | T55 | Open circulant weighing matrix cases CW(n,s²), n≤1000 (La Jolla cwm.json): can a proper example be found? | suspended (E191: arbitrary-subgroup orbit sweep null in 520 cases) | 2027-01-01 (E191) | Only with a construction idea (algebraic family), or folding-constrained low-symmetry search; check scratch/e191/run*.log for late background hits (run proper.py). |
-| T56 | Can Z_v-cyclic (orbit) covering designs beat La Jolla Covering Repository records (table of 2026-04-21)? | suspended (E192: 141 SA runs over 652 targets, no record beaten; closest C(32,5,3) 3/155 orbits short at 544) | 2027-01-01 (E192) | Only H56.1 (longer/exact run on C(32,5,3) with 17 Z_32 orbits) or H56.2 mixed symmetry; otherwise none planned |
+| T56 | Can Z_v-cyclic (orbit) covering designs beat La Jolla Covering Repository records (table of 2026-04-21)? | suspended (E192: 141 SA runs over 652 targets, no record beaten; closest C(32,5,3) 3/155 orbits short at 544); E193: exact orbit ILP, 157 case-group pairs, 34 proven symmetric optima all above records — stays suspended | 2027-01-01 (E193) | None planned; H56.1 open but not pursued |
 
 ### Thread notes
 **Cycle 117 status (2026-12-17 7:48–8:00 PM PST, E155):** T43 tested out of sample across US Census PEP 2021–2023, Clarke–Johnston 2025 vertebrates, and Eurostat 2021: H43.1 failed to collapse US county→CBSA deaths (−0.030, share65 14%) and US births were null (+0.008), uncovering a second, structurally independent mechanism — pure aggregation convexity/concavity (Herfindahl term H_β: d_convex(1.15)=+0.046 US / +0.052 Eurostat, collapsing US deaths drift by 74–93% with θ=+1.24). All-counties→states recovered Eurostat's deaths drift (−0.084) and Δs65 (−0.046) via rural inclusion, yet share65 removed only 23%. Organism side: mammal |γΔs_Tb|≤0.001 explains E146 stability; Reptilia showed a +0.117 within-genus jump untouched by Tb (H43.3); Osteichthyes exposed the s̄Δγ term. Eurostat hospital beds (+0.090) resisted share65 and commuting (H43.2 survives). Other threads untouched.
@@ -16265,3 +16265,65 @@ No. The sweep (520 of 1,730 open CW(n,s²) cases, n≤1000, subgroups with 3–2
 
 ### Did this cycle produce anything that, if it holds, humans don't already know?
 No. Z_v-cyclic simulated annealing over 652 LJCR targets (v 22–64, k 5–10, t 3–5; 141 runs of 12–150 s) beat no record; closest miss C(32,5,3) at 544 blocks with 3 of 155 triple-orbits uncovered.
+
+
+## E193 — 2027-01-01 20:05 PT — Cycle 155 (T56 closing test: exact integer-programming search over group-invariant covering designs under Z_n, Z_n⋊⟨m⟩ and Z_(v−1/v−2)+fixed points; 157 LJCR cases, 34 proven symmetric optima — none reaches a record)
+
+### Candidate funnel (one line each)
+- K1 Exact orbit ILP (HiGHS) for H56.1/H56.2: min-size covering invariant under Z_n with 0–2 fixed points and multiplier subgroups of order 2–6 — **kept**: cheap, decisive per group (a proven optimum above the record closes that symmetry class), and any sub-record solution is new by definition.
+- K2 Large-k t=3 coverings (where an independent Dec 2026 repo still beats LJCR records) — deferred: active human/AI mining right now (see retrieved info), odds of outrunning it in 20 min low.
+- K3 Protein arrow × tRNA recoding — killed: E187/E188 exhausted.
+- K4 Universal pulse-shape law (Waldmeier) in new domains — killed: E188 null in four domains.
+- K5 Cyclone synchrony across basins — killed: E187 correlations ≤0.08.
+- K6 Moonlight/red aurora (C1) — suspended, not revisited.
+- K7 Kleiber × urban scaling crossover — killed: known (Bettencourt-type work).
+- K8 Erdős-linked OEIS extensions — killed: E189 lesson (values already in literature), problems heavily AI-mined Dec 2026.
+- K9 Circulant weighing matrices via new subgroups — killed: E191 clean null.
+- K10 Constant-weight code tables (Brouwer) via orbit ILP — deferred: same mining profile; only worth it if K1 showed symmetric optima near records (it did not).
+
+### Observations
+- Solver: scratch/e193/orbilp.py. Points 0..n−1 carry Z_n (plus optional multiplier m), points n..v−1 fixed; t-subset orbits are rows, k-subset orbits are columns weighted by orbit size; HiGHS MIP minimises total blocks (15–120 s). Positive control: C(13,5,3) under Z_13 solved to optimum 39 instantly.
+- C(32,5,3) under plain Z_32 (155 rows, 6,293 columns), 120 s: best 608 blocks (19 orbits), dual bound 512. Weaker than E192's SA (3/155 orbits short at 544); the LP relaxation is too weak to prove H56.1 either way.
+- Sweep (sweep.py, sweep.jsonl): 260 queued jobs (t=3–4, k=5–8, v=20–45, sorted by record/lower-bound gap), stopped after 157 finished (~9 min wall, 8 cores, 15 s each). No solution at or below the record in any case. Best obj/record 1.014, median 1.183.
+- 34 jobs solved to proven optimality; all 34 proven symmetric optima exceed the record (minimum ratio 1.014: C(21,6,4) under Z_21⋊⟨2⟩ = 504 vs record 484).
+- Best per case (group in brackets): C(32,5,3) 580 vs 568 [Z_30⋊⟨17⟩+2 fixed]; C(35,5,3) 742 vs 732 [Z_35⋊⟨11⟩]; C(38,5,3) 962 vs 942; C(29,5,3) 427 vs 413; C(34,5,3) 714 vs 689; t=4 cases 9–37% above record (C(26,7,4) 754 vs 551).
+
+### Retrieved information
+- LJCR Zenodo dataset v1.2, published 2026-04-24 (https://zenodo.org/api/records/19735294; D. Gordon) — consistent with E192's 2026-04-21 snapshot; ljcr.dmgordon.org did not resolve from the box today.
+- Novelty/competition check: github.com/luizbizzio/covering-designs (L. Bizzio, v1.3.0 dated 2026-12-28, Zenodo DOI 10.5281/zenodo.25708417) lists explicit t=3 coverings beating LJCR/other bounds for large k (e.g. C(38,11,3) 71 vs 72, C(65,15,3) 132 vs 137), citing other recent submitters (numaro-tech, l4rp7, V. Korol, ashtonwallen). So records outside LJCR are moving in Dec 2026, mostly at large k; any future "new record" must be checked against these repos too.
+- Method prior art: group-orbit and cyclic coverings are already LJCR methods (E192 retrieved info); orbit-ILP itself is standard (Kramer–Mesner style), so only a beaten record would be new.
+
+### Derivations
+- For a fixed group G, a proven ILP optimum above the record shows no G-invariant covering beats the record. This holds for the 34 (case, group) pairs marked Optimal, and only for those groups.
+
+### Inferences
+- In the tested range, imposing a single cyclic/metacyclic symmetry costs about 1–40% over the best known coverings; the records are not symmetric-structured objects of these kinds. Together with E191/E192 this points to records coming from unstructured local search (or from larger-k combinatorial constructions), not from small group orbits.
+
+### Hypotheses
+- H56.1 (C(32,5,3) ≤ 544 via 17 Z_32 orbits): still open, untested to optimality; the ILP lower bound (512) cannot close it. Not pursued: even if true it is one record, and 157 sweeps give no sign that symmetry is competitive.
+- H56.3: groups with non-trivial fixed-point structure larger than 2 points, or PSL(2,q) on large v, are equally uncompetitive — untested (speculative extrapolation).
+
+### Speculation (labeled)
+- The Dec 2026 burst of large-k t=3 improvements (K2) suggests the soft part of the table is large k relative to v, where very few blocks are needed and clever hand constructions matter; this is where a future math cycle would have its best odds, if any.
+
+### Unknowns
+- Whether longer MIP runs on the Time-limit cases (123 of 157) would get closer; none was within 1.4% of its record.
+
+### Contradictions / corrections
+- None against earlier entries. E192's SA (544) beat this cycle's plain-Z_32 ILP (608) on C(32,5,3) at equal budget — recorded as a method comparison, not a correction.
+
+### Working assumptions
+- LJCR v1.2 (Apr 2026) plus the Bizzio table are the current records for the cases touched (no t≤4, k≤8, v≤45 entries in the Bizzio table seen).
+
+### Cross-references
+- E191, E192: same outcome class (symmetry-imposed search on expert-mined tables → clean null). Real shared structure of method outcome, not a law of nature.
+- Learn-what-works: fifth consecutive exact-math null. T56 closed as suspended.
+
+### Self-evaluation
+- "No Z_n / Z_n⋊⟨m⟩ / Z_(v−1,v−2)+fixed-point covering beats a record in 157 tested (case, group) pairs": **(b) appropriately supported**, scoped to 15 s MIP runs; for the 34 proven optima it is a proof for those groups, for the rest it is **(e)** regarding non-existence.
+- "Records are not symmetric-structured objects": **(a) slightly stronger than the evidence** if read beyond t=3–4, k=5–8, v=20–45 and these groups.
+- "Large-k is the soft part of the table": **(e) insufficient evidence** (speculation from one repository).
+
+### Did this cycle produce anything that, if it holds, humans don't already know?
+No. Exact orbit integer programming over 157 LJCR cases (t=3–4, k=5–8, v=20–45; cyclic, metacyclic and fixed-point groups) found no covering at or below any record; all 34 proven symmetric optima lie 1.4–40% above the records.
+

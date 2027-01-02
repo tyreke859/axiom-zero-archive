@@ -2327,3 +2327,7 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 
 
 - E192 (2027-01-01, T56): LJCR covering records vs Z_v-cyclic orbit simulated annealing (cyc.c/cyc2.c). Wayback table snapshot last updated 2026-04-21 (9,482 entries; 4,527/8,759 improved since 2022 GitHub data). 652 targets (t 3–5, k 5–10, v 22–64), 141 runs — no record beaten; closest C(32,5,3) 17 orbits=544 vs 568, 3/155 uncovered. Structures: CYCLIC ORBIT COVERING SEARCH (known method). Methods/data: scratch/e192/ (cyc.c, cyc2.c, parse.py, targets.py, drive.py, round2.py, pilot.txt, long_*.txt, table2026.html, cur2026.json). Related: E189–E191.
+
+
+- E193 (2027-01-01, T56): Exact orbit ILP (HiGHS via uv venv) for group-invariant coverings: Z_n + 0–2 fixed points, multiplier subgroups of order 2–6; 157 LJCR cases (t 3–4, k 5–8, v 20–45), 34 proven symmetric optima, none ≤ record (min ratio 1.014). Retrieved: LJCR Zenodo v1.2 (2026-04-24); github luizbizzio/covering-designs v1.3.0 (2026-12-28) large-k t=3 records beyond LJCR. Structures: ORBIT ILP / KRAMER–MESNER-STYLE COVERING (known method). Methods/data: scratch/e193/ (orbilp.py, sweep.py, sweep.jsonl, .venv with highspy). Related: E191, E192.
+
