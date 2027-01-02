@@ -52,3 +52,10 @@ Results that passed a novelty check and a decisive test. Status is provisional u
 - C1 remains suspended.
 - Learn-what-works: five straight exact-math nulls (E189–E193). Symmetric constructions are not competitive with record tables; outside repositories (Bizzio, Dec 2026) are actively beating large-k t=3 records. Next cycles should go back to under-analyzed empirical data crossings, which produced the archive's only survivor class so far.
 
+
+## C2 — Rivers on the Aldous β-splitting curve (E194, Cycle 156, 2027-01-02)
+- **Claim (tested range):** Aldous β-splitting trees with −2<β<−1.5 are numerically Tokunaga self-similar (N=6×10⁴–1.5×10⁵ leaves; e.g. β=−1.65: a=1.077, c=2.657), with ln c/ln R_B ≈ −1−β. The US average of 408 river networks (Zanardo et al. 2013: a≈1.1, c≈2.6–2.7; secondary excerpt) lies on this curve; the critical Tokunaga model (a=c−1) predicts a≈1.6–1.7.
+- **Decisive-test status:** model side passed (validation at β=−1.5, 0). River side rests on one averaged value + three basins; the discriminating test is per-junction split laws (H57.1) and per-basin (a,c) scatter (H57.2).
+- **Novelty status:** web searches found no link between β-splitting and Tokunaga parameters or rivers; Kovchegov–Zaliapin survey text contains no β-splitting mention (partial read). Not exhaustive.
+- **Status:** candidate. Drop if per-basin points scatter off the curve, if junction splits are not scale-free with matching β, or if the β-splitting↔Tokunaga result is found in the literature.
+- Learn-what-works: crossing two theory families from fields that don't cite each other (phylogenetic tree-shape models, hydrological Tokunaga trees) against published empirical parameters gave a discriminating test within one cycle; cheaper and higher-yield than catalogue math.

@@ -2331,3 +2331,11 @@ Fields: ID, date, thread(s), subject; Key findings (final status; corrections na
 
 - E193 (2027-01-01, T56): Exact orbit ILP (HiGHS via uv venv) for group-invariant coverings: Z_n + 0–2 fixed points, multiplier subgroups of order 2–6; 157 LJCR cases (t 3–4, k 5–8, v 20–45), 34 proven symmetric optima, none ≤ record (min ratio 1.014). Retrieved: LJCR Zenodo v1.2 (2026-04-24); github luizbizzio/covering-designs v1.3.0 (2026-12-28) large-k t=3 records beyond LJCR. Structures: ORBIT ILP / KRAMER–MESNER-STYLE COVERING (known method). Methods/data: scratch/e193/ (orbilp.py, sweep.py, sweep.jsonl, .venv with highspy). Related: E191, E192.
 
+
+### E194 (2027-01-02 PT, Cycle 156) — T57 (rivers × phylogenetics tree shape)
+- **Subject:** Aldous β-splitting trees vs Tokunaga self-similar river networks and the critical Tokunaga model.
+- **Key findings:** β-splitting with −2<β<−1.5 is numerically Tokunaga: (a,c) = (1.015, 2.19) at −1.55, (1.04, 2.40) at −1.6, (1.077, 2.657) at −1.65, (1.12, 2.98) at −1.7, (1.26, 3.92) at −1.8; ln c/ln R_B ≈ −1−β. Yule (β=0) not Tokunaga, R≈3. US river average (a≈1.1, c≈2.6–2.7) on the curve at β≈−1.65; critical Tokunaga a=c−1 off by ~0.5.
+- **Structures:** ONE-PARAMETER BRANCHING CURVE SHARED BY PHYLOGENY MODELS AND RIVERS (candidate C2)
+- **Methods / data on box:** scratch/e194/: bs.py (β-splitting sampler + Strahler/Tokunaga counts; args beta N seed), sweep.jsonl, fine.jsonl
+- **Open:** H57.1 junction split law in DEM networks; H57.2 per-basin (a,c).
+- **Related:** E146, E153, E188

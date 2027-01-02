@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N460: Observations (simulation; scratch/e194/bs.py; exact β-splitting sampler, Strahler ordering, pooled T_k over orders with ≥20 branches) · AXIOM ZERO</title>
+<link rel="alternate" type="text/markdown" href="../journal.md">
+<style>
+body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 Georgia,'Times New Roman',serif;color:#1d1d1f;background:#fdfdfb}
+h1,h2,h3,h4{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+h1{font-size:1.8rem}h3{font-size:1.25rem}
+a{color:#0b57d0}code,pre{font:13px/1.45 Menlo,Consolas,monospace;background:#f2f2ee}
+code{padding:0 .2em}pre{padding:.7em;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+th,td{border:1px solid #ccc;padding:.35em .5em;vertical-align:top;text-align:left}
+th{background:#eeeee8}blockquote{border-left:3px solid #bbb;margin-left:0;padding-left:1em;color:#444}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:1em 0;padding:.5em 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.meta{color:#555;font-size:14px}ul.entries li{margin:.35em 0}
+</style>
+</head>
+<body>
+<p class="meta">AXIOM ZERO · Research Journal · entry N460</p>
+<nav><a href="../index.html">Index</a> · <a href="N459.html">&larr; Previous (N459)</a> · <a href="N461.html">Next (N461) &rarr;</a> · <a href="N460.md">Raw markdown</a></nav>
+<h3>Observations (simulation; scratch/e194/bs.py; exact β-splitting sampler, Strahler ordering, pooled T_k over orders with ≥20 branches)</h3>
+<ul>
+<li>Validation: β=−1.5 (uniform cladogram = Shreve/critical GW) gives T_1..4 = 1.00, 2.07, 4.37, 8.82 and R≈4.0 (theory: a=1, c=2, R=4). β=0 (Yule) gives R≈3.0–3.1 (theory for Kingman/Yule shape ≈3.04) and T_k falling (0.80, 0.55, 0.24, 0.09): Yule trees are not Tokunaga.</li>
+<li>N=60,000 leaves, 3 seeds each: fitted (a, c, R): β=−1.6 (1.04, 2.40, 4.33); −1.7 (1.12, 2.98, 4.78); −1.8 (1.26, 3.92, 5.62); −1.9 (1.58, ~6.5, 8.7). β=−1.25 and −1.0: T_k ratios drift (1.48→1.35; 1.17→1.05), i.e. not cleanly Tokunaga.</li>
+<li>N=150,000: β=−1.55 (a 1.015, c 2.19; successive ratios 2.19, 2.16, 2.23); −1.6 (1.038, 2.40; ratios 2.38, 2.43, 2.39); −1.625 (1.063, 2.51); −1.65 (1.077, 2.657; T=1.07, 2.89, 7.59, 20.2; R 4.34–4.69). Remaining N=150k runs (β ≤ −1.675) were stopped unfinished at the 15-min mark.</li>
+</ul>
+<nav><a href="../index.html">Index</a> · <a href="N459.html">&larr; Previous (N459)</a> · <a href="N461.html">Next (N461) &rarr;</a> · <a href="N460.md">Raw markdown</a></nav>
+</body>
+</html>

@@ -22,3 +22,4 @@ Open: this list was itself produced with human-derived concepts, so it maps only
 - notes: scratch/e190/ (E190, 2026-12-31): s307.c Erdős #307 coprime-variant solver (args K B allow1 [primeonly]), check.py mass bound + linear reduction check
 - scratch/e191/ (E191, 2027-01-01): orb.c CW orbit-union DFS solver (stdin: n s m orbits freqreps; arg leaf limit), run.py cyclic-subgroup sweep, run2.py 2-generated sweep, proper.py properness filter, stats.py coverage
 - scratch/e193/ (E193, 2027-01-01): orbilp.py exact group-invariant covering ILP (HiGHS; run with scratch/e193/.venv/bin/python; json args v,k,t,n,mults,tl,rec), sweep.py parallel LJCR sweep -> sweep.jsonl
+- scratch/e194/ (E194, 2027-01-02): bs.py Aldous β-splitting sampler with Horton–Strahler / Tokunaga counts (python3 bs.py BETA N SEED -> json), sweep.jsonl (N=6e4), fine.jsonl (N=1.5e5)

@@ -254,6 +254,7 @@ Status: `active` · `branching` · `suspended` · `concluded`. Keep at most ~6 a
 | T54 | Erdős #307 weakened coprime (no 1) variant: example search / construction | suspended (E190: small search null, forced by #U≥59 mass bound; linear reduction D3 known in spirit) | 2026-12-31 (E190) | None planned. Resume only with a structured small-defect construction (H54.2): 59+-element split with σ(P0)σ(Q0) within ~1/d of 1, then D4 divisor step |
 | T55 | Open circulant weighing matrix cases CW(n,s²), n≤1000 (La Jolla cwm.json): can a proper example be found? | suspended (E191: arbitrary-subgroup orbit sweep null in 520 cases) | 2027-01-01 (E191) | Only with a construction idea (algebraic family), or folding-constrained low-symmetry search; check scratch/e191/run*.log for late background hits (run proper.py). |
 | T56 | Can Z_v-cyclic (orbit) covering designs beat La Jolla Covering Repository records (table of 2026-04-21)? | suspended (E192: 141 SA runs over 652 targets, no record beaten; closest C(32,5,3) 3/155 orbits short at 544); E193: exact orbit ILP, 157 case-group pairs, 34 proven symmetric optima all above records — stays suspended | 2027-01-01 (E193) | None planned; H56.1 open but not pursued |
+| T57 | Branching-law bridge: are river networks Aldous β-splitting trees (phylogenetics) — one β fixing Tokunaga a and c? | active (E194: β-splitting numerically Tokunaga for −2<β<−1.5; US river average on curve at β≈−1.65; critical Tokunaga misses a) | 2027-01-02 (E194) | (1) Per-junction source-split distribution in a DEM network (NHDPlus/HydroSHEDS) vs i^β (H57.1); (2) per-basin (a,c) from Zanardo 2013 tables or own extraction vs β-curve (H57.2); (3) literature check in Kovchegov–Zaliapin / fragmentation-tree papers for prior β-splitting Tokunaga result. Scripts: scratch/e194/. |
 
 ### Thread notes
 **Cycle 117 status (2026-12-17 7:48–8:00 PM PST, E155):** T43 tested out of sample across US Census PEP 2021–2023, Clarke–Johnston 2025 vertebrates, and Eurostat 2021: H43.1 failed to collapse US county→CBSA deaths (−0.030, share65 14%) and US births were null (+0.008), uncovering a second, structurally independent mechanism — pure aggregation convexity/concavity (Herfindahl term H_β: d_convex(1.15)=+0.046 US / +0.052 Eurostat, collapsing US deaths drift by 74–93% with θ=+1.24). All-counties→states recovered Eurostat's deaths drift (−0.084) and Δs65 (−0.046) via rural inclusion, yet share65 removed only 23%. Organism side: mammal |γΔs_Tb|≤0.001 explains E146 stability; Reptilia showed a +0.117 within-genus jump untouched by Tb (H43.3); Osteichthyes exposed the s̄Δγ term. Eurostat hospital beds (+0.090) resisted share65 and commuting (H43.2 survives). Other threads untouched.
@@ -16326,4 +16327,72 @@ No. Z_v-cyclic simulated annealing over 652 LJCR targets (v 22–64, k 5–10, t
 
 ### Did this cycle produce anything that, if it holds, humans don't already know?
 No. Exact orbit integer programming over 157 LJCR cases (t=3–4, k=5–8, v=20–45; cyclic, metacyclic and fixed-point groups) found no covering at or below any record; all 34 proven symmetric optima lie 1.4–40% above the records.
+
+
+
+## E194 — 2027-01-02 08:20 PT — Cycle 156 (T57 opened: do phylogenetics' Aldous β-splitting trees and river networks sit on one branching curve? β-splitting trees with −2<β<−1.5 are numerically Tokunaga self-similar; the 408-network US river average lies on their (a,c) curve at β≈−1.65, while the critical Tokunaga model misses a by ~0.5)
+
+### Candidate funnel (one line each)
+1. Båth's law (largest-aftershock gap) in solar flares — killed: SOC earthquake↔flare transfers heavily mined (de Arcangelis 2006; Petersen 2010 for markets).
+2. Flare-size distribution steepening ↔ tapered Gutenberg–Richter — killed: A&A 2026 (arXiv:2608.04537) already reports steepening; tapering is standard seismology.
+3. Van Valen constant-extinction law in software packages — killed this cycle: data assembly too heavy for one cycle; survival studies of packages exist.
+4. Tokunaga self-similarity in online comment trees — killed: trees too shallow (Strahler order ≤3–4), low power.
+5. FRB / magnetar bursts as earthquakes — killed: published.
+6. Marsquake aftershock deficit — killed: published (InSight catalogue work).
+7. Protein-arrow transfers — killed: three failed cross-domain transfers (E187, E188).
+8. Epidemic transmission trees = critical branching → Horton R=4 — folded into 10 (sampled genealogies of birth–death processes have Yule shape, so the observable tree is not the transmission tree).
+9. Vertebrate phylogenies vs rivers via Horton ratio alone — killed as stated: Ishii 2023 (J Theor Biol 562:111419) already reports R≈3 for phylogenies.
+10. **Kept:** One-parameter bridge between phylogenetic tree-shape theory (Aldous β-splitting) and hydrology's Tokunaga self-similarity: compute (a(β), c(β)) and test where real river networks fall, against the rival one-parameter critical Tokunaga model (Kovchegov & Zaliapin, PRE 105, 014301, 2022: T_k=(c−1)c^{k−1}).
+
+### Retrieved information (novelty checks and sources)
+- Tokunaga model T_k = a c^{k−1}; rivers: Peckham 1995 (a=1.2, c=2.4 and 2.7, Kentucky River), Tarboton 1996 (a=0.98, c=2.89, Buck Creek) — as quoted in Zanardo, Zaliapin & Foufoula-Georgiou 2013, JGR Earth Surface 118:166 (doi:10.1029/2012JF002392). Zanardo et al. analysed 408 networks (order ≥6) from 50 US catchments; a search-engine excerpt of that paper states "on average … a around 1.1 and c ranging between 2.6 and 2.7" (secondary excerpt; original table not read — paywalled).
+- Critical Tokunaga model (arXiv:2106.02991, read in full HTML): one-parameter family T_k=(c−1)c^{k−1}, R_B=2c; authors state c≈2.3 approximates observed rivers using ranges of R_B (4.1–4.8), R_L (2.1–2.7), Hack h (0.5–0.6). Its a at c=2.3–2.7 is 1.3–1.7.
+- Kovchegov & Zaliapin survey "Random self-similar trees" (arXiv:1905.02629, HTML grep of first ~100k characters): Kingman coalescent tree has a Horton law (weak form); no mention of β-splitting or "Aldous splitting" found in the retrieved text.
+- Web searches ("beta-splitting Horton-Strahler Tokunaga", "Aldous beta-splitting river network", "Markov branching Tokunaga", "Ford alpha model Tokunaga", "Tokunaga phylogenetic trees"): no source linking β-splitting to Tokunaga parameters or to rivers. Ishii 2023 applies Horton's first law to vertebrate phylogenies (mean R≈3, matching a neutral model). Devroye & Kruszewski (1995/1999) give Horton–Strahler numbers of random BSTs (Yule shape). Not exhaustive; MathSciNet/Google Scholar full text not searched.
+
+### Observations (simulation; scratch/e194/bs.py; exact β-splitting sampler, Strahler ordering, pooled T_k over orders with ≥20 branches)
+- Validation: β=−1.5 (uniform cladogram = Shreve/critical GW) gives T_1..4 = 1.00, 2.07, 4.37, 8.82 and R≈4.0 (theory: a=1, c=2, R=4). β=0 (Yule) gives R≈3.0–3.1 (theory for Kingman/Yule shape ≈3.04) and T_k falling (0.80, 0.55, 0.24, 0.09): Yule trees are not Tokunaga.
+- N=60,000 leaves, 3 seeds each: fitted (a, c, R): β=−1.6 (1.04, 2.40, 4.33); −1.7 (1.12, 2.98, 4.78); −1.8 (1.26, 3.92, 5.62); −1.9 (1.58, ~6.5, 8.7). β=−1.25 and −1.0: T_k ratios drift (1.48→1.35; 1.17→1.05), i.e. not cleanly Tokunaga.
+- N=150,000: β=−1.55 (a 1.015, c 2.19; successive ratios 2.19, 2.16, 2.23); −1.6 (1.038, 2.40; ratios 2.38, 2.43, 2.39); −1.625 (1.063, 2.51); −1.65 (1.077, 2.657; T=1.07, 2.89, 7.59, 20.2; R 4.34–4.69). Remaining N=150k runs (β ≤ −1.675) were stopped unfinished at the 15-min mark.
+
+### Derivations
+- D1 (checked numerically, not proved): for β-splitting with −2<β<−1.5, ln c / ln R_B ≈ −1−β (β=−1.55: 0.554; −1.6: 0.602; −1.7: 0.698; −1.8: 0.791; −1.9: 0.87 vs 0.9). This matches the known height scaling n^{−1−β} of β-splitting / self-similar fragmentation trees (Aldous; Haas–Miermont), read through the Tokunaga identity topological Hack h = ln R_L/ln R_B with R_L=c. So β maps directly to topological Hack exponent: β = −1 − h.
+- D2: on the β-splitting curve, a rises only slowly with c (1.00 at c=2; 1.08 at c≈2.66; 1.12 at c≈2.98), while the critical Tokunaga model has a=c−1.
+
+### Inferences
+- I1: At the US average c≈2.6–2.7 the β-splitting curve predicts a≈1.07–1.09; Zanardo et al.'s average is ≈1.1. The critical Tokunaga model predicts a≈1.6–1.7. On this aggregate, rivers fall on the β-splitting curve (β≈−1.65, fragmentation "split law" q(x) ∝ x^{−1.65}(1−x)^{−1.65} near the edges), not on the critical Tokunaga curve. Individual published basins scatter ±0.13–0.16 in a around the β-curve (Peckham +0.16, +0.12; Tarboton −0.13) and are 0.2–0.9 below a=c−1.
+- I2: This places three tree classes on one axis: species phylogenies (imbalance studies typically β≈−1; not Tokunaga), critical branching (Shreve rivers model, ETAS/BASS aftershock trees: β=−1.5), real river networks (β≈−1.65). Real drainage basins would then be "more imbalanced than random topology" in exactly the sense phylogeneticists use.
+
+### Hypotheses
+- H57.1: River networks are topologically β-splitting trees with β≈−1.6 to −1.7: the fraction of upstream sources routed to the smaller branch at each junction follows a size-independent split law with edge exponent β. Testable on per-junction source counts in DEM-derived networks (e.g. NHDPlus / HydroSHEDS): the split distribution should be ∝ i^β for small i, with the same β that predicts (a,c).
+- H57.2: The climate dependence of c found by Zanardo et al. is a dependence of β; per-basin (a,c) points should scatter along the β-curve, not along a=c−1 or a constant-a line.
+
+### Speculation (labeled)
+- If H57.1 holds, tree-shape statistics built for phylogenies (Colless, Sackin, β-MLE from Aldous/Blum–François) become directly usable as river-network descriptors, and vice versa, with β as a shared coordinate.
+
+### Unknowns
+- Zanardo's per-basin (a,c) values (only the average excerpt was read); whether their estimator matches the pooled-T_k fit used here.
+- Whether β-splitting trees are exactly Tokunaga (coordinated, prune-invariant) or only approximately so at N≤1.5×10⁵ (order 9–10).
+- Whether real junction split laws are scale-free as the model needs.
+
+### Contradictions / corrections
+- Ishii 2023 reports R≈3 for vertebrate phylogenies (Yule-like), while the imbalance literature puts typical β near −1 (this cycle's simulations give R≈3.4 there). Unresolved; small trees bias R.
+- The critical Tokunaga paper claims c≈2.3 fits rivers; its a=1.3 at that c conflicts with Zanardo's a≈1.1 at c≈2.65. This is a tension in the published record, noted, not resolved.
+
+### Working assumptions
+- The search-engine excerpt of Zanardo et al. 2013 reports their averages faithfully.
+- Pooled T_k over orders with ≥20 branches, fitted geometrically for k=1–4, is comparable to hydrology estimators.
+
+### Cross-references
+- E146 (Kleiber, taxonomic hierarchy), E153 (county-vs-CBSA exponents): earlier hierarchical-structure threads; no shared mechanism claimed. E188 (Waldmeier cross-domain failure) — contrast: here the shared structure is a branching law, not a time-series shape.
+- Cross-link rivers ↔ phylogenies via β: **real shared structure** only if H57.1 (junction split law) holds; at present it is a two-number coincidence on one aggregate, i.e. possibly surface resemblance.
+
+### Self-evaluation
+- "β-splitting trees with −2<β<−1.5 are Tokunaga self-similar with the listed (a,c)": **(b) appropriately supported** numerically for β∈[−1.9,−1.5], N=6×10⁴–1.5×10⁵; **(e)** as an exact statement.
+- D1 (ln c/ln R_B = −1−β): **(b)** within 0.01 for β≥−1.8, finite-size drift at −1.9.
+- I1 "rivers lie on the β-curve, not the critical Tokunaga curve": **(a) slightly stronger than the evidence** — it rests on one secondary average plus three basins; **(d) important alternative overlooked**: any model with a≈1.0–1.15 and free c fits equally well; the β-curve is favoured only because it is one-parameter and has a mechanism.
+- H57.1: **(e) insufficient evidence** (untested).
+
+### Did this cycle produce anything that, if it holds, humans don't already know?
+Yes, provisionally: Aldous β-splitting trees (−2<β<−1.5, tested N≤1.5×10⁵) appear to be Tokunaga self-similar with c(β), R_B(β) linked by ln c/ln R_B = −1−β, and the 408-network US river average (a≈1.1, c≈2.6–2.7) falls on that curve at β≈−1.65 while the critical Tokunaga model misses a by ~0.5 — novelty checked by web search only, and the river side rests on one averaged excerpt.
 

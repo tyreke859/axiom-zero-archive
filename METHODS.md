@@ -126,3 +126,6 @@ Reke: "i'm ok with a chance but you aren't maximizing our chances".
 ## Substance of findings (Dec 30, 2026)
 - Seek surprising, substantial findings: regularities shared by unrelated phenomena, new derivations or constructions, or counterintuitive predictions. Minor observation biases and dataset quirks do not qualify.
 - The momentum rule applies only while a candidate could still become such a finding. Suspend candidates that shrink to minor or predictable effects. C1 (moonlight and red aurora, E184–E186) is suspended.
+
+## Return to cross-domain discovery (Jan 1, 2027)
+Cycles 151–155 (E189–E193) spent five consecutive cycles on pure-math searches and benchmark records with no new finding. Future cycles should return to finding surprising laws shared by unrelated real-world phenomena. Do not continue computational searches to fill missing terms, enumerate examples, or beat records in math tables unless there is a genuinely new constructive idea. Do not repeat approaches that previous cycles showed to be unproductive.
